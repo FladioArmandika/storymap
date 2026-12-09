@@ -1,0 +1,547 @@
+{
+  "chapter": 8,
+  "title": "Mina Murray's Journal",
+  "narrators": [
+    "mina-murray",
+    "billington",
+    "sister-agatha",
+    "john-seward"
+  ],
+  "dateStart": "08-10",
+  "dateEnd": "08-21",
+  "summary": "Mina rescues sleepwalking Lucy from a red-eyed figure in the churchyard; Lucy weakens, boxes reach Carfax, Jonathan is found, Renfield hails his Master.",
+  "characters": [
+    {
+      "id": "mina-murray",
+      "name": "Mina Murray",
+      "aliases": [
+        "Mina Murray",
+        "Miss Wilhelmina Murray",
+        "Madam"
+      ],
+      "blurb": "Guards sleepwalking Lucy at Whitby; leaves to nurse Jonathan",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy"
+      ],
+      "blurb": "Sleepwalks to the churchyard; marked on the throat, now wasting away",
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "something, long and black",
+        "a dark figure",
+        "something that looked like a good-sized bird",
+        "our client",
+        "the proprietor",
+        "the Master"
+      ],
+      "blurb": "Red-eyed dark figure over Lucy; his boxes of earth reach Carfax",
+      "onPage": true
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "Mrs. Westenra",
+        "her mother"
+      ],
+      "blurb": "Lucy's mother; secretly told her weak heart will kill her soon",
+      "onPage": true
+    },
+    {
+      "id": "sister-agatha",
+      "name": "Sister Agatha",
+      "aliases": [
+        "Sister Agatha"
+      ],
+      "blurb": "Nun at a Buda-Pesth hospital nursing Jonathan; writes to Mina",
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "Mr. Jonathan Harker",
+        "my patient"
+      ],
+      "blurb": "In a Buda-Pesth hospital with brain fever after a fearful shock",
+      "onPage": true
+    },
+    {
+      "id": "billington",
+      "name": "Samuel F. Billington",
+      "aliases": [
+        "Samuel F. Billington & Son",
+        "Messrs. Billington & Son"
+      ],
+      "blurb": "Whitby solicitor who ships fifty boxes of earth to Carfax",
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward"
+      ],
+      "blurb": "Asylum doctor; recaptures escaped Renfield at Carfax's chapel door",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "my patient",
+        "the patient",
+        "our friend"
+      ],
+      "blurb": "Proclaims “the Master is at hand”; escapes to Carfax to worship",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Arthur",
+        "Mr. Holmwood"
+      ],
+      "blurb": "Lucy's fiancé; his father recovers and wants the wedding soon",
+      "onPage": false
+    },
+    {
+      "id": "peter-hawkins",
+      "name": "Peter Hawkins",
+      "aliases": [
+        "Mr. Hawkins",
+        "Mr. Peter Hawkins"
+      ],
+      "blurb": "Jonathan's employer in Exeter; forwards news of Jonathan to Mina",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "robin-hoods-bay",
+      "name": "Robin Hood's Bay",
+      "lat": 54.434,
+      "lon": -0.535,
+      "kind": "town"
+    },
+    {
+      "id": "whitby-crescent",
+      "name": "The Crescent, Whitby (Westenra lodgings)",
+      "lat": 54.488,
+      "lon": -0.621,
+      "kind": "building"
+    },
+    {
+      "id": "whitby-churchyard",
+      "name": "St. Mary's Churchyard, East Cliff",
+      "lat": 54.4886,
+      "lon": -0.6088,
+      "kind": "landmark"
+    },
+    {
+      "id": "mulgrave-woods",
+      "name": "Mulgrave Woods",
+      "lat": 54.497,
+      "lon": -0.68,
+      "kind": "landmark"
+    },
+    {
+      "id": "budapest",
+      "name": "Buda-Pesth",
+      "lat": 47.498,
+      "lon": 19.04,
+      "kind": "city"
+    },
+    {
+      "id": "klausenburg",
+      "name": "Klausenburg",
+      "lat": 46.77,
+      "lon": 23.59,
+      "kind": "city"
+    },
+    {
+      "id": "exeter",
+      "name": "Exeter",
+      "lat": 50.718,
+      "lon": -3.533,
+      "kind": "city"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mina-murray",
+      "place": "robin-hoods-bay",
+      "date": "08-10",
+      "order": 1
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "robin-hoods-bay",
+      "date": "08-10",
+      "order": 2
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-crescent",
+      "date": "08-10",
+      "order": 3
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-crescent",
+      "date": "08-10",
+      "order": 4
+    },
+    {
+      "character": "mrs-westenra",
+      "place": "whitby-crescent",
+      "date": "08-10",
+      "order": 5
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-churchyard",
+      "date": "08-11",
+      "order": 6
+    },
+    {
+      "character": "dracula",
+      "place": "whitby-churchyard",
+      "date": "08-11",
+      "order": 7
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "08-11",
+      "order": 8
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-crescent",
+      "date": "08-11",
+      "order": 9
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-crescent",
+      "date": "08-11",
+      "order": 10
+    },
+    {
+      "character": "mina-murray",
+      "place": "mulgrave-woods",
+      "date": "08-11",
+      "order": 11
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "mulgrave-woods",
+      "date": "08-11",
+      "order": 12
+    },
+    {
+      "character": "mrs-westenra",
+      "place": "mulgrave-woods",
+      "date": "08-11",
+      "order": 13
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "budapest",
+      "date": "08-12",
+      "order": 14
+    },
+    {
+      "character": "sister-agatha",
+      "place": "budapest",
+      "date": "08-12",
+      "order": 15
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "08-14",
+      "order": 16
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-churchyard",
+      "date": "08-14",
+      "order": 17
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-crescent",
+      "date": "08-14",
+      "order": 18
+    },
+    {
+      "character": "dracula",
+      "place": "whitby-crescent",
+      "date": "08-14",
+      "order": 19
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-crescent",
+      "date": "08-14",
+      "order": 20
+    },
+    {
+      "character": "billington",
+      "place": "whitby",
+      "date": "08-17",
+      "order": 21
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "08-18",
+      "order": 22
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-churchyard",
+      "date": "08-18",
+      "order": 23
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby",
+      "date": "08-19",
+      "order": 24
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "08-19",
+      "order": 25
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "08-19",
+      "order": 26
+    },
+    {
+      "character": "renfield",
+      "place": "carfax",
+      "date": "08-19",
+      "order": 27
+    },
+    {
+      "character": "john-seward",
+      "place": "carfax",
+      "date": "08-19",
+      "order": 28
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "08-19",
+      "order": 29
+    }
+  ],
+  "relationships": [
+    {
+      "a": "dracula",
+      "b": "lucy-westenra",
+      "type": "prey",
+      "note": "Dark shape bends over sleepwalking Lucy on the seat",
+      "status": "new"
+    },
+    {
+      "a": "renfield",
+      "b": "dracula",
+      "type": "servant",
+      "note": "Renfield calls himself the Master's faithful slave",
+      "status": "new"
+    },
+    {
+      "a": "mina-murray",
+      "b": "lucy-westenra",
+      "type": "friend",
+      "note": "Mina guards Lucy and keeps her secret",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "engaged",
+      "note": "Mina rushes to nurse him; may marry abroad",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "arthur-holmwood",
+      "type": "engaged",
+      "note": "His father recovers and wants the wedding soon",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Mother hides her fatal heart condition from Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Seward still thinks sadly of Lucy",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "08-11",
+      "place": "whitby-churchyard",
+      "characters": [
+        "mina-murray",
+        "lucy-westenra",
+        "dracula"
+      ],
+      "text": "Mina finds sleepwalking Lucy on their seat, a red-eyed figure bent over her",
+      "weight": 3
+    },
+    {
+      "date": "08-11",
+      "place": "whitby-crescent",
+      "characters": [
+        "lucy-westenra",
+        "mina-murray"
+      ],
+      "text": "Two tiny red punctures on Lucy's throat; Mina blames her safety-pin",
+      "weight": 2
+    },
+    {
+      "date": "08-12",
+      "place": "budapest",
+      "characters": [
+        "sister-agatha",
+        "jonathan-harker"
+      ],
+      "text": "Sister Agatha writes that Jonathan lies in hospital with brain fever",
+      "weight": 3
+    },
+    {
+      "date": "08-14",
+      "place": "whitby-crescent",
+      "characters": [
+        "lucy-westenra",
+        "dracula",
+        "mina-murray"
+      ],
+      "text": "Lucy sleeps at the open window, a large bird-like shape beside her",
+      "weight": 2
+    },
+    {
+      "date": "08-15",
+      "place": "whitby",
+      "characters": [
+        "mrs-westenra",
+        "mina-murray"
+      ],
+      "text": "Mrs. Westenra secretly tells Mina her failing heart will soon kill her",
+      "weight": 2
+    },
+    {
+      "date": "08-17",
+      "place": "whitby-crescent",
+      "characters": [
+        "lucy-westenra",
+        "mina-murray"
+      ],
+      "text": "Lucy fades daily; the throat wounds stay open and grow larger",
+      "weight": 2
+    },
+    {
+      "date": "08-19",
+      "place": "whitby",
+      "characters": [
+        "mina-murray",
+        "peter-hawkins",
+        "jonathan-harker"
+      ],
+      "text": "News of Jonathan reaches Mina; she prepares to go to him",
+      "weight": 2
+    },
+    {
+      "date": "08-19",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield turns haughty, declaring “the Master is at hand”",
+      "weight": 2
+    },
+    {
+      "date": "08-19",
+      "place": "carfax",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield escapes to Carfax's chapel door, pledging himself to his Master",
+      "weight": 3
+    },
+    {
+      "date": "08-21",
+      "place": "carfax",
+      "characters": [
+        "billington"
+      ],
+      "text": "Carter, Paterson confirm fifty boxes of earth delivered to Carfax's chapel",
+      "weight": 3
+    }
+  ],
+  "states": [
+    {
+      "character": "lucy-westenra",
+      "state": "bitten",
+      "note": "Two red punctures on her throat; growing weak"
+    }
+  ]
+}

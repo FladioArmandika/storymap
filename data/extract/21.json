@@ -1,0 +1,318 @@
+{
+  "chapter": 21,
+  "title": "Dr. Seward's Diary",
+  "narrators": [
+    "john-seward"
+  ],
+  "dateStart": "10-03",
+  "dateEnd": "10-03",
+  "summary": "Dying, Renfield confesses he let the Count in; the men burst in on Dracula forcing Mina to drink his blood, and he escapes.",
+  "characters": [
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Friend John"
+      ],
+      "blurb": "Narrates Renfield's death and the attack on Mina",
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Dr. Van Helsing",
+        "Van Helsing",
+        "the Professor"
+      ],
+      "blurb": "Trephines Renfield; drives off the Count with the Sacred Wafer",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "Mr. Renfield",
+        "the patient"
+      ],
+      "blurb": "Let the Count in, then fought him for Mina; dies",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Lord Godalming",
+      "aliases": [
+        "Arthur",
+        "Art",
+        "Lord Godalming",
+        "Godalming"
+      ],
+      "blurb": "Finds the manuscripts burned and Renfield dead",
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Quincey",
+        "Quincey Morris",
+        "Morris"
+      ],
+      "blurb": "Watches a bat fly west from Renfield's window",
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan Harker",
+        "Jonathan",
+        "Harker"
+      ],
+      "blurb": "Held in a vampire stupor; his hair whitens by dawn",
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mrs. Harker",
+        "Madam Mina",
+        "Mina"
+      ],
+      "blurb": "Bitten and forced to drink the Count's blood; feels unclean",
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "He",
+        "Lord and Master",
+        "the Vampire",
+        "a tall, thin man"
+      ],
+      "blurb": "Feeds on Mina, binds her to his call, then escapes",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy"
+      ],
+      "blurb": "Recalled cowering from the Wafer outside her tomb",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "quincey-morris",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "dracula",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    }
+  ],
+  "relationships": [
+    {
+      "a": "dracula",
+      "b": "mina-murray",
+      "type": "prey",
+      "note": "Feeds on her and forces her to drink his blood",
+      "status": "new"
+    },
+    {
+      "a": "renfield",
+      "b": "dracula",
+      "type": "enemy",
+      "note": "Invited him in, then fought him to protect Mina",
+      "status": "changed"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Jonathan vows nothing will ever come between them",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "dracula",
+      "type": "enemy",
+      "note": "Repels him with the Sacred Wafer",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "renfield"
+      ],
+      "text": "Van Helsing trephines the dying Renfield's skull to revive him",
+      "weight": 2
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "dracula"
+      ],
+      "text": "Renfield confesses he invited the Count in, lured by promised rats",
+      "weight": 3
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "dracula",
+        "mina-murray"
+      ],
+      "text": "Renfield fought the Count to save Mina and was hurled down",
+      "weight": 3
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "dracula",
+        "mina-murray",
+        "jonathan-harker",
+        "abraham-van-helsing",
+        "john-seward",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "The men burst in on the Count forcing Mina to drink his blood",
+      "weight": 3
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "dracula",
+        "abraham-van-helsing"
+      ],
+      "text": "Repelled by Wafer and crucifixes, the Count vanishes as vapour",
+      "weight": 2
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "dracula",
+        "arthur-holmwood"
+      ],
+      "text": "The Count burns the manuscripts and phonograph cylinders in the study",
+      "weight": 2
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "arthur-holmwood"
+      ],
+      "text": "Renfield is found dead",
+      "weight": 3
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "quincey-morris",
+        "dracula"
+      ],
+      "text": "A bat rises from Renfield's window and flies westward",
+      "weight": 1
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "mina-murray",
+        "dracula"
+      ],
+      "text": "Mina tells how the Count bound her to come at his call",
+      "weight": 3
+    }
+  ],
+  "states": [
+    {
+      "character": "renfield",
+      "state": "dead",
+      "note": "Killed by the Count for resisting him"
+    },
+    {
+      "character": "mina-murray",
+      "state": "bitten",
+      "note": "Fed on repeatedly; forced to drink the Count's blood"
+    }
+  ]
+}

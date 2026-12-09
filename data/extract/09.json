@@ -1,0 +1,508 @@
+{
+  "chapter": 9,
+  "title": "Letter, Mina Harker to Lucy Westenra",
+  "narrators": [
+    "mina-murray",
+    "lucy-westenra",
+    "john-seward",
+    "arthur-holmwood",
+    "abraham-van-helsing"
+  ],
+  "dateStart": "08-20",
+  "dateEnd": "09-06",
+  "summary": "Mina marries Jonathan in Buda-Pesth; in London Lucy sickens mysteriously and Seward summons Van Helsing, while Renfield's fits wax and wane.",
+  "characters": [
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mina Harker",
+        "Mina",
+        "Wilhelmina"
+      ],
+      "blurb": "Marries Jonathan at his bedside; keeps his journal sealed, unread",
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "my husband",
+        "my dear one"
+      ],
+      "blurb": "Weak from brain fever; marries Mina and gives her his journal",
+      "onPage": true
+    },
+    {
+      "id": "sister-agatha",
+      "name": "Sister Agatha",
+      "aliases": [
+        "Sister Agatha"
+      ],
+      "blurb": "Kind nun nursing Jonathan; will not repeat his ravings",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "Miss Westenra",
+        "my dear young miss",
+        "the young lady"
+      ],
+      "blurb": "Sickening at Hillingham: pale, breathless, plagued by forgotten dreams",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Arthur",
+        "Art",
+        "Arthur Holmwood",
+        "Hon. Arthur Holmwood"
+      ],
+      "blurb": "Lucy's anxious fiancé, torn between her and his ailing father",
+      "onPage": true
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "Mrs. Westenra",
+        "her mother",
+        "Mother"
+      ],
+      "blurb": "Lucy's mother, secretly doomed by heart disease",
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Jack",
+        "John Seward",
+        "my friend John"
+      ],
+      "blurb": "Examines Lucy for Arthur, finds no cause, calls in Van Helsing",
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Professor Van Helsing",
+        "Abraham Van Helsing, M. D., D. Ph., D. Lit.",
+        "the professor"
+      ],
+      "blurb": "Amsterdam expert in obscure diseases; Seward's old master; gravely concerned",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "the patient",
+        "our bird",
+        "zoöphagous patient"
+      ],
+      "blurb": "Calm from moonrise to sunrise; escapes again; feels deserted by “Him”",
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "a big bat",
+        "He"
+      ],
+      "blurb": "Unnamed; a lone bat flies west from Carfax, calming Renfield",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "hull",
+      "name": "Hull",
+      "lat": 53.745,
+      "lon": -0.336,
+      "kind": "city"
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "lat": 53.551,
+      "lon": 9.994,
+      "kind": "city"
+    },
+    {
+      "id": "budapest",
+      "name": "Buda-Pesth",
+      "lat": 47.498,
+      "lon": 19.04,
+      "kind": "city"
+    },
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    },
+    {
+      "id": "hillingham",
+      "name": "Hillingham",
+      "lat": 51.59,
+      "lon": -0.2,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "lat": 52.37,
+      "lon": 4.895,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mina-murray",
+      "place": "hull",
+      "date": "08-20",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "08-20",
+      "order": 2
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "08-20",
+      "order": 3
+    },
+    {
+      "character": "mina-murray",
+      "place": "hamburg",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "renfield",
+      "place": "carfax",
+      "date": "08-23",
+      "order": 5
+    },
+    {
+      "character": "john-seward",
+      "place": "carfax",
+      "date": "08-23",
+      "order": 6
+    },
+    {
+      "character": "dracula",
+      "place": "carfax",
+      "date": "08-23",
+      "order": 7
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "08-23",
+      "order": 8
+    },
+    {
+      "character": "mina-murray",
+      "place": "budapest",
+      "date": "08-24",
+      "order": 9
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "budapest",
+      "date": "08-24",
+      "order": 10
+    },
+    {
+      "character": "sister-agatha",
+      "place": "budapest",
+      "date": "08-24",
+      "order": 11
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "hillingham",
+      "date": "08-24",
+      "order": 12
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "hillingham",
+      "date": "08-24",
+      "order": 13
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby",
+      "date": "08-30",
+      "order": 14
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "whitby",
+      "date": "08-30",
+      "order": 15
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "london",
+      "date": "08-31",
+      "order": 16
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-01",
+      "order": 17
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "hillingham",
+      "date": "09-01",
+      "order": 18
+    },
+    {
+      "character": "mrs-westenra",
+      "place": "hillingham",
+      "date": "09-01",
+      "order": 19
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "amsterdam",
+      "date": "09-02",
+      "order": 20
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "hillingham",
+      "date": "09-03",
+      "order": 21
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-03",
+      "order": 22
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "london",
+      "date": "09-03",
+      "order": 23
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "amsterdam",
+      "date": "09-04",
+      "order": 24
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-04",
+      "order": 25
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Wed at his hospital bedside in Buda-Pesth",
+      "status": "changed"
+    },
+    {
+      "a": "mina-murray",
+      "b": "lucy-westenra",
+      "type": "friend",
+      "note": "Mina writes Lucy all about her wedding",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "arthur-holmwood",
+      "type": "engaged",
+      "note": "Wedding set for 28 September",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "abraham-van-helsing",
+      "type": "mentor",
+      "note": "Seward's old master, once saved by him",
+      "status": "new"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "john-seward",
+      "type": "friend",
+      "note": "Arthur begs Jack to examine Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Painful task for her rejected suitor",
+      "status": "ongoing"
+    },
+    {
+      "a": "renfield",
+      "b": "dracula",
+      "type": "servant",
+      "note": "Renfield calms as the bat passes; later feels deserted",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Lucy hides her illness to spare her mother",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "08-23",
+      "place": "carfax",
+      "characters": [
+        "renfield",
+        "john-seward",
+        "dracula"
+      ],
+      "text": "Renfield escapes to Carfax chapel again; calms as a bat flies west",
+      "weight": 3
+    },
+    {
+      "date": "08-24",
+      "place": "budapest",
+      "characters": [
+        "mina-murray",
+        "jonathan-harker",
+        "sister-agatha"
+      ],
+      "text": "Mina marries Jonathan at his bedside and seals his journal unread",
+      "weight": 3
+    },
+    {
+      "date": "08-24",
+      "place": "hillingham",
+      "characters": [
+        "lucy-westenra",
+        "arthur-holmwood"
+      ],
+      "text": "Home at Hillingham, Lucy dreams again and wakes weak and afraid",
+      "weight": 2
+    },
+    {
+      "date": "08-25",
+      "place": "hillingham",
+      "characters": [
+        "lucy-westenra"
+      ],
+      "text": "Flapping at her window at night; Lucy wakes ghastly pale, throat aching",
+      "weight": 2
+    },
+    {
+      "date": "08-30",
+      "place": "whitby",
+      "characters": [
+        "lucy-westenra",
+        "arthur-holmwood"
+      ],
+      "text": "Lucy writes she is well; wedding to Arthur set for 28 September",
+      "weight": 1
+    },
+    {
+      "date": "08-31",
+      "place": "london",
+      "characters": [
+        "arthur-holmwood",
+        "john-seward"
+      ],
+      "text": "Arthur begs Seward to examine Lucy, who worsens without known cause",
+      "weight": 2
+    },
+    {
+      "date": "09-01",
+      "place": "hillingham",
+      "characters": [
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Seward finds Lucy bloodless but not anaemic, and summons Van Helsing",
+      "weight": 3
+    },
+    {
+      "date": "09-03",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Van Helsing examines Lucy: much blood lost, yet no anaemia; “life and death”",
+      "weight": 3
+    },
+    {
+      "date": "09-04",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield raves at noon and sunset: “He has deserted me”",
+      "weight": 2
+    },
+    {
+      "date": "09-06",
+      "place": "london",
+      "characters": [
+        "john-seward",
+        "abraham-van-helsing"
+      ],
+      "text": "Seward wires Van Helsing: terrible change for the worse, come at once",
+      "weight": 2
+    }
+  ],
+  "states": []
+}

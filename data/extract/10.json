@@ -1,0 +1,342 @@
+{
+  "chapter": 10,
+  "title": "Letter, Dr. Seward to Hon. Arthur Holmwood",
+  "narrators": [
+    "john-seward",
+    "lucy-westenra"
+  ],
+  "dateStart": "09-06",
+  "dateEnd": "09-11",
+  "summary": "Van Helsing finds Lucy near death; Arthur, then Seward, give blood, punctures are found on her throat, and garlic is hung around her.",
+  "characters": [
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Jack",
+        "friend John",
+        "my friend John",
+        "John Seward"
+      ],
+      "blurb": "Watches over Lucy and gives his own blood to save her",
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "the Professor",
+        "Dr. Van Helsing",
+        "the foreign gentleman"
+      ],
+      "blurb": "Transfuses Lucy twice, notes her throat marks, guards her with garlic",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "Miss Westenra",
+        "Miss Lucy",
+        "little miss",
+        "our dear miss",
+        "young miss",
+        "my pretty miss"
+      ],
+      "blurb": "Near death from blood loss; revived by transfusions; two punctures on throat",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Arthur",
+        "Art",
+        "the lover of her",
+        "our brave young lover",
+        "young Arthur"
+      ],
+      "blurb": "Gives Lucy his blood; kept unaware of her relapse",
+      "onPage": true
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "Mrs. Westenra",
+        "Madame",
+        "her mother"
+      ],
+      "blurb": "Lucy's frail-hearted mother, oddly untouched by her daughter's decline",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "my zoöphagous patient"
+      ],
+      "blurb": "Seward's asylum patient, reported quiet",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hillingham",
+      "name": "Hillingham",
+      "lat": 51.59,
+      "lon": -0.2,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "lat": 52.37,
+      "lon": 4.895,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-06",
+      "order": 1
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "hillingham",
+      "date": "09-06",
+      "order": 2
+    },
+    {
+      "character": "mrs-westenra",
+      "place": "hillingham",
+      "date": "09-06",
+      "order": 3
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "london",
+      "date": "09-07",
+      "order": 4
+    },
+    {
+      "character": "john-seward",
+      "place": "london",
+      "date": "09-07",
+      "order": 5
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "hillingham",
+      "date": "09-07",
+      "order": 6
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-07",
+      "order": 7
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "hillingham",
+      "date": "09-07",
+      "order": 8
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "amsterdam",
+      "date": "09-08",
+      "order": 9
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-08",
+      "order": 10
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-09",
+      "order": 11
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "hillingham",
+      "date": "09-10",
+      "order": 12
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-10",
+      "order": 13
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-11",
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucy-westenra",
+      "b": "arthur-holmwood",
+      "type": "engaged",
+      "note": "Arthur gives his blood gladly for Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "abraham-van-helsing",
+      "type": "mentor",
+      "note": "Old teacher directs Seward and swears him to secrecy",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Seward gives his blood to the woman he loves",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "lucy-westenra",
+      "type": "ally",
+      "note": "Professor fights for her life, hides his suspicions",
+      "status": "new"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "arthur-holmwood",
+      "type": "ally",
+      "note": "Van Helsing calls on Arthur's blood and courage",
+      "status": "new"
+    },
+    {
+      "a": "john-seward",
+      "b": "arthur-holmwood",
+      "type": "friend",
+      "note": "Seward keeps the second transfusion from Arthur",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Mother kept from Lucy's sickroom to spare her heart",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "09-07",
+      "place": "london",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "Van Helsing arrives and urges Seward to record every doubt and surmise",
+      "weight": 1
+    },
+    {
+      "date": "09-07",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Lucy found chalk-white and near death for want of blood",
+      "weight": 3
+    },
+    {
+      "date": "09-07",
+      "place": "hillingham",
+      "characters": [
+        "arthur-holmwood",
+        "lucy-westenra",
+        "abraham-van-helsing"
+      ],
+      "text": "Arthur arrives and gives his blood in a transfusion to Lucy",
+      "weight": 3
+    },
+    {
+      "date": "09-07",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Two punctures found on Lucy's throat under her velvet band",
+      "weight": 3
+    },
+    {
+      "date": "09-08",
+      "place": "hillingham",
+      "characters": [
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Seward watches all night; Lucy, unafraid, sleeps peacefully",
+      "weight": 1
+    },
+    {
+      "date": "09-10",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "After Seward sleeps, Lucy is found drained and white again",
+      "weight": 3
+    },
+    {
+      "date": "09-10",
+      "place": "hillingham",
+      "characters": [
+        "john-seward",
+        "lucy-westenra",
+        "abraham-van-helsing"
+      ],
+      "text": "Seward gives his own blood; Van Helsing forbids telling Arthur",
+      "weight": 2
+    },
+    {
+      "date": "09-11",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "lucy-westenra",
+        "john-seward"
+      ],
+      "text": "Van Helsing seals Lucy's room with garlic and hangs a wreath on her",
+      "weight": 3
+    }
+  ],
+  "states": []
+}

@@ -1,0 +1,434 @@
+{
+  "chapter": 20,
+  "title": "Jonathan Harker's Journal",
+  "narrators": [
+    "jonathan-harker",
+    "john-seward"
+  ],
+  "dateStart": "10-01",
+  "dateEnd": "10-02",
+  "summary": "Jonathan traces the boxes to Mile End, Bermondsey and a Piccadilly house bought by Count de Ville; Renfield is found bleeding on his floor.",
+  "characters": [
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "Harker",
+        "Mr. Harker",
+        "guv'nor"
+      ],
+      "blurb": "Tracks the carters and finds the Count's Piccadilly house",
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mina",
+        "Mrs. Harker"
+      ],
+      "blurb": "Pale, tired and shuddering; to be sent home to Exeter",
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "the Professor"
+      ],
+      "blurb": "Studies the records; researches old cures at the British Museum",
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Doctor"
+      ],
+      "blurb": "Probes Renfield and suspects the Count has visited him",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Lord Godalming",
+      "aliases": [
+        "Lord Godalming",
+        "Art",
+        "the Honourable Arthur Holmwood",
+        "his lordship",
+        "My Lord"
+      ],
+      "blurb": "His title unlocks the house agents' secrets; readies horses",
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Mr. Morris",
+        "Quincey"
+      ],
+      "blurb": "Asks how they will break into a Piccadilly house",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "the patient",
+        "the lunatic"
+      ],
+      "blurb": "Wants life but dreads souls; found bloodied on his floor",
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "Dracula",
+        "the old party",
+        "the old gent",
+        "Count de Ville",
+        "a foreign nobleman"
+      ],
+      "blurb": "Moved boxes himself; bought 347 Piccadilly as Count de Ville",
+      "onPage": false
+    },
+    {
+      "id": "thomas-snelling",
+      "name": "Thomas Snelling",
+      "aliases": [
+        "Thomas Snelling"
+      ],
+      "blurb": "Carter's assistant, too drunk to remember anything",
+      "onPage": true
+    },
+    {
+      "id": "joseph-smollet",
+      "name": "Joseph Smollet",
+      "aliases": [
+        "Mr. Joseph Smollet",
+        "Smollet"
+      ],
+      "blurb": "Reliable carter whose notebook lists the box deliveries",
+      "onPage": true
+    },
+    {
+      "id": "sam-bloxam",
+      "name": "Sam Bloxam",
+      "aliases": [
+        "Sam Bloxam",
+        "Bloxam",
+        "Mr. Bloxam"
+      ],
+      "blurb": "Carter who hauled nine boxes from Carfax to Piccadilly",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "bethnal-green",
+      "name": "Bethnal Green",
+      "lat": 51.527,
+      "lon": -0.055,
+      "kind": "town"
+    },
+    {
+      "id": "walworth",
+      "name": "Walworth",
+      "lat": 51.488,
+      "lon": -0.093,
+      "kind": "town"
+    },
+    {
+      "id": "poplar",
+      "name": "Poplar",
+      "lat": 51.509,
+      "lon": -0.017,
+      "kind": "town"
+    },
+    {
+      "id": "mile-end",
+      "name": "Mile End (197 Chicksand Street)",
+      "lat": 51.525,
+      "lon": -0.035,
+      "kind": "building"
+    },
+    {
+      "id": "bermondsey",
+      "name": "Bermondsey (Jamaica Lane)",
+      "lat": 51.498,
+      "lon": -0.063,
+      "kind": "building"
+    },
+    {
+      "id": "piccadilly",
+      "name": "347 Piccadilly",
+      "lat": 51.507,
+      "lon": -0.142,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "british-museum",
+      "name": "British Museum",
+      "lat": 51.519,
+      "lon": -0.127,
+      "kind": "landmark"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jonathan-harker",
+      "place": "bethnal-green",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "thomas-snelling",
+      "place": "bethnal-green",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "10-01",
+      "order": 1
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "walworth",
+      "date": "10-01",
+      "order": 2
+    },
+    {
+      "character": "joseph-smollet",
+      "place": "walworth",
+      "date": "10-01",
+      "order": 2
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "10-01",
+      "order": 3
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "walworth",
+      "date": "10-02",
+      "order": 4
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "british-museum",
+      "date": "10-02",
+      "order": 4
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "poplar",
+      "date": "10-02",
+      "order": 5
+    },
+    {
+      "character": "sam-bloxam",
+      "place": "poplar",
+      "date": "10-02",
+      "order": 5
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "piccadilly",
+      "date": "10-02",
+      "order": 6
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "london",
+      "date": "10-02",
+      "order": 7
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "10-02",
+      "order": 8
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "10-02",
+      "order": 8
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "seward-asylum",
+      "date": "10-02",
+      "order": 8
+    },
+    {
+      "character": "quincey-morris",
+      "place": "seward-asylum",
+      "date": "10-02",
+      "order": 8
+    },
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "10-02",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Silence between them weighs on both; she shudders",
+      "status": "ongoing"
+    },
+    {
+      "a": "renfield",
+      "b": "dracula",
+      "type": "servant",
+      "note": "Seward deduces the Count has promised him life",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "arthur-holmwood",
+      "type": "ally",
+      "note": "Jonathan inquires in Lord Godalming's name",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-01",
+      "place": "walworth",
+      "characters": [
+        "jonathan-harker",
+        "joseph-smollet"
+      ],
+      "text": "Smollet reveals six boxes went to Mile End, six to Bermondsey",
+      "weight": 3
+    },
+    {
+      "date": "10-01",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield wants life but dreads souls, and avoids the word 'drink'",
+      "weight": 2
+    },
+    {
+      "date": "10-01",
+      "place": "seward-asylum",
+      "characters": [
+        "john-seward",
+        "renfield",
+        "dracula"
+      ],
+      "text": "Seward realises the Count has been to Renfield with a new scheme",
+      "weight": 2
+    },
+    {
+      "date": "10-01",
+      "place": "london",
+      "characters": [
+        "arthur-holmwood",
+        "dracula"
+      ],
+      "text": "House agents' letter: Count de Ville bought 347 Piccadilly for cash",
+      "weight": 3
+    },
+    {
+      "date": "10-02",
+      "place": "poplar",
+      "characters": [
+        "jonathan-harker",
+        "sam-bloxam",
+        "dracula"
+      ],
+      "text": "Bloxam moved nine boxes to Piccadilly, helped by an immensely strong old man",
+      "weight": 3
+    },
+    {
+      "date": "10-02",
+      "place": "piccadilly",
+      "characters": [
+        "jonathan-harker"
+      ],
+      "text": "Jonathan finds the dusty, shuttered Piccadilly house, another of Dracula's lairs",
+      "weight": 2
+    },
+    {
+      "date": "10-02",
+      "place": "seward-asylum",
+      "characters": [
+        "jonathan-harker",
+        "mina-murray"
+      ],
+      "text": "Jonathan plans to send pale, weary Mina home to Exeter",
+      "weight": 1
+    },
+    {
+      "date": "10-02",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield is found yelling, face down in a pool of blood",
+      "weight": 3
+    }
+  ],
+  "states": []
+}

@@ -1,0 +1,501 @@
+{
+  "chapter": 7,
+  "title": "Cutting from “The Dailygraph,” 8 August",
+  "narrators": [
+    "captain-of-demeter",
+    "mina-murray"
+  ],
+  "dateStart": "07-06",
+  "dateEnd": "08-10",
+  "summary": "A storm drives the derelict Demeter into Whitby, its captain dead at the wheel; his log records crewmen vanishing one by one.",
+  "characters": [
+    {
+      "id": "captain-of-demeter",
+      "name": "Captain of the Demeter",
+      "aliases": [
+        "the captain",
+        "the dead steersman",
+        "the dead seaman",
+        "the poor sea-captain",
+        "a corpse"
+      ],
+      "blurb": "Tied himself to the wheel with a crucifix; found dead at Whitby",
+      "onPage": true
+    },
+    {
+      "id": "demeter-mate",
+      "name": "First Mate of the Demeter",
+      "aliases": [
+        "mate",
+        "first mate"
+      ],
+      "blurb": "Roumanian mate who hunted “It” among the boxes, then leapt overboard",
+      "onPage": true
+    },
+    {
+      "id": "demeter-crew",
+      "name": "Crew of the Demeter",
+      "aliases": [
+        "Petrofsky",
+        "Abramoff",
+        "Olgaren",
+        "second mate",
+        "the men",
+        "crew"
+      ],
+      "blurb": "Russian sailors who vanish one by one on the voyage",
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "a tall, thin man",
+        "It",
+        "He",
+        "Him",
+        "an immense dog",
+        "the great dog"
+      ],
+      "blurb": "Tall, pale presence haunting the Demeter; a huge dog leaps ashore",
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Murray",
+      "aliases": [
+        "Mina Murray"
+      ],
+      "blurb": "Watches the storm's aftermath with Lucy; still no news of Jonathan",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "poor Lucy"
+      ],
+      "blurb": "Restless, sleepwalking, strangely upset at the captain's funeral",
+      "onPage": true
+    },
+    {
+      "id": "mr-swales",
+      "name": "Mr. Swales",
+      "aliases": [
+        "Mr. Swales",
+        "poor old Mr. Swales"
+      ],
+      "blurb": "Found dead on the churchyard seat, neck broken, face full of horror",
+      "onPage": false
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan"
+      ],
+      "blurb": "Mina's fiancé, whereabouts unknown",
+      "onPage": false
+    },
+    {
+      "id": "billington",
+      "name": "Samuel F. Billington",
+      "aliases": [
+        "Mr. S. F. Billington"
+      ],
+      "blurb": "Whitby solicitor who takes possession of the Demeter's boxes of earth",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "varna",
+      "name": "Varna",
+      "lat": 43.214,
+      "lon": 27.914,
+      "kind": "city"
+    },
+    {
+      "id": "bosphorus",
+      "name": "Bosphorus",
+      "lat": 41.12,
+      "lon": 29.07,
+      "kind": "landmark"
+    },
+    {
+      "id": "dardanelles",
+      "name": "Dardanelles",
+      "lat": 40.2,
+      "lon": 26.4,
+      "kind": "landmark"
+    },
+    {
+      "id": "cape-matapan",
+      "name": "Cape Matapan",
+      "lat": 36.386,
+      "lon": 22.483,
+      "kind": "landmark"
+    },
+    {
+      "id": "mediterranean-sea",
+      "name": "Mediterranean Sea",
+      "lat": 37.0,
+      "lon": 12.0,
+      "kind": "region"
+    },
+    {
+      "id": "gibraltar",
+      "name": "Strait of Gibraltar",
+      "lat": 35.97,
+      "lon": -5.5,
+      "kind": "landmark"
+    },
+    {
+      "id": "bay-of-biscay",
+      "name": "Bay of Biscay",
+      "lat": 45.5,
+      "lon": -4.5,
+      "kind": "region"
+    },
+    {
+      "id": "north-foreland",
+      "name": "North Foreland",
+      "lat": 51.375,
+      "lon": 1.446,
+      "kind": "landmark"
+    },
+    {
+      "id": "north-sea",
+      "name": "North Sea",
+      "lat": 53.5,
+      "lon": 2.5,
+      "kind": "region"
+    },
+    {
+      "id": "demeter",
+      "name": "Demeter (aground at Tate Hill Pier, Whitby)",
+      "lat": 54.4876,
+      "lon": -0.6113,
+      "kind": "ship"
+    },
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "whitby-churchyard",
+      "name": "St. Mary's Churchyard, East Cliff",
+      "lat": 54.4886,
+      "lon": -0.6088,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "captain-of-demeter",
+      "place": "varna",
+      "date": "07-06",
+      "order": 1
+    },
+    {
+      "character": "demeter-mate",
+      "place": "varna",
+      "date": "07-06",
+      "order": 2
+    },
+    {
+      "character": "demeter-crew",
+      "place": "varna",
+      "date": "07-06",
+      "order": 3
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "bosphorus",
+      "date": "07-11",
+      "order": 4
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "dardanelles",
+      "date": "07-12",
+      "order": 5
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "cape-matapan",
+      "date": "07-13",
+      "order": 6
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "mediterranean-sea",
+      "date": "07-17",
+      "order": 7
+    },
+    {
+      "character": "demeter-crew",
+      "place": "mediterranean-sea",
+      "date": "07-17",
+      "order": 8
+    },
+    {
+      "character": "dracula",
+      "place": "mediterranean-sea",
+      "date": "07-17",
+      "order": 9
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "gibraltar",
+      "date": "07-22",
+      "order": 10
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "bay-of-biscay",
+      "date": "07-24",
+      "order": 11
+    },
+    {
+      "character": "demeter-crew",
+      "place": "bay-of-biscay",
+      "date": "07-24",
+      "order": 12
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "north-foreland",
+      "date": "08-02",
+      "order": 13
+    },
+    {
+      "character": "demeter-mate",
+      "place": "north-foreland",
+      "date": "08-02",
+      "order": 14
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "north-sea",
+      "date": "08-03",
+      "order": 15
+    },
+    {
+      "character": "demeter-mate",
+      "place": "north-sea",
+      "date": "08-03",
+      "order": 16
+    },
+    {
+      "character": "dracula",
+      "place": "north-sea",
+      "date": "08-03",
+      "order": 17
+    },
+    {
+      "character": "captain-of-demeter",
+      "place": "demeter",
+      "date": "08-08",
+      "order": 18
+    },
+    {
+      "character": "dracula",
+      "place": "demeter",
+      "date": "08-08",
+      "order": 19
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby",
+      "date": "08-08",
+      "order": 20
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby",
+      "date": "08-08",
+      "order": 21
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "08-10",
+      "order": 22
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-churchyard",
+      "date": "08-10",
+      "order": 23
+    }
+  ],
+  "relationships": [
+    {
+      "a": "dracula",
+      "b": "demeter-crew",
+      "type": "prey",
+      "note": "Sailors vanish one by one from their watches",
+      "status": "new"
+    },
+    {
+      "a": "dracula",
+      "b": "captain-of-demeter",
+      "type": "prey",
+      "note": "Captain sees “It” and binds himself to the wheel",
+      "status": "new"
+    },
+    {
+      "a": "captain-of-demeter",
+      "b": "demeter-mate",
+      "type": "colleague",
+      "note": "Captain fears the mate's reason has given way",
+      "status": "new"
+    },
+    {
+      "a": "mina-murray",
+      "b": "lucy-westenra",
+      "type": "friend",
+      "note": "Mina watches over restless, sleepwalking Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "engaged",
+      "note": "Mina increasingly anxious about Jonathan",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "07-06",
+      "place": "varna",
+      "characters": [
+        "captain-of-demeter",
+        "demeter-crew",
+        "demeter-mate"
+      ],
+      "text": "The Demeter sails from Varna with silver sand and boxes of earth",
+      "weight": 2
+    },
+    {
+      "date": "07-17",
+      "place": "mediterranean-sea",
+      "characters": [
+        "demeter-crew",
+        "captain-of-demeter",
+        "dracula"
+      ],
+      "text": "A sailor sees a tall, thin stranger aboard; a full search finds nobody",
+      "weight": 2
+    },
+    {
+      "date": "07-24",
+      "place": "bay-of-biscay",
+      "characters": [
+        "demeter-crew",
+        "captain-of-demeter"
+      ],
+      "text": "A second sailor vanishes after his watch; crew panic as losses continue",
+      "weight": 2
+    },
+    {
+      "date": "08-03",
+      "place": "north-sea",
+      "characters": [
+        "demeter-mate",
+        "captain-of-demeter",
+        "dracula"
+      ],
+      "text": "The mate hunts “It” among the boxes, then leaps into the sea",
+      "weight": 2
+    },
+    {
+      "date": "08-04",
+      "place": "north-sea",
+      "characters": [
+        "captain-of-demeter",
+        "dracula"
+      ],
+      "text": "Alone, the captain ties his hands to the wheel with a crucifix",
+      "weight": 2
+    },
+    {
+      "date": "08-08",
+      "place": "demeter",
+      "characters": [
+        "captain-of-demeter",
+        "dracula"
+      ],
+      "text": "Storm drives the Demeter into Whitby, dead captain lashed to the wheel",
+      "weight": 3
+    },
+    {
+      "date": "08-08",
+      "place": "demeter",
+      "characters": [
+        "dracula"
+      ],
+      "text": "An immense dog leaps ashore and vanishes toward the churchyard cliff",
+      "weight": 3
+    },
+    {
+      "date": "08-09",
+      "place": "whitby",
+      "characters": [
+        "billington"
+      ],
+      "text": "Billington claims the boxes of earth; a mastiff is found savagely killed",
+      "weight": 2
+    },
+    {
+      "date": "08-10",
+      "place": "whitby-churchyard",
+      "characters": [
+        "mr-swales",
+        "mina-murray",
+        "lucy-westenra"
+      ],
+      "text": "Mr. Swales found dead on their seat, neck broken, face full of horror",
+      "weight": 3
+    },
+    {
+      "date": "08-10",
+      "place": "whitby-churchyard",
+      "characters": [
+        "mina-murray",
+        "lucy-westenra",
+        "captain-of-demeter"
+      ],
+      "text": "At the captain's funeral, a dog cowers in terror on the suicide's tombstone",
+      "weight": 1
+    }
+  ],
+  "states": [
+    {
+      "character": "demeter-crew",
+      "state": "dead",
+      "note": "Vanished one by one from their watches"
+    },
+    {
+      "character": "demeter-mate",
+      "state": "dead",
+      "note": "Leapt overboard in terror"
+    },
+    {
+      "character": "captain-of-demeter",
+      "state": "dead",
+      "note": "Died lashed to the wheel"
+    },
+    {
+      "character": "mr-swales",
+      "state": "dead",
+      "note": "Found on the seat with neck broken"
+    }
+  ]
+}

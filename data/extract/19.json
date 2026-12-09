@@ -1,0 +1,58 @@
+{
+  "chapter": 19,
+  "title": "Jonathan Harker's Journal",
+  "narrators": ["jonathan-harker", "john-seward", "mina-murray"],
+  "dateStart": "10-01",
+  "dateEnd": "10-02",
+  "summary": "The men search Carfax, finding only twenty-nine of fifty earth boxes, while Mina, now excluded, grows pale and dreams of mist and red eyes.",
+  "characters": [
+    { "id": "jonathan-harker", "name": "Jonathan Harker", "aliases": ["Jonathan", "Harker"], "blurb": "Leads the search of Carfax; keeps the night's work from Mina", "onPage": true },
+    { "id": "mina-murray", "name": "Mina Harker", "aliases": ["Mina", "Madam Mina", "Mrs. Harker"], "blurb": "Left out of the hunt; pale, tearful, troubled by strange dreams", "onPage": true },
+    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing", "aliases": ["Dr. Van Helsing", "Van Helsing", "the Professor"], "blurb": "Arms the party with crucifixes, garlic, wafer and lamps", "onPage": true },
+    { "id": "john-seward", "name": "Dr. John Seward", "aliases": ["Dr. Seward", "Jack", "Friend John"], "blurb": "Asylum doctor; opens Carfax with skeleton keys", "onPage": true },
+    { "id": "arthur-holmwood", "name": "Lord Godalming", "aliases": ["Lord Godalming", "Arthur", "Art"], "blurb": "Brings terriers that rout the Count's rats", "onPage": true },
+    { "id": "quincey-morris", "name": "Quincey Morris", "aliases": ["Mr. Morris", "Morris", "Quincey"], "blurb": "Texan friend; thinks Renfield had some serious purpose", "onPage": true },
+    { "id": "renfield", "name": "Renfield", "aliases": ["Mr. Renfield", "Renfield", "my patient"], "blurb": "Sullen lunatic who insults Van Helsing, then blesses Mina", "onPage": true },
+    { "id": "dracula", "name": "Count Dracula", "aliases": ["the Count", "that monster"], "blurb": "Absent from Carfax; his rats swarm the chapel", "onPage": false },
+    { "id": "lucy-westenra", "name": "Lucy Westenra", "aliases": ["Lucy", "Miss Lucy", "Miss Westenra"], "blurb": "Mina blames herself for Lucy's fate at Whitby", "onPage": false },
+    { "id": "the-three-women", "name": "The Three Women", "aliases": ["those awful women"], "blurb": "Recalled by Mina, rising from mist before Jonathan", "onPage": false }
+  ],
+  "places": [
+    { "id": "carfax", "name": "Carfax", "lat": 51.484, "lon": 0.242, "kind": "building" },
+    { "id": "seward-asylum", "name": "Dr. Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" }
+  ],
+  "movements": [
+    { "character": "jonathan-harker", "place": "carfax", "date": "10-01", "order": 1 },
+    { "character": "abraham-van-helsing", "place": "carfax", "date": "10-01", "order": 1 },
+    { "character": "john-seward", "place": "carfax", "date": "10-01", "order": 1 },
+    { "character": "arthur-holmwood", "place": "carfax", "date": "10-01", "order": 1 },
+    { "character": "quincey-morris", "place": "carfax", "date": "10-01", "order": 1 },
+    { "character": "mina-murray", "place": "seward-asylum", "date": "10-01", "order": 1 },
+    { "character": "renfield", "place": "seward-asylum", "date": "10-01", "order": 1 },
+    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-01", "order": 2 },
+    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-01", "order": 2 },
+    { "character": "john-seward", "place": "seward-asylum", "date": "10-01", "order": 2 },
+    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-01", "order": 2 },
+    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-01", "order": 2 },
+    { "character": "mina-murray", "place": "seward-asylum", "date": "10-02", "order": 3 },
+    { "character": "renfield", "place": "seward-asylum", "date": "10-02", "order": 3 }
+  ],
+  "relationships": [
+    { "a": "jonathan-harker", "b": "mina-murray", "type": "married", "note": "Jonathan now keeps the hunt secret from her", "status": "changed" },
+    { "a": "abraham-van-helsing", "b": "john-seward", "type": "mentor", "note": "Professor reassures his former pupil", "status": "ongoing" },
+    { "a": "abraham-van-helsing", "b": "mina-murray", "type": "friend", "note": "Rejoices she is spared the horrors", "status": "ongoing" },
+    { "a": "renfield", "b": "dracula", "type": "servant", "note": "Seward recalls Renfield calling him 'lord and master'", "status": "ongoing" },
+    { "a": "arthur-holmwood", "b": "quincey-morris", "type": "friend", "note": "Hunt together side by side", "status": "ongoing" }
+  ],
+  "events": [
+    { "date": "10-01", "place": "carfax", "characters": ["abraham-van-helsing", "jonathan-harker", "john-seward", "arthur-holmwood", "quincey-morris"], "text": "Armed with crucifixes, garlic and Sacred Wafer, the men break into Carfax", "weight": 2 },
+    { "date": "10-01", "place": "carfax", "characters": ["jonathan-harker", "abraham-van-helsing"], "text": "Only twenty-nine of the fifty earth boxes remain in the chapel", "weight": 3 },
+    { "date": "10-01", "place": "carfax", "characters": ["arthur-holmwood", "quincey-morris"], "text": "A swarm of rats is routed by Arthur's terriers", "weight": 2 },
+    { "date": "10-01", "place": "seward-asylum", "characters": ["jonathan-harker", "mina-murray"], "text": "Jonathan resolves to keep the hunt a sealed book to Mina", "weight": 2 },
+    { "date": "10-01", "place": "seward-asylum", "characters": ["renfield", "abraham-van-helsing"], "text": "Renfield scorns Van Helsing as an old fool and refuses to talk", "weight": 1 },
+    { "date": "10-01", "place": "seward-asylum", "characters": ["mina-murray"], "text": "Mina sees mist pour in, then dreams of red eyes and a white face", "weight": 3 },
+    { "date": "10-02", "place": "seward-asylum", "characters": ["renfield", "mina-murray"], "text": "Renfield gently kisses Mina's hand and bids God bless her", "weight": 1 },
+    { "date": "10-02", "place": "seward-asylum", "characters": ["mina-murray", "john-seward"], "text": "Weak and pale, Mina takes a sleeping draught from Seward", "weight": 2 }
+  ],
+  "states": []
+}

@@ -1,0 +1,65 @@
+{
+  "chapter": 23,
+  "title": "Dr. Seward's Diary",
+  "narrators": ["john-seward", "jonathan-harker"],
+  "dateStart": "10-03",
+  "dateEnd": "10-04",
+  "summary": "The Count escapes an ambush at Piccadilly with one box left; under hypnosis Mina hears him aboard a ship leaving London.",
+  "characters": [
+    { "id": "john-seward", "name": "Dr. John Seward", "aliases": ["Dr. Seward", "friend John"], "blurb": "Records the ambush; shares night watch over Mina", "onPage": true },
+    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing", "aliases": ["Van Helsing", "Dr. Van Helsing", "the Professor"], "blurb": "Explains the Count's past; hypnotises Mina and deduces his escape", "onPage": true },
+    { "id": "jonathan-harker", "name": "Jonathan Harker", "aliases": ["Harker", "Jonathan", "Jonathan Harker", "my child"], "blurb": "Hair turned white; slashes at the Count with his kukri", "onPage": true },
+    { "id": "arthur-holmwood", "name": "Lord Godalming", "aliases": ["Godalming", "Lord Godalming", "Arthur", "my Lord Arthur"], "blurb": "Destroyed the Bermondsey and Mile End boxes with Quincey", "onPage": true },
+    { "id": "quincey-morris", "name": "Quincey Morris", "aliases": ["Quincey Morris", "Quincey", "Mr. Morris", "Morris"], "blurb": "Old hunt leader; lays out the ambush and guards Mina's door", "onPage": true },
+    { "id": "mina-murray", "name": "Mina Harker", "aliases": ["Mina", "Madam Mina", "Mrs. Harker", "dear Madam Mina"], "blurb": "Scarred but merciful; her trance links her to the Count", "onPage": true },
+    { "id": "dracula", "name": "Count Dracula", "aliases": ["the Count", "D", "this monster", "this Vampire", "our old fox"], "blurb": "Once soldier, statesman, alchemist; flees London with his last box", "onPage": true },
+    { "id": "lucy-westenra", "name": "Lucy Westenra", "aliases": ["the false Lucy", "the true Lucy"], "blurb": "Mina recalls her destruction as an act of mercy", "onPage": false }
+  ],
+  "places": [
+    { "id": "piccadilly", "name": "347 Piccadilly", "lat": 51.507, "lon": -0.142, "kind": "building" },
+    { "id": "carfax", "name": "Carfax", "lat": 51.484, "lon": 0.242, "kind": "building" },
+    { "id": "bermondsey", "name": "Bermondsey", "lat": 51.498, "lon": -0.063, "kind": "building" },
+    { "id": "mile-end", "name": "Mile End", "lat": 51.525, "lon": -0.035, "kind": "building" },
+    { "id": "seward-asylum", "name": "Dr. Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
+    { "id": "london", "name": "Port of London", "lat": 51.507, "lon": -0.128, "kind": "city" }
+  ],
+  "movements": [
+    { "character": "jonathan-harker", "place": "piccadilly", "date": "10-03", "order": 1 },
+    { "character": "abraham-van-helsing", "place": "piccadilly", "date": "10-03", "order": 1 },
+    { "character": "john-seward", "place": "piccadilly", "date": "10-03", "order": 1 },
+    { "character": "arthur-holmwood", "place": "bermondsey", "date": "10-03", "order": 1 },
+    { "character": "quincey-morris", "place": "bermondsey", "date": "10-03", "order": 1 },
+    { "character": "mina-murray", "place": "seward-asylum", "date": "10-03", "order": 1 },
+    { "character": "dracula", "place": "carfax", "date": "10-03", "order": 1 },
+    { "character": "arthur-holmwood", "place": "mile-end", "date": "10-03", "order": 2 },
+    { "character": "quincey-morris", "place": "mile-end", "date": "10-03", "order": 2 },
+    { "character": "arthur-holmwood", "place": "piccadilly", "date": "10-03", "order": 3 },
+    { "character": "quincey-morris", "place": "piccadilly", "date": "10-03", "order": 3 },
+    { "character": "dracula", "place": "piccadilly", "date": "10-03", "order": 4 },
+    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-03", "order": 5 },
+    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-03", "order": 5 },
+    { "character": "john-seward", "place": "seward-asylum", "date": "10-03", "order": 5 },
+    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-03", "order": 5 },
+    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-03", "order": 5 },
+    { "character": "dracula", "place": "london", "date": "10-04", "order": 6 }
+  ],
+  "relationships": [
+    { "a": "jonathan-harker", "b": "dracula", "type": "enemy", "note": "Slashes at him with a kukri, nearly piercing his heart", "status": "ongoing" },
+    { "a": "mina-murray", "b": "dracula", "type": "prey", "note": "His mark binds her; hypnosis reveals his surroundings", "status": "changed" },
+    { "a": "jonathan-harker", "b": "mina-murray", "type": "married", "note": "Her plea for pity tempers his hatred", "status": "ongoing" },
+    { "a": "quincey-morris", "b": "arthur-holmwood", "type": "friend", "note": "Old hunting companions; Quincey leads as always", "status": "ongoing" },
+    { "a": "quincey-morris", "b": "john-seward", "type": "friend", "note": "Old hunting companions; Quincey leads as always", "status": "ongoing" }
+  ],
+  "events": [
+    { "date": "10-03", "place": "piccadilly", "characters": ["abraham-van-helsing", "dracula"], "text": "Van Helsing describes the Count's past as soldier, statesman and alchemist", "weight": 1 },
+    { "date": "10-03", "place": "piccadilly", "characters": ["mina-murray", "dracula"], "text": "Mina's telegram warns the Count left Carfax hurrying south", "weight": 2 },
+    { "date": "10-03", "place": "bermondsey", "characters": ["arthur-holmwood", "quincey-morris"], "text": "Arthur and Quincey destroy six boxes each at Bermondsey and Mile End", "weight": 3 },
+    { "date": "10-03", "place": "piccadilly", "characters": ["dracula", "jonathan-harker", "abraham-van-helsing", "john-seward", "arthur-holmwood", "quincey-morris"], "text": "The Count enters; Jonathan's kukri slashes his coat, spilling money and gold", "weight": 3 },
+    { "date": "10-03", "place": "piccadilly", "characters": ["dracula"], "text": "Cowed by crucifixes, the Count leaps through the window, vowing centuries of revenge", "weight": 3 },
+    { "date": "10-03", "place": "seward-asylum", "characters": ["mina-murray", "jonathan-harker"], "text": "Mina begs the men to pity the Count even while destroying him", "weight": 2 },
+    { "date": "10-04", "place": "seward-asylum", "characters": ["mina-murray", "abraham-van-helsing"], "text": "Hypnotised at dawn, Mina hears lapping water and an anchor chain", "weight": 3 },
+    { "date": "10-04", "place": "seward-asylum", "characters": ["abraham-van-helsing", "dracula"], "text": "Van Helsing deduces the Count is fleeing London by ship with his last box", "weight": 3 },
+    { "date": "10-04", "place": "seward-asylum", "characters": ["mina-murray", "abraham-van-helsing"], "text": "Told they must pursue him for her sake, Mina faints", "weight": 1 }
+  ],
+  "states": []
+}

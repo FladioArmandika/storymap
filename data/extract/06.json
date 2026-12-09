@@ -1,0 +1,331 @@
+{
+  "chapter": 6,
+  "title": "Mina Murray's Journal",
+  "narrators": [
+    "mina-murray",
+    "john-seward"
+  ],
+  "dateStart": "06-05",
+  "dateEnd": "08-06",
+  "summary": "At Whitby, Mina frets over Jonathan's silence and Lucy's sleepwalking while Seward studies Renfield's life-eating mania; a strange ship nears in a storm.",
+  "characters": [
+    {
+      "id": "mina-murray",
+      "name": "Mina Murray",
+      "aliases": [
+        "Mina Murray",
+        "miss",
+        "my deary"
+      ],
+      "blurb": "Lucy's friend at Whitby, anxious over Jonathan's month-long silence",
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "my pretty"
+      ],
+      "blurb": "Engaged to Arthur; holidaying at Whitby; has resumed sleepwalking",
+      "onPage": true
+    },
+    {
+      "id": "mr-swales",
+      "name": "Mr. Swales",
+      "aliases": [
+        "Mr. Swales",
+        "the old man",
+        "my old friend",
+        "Sir Oracle"
+      ],
+      "blurb": "Near-hundred-year-old Whitby sailor who mocks tombstones, then foresees his death",
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward"
+      ],
+      "blurb": "Asylum doctor studying Renfield; still heartsick over Lucy",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "my friend",
+        "my homicidal maniac",
+        "zoöphagous (life-eating) maniac",
+        "my poor mad friend"
+      ],
+      "blurb": "Patient who feeds flies to spiders, spiders to birds, eats them",
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan"
+      ],
+      "blurb": "Mina's fiancé; silent for weeks after one odd note from Castle Dracula",
+      "onPage": false
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Arthur",
+        "Mr. Holmwood",
+        "the Hon. Arthur Holmwood"
+      ],
+      "blurb": "Lucy's fiancé, kept away by his father's serious illness",
+      "onPage": false
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "Mrs. Westenra",
+        "her mother"
+      ],
+      "blurb": "Lucy's mother, anxious about her daughter's sleepwalking",
+      "onPage": false
+    },
+    {
+      "id": "peter-hawkins",
+      "name": "Peter Hawkins",
+      "aliases": [
+        "Mr. Hawkins",
+        "dear Mr. Hawkins"
+      ],
+      "blurb": "Jonathan's kind employer; forwards Jonathan's last brief letter to Mina",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "whitby-crescent",
+      "name": "The Crescent, Whitby (Westenra lodgings)",
+      "lat": 54.488,
+      "lon": -0.621,
+      "kind": "building"
+    },
+    {
+      "id": "whitby-churchyard",
+      "name": "St. Mary's Churchyard, East Cliff",
+      "lat": 54.4886,
+      "lon": -0.6088,
+      "kind": "landmark"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "castle-dracula",
+      "name": "Castle Dracula",
+      "lat": 47.3,
+      "lon": 25.1,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "06-05",
+      "order": 1
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "06-05",
+      "order": 2
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-crescent",
+      "date": "07-24",
+      "order": 3
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-crescent",
+      "date": "07-24",
+      "order": 4
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "07-24",
+      "order": 5
+    },
+    {
+      "character": "mr-swales",
+      "place": "whitby-churchyard",
+      "date": "07-24",
+      "order": 6
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "whitby-churchyard",
+      "date": "08-01",
+      "order": 7
+    },
+    {
+      "character": "mina-murray",
+      "place": "whitby-churchyard",
+      "date": "08-06",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mina-murray",
+      "b": "lucy-westenra",
+      "type": "friend",
+      "note": "Holidaying together at Whitby; share confidences",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "engaged",
+      "note": "Mina anxious; no word from Jonathan for weeks",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "arthur-holmwood",
+      "type": "engaged",
+      "note": "To marry in autumn; Arthur delayed by father's illness",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Rejected; Seward still pines for Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "arthur-holmwood",
+      "type": "friend",
+      "note": "Seward cannot resent the friend Lucy chose",
+      "status": "ongoing"
+    },
+    {
+      "a": "mina-murray",
+      "b": "mr-swales",
+      "type": "friend",
+      "note": "Mina befriends the old sailor in the churchyard",
+      "status": "new"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Mother worries about Lucy's sleepwalking",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "07-24",
+      "place": "whitby",
+      "characters": [
+        "mina-murray",
+        "lucy-westenra"
+      ],
+      "text": "Mina joins Lucy at Whitby, beneath the ruined abbey and clifftop churchyard",
+      "weight": 1
+    },
+    {
+      "date": "08-01",
+      "place": "whitby-churchyard",
+      "characters": [
+        "mr-swales",
+        "mina-murray",
+        "lucy-westenra"
+      ],
+      "text": "Mr. Swales mocks lying tombstones; Lucy's favourite seat covers a suicide's grave",
+      "weight": 2
+    },
+    {
+      "date": "07-19",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield, having fed flies to spiders and spiders to sparrows, begs for a kitten",
+      "weight": 1
+    },
+    {
+      "date": "07-20",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield eats his sparrows raw; Seward names him a zoöphagous maniac",
+      "weight": 2
+    },
+    {
+      "date": "07-26",
+      "place": "whitby",
+      "characters": [
+        "mina-murray",
+        "jonathan-harker",
+        "peter-hawkins"
+      ],
+      "text": "Via Mr. Hawkins, Mina gets one odd line from Jonathan at Castle Dracula",
+      "weight": 2
+    },
+    {
+      "date": "07-26",
+      "place": "whitby-crescent",
+      "characters": [
+        "lucy-westenra",
+        "mina-murray",
+        "mrs-westenra"
+      ],
+      "text": "Lucy sleepwalks again; Mina locks their bedroom door every night",
+      "weight": 2
+    },
+    {
+      "date": "08-06",
+      "place": "whitby-churchyard",
+      "characters": [
+        "mr-swales",
+        "mina-murray"
+      ],
+      "text": "Old Mr. Swales foresees his own death in the wind off the sea",
+      "weight": 2
+    },
+    {
+      "date": "08-06",
+      "place": "whitby",
+      "characters": [
+        "mina-murray"
+      ],
+      "text": "As a storm gathers, the coastguard watches a strangely steered Russian ship",
+      "weight": 2
+    }
+  ],
+  "states": []
+}

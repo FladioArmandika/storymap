@@ -1,0 +1,69 @@
+{
+  "chapter": 2,
+  "title": "Jonathan Harker's Journal (continued)",
+  "narrators": ["jonathan-harker"],
+  "dateStart": "05-05",
+  "dateEnd": "05-08",
+  "summary": "Count Dracula welcomes Jonathan, buys Carfax, casts no reflection and lunges at his blood; Jonathan discovers he is a prisoner.",
+  "characters": [
+    { "id": "jonathan-harker", "name": "Jonathan Harker",
+      "aliases": ["Jonathan Harker", "Mr. Harker", "Harker Jonathan", "my friend"],
+      "blurb": "Newly qualified solicitor, now the Count's prisoner at Castle Dracula",
+      "onPage": true },
+    { "id": "dracula", "name": "Count Dracula",
+      "aliases": ["Count Dracula", "Dracula", "the Count", "D.", "my host"],
+      "blurb": "Pale, cold-handed noble buying a London estate; casts no reflection",
+      "onPage": true },
+    { "id": "caleche-driver", "name": "The calèche driver",
+      "aliases": ["the driver"],
+      "blurb": "The Count's coachman; Jonathan suspects he is the Count himself",
+      "onPage": true },
+    { "id": "peter-hawkins", "name": "Peter Hawkins",
+      "aliases": ["Mr. Hawkins", "Peter Hawkins"],
+      "blurb": "Exeter solicitor and Jonathan's employer, kept home by gout",
+      "onPage": false },
+    { "id": "mina-murray", "name": "Mina",
+      "aliases": ["Mina"],
+      "blurb": "Dear to Jonathan; she would dislike him called a clerk",
+      "onPage": false }
+  ],
+  "places": [
+    { "id": "castle-dracula", "name": "Castle Dracula", "lat": 47.30, "lon": 25.10, "kind": "building" },
+    { "id": "carfax", "name": "Carfax", "lat": 51.484, "lon": 0.242, "kind": "building" },
+    { "id": "london", "name": "London", "lat": 51.507, "lon": -0.128, "kind": "city" },
+    { "id": "exeter", "name": "Exeter", "lat": 50.718, "lon": -3.533, "kind": "city" },
+    { "id": "whitby", "name": "Whitby", "lat": 54.486, "lon": -0.615, "kind": "town" }
+  ],
+  "movements": [
+    { "character": "caleche-driver", "place": "castle-dracula", "date": "05-05", "order": 1 },
+    { "character": "jonathan-harker", "place": "castle-dracula", "date": "05-05", "order": 2 },
+    { "character": "dracula", "place": "castle-dracula", "date": "05-05", "order": 3 }
+  ],
+  "relationships": [
+    { "a": "jonathan-harker", "b": "dracula", "type": "prey",
+      "note": "Host lunges at his blood and holds him prisoner", "status": "changed" },
+    { "a": "jonathan-harker", "b": "peter-hawkins", "type": "mentor",
+      "note": "Employer in whose service Jonathan grew to manhood", "status": "new" },
+    { "a": "jonathan-harker", "b": "mina-murray", "type": "friend",
+      "note": "He thinks of her as he arrives", "status": "ongoing" }
+  ],
+  "events": [
+    { "date": "05-05", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "Dracula greets Jonathan: 'Enter freely and of your own will!'", "weight": 3 },
+    { "date": "05-05", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "Jonathan notes the Count's icy grip, sharp teeth and hairy palms", "weight": 2 },
+    { "date": "05-07", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "In a library of English books, the Count longs for London", "weight": 1 },
+    { "date": "05-07", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "The Count signs papers buying Carfax, an old estate at Purfleet", "weight": 3 },
+    { "date": "05-07", "place": "castle-dracula", "characters": ["jonathan-harker"],
+      "text": "Jonathan finds atlas rings marking London, Exeter and Whitby", "weight": 2 },
+    { "date": "05-08", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "The Count casts no reflection in Jonathan's shaving glass", "weight": 3 },
+    { "date": "05-08", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
+      "text": "Seeing Jonathan's blood, the Count grabs at his throat; crucifix stops him", "weight": 3 },
+    { "date": "05-08", "place": "castle-dracula", "characters": ["jonathan-harker"],
+      "text": "Every door is locked: Jonathan realises the castle is a prison", "weight": 3 }
+  ],
+  "states": []
+}
