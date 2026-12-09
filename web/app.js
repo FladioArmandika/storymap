@@ -1,0 +1,607 @@
+/* Storymap prototype: a spoiler-safe, chapter-scrubbable story world. */
+(async function () {
+  const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV",
+    "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI", "XXII", "XXIII", "XXIV", "XXV", "XXVI", "XXVII", "XXVIII", "XXIX", "XXX"];
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  // Principal cast gets its own colour; everyone else is ink.
+  const CAST = {
+    "dracula": "#c8323c",
+    "jonathan-harker": "#d4a55a",
+    "mina-murray": "#7fb8a4",
+    "lucy-westenra": "#e7a1b0",
+    "abraham-van-helsing": "#8fa8d8",
+    "john-seward": "#b48ad6",
+    "arthur-holmwood": "#e0884a",
+    "quincey-morris": "#a9c46c",
+    "renfield": "#a39684",
+    "the-three-women": "#e05a8a",
+  };
+  const MINOR = "#6d6357";
+  const REL = {
+    love: { types: ["engaged", "married", "suitor"], color: "#e7a1b0", label: "love" },
+    family: { types: ["family"], color: "#d4a55a", label: "family" },
+    bond: { types: ["friend", "ally", "colleague", "mentor"], color: "#8a7f70", label: "friends & allies" },
+    threat: { types: ["enemy", "prey", "rival"], color: "#c8323c", label: "hunter & prey" },
+    servant: { types: ["servant"], color: "#8d6bc0", label: "servant" },
+  };
+  const relGroup = (t) => Object.values(REL).find((g) => g.types.includes(t)) || REL.bond;
+  const colorOf = (id) => CAST[id] || MINOR;
+  const isMajor = (id) => id in CAST;
+
+  const [story, world] = await Promise.all([
+    d3.json("story.json"),
+    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json"),
+  ]);
+  const chapters = story.chapters;
+  const LAST = chapters.length;
+
+  // ---------- derive state for "reader is at chapter N" ----------
+  function placeAt(n, id) {
+    for (let i = n - 1; i >= 0; i--) {
+      const p = (chapters[i].places || []).find((p) => p.id === id);
+      if (p) return p;
+    }
+    return null;
+  }
+
+  const reveals = story.reveals || [];
+  function stateAt(n) {
+    const known = new Map(reveals.filter((r) => r.chapter <= n).map((r) => [r.from, r.into]));
+    const canon = (id) => known.get(id) || id;
+    const chars = new Map();
+    const pos = new Map();
+    const trails = new Map();
+    const edges = new Map();
+    for (const ch of chapters.slice(0, n)) {
+      for (const c of ch.characters || []) {
+        const id = canon(c.id), merged = id !== c.id;
+        const k = chars.get(id) || { id, name: merged ? "" : c.name, aliases: new Set(), blurb: "", onPage: false, state: "alive", stateNote: "" };
+        (c.aliases || []).forEach((a) => k.aliases.add(a));
+        if (merged) k.aliases.add(c.name);
+        else { k.name = c.name; if (c.blurb) k.blurb = c.blurb; }
+        if (c.onPage) { k.onPage = true; k.lastOnPage = ch.chapter; }
+        chars.set(id, k);
+      }
+      const moves = [...(ch.movements || [])].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+      for (const m0 of moves) {
+        const m = { ...m0, character: canon(m0.character) };
+        const p = (ch.places || []).find((p) => p.id === m.place) || placeAt(ch.chapter, m.place);
+        if (!p || !chars.has(m.character)) continue;
+        pos.set(m.character, { place: m.place, lon: p.lon, lat: p.lat, ch: ch.chapter });
+        const t = trails.get(m.character) || [];
+        const last = t[t.length - 1];
+        if (!last || last.place !== m.place || last.lon !== p.lon) t.push({ place: m.place, lon: p.lon, lat: p.lat, ch: ch.chapter });
+        trails.set(m.character, t);
+      }
+      for (const r0 of ch.relationships || []) {
+        const r = { ...r0, a: canon(r0.a), b: canon(r0.b) };
+        if (!chars.has(r.a) || !chars.has(r.b) || r.a === r.b) continue;
+        const key = [r.a, r.b].sort().join("|");
+        edges.set(key, { key, source: r.a, target: r.b, type: r.type, note: r.note, ch: ch.chapter });
+      }
+      for (const s of ch.states || []) {
+        const k = chars.get(canon(s.character));
+        if (k) { k.state = s.state; k.stateNote = s.note || ""; }
+      }
+    }
+    for (const k of chars.values()) if (!k.name) k.name = [...k.aliases][0] || k.id;
+    return { chars, pos, trails, edges, canon, chapter: chapters[n - 1], reveal: reveals.filter((r) => r.chapter === n) };
+  }
+
+  // ---------- DOM refs ----------
+  const $ = (id) => document.getElementById(id);
+  const card = $("card");
+  let current = 1;
+  let S = null;
+
+  // ---------- map ----------
+  const mapSvg = d3.select("#map");
+  const worldG = mapSvg.append("g");
+  const landG = worldG.append("g");
+  const trailG = worldG.append("g");
+  const overlay = mapSvg.append("g");
+  const ringG = overlay.append("g");
+  const placeG = overlay.append("g");
+  const tokenG = overlay.append("g");
+  const projection = d3.geoConicConformal().parallels([40, 58]).rotate([-12, 0]);
+  const geoPath = d3.geoPath(projection);
+  const land = topojson.feature(world, world.objects.countries);
+  let mapW = 0, mapH = 0, zt = d3.zoomIdentity;
+
+  const zoom = d3.zoom().scaleExtent([0.6, 120]).on("zoom", (e) => {
+    zt = e.transform;
+    worldG.attr("transform", zt);
+    positionOverlay();
+  });
+  mapSvg.call(zoom).on("dblclick.zoom", null);
+
+  function sizeMap() {
+    const r = mapSvg.node().getBoundingClientRect();
+    mapW = r.width; mapH = r.height;
+    projection.fitExtent([[30, 30], [mapW - 30, mapH - 30]], {
+      type: "MultiPoint", coordinates: [[-6, 57], [30, 57], [-6, 42.5], [30, 42.5]],
+    });
+    landG.selectAll("path.graticule").data([d3.geoGraticule().step([5, 5])()]).join("path")
+      .attr("class", "graticule").attr("d", geoPath);
+    landG.selectAll("path.land").data(land.features).join("path").attr("class", "land").attr("d", geoPath);
+  }
+
+  const P = (lon, lat) => zt.apply(projection([lon, lat]));
+  // map labels drop the parenthetical gloss: "Carfax (the empty house)" -> "Carfax"
+  const mapName = (name) => name.replace(/\s*\([^)]*\)\s*$/, "");
+  let captionBox = null;
+
+  function frameFor(ch) {
+    const ids = new Set([...(ch.movements || []).map((m) => m.place), ...(ch.events || []).map((e) => e.place).filter(Boolean)]);
+    const pts = [...ids].map((id) => (ch.places || []).find((p) => p.id === id) || placeAt(ch.chapter, id)).filter(Boolean);
+    if (!pts.length) return d3.zoomIdentity;
+    let [x0, x1] = d3.extent(pts, (p) => p.lon);
+    let [y0, y1] = d3.extent(pts, (p) => p.lat);
+    // keep some geography around the action: wide for a lone place, tighter for a city cluster
+    const minSpan = x1 - x0 < 0.05 && y1 - y0 < 0.05 ? 3.2 : 1.1;
+    if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
+    if (y1 - y0 < minSpan / 2) { const c = (y0 + y1) / 2; y0 = c - minSpan / 4; y1 = c + minSpan / 4; }
+    const a = projection([x0, y1]), b = projection([x1, y0]);
+    const dx = Math.abs(b[0] - a[0]), dy = Math.abs(b[1] - a[1]);
+    const k = Math.max(0.9, Math.min(60, 0.7 * Math.min(mapW / dx, mapH / dy)));
+    const cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
+    return d3.zoomIdentity.translate(mapW / 2 - k * cx, mapH / 2 - k * cy).scale(k);
+  }
+
+  function renderMap() {
+    const ch = S.chapter;
+    const activePlaces = new Set([...(ch.movements || []).map((m) => m.place), ...(ch.events || []).map((e) => e.place).filter(Boolean)]);
+
+    // trails (principal cast only)
+    // each leg of a journey fades with age, so the current chapter's movement reads first
+    const legs = [];
+    for (const [id, t] of S.trails) {
+      if (!isMajor(id)) continue;
+      for (let i = 1; i < t.length; i++) {
+        const age = current - t[i].ch;
+        if (age > 8) continue;
+        legs.push({ key: `${id}:${i}`, id, a: t[i - 1], b: t[i], age });
+      }
+    }
+    trailG.selectAll("path.trail").data(legs, (d) => d.key).join("path")
+      .attr("class", "trail").attr("stroke", (d) => colorOf(d.id))
+      .style("--o", (d) => [0.9, 0.5, 0.32, 0.2][d.age] ?? 0.1)
+      .attr("d", (d) => {
+        const [x0, y0] = projection([d.a.lon, d.a.lat]), [x1, y1] = projection([d.b.lon, d.b.lat]);
+        const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, dx = x1 - x0, dy = y1 - y0;
+        return `M${x0},${y0}Q${mx - dy * 0.12},${my + dx * 0.12} ${x1},${y1}`;
+      });
+
+    // places seen so far
+    const seen = new Map();
+    for (const c of chapters.slice(0, current)) {
+      for (const id of [...(c.movements || []).map((m) => m.place), ...(c.events || []).map((e) => e.place).filter(Boolean)]) {
+        const p = placeAt(current, id);
+        if (p) seen.set(id, p);
+      }
+    }
+    const placeData = [...seen.values()].map((p) => ({ ...p, active: activePlaces.has(p.id) }));
+    placeG.selectAll("g.place").data(placeData, (d) => d.id).join((enter) => {
+      const g = enter.append("g").attr("class", "place");
+      g.append("circle").attr("class", "place-dot").attr("r", 2.5);
+      g.append("text").attr("class", "place-label").attr("dy", -7).attr("text-anchor", "middle");
+      return g;
+    }).each(function (d) {
+      const g = d3.select(this);
+      g.select("circle").classed("active", d.active).attr("r", d.active ? 3.5 : 2.5);
+      g.select("text").classed("active", d.active).text(mapName(d.name));
+    });
+
+    // tokens: principal cast wherever they last were, plus anyone on-page this chapter
+    const onPageNow = new Set((ch.characters || []).filter((c) => c.onPage).map((c) => S.canon(c.id)));
+    const groups = d3.group([...S.pos].filter(([id]) => isMajor(id) || onPageNow.has(id)).map(([id, p]) => ({ id, ...p })), (d) => d.place + "@" + d.lon);
+    const tokens = [];
+    for (const list of groups.values()) {
+      list.sort((a, b) => (isMajor(b.id) - isMajor(a.id)) || a.id.localeCompare(b.id));
+      list.forEach((d, i) => tokens.push({ ...d, i, n: list.length, here: onPageNow.has(d.id) }));
+    }
+    tokenG.selectAll("g.token").data(tokens, (d) => d.id).join((enter) => {
+      const g = enter.append("g").attr("class", "token").style("opacity", 0);
+      g.append("circle");
+      g.on("mouseenter", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus);
+      return g;
+    }).each(function (d) {
+      const g = d3.select(this);
+      g.select("circle").attr("r", d.here ? 5.5 : 4).attr("fill", colorOf(d.id))
+        .attr("fill-opacity", d.here ? 1 : 0.45);
+    }).transition().duration(400).style("opacity", 1);
+
+    const names = [...new Set([...activePlaces].map((id) => placeAt(current, id)?.name).filter(Boolean).map(mapName))];
+    const caption = $("mapCaption");
+    caption.textContent = names.slice(0, 4).join("  ·  ") + (names.length > 4 ? `  +${names.length - 4}` : "");
+    caption.title = names.join(", ");
+    const cr = caption.getBoundingClientRect(), mr = mapSvg.node().getBoundingClientRect();
+    captionBox = names.length ? [cr.left - mr.left - 4, cr.top - mr.top - 4, cr.right - mr.left + 4, cr.bottom - mr.top + 4] : null;
+    positionOverlay();
+  }
+
+  function positionOverlay() {
+    const showMinorLabels = zt.k > 5;
+    placeG.selectAll("g.place").attr("transform", (d) => `translate(${P(d.lon, d.lat)})`);
+    // labels must not cover character tokens, other place dots or the caption
+    const taken = captionBox ? [captionBox] : [];
+    tokenG.selectAll("g.token").attr("transform", (d) => {
+      const [x, y] = P(d.lon, d.lat);
+      const step = 11, w = (d.n - 1) * step;
+      const tx = x - w / 2 + d.i * step, ty = y + 10;
+      taken.push([tx - 6, ty - 6, tx + 6, ty + 6]);
+      return `translate(${tx},${ty})`;
+    });
+    const labels = placeG.selectAll("g.place").nodes().map((n) => ({ n, d: d3.select(n).datum(), xy: null }));
+    for (const l of labels) {
+      l.xy = P(l.d.lon, l.d.lat);
+      taken.push([l.xy[0] - 3, l.xy[1] - 3, l.xy[0] + 3, l.xy[1] + 3]);
+    }
+    // greedy label placement: active places first, then cities; drop anything that would overlap or leave the map
+    labels.sort((a, b) => (b.d.active - a.d.active) || ((b.d.kind === "city") - (a.d.kind === "city")));
+    for (const { n, d, xy: [x, y] } of labels) {
+      const t = n.querySelector("text");
+      const w = mapName(d.name).length * 6.75 + 6, h = 13;
+      const wanted = d.active || showMinorLabels || d.kind === "city";
+      let placed = false;
+      if (wanted) {
+        for (const [ox, oy, anchor] of [[0, -8, "middle"], [8, 4, "start"], [-8, 4, "end"]]) {
+          const x0 = anchor === "middle" ? x + ox - w / 2 : anchor === "start" ? x + ox : x + ox - w;
+          const box = [x0, y + oy - 10, x0 + w, y + oy - 10 + h];
+          if (box[0] < 2 || box[2] > mapW - 2 || box[1] < 2 || box[3] > mapH - 2) continue;
+          if (!taken.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) {
+            taken.push(box);
+            t.setAttribute("x", ox); t.setAttribute("y", oy); t.setAttribute("dy", 0); t.setAttribute("text-anchor", anchor);
+            placed = true;
+            break;
+          }
+        }
+      }
+      t.style.display = placed ? null : "none";
+    }
+    ringG.selectAll("circle").attr("transform", (d) => `translate(${P(d.lon, d.lat)})`);
+  }
+
+  // ---------- graph ----------
+  const gSvg = d3.select("#graph");
+  const linkG = gSvg.append("g");
+  const nodeG = gSvg.append("g");
+  const nodeById = new Map();
+  let gW = 0, gH = 0, gTop = 0, gBottom = 0;
+
+  // Keeps each node's dot-plus-name box clear of every other one. forceCollide only sees circles,
+  // so without this a neighbour can settle right on top of a name.
+  function labelCollide() {
+    let nodes = [];
+    const box = (n) => {
+      const h = Math.max(n.r, 7) + 3;
+      return [n.x - n.r - 3, n.y - h, n.x + (n.lw ?? n.r) + 3, n.y + h];
+    };
+    function force() {
+      const boxes = nodes.map(box);
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = boxes[i], b = boxes[j];
+          const ox = Math.min(a[2], b[2]) - Math.max(a[0], b[0]);
+          const oy = Math.min(a[3], b[3]) - Math.max(a[1], b[1]);
+          if (ox <= 0 || oy <= 0) continue;
+          const A = nodes[i], B = nodes[j];
+          // names are wide and short, so separating along the smaller overlap is usually vertical
+          if (oy <= ox) { const s = (A.y <= B.y ? -1 : 1) * oy * 0.4; A.vy += s; B.vy -= s; }
+          else { const s = (A.x <= B.x ? -1 : 1) * ox * 0.4; A.vx += s; B.vx -= s; }
+        }
+      }
+    }
+    force.initialize = (ns) => { nodes = ns; };
+    return force;
+  }
+
+  // Recentres the whole drawing (dots and names) in the panel every tick. forceX/forceY alone are too
+  // weak: as the cast changes chapter by chapter the cluster drifts into a corner and piles up on the edge.
+  function boxCenter(strength) {
+    let nodes = [];
+    function force() {
+      if (!nodes.length) return;
+      let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+      for (const n of nodes) {
+        x0 = Math.min(x0, n.x - n.r); x1 = Math.max(x1, n.x + (n.lw ?? n.r));
+        y0 = Math.min(y0, n.y - n.r); y1 = Math.max(y1, n.y + n.r);
+      }
+      const dx = (gW / 2 - (x0 + x1) / 2) * strength, dy = ((gTop + gBottom) / 2 - (y0 + y1) / 2) * strength;
+      for (const n of nodes) { n.x += dx; n.y += dy; }
+    }
+    force.initialize = (ns) => { nodes = ns; };
+    return force;
+  }
+
+  const sim = d3.forceSimulation()
+    .force("link", d3.forceLink().id((d) => d.id).distance((l) => (isMajor(l.source.id) && isMajor(l.target.id) ? 95 : 60)).strength(0.35))
+    .force("charge", d3.forceManyBody().strength(-420))
+    .force("collide", d3.forceCollide().radius((d) => d.r + 16))
+    .force("labels", labelCollide())
+    .force("center", boxCenter(0.1))
+    .force("x", d3.forceX().strength(0.05))
+    .force("y", d3.forceY().strength(0.07))
+    .on("tick", ticked);
+
+  function sizeGraph() {
+    const r = gSvg.node().getBoundingClientRect();
+    gW = r.width; gH = r.height;
+    // usable band: below the panel label, above the legend (which wraps on narrow panels)
+    gTop = 44;
+    gBottom = Math.max(gTop + 40, $("legend").getBoundingClientRect().top - r.top - 16);
+    sim.force("x").x(gW / 2); sim.force("y").y((gTop + gBottom) / 2);
+  }
+
+  function renderGraph() {
+    // principal cast always; minor characters only while they are part of the recent story
+    const recent = (id) => isMajor(id) || (S.chars.get(id)?.lastOnPage ?? 0) >= current - 2;
+    const links = [...S.edges.values()].filter((e) => recent(e.source) && recent(e.target)).map((e) => ({ ...e }));
+    const degree = d3.rollup(links.flatMap((l) => [l.source, l.target]), (v) => v.length, (d) => d);
+    const ids = [...new Set([...degree.keys(), ...[...S.chars.values()].filter((c) => isMajor(c.id) && c.onPage).map((c) => c.id)])];
+    const nodes = ids.map((id) => {
+      let n = nodeById.get(id);
+      if (!n) {
+        const nb = links.find((l) => l.source === id || l.target === id);
+        const anchor = nb && nodeById.get(nb.source === id ? nb.target : nb.source);
+        n = { id, x: (anchor?.x ?? gW / 2) + (Math.random() - 0.5) * 40, y: (anchor?.y ?? gH / 2) + (Math.random() - 0.5) * 40 };
+        nodeById.set(id, n);
+      }
+      const c = S.chars.get(id);
+      n.name = c.name; n.state = c.state;
+      n.r = isMajor(id) ? 7 + Math.sqrt(degree.get(id) || 0) * 1.6 : 3.5 + Math.sqrt(degree.get(id) || 0);
+      return n;
+    });
+
+    linkG.selectAll("line.link").data(links, (d) => d.key).join(
+      (enter) => enter.append("line").attr("class", "link").style("opacity", 0).call((s) => s.transition().duration(600).style("opacity", 1)),
+      (update) => update,
+      (exit) => exit.remove()
+    ).attr("stroke", (d) => relGroup(d.type).color)
+      .attr("stroke-dasharray", (d) => (d.type === "servant" ? "3 3" : null))
+      .classed("fresh", (d) => d.ch === current)
+      .style("--o", (d) => (current - d.ch > 5 ? 0.3 : current - d.ch > 2 ? 0.6 : 1));
+
+    const mergedNow = new Map(S.reveal.map((r) => [r.from, r.into]));
+    nodeG.selectAll("g.node").data(nodes, (d) => d.id).join((enter) => {
+      const g = enter.append("g").attr("class", "node");
+      g.append("circle").attr("class", "halo");
+      g.append("circle").attr("class", "body");
+      g.append("text").attr("dy", 4);
+      g.on("mouseenter", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus);
+      g.call(d3.drag()
+        .on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
+        .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
+        .on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+      return g;
+    }, (update) => update, (exit) => {
+      exit.each(function (d) {
+        nodeById.delete(d.id);
+        const target = nodeById.get(mergedNow.get(d.id));
+        const g = d3.select(this).classed("node", false).attr("class", "node-leaving");
+        if (target) {
+          g.select("text").remove();
+          g.transition().delay(500).duration(1200).ease(d3.easeCubicIn)
+            .attrTween("transform", () => (t) => `translate(${d.x + (target.x - d.x) * t},${d.y + (target.y - d.y) * t}) scale(${1 - 0.7 * t})`)
+            .remove();
+        } else g.remove();
+      });
+    }).classed("major", (d) => isMajor(d.id)).each(function (d) {
+      const g = d3.select(this);
+      const gone = d.state === "dead" || d.state === "destroyed";
+      const undead = d.state === "undead";
+      const marked = d.state === "bitten" || d.state === "turning";
+      g.select(".body").attr("r", d.r)
+        .attr("fill", gone ? "var(--bg)" : undead ? "#3a0d12" : colorOf(d.id))
+        .attr("stroke", gone ? "var(--ink-3)" : undead ? "var(--blood)" : "var(--bg)")
+        .attr("stroke-width", gone || undead ? 1.5 : 1.5);
+      g.select(".halo").attr("r", d.r + 4).attr("stroke", "var(--blood)")
+        .attr("stroke-dasharray", marked ? "2 2" : null).style("display", marked || undead ? null : "none");
+      const label = g.select("text").attr("x", d.r + 5).text(shortName(d.name, d.id) + (gone ? " †" : ""));
+      d.lw = d.r + 5 + label.node().getComputedTextLength(); // room the label needs to the right
+    });
+
+    // spread to fit: a crowded cast in a small panel gets weaker repulsion and shorter links,
+    // otherwise everyone is shoved against the edges and the clamp stacks them on top of each other
+    const room = Math.sqrt(((gBottom - gTop) * gW) / Math.max(nodes.length, 1));
+    const fit = Math.max(0.5, Math.min(1, room / 150));
+    sim.force("charge").strength(-420 * fit);
+    sim.force("link").distance((l) => (isMajor(l.source.id) && isMajor(l.target.id) ? 95 : 60) * Math.max(0.75, fit));
+    sim.nodes(nodes);
+    sim.force("link").links(links);
+    sim.alpha(0.55).restart();
+  }
+
+  function ticked() {
+    const pad = 12;
+    for (const n of sim.nodes()) {
+      n.x = Math.max(pad + n.r, Math.min(gW - pad - (n.lw ?? 60), n.x));
+      n.y = Math.max(gTop, Math.min(gBottom, n.y));
+    }
+    linkG.selectAll("line.link").attr("x1", (d) => d.source.x).attr("y1", (d) => d.source.y)
+      .attr("x2", (d) => d.target.x).attr("y2", (d) => d.target.y);
+    nodeG.selectAll("g.node").attr("transform", (d) => `translate(${d.x},${d.y})`);
+  }
+
+  const CAST_SHORT = {
+    "dracula": "Dracula", "jonathan-harker": "Jonathan", "mina-murray": "Mina", "lucy-westenra": "Lucy",
+    "abraham-van-helsing": "Van Helsing", "john-seward": "Seward", "arthur-holmwood": "Arthur",
+    "quincey-morris": "Quincey", "renfield": "Renfield", "the-three-women": "The three women",
+  };
+  const shortName = (n, id) => {
+    if (CAST_SHORT[id]) return CAST_SHORT[id];
+    return n.length > 22 ? n.slice(0, 21) + "…" : n;
+  };
+
+  function renderLegend() {
+    $("legend").innerHTML = Object.values(REL).map((g) =>
+      `<span>${g.label}<i style="border-color:${g.color}${g === REL.servant ? ";border-top-style:dashed" : ""}"></i></span>`).join("");
+  }
+
+  // ---------- chapter panel ----------
+  const fmtDate = (md) => {
+    if (!md) return "";
+    const [m, d] = md.split("-").map(Number);
+    return `${d} ${MONTHS[m - 1]}`;
+  };
+
+  function renderChapter() {
+    const ch = S.chapter;
+    $("chNum").textContent = ROMAN[ch.chapter] || ch.chapter;
+    $("chTitle").textContent = ch.title || "";
+    const narrIds = (ch.narrators || []).map(S.canon);
+    const fullName = (id) => S.chars.get(id)?.name || id;
+    // a long list of narrators reads better with the principal cast's short names
+    const narr = narrIds.map((id) => (narrIds.length > 2 && CAST_SHORT[id]) || fullName(id)).join(", ");
+    const dates = ch.dateStart ? (ch.dateEnd && ch.dateEnd !== ch.dateStart ? `${fmtDate(ch.dateStart)} – ${fmtDate(ch.dateEnd)}` : fmtDate(ch.dateStart)) : "";
+    // dates first: when space runs out, the ellipsis eats the narrator list, not the dates
+    $("chMeta").textContent = [dates, narr && `told by ${narr}`].filter(Boolean).join("  ·  ");
+    $("chMeta").title = narrIds.length ? `Told by ${narrIds.map(fullName).join(", ")}` : "";
+    $("shieldText").textContent = `Spoiler-safe · chapters 1–${ch.chapter} of ${LAST}`;
+    $("summary").textContent = ch.summary || "";
+    $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${r.text}`).join("<br>");
+    $("reveal").hidden = !S.reveal.length;
+
+    const ol = d3.select("#events");
+    ol.selectAll("li").data(ch.events || []).join((enter) => {
+      const li = enter.append("li");
+      li.append("span").attr("class", "ev-date");
+      const t = li.append("span").attr("class", "ev-text");
+      t.append("span").attr("class", "ev-body");
+      t.append("span").attr("class", "ev-place");
+      return li;
+    }).attr("data-w", (d) => d.weight || 1)
+      .on("mouseenter", (e, d) => focusEvent(d))
+      .on("mouseleave", unfocus)
+      .each(function (d) {
+        const li = d3.select(this);
+        li.select(".ev-date").text(fmtDate(d.date));
+        li.select(".ev-body").text(d.text);
+        li.select(".ev-place").text(d.place ? placeAt(current, d.place)?.name || "" : "");
+      });
+  }
+
+  // ---------- scrubber ----------
+  const track = $("track");
+  track.setAttribute("aria-valuemax", LAST);
+  const weights = chapters.map((c) => d3.sum(c.events || [], (e) => e.weight || 1));
+  const wMax = d3.max(weights) || 1;
+  chapters.forEach((c, i) => {
+    const t = document.createElement("div");
+    t.className = "tick";
+    t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab">${ROMAN[c.chapter]}</div>`;
+    track.appendChild(t);
+  });
+  const ticks = [...track.children];
+
+  function chapterFromX(x) {
+    const r = track.getBoundingClientRect();
+    return Math.max(1, Math.min(LAST, Math.floor(((x - r.left) / r.width) * LAST) + 1));
+  }
+  let dragging = false;
+  track.addEventListener("pointerdown", (e) => { dragging = true; track.setPointerCapture(e.pointerId); go(chapterFromX(e.clientX)); });
+  track.addEventListener("pointermove", (e) => { if (dragging) go(chapterFromX(e.clientX)); });
+  track.addEventListener("pointerup", () => { dragging = false; });
+  track.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") go(current + 1);
+    if (e.key === "ArrowLeft") go(current - 1);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.target === track) return;
+    if (e.key === "ArrowRight") go(current + 1);
+    if (e.key === "ArrowLeft") go(current - 1);
+    if (e.key === " ") { e.preventDefault(); togglePlay(); }
+  });
+
+  let timer = null;
+  function togglePlay() {
+    if (timer) { clearInterval(timer); timer = null; $("play").textContent = "▶"; return; }
+    if (current === LAST) go(1);
+    $("play").textContent = "❚❚";
+    timer = setInterval(() => { if (current >= LAST) togglePlay(); else go(current + 1); }, 3200);
+  }
+  $("play").addEventListener("click", togglePlay);
+
+  // ---------- focus / hover ----------
+  function focusChar(id, e) {
+    const c = S.chars.get(id);
+    if (!c) return;
+    const connected = new Set([id]);
+    for (const l of S.edges.values()) {
+      if (l.source === id) connected.add(l.target);
+      if (l.target === id) connected.add(l.source);
+    }
+    trailG.selectAll("path.trail").classed("dim", (d) => d.id !== id).classed("hot", (d) => d.id === id);
+    tokenG.selectAll("g.token").classed("dim", (d) => d.id !== id);
+    nodeG.selectAll("g.node").classed("dim", (d) => !connected.has(d.id));
+    linkG.selectAll("line.link").classed("dim", (d) => d.source.id !== id && d.target.id !== id);
+    const aka = [...c.aliases].filter((a) => a !== c.name).slice(0, 6);
+    const stateColor = { alive: "var(--ink-3)", bitten: "var(--blood)", turning: "var(--blood)", undead: "var(--blood)", dead: "var(--ink-2)", destroyed: "var(--ink-2)" }[c.state];
+    const where = S.pos.get(id);
+    card.innerHTML = `<h4 style="color:${colorOf(id)}">${c.name}</h4>
+      <div class="state" style="color:${stateColor}">${c.state}${c.stateNote ? " · " + c.stateNote : ""}</div>
+      ${c.blurb ? `<p>${c.blurb}</p>` : ""}
+      ${where ? `<div class="aka">last seen · ${placeAt(current, where.place)?.name || where.place} (ch. ${ROMAN[where.ch]})</div>` : ""}
+      ${aka.length ? `<div class="aka">also called · ${aka.join(", ")}</div>` : ""}`;
+    card.hidden = false;
+    moveCard(e);
+  }
+  function moveCard(e) {
+    if (!e) return;
+    const x = Math.min(window.innerWidth - 280, e.clientX + 14);
+    const y = Math.min(window.innerHeight - card.offsetHeight - 10, e.clientY + 14);
+    card.style.left = x + "px"; card.style.top = y + "px";
+  }
+  function focusEvent(ev) {
+    const set = new Set((ev.characters || []).map(S.canon));
+    tokenG.selectAll("g.token").classed("dim", (d) => !set.has(d.id));
+    nodeG.selectAll("g.node").classed("dim", (d) => !set.has(d.id));
+    linkG.selectAll("line.link").classed("dim", (d) => !(set.has(d.source.id) && set.has(d.target.id)));
+    trailG.selectAll("path.trail").classed("dim", (d) => !set.has(d.id));
+    const p = ev.place && placeAt(current, ev.place);
+    ringG.selectAll("circle").data(p ? [p] : []).join("circle").attr("class", "place-ring pulse").attr("r", 12);
+    positionOverlay();
+  }
+  function unfocus() {
+    card.hidden = true;
+    trailG.selectAll("path.trail").classed("dim", false).classed("hot", false);
+    tokenG.selectAll("g.token").classed("dim", false);
+    nodeG.selectAll("g.node").classed("dim", false);
+    linkG.selectAll("line.link").classed("dim", false);
+    ringG.selectAll("circle").remove();
+  }
+
+  // ---------- navigation ----------
+  function go(n, opts = {}) {
+    n = Math.max(1, Math.min(LAST, n));
+    if (n === current && !opts.force) return;
+    current = n;
+    S = stateAt(n);
+    ticks.forEach((t, i) => {
+      t.classList.toggle("read", i < n - 1);
+      t.classList.toggle("now", i === n - 1);
+      t.classList.toggle("future", i > n - 1);
+    });
+    track.setAttribute("aria-valuenow", n);
+    history.replaceState(null, "", `#ch=${n}`);
+    unfocus();
+    renderChapter();
+    renderMap();
+    renderGraph();
+    mapSvg.transition().duration(opts.instant ? 0 : 1100).ease(d3.easeCubicInOut).call(zoom.transform, frameFor(S.chapter));
+  }
+
+  function resize() {
+    sizeMap();
+    sizeGraph();
+    go(current, { force: true, instant: true });
+  }
+  window.addEventListener("resize", () => { clearTimeout(resize.t); resize.t = setTimeout(resize, 150); });
+
+  renderLegend();
+  sizeMap();
+  sizeGraph();
+  const fromHash = Number((location.hash.match(/ch=(\d+)/) || [])[1]) || 1;
+  go(fromHash, { force: true, instant: true });
+})();

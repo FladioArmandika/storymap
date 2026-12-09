@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storymap · Dracula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="book">
+      <span class="book-title">Dracula</span>
+      <span class="book-meta">Bram Stoker · 1897</span>
+    </div>
+    <div class="chapter-head">
+      <span class="ch-num" id="chNum">I</span>
+      <div class="ch-text">
+        <span class="ch-title" id="chTitle"></span>
+        <span class="ch-meta" id="chMeta"></span>
+      </div>
+    </div>
+    <div class="shield" id="shield" title="Nothing after this chapter is shown">
+      <span class="shield-dot"></span><span id="shieldText"></span>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="map-wrap" aria-label="Map">
+      <svg id="map"></svg>
+      <div class="map-caption" id="mapCaption"></div>
+    </section>
+
+    <aside class="side">
+      <section class="graph-wrap" aria-label="Relationships">
+        <div class="panel-label">Who knows whom</div>
+        <svg id="graph"></svg>
+        <div class="legend" id="legend"></div>
+      </section>
+      <section class="chapter-panel" aria-label="This chapter">
+        <div class="panel-label">This chapter</div>
+        <p class="summary" id="summary"></p>
+        <p class="reveal" id="reveal" hidden></p>
+        <ol class="events" id="events"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="scrub">
+    <button class="play" id="play" aria-label="Play">▶</button>
+    <div class="track" id="track" role="slider" tabindex="0" aria-label="Chapter" aria-valuemin="1"></div>
+  </footer>
+
+  <div class="card" id="card" hidden></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
