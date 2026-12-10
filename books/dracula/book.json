@@ -1,0 +1,62 @@
+{
+  "title": "Dracula",
+  "author": "Bram Stoker",
+  "year": 1897,
+  "gutenberg": 345,
+  "cast": {
+    "dracula": {
+      "color": "#c8323c",
+      "short": "Dracula"
+    },
+    "jonathan-harker": {
+      "color": "#d4a55a",
+      "short": "Jonathan"
+    },
+    "mina-murray": {
+      "color": "#7fb8a4",
+      "short": "Mina"
+    },
+    "lucy-westenra": {
+      "color": "#e7a1b0",
+      "short": "Lucy"
+    },
+    "abraham-van-helsing": {
+      "color": "#8fa8d8",
+      "short": "Van Helsing"
+    },
+    "john-seward": {
+      "color": "#b48ad6",
+      "short": "Seward"
+    },
+    "arthur-holmwood": {
+      "color": "#e0884a",
+      "short": "Arthur"
+    },
+    "quincey-morris": {
+      "color": "#a9c46c",
+      "short": "Quincey"
+    },
+    "renfield": {
+      "color": "#a39684",
+      "short": "Renfield"
+    },
+    "the-three-women": {
+      "color": "#e05a8a",
+      "short": "The three women"
+    }
+  },
+  "aliases": {
+    "westenra-tomb": "kingstead-churchyard",
+    "jack-smollet": "joseph-smollet",
+    "mr-billington": "billington"
+  },
+  "states": {
+    "alive": "normal",
+    "bitten": "marked",
+    "turning": "marked",
+    "undead": "changed",
+    "dead": "gone",
+    "destroyed": "gone"
+  },
+  "notes": "Dracula's wolf, bat and mist forms are dracula when the text makes clear it is him. Mina Murray keeps the id mina-murray after she marries and becomes Mina Harker."
+}

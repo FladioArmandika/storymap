@@ -1,22 +1,32 @@
 /* Storymap prototype: a spoiler-safe, chapter-scrubbable story world. */
 (async function () {
-  const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV",
-    "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI", "XXII", "XXIII", "XXIV", "XXV", "XXVI", "XXVII", "XXVIII", "XXIX", "XXX"];
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const NUMERALS = [[100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
+  const roman = (n) => NUMERALS.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v; } return s; }, "");
+
+  // ---------- which book: #book=<slug>&ch=<n> ----------
+  const hashParams = () => new URLSearchParams(location.hash.slice(1));
+  const books = await d3.json("stories/index.json");
+  const wanted = hashParams().get("book");
+  const slug = books.some((b) => b.slug === wanted) ? wanted : books[0].slug;
+  window.addEventListener("hashchange", () => {
+    const b = hashParams().get("book");
+    if (b && b !== slug) location.reload();
+  });
+
+  const [story, world] = await Promise.all([
+    d3.json(`stories/${slug}.json`),
+    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json"),
+  ]);
+  const chapters = story.chapters;
+  const LAST = chapters.length;
 
   // Principal cast gets its own colour; everyone else is ink.
-  const CAST = {
-    "dracula": "#c8323c",
-    "jonathan-harker": "#d4a55a",
-    "mina-murray": "#7fb8a4",
-    "lucy-westenra": "#e7a1b0",
-    "abraham-van-helsing": "#8fa8d8",
-    "john-seward": "#b48ad6",
-    "arthur-holmwood": "#e0884a",
-    "quincey-morris": "#a9c46c",
-    "renfield": "#a39684",
-    "the-three-women": "#e05a8a",
-  };
+  const CAST = Object.fromEntries((story.cast || []).map((c) => [c.id, c.color]));
+  const CAST_SHORT = Object.fromEntries((story.cast || []).filter((c) => c.short).map((c) => [c.id, c.short]));
+  // each book names its own conditions (bitten, captive...) and says how each one is drawn
+  const STATE_STYLE = story.states || { alive: "normal", dead: "gone" };
+  const styleOf = (state) => STATE_STYLE[state] || "normal";
   const MINOR = "#6d6357";
   const REL = {
     love: { types: ["engaged", "married", "suitor"], color: "#e7a1b0", label: "love" },
@@ -29,12 +39,17 @@
   const colorOf = (id) => CAST[id] || MINOR;
   const isMajor = (id) => id in CAST;
 
-  const [story, world] = await Promise.all([
-    d3.json("story.json"),
-    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json"),
-  ]);
-  const chapters = story.chapters;
-  const LAST = chapters.length;
+  // ---------- book header and picker ----------
+  document.title = `Storymap · ${story.title}`;
+  document.getElementById("bookTitle").textContent = story.title;
+  document.getElementById("bookMeta").textContent = [story.author, story.year].filter(Boolean).join(" · ");
+  if (books.length > 1) {
+    const pick = d3.select("#bookPick").property("hidden", false);
+    pick.selectAll("option").data(books).join("option").attr("value", (b) => b.slug).text((b) => b.title);
+    // the hashchange listener above reloads into the chosen book
+    pick.property("value", slug).on("change", function () { location.hash = `book=${this.value}`; });
+    document.getElementById("book").classList.add("multi");
+  }
 
   // ---------- derive state for "reader is at chapter N" ----------
   function placeAt(n, id) {
@@ -104,12 +119,41 @@
   const ringG = overlay.append("g");
   const placeG = overlay.append("g");
   const tokenG = overlay.append("g");
-  const projection = d3.geoConicConformal().parallels([40, 58]).rotate([-12, 0]);
+  // The projection is fitted to every place the book's characters go. The map's edge (the antimeridian
+  // after rotation) goes in the widest empty band of longitude, so a regional story sits mid-map and a
+  // round-the-world one breaks across an ocean rather than through the action.
+  const drawn = [];
+  for (const ch of chapters) {
+    for (const id of new Set([...(ch.movements || []).map((m) => m.place), ...(ch.events || []).map((e) => e.place).filter(Boolean)])) {
+      const p = (ch.places || []).find((p) => p.id === id) || placeAt(ch.chapter, id);
+      if (p) drawn.push(p);
+    }
+  }
+  const lons = [...new Set(drawn.map((p) => ((p.lon % 360) + 540) % 360 - 180))].sort((a, b) => a - b);
+  let gap = -1, cut = 180;
+  lons.forEach((l, i) => {
+    const next = i + 1 < lons.length ? lons[i + 1] : lons[0] + 360;
+    if (next - l > gap) { gap = next - l; cut = l + gap / 2; }
+  });
+  const CENTER = lons.length ? ((cut + 360) % 360) - 180 : 0;
+  const rel = (lon) => ((lon - CENTER + 540) % 360) - 180; // longitude measured from the map's centre
+  const [latMin, latMax] = drawn.length ? d3.extent(drawn, (p) => p.lat) : [35, 60];
+  const [relMin, relMax] = drawn.length ? d3.extent(drawn, (p) => rel(p.lon)) : [-20, 20];
+  const WORLD = relMax - relMin > 120 || latMax - latMin > 70;
+  const projection = WORLD ? d3.geoNaturalEarth1()
+    : latMin < 0 && latMax > 0 ? d3.geoMercator()
+    : d3.geoConicConformal().parallels([latMin + (latMax - latMin) / 6, latMax - (latMax - latMin) / 6]);
+  projection.rotate([-CENTER, 0]);
+  const padLon = Math.max(3, (relMax - relMin) * 0.08), padLat = Math.max(2, (latMax - latMin) * 0.12);
+  const FIT = WORLD ? { type: "Sphere" } : {
+    type: "MultiPoint", coordinates: [[relMin - padLon, latMax + padLat], [relMax + padLon, latMax + padLat],
+      [relMin - padLon, latMin - padLat], [relMax + padLon, latMin - padLat]].map(([x, y]) => [x + CENTER, y]),
+  };
   const geoPath = d3.geoPath(projection);
   const land = topojson.feature(world, world.objects.countries);
   let mapW = 0, mapH = 0, zt = d3.zoomIdentity;
 
-  const zoom = d3.zoom().scaleExtent([0.6, 120]).on("zoom", (e) => {
+  const zoom = d3.zoom().scaleExtent([0.6, 1000]).on("zoom", (e) => {
     zt = e.transform;
     worldG.attr("transform", zt);
     positionOverlay();
@@ -119,10 +163,10 @@
   function sizeMap() {
     const r = mapSvg.node().getBoundingClientRect();
     mapW = r.width; mapH = r.height;
-    projection.fitExtent([[30, 30], [mapW - 30, mapH - 30]], {
-      type: "MultiPoint", coordinates: [[-6, 57], [30, 57], [-6, 42.5], [30, 42.5]],
-    });
-    landG.selectAll("path.graticule").data([d3.geoGraticule().step([5, 5])()]).join("path")
+    projection.fitExtent([[30, 30], [mapW - 30, mapH - 30]], FIT);
+    landG.selectAll("path.sphere").data(WORLD ? [{ type: "Sphere" }] : []).join("path")
+      .attr("class", "sphere").attr("d", geoPath);
+    landG.selectAll("path.graticule").data([d3.geoGraticule().step(WORLD ? [15, 15] : [5, 5])()]).join("path")
       .attr("class", "graticule").attr("d", geoPath);
     landG.selectAll("path.land").data(land.features).join("path").attr("class", "land").attr("d", geoPath);
   }
@@ -136,15 +180,16 @@
     const ids = new Set([...(ch.movements || []).map((m) => m.place), ...(ch.events || []).map((e) => e.place).filter(Boolean)]);
     const pts = [...ids].map((id) => (ch.places || []).find((p) => p.id === id) || placeAt(ch.chapter, id)).filter(Boolean);
     if (!pts.length) return d3.zoomIdentity;
-    let [x0, x1] = d3.extent(pts, (p) => p.lon);
+    // longitudes from the map's centre, so a chapter near the map's edge doesn't span the whole world
+    let [x0, x1] = d3.extent(pts, (p) => rel(p.lon));
     let [y0, y1] = d3.extent(pts, (p) => p.lat);
     // keep some geography around the action: wide for a lone place, tighter for a city cluster
     const minSpan = x1 - x0 < 0.05 && y1 - y0 < 0.05 ? 3.2 : 1.1;
     if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
     if (y1 - y0 < minSpan / 2) { const c = (y0 + y1) / 2; y0 = c - minSpan / 4; y1 = c + minSpan / 4; }
-    const a = projection([x0, y1]), b = projection([x1, y0]);
+    const a = projection([x0 + CENTER, y1]), b = projection([x1 + CENTER, y0]);
     const dx = Math.abs(b[0] - a[0]), dy = Math.abs(b[1] - a[1]);
-    const k = Math.max(0.9, Math.min(60, 0.7 * Math.min(mapW / dx, mapH / dy)));
+    const k = Math.max(0.9, Math.min(600, 0.7 * Math.min(mapW / dx, mapH / dy)));
     const cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
     return d3.zoomIdentity.translate(mapW / 2 - k * cx, mapH / 2 - k * cy).scale(k);
   }
@@ -168,6 +213,10 @@
       .attr("class", "trail").attr("stroke", (d) => colorOf(d.id))
       .style("--o", (d) => [0.9, 0.5, 0.32, 0.2][d.age] ?? 0.1)
       .attr("d", (d) => {
+        // a leg whose short way round crosses the map's edge is drawn as a great circle, which d3 cuts at the edge
+        if (Math.abs(rel(d.a.lon) - rel(d.b.lon)) > 180) {
+          return geoPath({ type: "LineString", coordinates: [[d.a.lon, d.a.lat], [d.b.lon, d.b.lat]] });
+        }
         const [x0, y0] = projection([d.a.lon, d.a.lat]), [x1, y1] = projection([d.b.lon, d.b.lat]);
         const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, dx = x1 - x0, dy = y1 - y0;
         return `M${x0},${y0}Q${mx - dy * 0.12},${my + dx * 0.12} ${x1},${y1}`;
@@ -389,15 +438,14 @@
       });
     }).classed("major", (d) => isMajor(d.id)).each(function (d) {
       const g = d3.select(this);
-      const gone = d.state === "dead" || d.state === "destroyed";
-      const undead = d.state === "undead";
-      const marked = d.state === "bitten" || d.state === "turning";
+      const style = styleOf(d.state);
+      const gone = style === "gone", changed = style === "changed", marked = style === "marked";
       g.select(".body").attr("r", d.r)
-        .attr("fill", gone ? "var(--bg)" : undead ? "#3a0d12" : colorOf(d.id))
-        .attr("stroke", gone ? "var(--ink-3)" : undead ? "var(--blood)" : "var(--bg)")
-        .attr("stroke-width", gone || undead ? 1.5 : 1.5);
+        .attr("fill", gone ? "var(--bg)" : changed ? "#3a0d12" : colorOf(d.id))
+        .attr("stroke", gone ? "var(--ink-3)" : changed ? "var(--blood)" : "var(--bg)")
+        .attr("stroke-width", 1.5);
       g.select(".halo").attr("r", d.r + 4).attr("stroke", "var(--blood)")
-        .attr("stroke-dasharray", marked ? "2 2" : null).style("display", marked || undead ? null : "none");
+        .attr("stroke-dasharray", marked ? "2 2" : null).style("display", marked || changed ? null : "none");
       const label = g.select("text").attr("x", d.r + 5).text(shortName(d.name, d.id) + (gone ? " †" : ""));
       d.lw = d.r + 5 + label.node().getComputedTextLength(); // room the label needs to the right
     });
@@ -424,11 +472,6 @@
     nodeG.selectAll("g.node").attr("transform", (d) => `translate(${d.x},${d.y})`);
   }
 
-  const CAST_SHORT = {
-    "dracula": "Dracula", "jonathan-harker": "Jonathan", "mina-murray": "Mina", "lucy-westenra": "Lucy",
-    "abraham-van-helsing": "Van Helsing", "john-seward": "Seward", "arthur-holmwood": "Arthur",
-    "quincey-morris": "Quincey", "renfield": "Renfield", "the-three-women": "The three women",
-  };
   const shortName = (n, id) => {
     if (CAST_SHORT[id]) return CAST_SHORT[id];
     return n.length > 22 ? n.slice(0, 21) + "…" : n;
@@ -448,7 +491,7 @@
 
   function renderChapter() {
     const ch = S.chapter;
-    $("chNum").textContent = ROMAN[ch.chapter] || ch.chapter;
+    $("chNum").textContent = roman(ch.chapter);
     $("chTitle").textContent = ch.title || "";
     const narrIds = (ch.narrators || []).map(S.canon);
     const fullName = (id) => S.chars.get(id)?.name || id;
@@ -458,7 +501,7 @@
     // dates first: when space runs out, the ellipsis eats the narrator list, not the dates
     $("chMeta").textContent = [dates, narr && `told by ${narr}`].filter(Boolean).join("  ·  ");
     $("chMeta").title = narrIds.length ? `Told by ${narrIds.map(fullName).join(", ")}` : "";
-    $("shieldText").textContent = `Spoiler-safe · chapters 1–${ch.chapter} of ${LAST}`;
+    $("shieldText").innerHTML = `<span class="shield-long">Spoiler-safe · chapters </span>1–${ch.chapter} of ${LAST}`;
     $("summary").textContent = ch.summary || "";
     $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${r.text}`).join("<br>");
     $("reveal").hidden = !S.reveal.length;
@@ -490,10 +533,17 @@
   chapters.forEach((c, i) => {
     const t = document.createElement("div");
     t.className = "tick";
-    t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab">${ROMAN[c.chapter]}</div>`;
+    t.classList.toggle("mark", c.chapter === 1 || c.chapter % 5 === 0);
+    t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab"><span>${roman(c.chapter)}</span></div>`;
     track.appendChild(t);
   });
   const ticks = [...track.children];
+  // long books on narrow screens: when numerals no longer fit their ticks, label only I, V, X, XV... and the current one
+  function fitTickLabels() {
+    const room = track.getBoundingClientRect().width / LAST;
+    const widest = d3.max(ticks, (t) => t.querySelector(".lab span").getBoundingClientRect().width);
+    track.classList.toggle("sparse", widest > room - 4);
+  }
 
   function chapterFromX(x) {
     const r = track.getBoundingClientRect();
@@ -537,12 +587,12 @@
     nodeG.selectAll("g.node").classed("dim", (d) => !connected.has(d.id));
     linkG.selectAll("line.link").classed("dim", (d) => d.source.id !== id && d.target.id !== id);
     const aka = [...c.aliases].filter((a) => a !== c.name).slice(0, 6);
-    const stateColor = { alive: "var(--ink-3)", bitten: "var(--blood)", turning: "var(--blood)", undead: "var(--blood)", dead: "var(--ink-2)", destroyed: "var(--ink-2)" }[c.state];
+    const stateColor = { normal: "var(--ink-3)", marked: "var(--blood)", changed: "var(--blood)", gone: "var(--ink-2)" }[styleOf(c.state)];
     const where = S.pos.get(id);
     card.innerHTML = `<h4 style="color:${colorOf(id)}">${c.name}</h4>
       <div class="state" style="color:${stateColor}">${c.state}${c.stateNote ? " · " + c.stateNote : ""}</div>
       ${c.blurb ? `<p>${c.blurb}</p>` : ""}
-      ${where ? `<div class="aka">last seen · ${placeAt(current, where.place)?.name || where.place} (ch. ${ROMAN[where.ch]})</div>` : ""}
+      ${where ? `<div class="aka">last seen · ${placeAt(current, where.place)?.name || where.place} (ch. ${roman(where.ch)})</div>` : ""}
       ${aka.length ? `<div class="aka">also called · ${aka.join(", ")}</div>` : ""}`;
     card.hidden = false;
     moveCard(e);
@@ -581,10 +631,11 @@
     ticks.forEach((t, i) => {
       t.classList.toggle("read", i < n - 1);
       t.classList.toggle("now", i === n - 1);
+      t.classList.toggle("near", Math.abs(i - (n - 1)) === 1);
       t.classList.toggle("future", i > n - 1);
     });
     track.setAttribute("aria-valuenow", n);
-    history.replaceState(null, "", `#ch=${n}`);
+    history.replaceState(null, "", `#book=${slug}&ch=${n}`);
     unfocus();
     renderChapter();
     renderMap();
@@ -595,6 +646,7 @@
   function resize() {
     sizeMap();
     sizeGraph();
+    fitTickLabels();
     go(current, { force: true, instant: true });
   }
   window.addEventListener("resize", () => { clearTimeout(resize.t); resize.t = setTimeout(resize, 150); });
@@ -602,6 +654,6 @@
   renderLegend();
   sizeMap();
   sizeGraph();
-  const fromHash = Number((location.hash.match(/ch=(\d+)/) || [])[1]) || 1;
-  go(fromHash, { force: true, instant: true });
+  fitTickLabels();
+  go(Number(hashParams().get("ch")) || 1, { force: true, instant: true });
 })();

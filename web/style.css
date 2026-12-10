@@ -35,8 +35,13 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
   padding: 14px 24px;
   border-bottom: 1px solid var(--line);
 }
-.book { display: flex; align-items: baseline; gap: 12px; white-space: nowrap; }
-.book-title { font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: .02em; }
+.book { position: relative; display: flex; align-items: baseline; gap: 12px; white-space: nowrap; min-width: 0; }
+.book-title { font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: .02em; overflow: hidden; text-overflow: ellipsis; }
+/* with more than one book, an invisible native select over the title switches between them */
+.book-caret { display: none; flex: none; margin-left: -6px; font-size: 13px; color: var(--ink-3); }
+.book.multi .book-caret { display: inline; }
+.book-pick { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
+.book:has(.book-pick:focus-visible) { outline: 1px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
 .book-meta { font-family: var(--mono); font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .12em; }
 
 .chapter-head { display: flex; align-items: center; gap: 14px; justify-self: center; min-width: 0; max-width: 100%; }
@@ -126,11 +131,15 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 .tick.read .bar { background: var(--blood-dim); }
 .tick.now .bar { background: var(--blood); }
 .tick.now .lab { color: var(--ink); }
+/* when numerals don't fit (long books, narrow screens): label I, V, X, XV... and the current chapter only */
+.track.sparse .tick:not(.mark) .lab span, .track.sparse .tick.near .lab span { visibility: hidden; }
+.track.sparse .tick.now .lab span { visibility: visible; }
 .tick.future .bar { background: repeating-linear-gradient(135deg, var(--line) 0 2px, transparent 2px 5px); }
 
 /* ---------- map ---------- */
 .land { fill: var(--land); stroke: var(--land-edge); stroke-width: .6; vector-effect: non-scaling-stroke; }
 .graticule { fill: none; stroke: #1c1714; stroke-width: .5; vector-effect: non-scaling-stroke; }
+.sphere { fill: none; stroke: var(--line); stroke-width: .8; vector-effect: non-scaling-stroke; }
 .trail { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; opacity: var(--o, .55); transition: opacity .2s; }
 .trail.dim { opacity: .08; }
 .trail.hot { opacity: 1; stroke-width: 2.4; }
@@ -168,11 +177,16 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 
 @media (max-width: 1180px) {
   .book-meta { display: none; }
+  /* a long book title must not squeeze the chapter title to nothing */
+  .book { max-width: 30vw; }
+  .shield-long { display: none; }
 }
 
 @media (max-width: 860px) {
   .app { height: auto; min-height: 100dvh; }
   .top { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px 16px; }
+  .book { max-width: none; }
+  .shield-long { display: inline; }
   .chapter-head { justify-self: start; gap: 10px; }
   .ch-num { font-size: 32px; min-width: 0; }
   .ch-title, .ch-meta { white-space: normal; }

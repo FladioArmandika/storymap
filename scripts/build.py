@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Merge per-chapter extracts into web/story.json and report data problems."""
+"""Merge each book's chapter extracts into web/stories/<slug>.json and report data problems.
+
+    python3 scripts/build.py            # every book under books/
+    python3 scripts/build.py dracula    # just one
+"""
+import collections
 import json
-import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-EXTRACT = ROOT / "data" / "extract"
-OUT = ROOT / "web" / "story.json"
+from common import BOOKS, MOVING_KINDS, PLACE_KINDS, REL_TYPES, STORIES, load_book
 
-STATES = {"alive", "bitten", "turning", "undead", "dead", "destroyed"}
-REL_TYPES = {"family", "engaged", "married", "friend", "suitor", "colleague",
-             "mentor", "ally", "enemy", "prey", "servant", "rival"}
+# colours for an automatically picked cast, most prominent character first
+PALETTE = ["#d4a55a", "#7fb8a4", "#e7a1b0", "#8fa8d8", "#b48ad6", "#e0884a", "#a9c46c", "#c8323c", "#a39684", "#e05a8a"]
 
 
 def apply_reveal(ch: dict, old: str, new: str) -> None:
@@ -42,23 +43,19 @@ def apply_reveal(ch: dict, old: str, new: str) -> None:
     ch["relationships"] = rels
 
 
-# Different extraction batches sometimes coin different ids for the same thing.
-# Only plain duplicates belong here; anything the reader learns later is a reveal (data/reveals.json).
-ID_ALIASES = {
-    "westenra-tomb": "kingstead-churchyard",
-    "jack-smollet": "joseph-smollet",   # ch12 "Jack Smollet, of Dudding's Rents ... Walworth" = ch20 "Mr. Joseph Smollet"
-    "mr-billington": "billington",      # ch17 "Mr. Billington" is Samuel F. Billington, the Whitby solicitor
-}
+def normalize(chapters: list, aliases: dict) -> None:
+    """Rewrite duplicate ids (book.json "aliases") and give every fixed place one set of coordinates.
 
-
-def normalize(chapters: list) -> None:
-    """Rewrite aliased ids and give every fixed place one set of coordinates (ships keep per-chapter positions)."""
-    sub = lambda x: ID_ALIASES.get(x, x)
+    Only plain duplicates belong in aliases: two chapters coining different ids for the same thing.
+    Anything the reader learns later ("the driver was the Count") is a reveal instead.
+    Ships and vehicles keep their per-chapter positions.
+    """
+    sub = lambda x: aliases.get(x, x)
     coords = {}
     for ch in chapters:
         for p in ch.get("places", []):
             p["id"] = sub(p["id"])
-            if p.get("kind") == "ship":
+            if p.get("kind") in MOVING_KINDS:
                 continue
             if p["id"] in coords:
                 p["lat"], p["lon"] = coords[p["id"]]
@@ -71,6 +68,7 @@ def normalize(chapters: list) -> None:
         ch["places"] = places
         for c in ch.get("characters", []):
             c["id"] = sub(c["id"])
+        ch["narrators"] = [sub(x) for x in ch.get("narrators", [])]
         for m in ch.get("movements", []):
             m["character"], m["place"] = sub(m["character"]), sub(m["place"])
         for e in ch.get("events", []):
@@ -81,13 +79,15 @@ def normalize(chapters: list) -> None:
             r["a"], r["b"] = sub(r["a"]), sub(r["b"])
         for st in ch.get("states", []):
             st["character"] = sub(st["character"])
+        for rv in ch.get("reveals", []):
+            rv["from"], rv["into"] = sub(rv["from"]), sub(rv["into"])
 
 
 def story_span(ch: dict) -> None:
     """Widen dateStart/dateEnd to every dated event and movement in the chapter.
 
-    The extract's dates are the first and last diary headings, but chapters often open by continuing
-    the previous entry or recounting "last night", so their events start before the first heading.
+    A chapter's own dates are its first and last diary headings or stated days, but chapters often open
+    by continuing the previous entry or recounting "last night", so their events start earlier.
     MM-DD strings compare correctly as text.
     """
     dates = [d for d in (ch.get("dateStart"), ch.get("dateEnd")) if d]
@@ -96,57 +96,129 @@ def story_span(ch: dict) -> None:
         ch["dateStart"], ch["dateEnd"] = min(dates), max(dates)
 
 
-def main() -> int:
+def pick_cast(chapters: list, book: dict) -> list:
+    """The principal cast gets colours, trails and a permanent place in the graph.
+
+    book.json can name it. Otherwise each character scores one point per chapter they're on the page plus
+    a third of the weight of the events they take part in, and the cast is everyone within a tenth of the
+    top score. Counting events matters: minor figures who bookend a story (the Reform Club members in
+    Eighty Days) appear in as many chapters as a mid-book lead but do far less in them.
+    """
+    if book.get("cast"):
+        return [{"id": cid, **v} for cid, v in book["cast"].items()]
+    on_page, score = collections.Counter(), collections.Counter()
+    for ch in chapters:
+        for c in ch.get("characters", []):
+            if c.get("onPage"):
+                on_page[c["id"]] += 1
+                score[c["id"]] += 1
+        for e in ch.get("events", []):
+            for cid in e.get("characters", []):
+                score[cid] += e.get("weight", 1) / 3
+    if not score:
+        return []
+    top = max(score.values())
+    ranked = sorted((cid for cid in on_page if on_page[cid] >= 2 and score[cid] >= top / 10), key=lambda cid: -score[cid])
+    return [{"id": cid, "color": PALETTE[i]} for i, cid in enumerate(ranked[:len(PALETTE)])]
+
+
+def check(ch: dict, states: dict) -> list:
+    n = ch.get("chapter")
+    problems = []
+    chars = {c["id"] for c in ch.get("characters", [])}
+    places = {p["id"] for p in ch.get("places", [])}
+    for p in ch.get("places", []):
+        if p.get("kind") not in PLACE_KINDS:
+            problems.append(f"ch{n}: place {p['id']} has unknown kind {p.get('kind')}")
+    for m in ch.get("movements", []):
+        if m["character"] not in chars:
+            problems.append(f"ch{n}: movement of unlisted character {m['character']}")
+        if m["place"] not in places:
+            problems.append(f"ch{n}: movement to unlisted place {m['place']}")
+    for r in ch.get("relationships", []):
+        if r.get("type") not in REL_TYPES:
+            problems.append(f"ch{n}: unknown relationship type {r.get('type')}")
+    for s in ch.get("states", []):
+        if s.get("state") not in states:
+            problems.append(f"ch{n}: unknown state {s.get('state')}")
+    for e in ch.get("events", []):
+        if e.get("place") and e["place"] not in places:
+            problems.append(f"ch{n}: event at unlisted place {e['place']}")
+    return problems
+
+
+def build(slug: str) -> int:
+    book = load_book(slug)
+    src = BOOKS / slug / "extract"
     chapters, problems = [], []
-    for f in sorted(EXTRACT.glob("[0-9][0-9].json")):
+    for f in sorted(src.glob("[0-9][0-9].json")):
         try:
             ch = json.loads(f.read_text())
         except json.JSONDecodeError as e:
             problems.append(f"{f.name}: invalid JSON ({e})")
             continue
-        n = ch.get("chapter")
-        chars = {c["id"] for c in ch.get("characters", [])}
-        places = {p["id"] for p in ch.get("places", [])}
-        for m in ch.get("movements", []):
-            if m["character"] not in chars:
-                problems.append(f"ch{n}: movement of unlisted character {m['character']}")
-            if m["place"] not in places:
-                problems.append(f"ch{n}: movement to unlisted place {m['place']}")
-        for r in ch.get("relationships", []):
-            if r.get("type") not in REL_TYPES:
-                problems.append(f"ch{n}: unknown relationship type {r.get('type')}")
-        for s in ch.get("states", []):
-            if s.get("state") not in STATES:
-                problems.append(f"ch{n}: unknown state {s.get('state')}")
-        for e in ch.get("events", []):
-            if e.get("place") and e["place"] not in places:
-                problems.append(f"ch{n}: event at unlisted place {e['place']}")
+        problems += check(ch, book["states"])
         chapters.append(ch)
+    if not chapters:
+        print(f"{slug}: no extracts in {src.relative_to(BOOKS.parent)}, skipped")
+        return 0
 
     chapters.sort(key=lambda c: c["chapter"])
-    normalize(chapters)
+    normalize(chapters, book.get("aliases", {}))
     for ch in chapters:
         story_span(ch)
-    missing = sorted(set(range(1, max(c["chapter"] for c in chapters) + 1)) - {c["chapter"] for c in chapters})
+    missing = sorted(set(range(1, chapters[-1]["chapter"] + 1)) - {c["chapter"] for c in chapters})
     if missing:
         problems.append(f"missing chapters: {missing}")
-    reveals = json.loads((ROOT / "data" / "reveals.json").read_text())
+
+    # identity reveals: hand-written ones in reveals.json plus those the extraction found chapter by chapter
+    path = BOOKS / slug / "reveals.json"
+    reveals = json.loads(path.read_text()) if path.exists() else []
+    for ch in chapters:
+        reveals += [dict(rv, chapter=ch["chapter"]) for rv in ch.pop("reveals", [])]
     for rv in reveals:
         for ch in chapters:
             if ch["chapter"] >= rv["chapter"]:
                 apply_reveal(ch, rv["from"], rv["into"])
+
     story = {
-        "title": "Dracula",
-        "author": "Bram Stoker",
-        "year": 1897,
+        "slug": slug,
+        "title": book["title"],
+        "author": book.get("author"),
+        "year": book.get("year"),
+        "cast": pick_cast(chapters, book),
+        "states": book["states"],
         "chapters": chapters,
         "reveals": reveals,
     }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(story, ensure_ascii=False, separators=(",", ":")))
-    print(f"wrote {OUT.relative_to(ROOT)}: {len(chapters)} chapters")
+    STORIES.mkdir(parents=True, exist_ok=True)
+    out = STORIES / f"{slug}.json"
+    out.write_text(json.dumps(story, ensure_ascii=False, separators=(",", ":")))
+    print(f"{slug}: wrote {out.relative_to(BOOKS.parent)}, {len(chapters)} chapters, {len(reveals)} reveal(s), "
+          f"cast {', '.join(c['id'] for c in story['cast'])}")
     for p in problems:
         print("  warn:", p)
+    return len(problems)
+
+
+def write_index() -> None:
+    """web/stories/index.json lists every built story for the viewer's book picker."""
+    entries = []
+    for f in sorted(STORIES.glob("*.json")):
+        if f.name == "index.json":
+            continue
+        s = json.loads(f.read_text())
+        entries.append({"slug": f.stem, "title": s["title"], "author": s.get("author"),
+                        "year": s.get("year"), "chapters": len(s["chapters"])})
+    entries.sort(key=lambda e: e["title"])
+    (STORIES / "index.json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
+
+
+def main() -> int:
+    slugs = sys.argv[1:] or sorted(p.name for p in BOOKS.iterdir() if (p / "book.json").exists())
+    for slug in slugs:
+        build(slug)
+    write_index()
     return 0
 
 
