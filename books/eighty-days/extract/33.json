@@ -1,0 +1,473 @@
+{
+  "chapter": 33,
+  "title": "In which Phileas Fogg shows himself equal to the occasion",
+  "narrators": [],
+  "dateStart": "12-12",
+  "dateEnd": "12-21",
+  "summary": "Fogg seizes the Henrietta, buys and burns her for fuel, lands at Queenstown, reaches Liverpool via Dublin, and Fix arrests him.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Captain Fogg",
+        "Mr. Fogg",
+        "Phileas Fogg, Esquire",
+        "Pickaroon",
+        "Pirate",
+        "his man"
+      ],
+      "blurb": "Wagering gentleman; commandeers the Henrietta, arrested at Liverpool",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "poor fellow",
+        "the honest fellow",
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's valet; delighted by his master's seizure of the ship",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued Parsee widow travelling with Fogg; silently anxious",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the detective",
+        "the unfortunate Fix"
+      ],
+      "blurb": "Detective who finally arrests Fogg at Liverpool with his warrant",
+      "onPage": true
+    },
+    {
+      "id": "andrew-speedy",
+      "name": "Andrew Speedy",
+      "aliases": [
+        "Captain Speedy",
+        "the bomb",
+        "the captain"
+      ],
+      "blurb": "Henrietta's captain; locked up, then sells his ship to Fogg",
+      "onPage": true
+    },
+    {
+      "id": "henrietta-engineer",
+      "name": "Engineer of the Henrietta",
+      "aliases": [
+        "the engineer"
+      ],
+      "blurb": "Warns Fogg the coal will run out",
+      "onPage": true
+    },
+    {
+      "id": "henrietta-crew",
+      "name": "Crew of the Henrietta",
+      "aliases": [
+        "the crew",
+        "the sailors and stokers"
+      ],
+      "blurb": "Occasional crew bribed over to Fogg's side",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "henrietta",
+      "name": "Henrietta (steamer)",
+      "lat": 48,
+      "lon": -35,
+      "kind": "ship"
+    },
+    {
+      "id": "sandy-hook",
+      "name": "Sandy Hook",
+      "lat": 40.4617,
+      "lon": -74.0093,
+      "kind": "landmark"
+    },
+    {
+      "id": "banks-of-newfoundland",
+      "name": "Banks of Newfoundland",
+      "lat": 45,
+      "lon": -50,
+      "kind": "region"
+    },
+    {
+      "id": "fastnet-light",
+      "name": "Fastnet Light",
+      "lat": 51.3889,
+      "lon": -9.6033,
+      "kind": "landmark"
+    },
+    {
+      "id": "queenstown",
+      "name": "Queenstown",
+      "lat": 51.8503,
+      "lon": -8.2943,
+      "kind": "town"
+    },
+    {
+      "id": "dublin",
+      "name": "Dublin",
+      "lat": 53.3498,
+      "lon": -6.2603,
+      "kind": "city"
+    },
+    {
+      "id": "liverpool-quay",
+      "name": "Liverpool quay",
+      "lat": 53.4055,
+      "lon": -2.9965,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "sandy-hook",
+      "date": "12-12",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "sandy-hook",
+      "date": "12-12",
+      "order": 2
+    },
+    {
+      "character": "suttee-widow",
+      "place": "sandy-hook",
+      "date": "12-12",
+      "order": 3
+    },
+    {
+      "character": "fix",
+      "place": "sandy-hook",
+      "date": "12-12",
+      "order": 4
+    },
+    {
+      "character": "andrew-speedy",
+      "place": "sandy-hook",
+      "date": "12-12",
+      "order": 5
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "banks-of-newfoundland",
+      "date": "12-13",
+      "order": 6
+    },
+    {
+      "character": "passepartout",
+      "place": "banks-of-newfoundland",
+      "date": "12-13",
+      "order": 7
+    },
+    {
+      "character": "suttee-widow",
+      "place": "banks-of-newfoundland",
+      "date": "12-13",
+      "order": 8
+    },
+    {
+      "character": "fix",
+      "place": "banks-of-newfoundland",
+      "date": "12-13",
+      "order": 9
+    },
+    {
+      "character": "andrew-speedy",
+      "place": "banks-of-newfoundland",
+      "date": "12-13",
+      "order": 10
+    },
+    {
+      "character": "henrietta-engineer",
+      "place": "henrietta",
+      "date": "12-16",
+      "order": 11
+    },
+    {
+      "character": "henrietta-crew",
+      "place": "henrietta",
+      "date": "12-16",
+      "order": 12
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "henrietta",
+      "date": "12-18",
+      "order": 13
+    },
+    {
+      "character": "passepartout",
+      "place": "henrietta",
+      "date": "12-18",
+      "order": 14
+    },
+    {
+      "character": "suttee-widow",
+      "place": "henrietta",
+      "date": "12-18",
+      "order": 15
+    },
+    {
+      "character": "fix",
+      "place": "henrietta",
+      "date": "12-18",
+      "order": 16
+    },
+    {
+      "character": "andrew-speedy",
+      "place": "henrietta",
+      "date": "12-18",
+      "order": 17
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "queenstown",
+      "date": "12-21",
+      "order": 18
+    },
+    {
+      "character": "passepartout",
+      "place": "queenstown",
+      "date": "12-21",
+      "order": 19
+    },
+    {
+      "character": "suttee-widow",
+      "place": "queenstown",
+      "date": "12-21",
+      "order": 20
+    },
+    {
+      "character": "fix",
+      "place": "queenstown",
+      "date": "12-21",
+      "order": 21
+    },
+    {
+      "character": "andrew-speedy",
+      "place": "queenstown",
+      "date": "12-21",
+      "order": 22
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "dublin",
+      "date": "12-21",
+      "order": 23
+    },
+    {
+      "character": "passepartout",
+      "place": "dublin",
+      "date": "12-21",
+      "order": 24
+    },
+    {
+      "character": "suttee-widow",
+      "place": "dublin",
+      "date": "12-21",
+      "order": 25
+    },
+    {
+      "character": "fix",
+      "place": "dublin",
+      "date": "12-21",
+      "order": 26
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "liverpool-quay",
+      "date": "12-21",
+      "order": 27
+    },
+    {
+      "character": "passepartout",
+      "place": "liverpool-quay",
+      "date": "12-21",
+      "order": 28
+    },
+    {
+      "character": "suttee-widow",
+      "place": "liverpool-quay",
+      "date": "12-21",
+      "order": 29
+    },
+    {
+      "character": "fix",
+      "place": "liverpool-quay",
+      "date": "12-21",
+      "order": 30
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "andrew-speedy",
+      "type": "ally",
+      "note": "Prisoner turned seller; shakes Fogg's hand warmly",
+      "status": "changed"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "henrietta-crew",
+      "type": "servant",
+      "note": "Bribed crew obeys Fogg instead of captain",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "henrietta-crew",
+      "type": "friend",
+      "note": "Warm friendships with sailors",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "fix",
+      "type": "rival",
+      "note": "Old intimacy gone; distrustful watching",
+      "status": "changed"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix arrests Fogg at Liverpool",
+      "status": "changed"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "passepartout",
+      "type": "servant",
+      "note": "Loyal valet fetches captain, chops wood",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "suttee-widow",
+      "type": "ally",
+      "note": "Aouda travels on, quietly anxious",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "12-12",
+      "place": "sandy-hook",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "suttee-widow",
+        "fix",
+        "andrew-speedy"
+      ],
+      "text": "The Henrietta passes Sandy Hook and puts to sea",
+      "weight": 1
+    },
+    {
+      "date": "12-13",
+      "place": "henrietta",
+      "characters": [
+        "phileas-fogg",
+        "henrietta-crew",
+        "andrew-speedy"
+      ],
+      "text": "Fogg bribes the crew, locks up Speedy, steers for Liverpool",
+      "weight": 3
+    },
+    {
+      "date": "12-13",
+      "place": "banks-of-newfoundland",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "text": "Gale off Newfoundland; wind turns south-east, slowing the ship",
+      "weight": 2
+    },
+    {
+      "date": "12-16",
+      "place": "henrietta",
+      "characters": [
+        "henrietta-engineer",
+        "phileas-fogg",
+        "passepartout",
+        "fix"
+      ],
+      "text": "Engineer warns coal will run out before Liverpool",
+      "weight": 2
+    },
+    {
+      "date": "12-18",
+      "place": "henrietta",
+      "characters": [
+        "phileas-fogg",
+        "andrew-speedy",
+        "passepartout",
+        "fix"
+      ],
+      "text": "Fogg buys the Henrietta from Speedy for $60,000",
+      "weight": 3
+    },
+    {
+      "date": "12-19",
+      "place": "henrietta",
+      "characters": [
+        "henrietta-crew",
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Ship's woodwork burned as fuel until only a hulk remains",
+      "weight": 2
+    },
+    {
+      "date": "12-21",
+      "place": "queenstown",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "suttee-widow",
+        "fix",
+        "andrew-speedy"
+      ],
+      "text": "Party lands at Queenstown, trains to Dublin, steamer to Liverpool",
+      "weight": 2
+    },
+    {
+      "date": "12-21",
+      "place": "liverpool-quay",
+      "characters": [
+        "fix",
+        "phileas-fogg"
+      ],
+      "text": "Fix arrests Fogg in the Queen's name on Liverpool quay",
+      "weight": 3
+    }
+  ],
+  "states": [
+    {
+      "character": "phileas-fogg",
+      "state": "captive",
+      "note": "Arrested by Fix at Liverpool"
+    },
+    {
+      "character": "andrew-speedy",
+      "state": "alive",
+      "note": "Released from cabin; stays on hulk at Queenstown"
+    }
+  ],
+  "reveals": []
+}

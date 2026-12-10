@@ -1,0 +1,443 @@
+{
+  "chapter": 30,
+  "title": "In which Phileas Fogg simply does his duty",
+  "narrators": [],
+  "dateStart": "12-07",
+  "dateEnd": "12-08",
+  "summary": "Fogg leads thirty soldiers to rescue Passepartout from the Sioux, while the train leaves without them; they return at dawn, stranded.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "her protector",
+        "the impassible gentleman"
+      ],
+      "blurb": "Wagering gentleman; risks his bet to rescue Passepartout",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "madam",
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow; waits anxiously, refuses to leave without Fogg",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the detective"
+      ],
+      "blurb": "Detective torn between duty and admiration; stays with Aouda",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "the Frenchman",
+        "this poor fellow"
+      ],
+      "blurb": "Fogg's valet; captured by Sioux, rescued by Fogg's squad",
+      "onPage": true
+    },
+    {
+      "id": "stamp-proctor",
+      "name": "Colonel Stamp Proctor",
+      "aliases": [
+        "Colonel Proctor"
+      ],
+      "blurb": "Insolent American, badly wounded fighting the Sioux; leaves on train",
+      "onPage": true
+    },
+    {
+      "id": "fort-kearney-captain",
+      "name": "Captain of Fort Kearney",
+      "aliases": [
+        "the captain",
+        "the commander of the fort",
+        "the commanding officer"
+      ],
+      "blurb": "Fort commander who lends Fogg thirty volunteers",
+      "onPage": true
+    },
+    {
+      "id": "fort-kearney-soldiers",
+      "name": "Soldiers of Fort Kearney",
+      "aliases": [
+        "my friends",
+        "the sergeant and his little squad",
+        "thirty volunteers"
+      ],
+      "blurb": "Volunteers who rescue the Sioux captives with Fogg",
+      "onPage": true
+    },
+    {
+      "id": "sioux",
+      "name": "Sioux war band",
+      "aliases": [
+        "captors",
+        "the Indians",
+        "the Sioux"
+      ],
+      "blurb": "Sioux who carried off three passengers; beaten south of the fort",
+      "onPage": true
+    },
+    {
+      "id": "other-captives",
+      "name": "Two other captured travellers",
+      "aliases": [
+        "his companions",
+        "the other two travellers"
+      ],
+      "blurb": "Passengers taken prisoner with Passepartout, also rescued",
+      "onPage": true
+    },
+    {
+      "id": "engineer-forster",
+      "name": "Forster",
+      "aliases": [
+        "the engineer"
+      ],
+      "blurb": "Engineer who revives and brings the locomotive back",
+      "onPage": true
+    },
+    {
+      "id": "train-conductor-pacific",
+      "name": "Train conductor",
+      "aliases": [
+        "the conductor"
+      ],
+      "blurb": "Conductor who refuses to delay the train for the prisoners",
+      "onPage": true
+    },
+    {
+      "id": "train-passengers",
+      "name": "Train passengers",
+      "aliases": [
+        "the passengers",
+        "the travellers"
+      ],
+      "blurb": "Passengers who continue east on the repaired train",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "fort-kearney-station",
+      "name": "Fort Kearney station",
+      "lat": 40.7,
+      "lon": -99.08,
+      "kind": "town"
+    },
+    {
+      "id": "sioux-fight-site",
+      "name": "Plain ten miles south of Fort Kearney",
+      "lat": 40.56,
+      "lon": -99.08,
+      "kind": "region"
+    },
+    {
+      "id": "detached-locomotive",
+      "name": "Detached locomotive",
+      "lat": 40.72,
+      "lon": -98.7,
+      "kind": "vehicle"
+    },
+    {
+      "id": "new-york-train",
+      "name": "Train to New York",
+      "lat": 41.88,
+      "lon": -106.25,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 3
+    },
+    {
+      "character": "stamp-proctor",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 4
+    },
+    {
+      "character": "fort-kearney-captain",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "order": 6
+    },
+    {
+      "character": "other-captives",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "order": 7
+    },
+    {
+      "character": "sioux",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "order": 8
+    },
+    {
+      "character": "engineer-forster",
+      "place": "detached-locomotive",
+      "date": "12-07",
+      "order": 9
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "order": 10
+    },
+    {
+      "character": "fort-kearney-soldiers",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "order": 11
+    },
+    {
+      "character": "engineer-forster",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 12
+    },
+    {
+      "character": "train-conductor-pacific",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "order": 13
+    },
+    {
+      "character": "stamp-proctor",
+      "place": "new-york-train",
+      "date": "12-07",
+      "order": 14
+    },
+    {
+      "character": "train-passengers",
+      "place": "new-york-train",
+      "date": "12-07",
+      "order": 15
+    },
+    {
+      "character": "engineer-forster",
+      "place": "new-york-train",
+      "date": "12-07",
+      "order": 16
+    },
+    {
+      "character": "train-conductor-pacific",
+      "place": "new-york-train",
+      "date": "12-07",
+      "order": 17
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "order": 18
+    },
+    {
+      "character": "passepartout",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "order": 19
+    },
+    {
+      "character": "other-captives",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "order": 20
+    },
+    {
+      "character": "fort-kearney-soldiers",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "order": 21
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Fogg risks his wager to save his valet",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "friend",
+      "note": "Aouda deeply moved by her protector's courage",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix wavers, fascinated by the man he hunts",
+      "status": "changed"
+    },
+    {
+      "a": "fort-kearney-captain",
+      "b": "phileas-fogg",
+      "type": "ally",
+      "note": "Captain lends thirty volunteers for the rescue",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "sioux",
+      "type": "enemy",
+      "note": "Captive who fells three captors with his fists",
+      "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "suttee-widow",
+      "type": "ally",
+      "note": "Fix stays to guard Aouda at Fogg's request",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "text": "Passepartout and two passengers missing; Proctor badly wounded",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "characters": [
+        "passepartout",
+        "other-captives",
+        "stamp-proctor"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg resolves to rescue Passepartout, sacrificing his wager",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Captain gives thirty volunteers; Fogg leaves Fix with Aouda",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "characters": [
+        "phileas-fogg",
+        "fort-kearney-captain",
+        "fort-kearney-soldiers",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Revived engineer brings the runaway locomotive back to the station",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "characters": [
+        "engineer-forster"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Train leaves with Proctor; Aouda and Fix stay behind",
+      "place": "fort-kearney-station",
+      "date": "12-07",
+      "characters": [
+        "suttee-widow",
+        "fix",
+        "train-conductor-pacific",
+        "stamp-proctor"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg's squad routs Sioux and frees the three captives",
+      "place": "sioux-fight-site",
+      "date": "12-07",
+      "characters": [
+        "phileas-fogg",
+        "fort-kearney-soldiers",
+        "passepartout",
+        "other-captives",
+        "sioux"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Rescuers return at dawn; Fogg pays soldiers, finds train gone",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow",
+        "fort-kearney-soldiers"
+      ],
+      "weight": 3
+    }
+  ],
+  "states": [
+    {
+      "character": "passepartout",
+      "state": "alive",
+      "note": "Rescued from Sioux captivity"
+    },
+    {
+      "character": "stamp-proctor",
+      "state": "injured",
+      "note": "Ball in the groin; seriously hurt"
+    },
+    {
+      "character": "fix",
+      "state": "injured",
+      "note": "Slightly wounded in the arm"
+    },
+    {
+      "character": "engineer-forster",
+      "state": "alive",
+      "note": "Recovered from swoon, returns locomotive"
+    },
+    {
+      "character": "other-captives",
+      "state": "alive",
+      "note": "Rescued with Passepartout"
+    }
+  ],
+  "reveals": []
+}

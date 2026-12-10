@@ -1,0 +1,407 @@
+{
+  "chapter": 25,
+  "title": "In which a slight glimpse is had of San Francisco",
+  "narrators": [],
+  "dateStart": "12-03",
+  "dateEnd": "12-03",
+  "summary": "In San Francisco, Fix takes a blow meant for Fogg in an election riot; Fogg vows revenge on Colonel Proctor and boards the eastbound train.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Englishman",
+        "Mr. Fogg"
+      ],
+      "blurb": "Wagering gentleman; vows to return to fight Colonel Proctor",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "fair companion"
+      ],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout"
+      ],
+      "blurb": "Fogg's valet, now armed with revolvers against train raids",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the detective"
+      ],
+      "blurb": "Detective shielding Fogg until he can arrest him in London",
+      "onPage": true
+    },
+    {
+      "id": "stamp-proctor",
+      "name": "Colonel Stamp Proctor",
+      "aliases": [
+        "Colonel Proctor",
+        "Yankee",
+        "a big brawny fellow with a red beard",
+        "the ruffian"
+      ],
+      "blurb": "Red-bearded rioter who tried to strike Fogg",
+      "onPage": true
+    },
+    {
+      "id": "camerfield",
+      "name": "Camerfield",
+      "aliases": [
+        "the Honourable Mr. Camerfield"
+      ],
+      "blurb": "Candidate in a San Francisco election",
+      "onPage": false
+    },
+    {
+      "id": "mandiboy",
+      "name": "Mandiboy",
+      "aliases": [
+        "the Honourable Mr. Mandiboy"
+      ],
+      "blurb": "Rival candidate in a San Francisco election",
+      "onPage": false
+    },
+    {
+      "id": "sf-porter",
+      "name": "Station porter",
+      "aliases": [
+        "My friend",
+        "the porter"
+      ],
+      "blurb": "Tells Fogg the riot was for a justice of the peace",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "kind": "city"
+    },
+    {
+      "id": "sf-floating-quay",
+      "name": "Floating quay, San Francisco",
+      "lat": 37.7955,
+      "lon": -122.393,
+      "kind": "landmark"
+    },
+    {
+      "id": "international-hotel-sf",
+      "name": "International Hotel, San Francisco",
+      "lat": 37.7955,
+      "lon": -122.4045,
+      "kind": "building"
+    },
+    {
+      "id": "montgomery-street",
+      "name": "Montgomery Street",
+      "lat": 37.7925,
+      "lon": -122.4025,
+      "kind": "landmark"
+    },
+    {
+      "id": "sf-tailor",
+      "name": "Tailor's shop, San Francisco",
+      "lat": 37.7915,
+      "lon": -122.403,
+      "kind": "building"
+    },
+    {
+      "id": "sf-railway-station",
+      "name": "San Francisco railway station",
+      "lat": 37.789,
+      "lon": -122.395,
+      "kind": "building"
+    },
+    {
+      "id": "new-york-train",
+      "name": "Train to New York",
+      "lat": 37.8,
+      "lon": -122.27,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "sf-floating-quay",
+      "date": "12-03",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "sf-floating-quay",
+      "date": "12-03",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "sf-floating-quay",
+      "date": "12-03",
+      "order": 3
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 4
+    },
+    {
+      "character": "suttee-widow",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 6
+    },
+    {
+      "character": "fix",
+      "place": "montgomery-street",
+      "date": "12-03",
+      "order": 7
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "montgomery-street",
+      "date": "12-03",
+      "order": 8
+    },
+    {
+      "character": "suttee-widow",
+      "place": "montgomery-street",
+      "date": "12-03",
+      "order": 9
+    },
+    {
+      "character": "stamp-proctor",
+      "place": "montgomery-street",
+      "date": "12-03",
+      "order": 10
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sf-tailor",
+      "date": "12-03",
+      "order": 11
+    },
+    {
+      "character": "fix",
+      "place": "sf-tailor",
+      "date": "12-03",
+      "order": 12
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 13
+    },
+    {
+      "character": "suttee-widow",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 14
+    },
+    {
+      "character": "fix",
+      "place": "international-hotel-sf",
+      "date": "12-03",
+      "order": 15
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sf-railway-station",
+      "date": "12-03",
+      "order": 16
+    },
+    {
+      "character": "suttee-widow",
+      "place": "sf-railway-station",
+      "date": "12-03",
+      "order": 17
+    },
+    {
+      "character": "passepartout",
+      "place": "sf-railway-station",
+      "date": "12-03",
+      "order": 18
+    },
+    {
+      "character": "fix",
+      "place": "sf-railway-station",
+      "date": "12-03",
+      "order": 19
+    },
+    {
+      "character": "sf-porter",
+      "place": "sf-railway-station",
+      "date": "12-03",
+      "order": 20
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "new-york-train",
+      "date": "12-03",
+      "order": 21
+    },
+    {
+      "character": "suttee-widow",
+      "place": "new-york-train",
+      "date": "12-03",
+      "order": 22
+    },
+    {
+      "character": "passepartout",
+      "place": "new-york-train",
+      "date": "12-03",
+      "order": 23
+    },
+    {
+      "character": "fix",
+      "place": "new-york-train",
+      "date": "12-03",
+      "order": 24
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "stamp-proctor",
+      "type": "enemy",
+      "note": "Proctor tried to strike Fogg; Fogg vows revenge",
+      "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix shadows Fogg, protecting him until London",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "passepartout",
+      "type": "ally",
+      "note": "Passepartout accepts Fix is keeping his word",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet buys revolvers for the journey",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "friend",
+      "note": "Aouda walks on Fogg's arm through the city",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "12-03",
+      "place": "sf-floating-quay",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Party lands in San Francisco; Passepartout falls through rotten planks",
+      "weight": 1
+    },
+    {
+      "date": "12-03",
+      "place": "international-hotel-sf",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Breakfast at International Hotel; Passepartout goes to buy guns",
+      "weight": 1
+    },
+    {
+      "date": "12-03",
+      "place": "montgomery-street",
+      "characters": [
+        "fix",
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Fix 'by chance' meets Fogg and joins his walk",
+      "weight": 2
+    },
+    {
+      "date": "12-03",
+      "place": "montgomery-street",
+      "characters": [
+        "phileas-fogg",
+        "fix",
+        "suttee-widow",
+        "stamp-proctor"
+      ],
+      "text": "Election riot traps them; Fix takes Proctor's blow meant for Fogg",
+      "weight": 3
+    },
+    {
+      "date": "12-03",
+      "place": "montgomery-street",
+      "characters": [
+        "phileas-fogg",
+        "stamp-proctor"
+      ],
+      "text": "Fogg and Colonel Stamp Proctor exchange names and challenge",
+      "weight": 2
+    },
+    {
+      "date": "12-03",
+      "place": "international-hotel-sf",
+      "characters": [
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Passepartout accepts Fix as an ally after Aouda's account",
+      "weight": 1
+    },
+    {
+      "date": "12-03",
+      "place": "sf-railway-station",
+      "characters": [
+        "phileas-fogg",
+        "sf-porter"
+      ],
+      "text": "Fogg vows to return for Proctor, then boards train east",
+      "weight": 2
+    }
+  ],
+  "states": [
+    {
+      "character": "fix",
+      "state": "injured",
+      "note": "Bruised by Proctor's punch, clothes torn"
+    }
+  ],
+  "reveals": []
+}

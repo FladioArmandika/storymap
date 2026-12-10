@@ -1,0 +1,454 @@
+{
+  "chapter": 31,
+  "title": "In which Fix, the detective, considerably furthers the interests of Phileas Fogg",
+  "narrators": [],
+  "dateStart": "12-09",
+  "dateEnd": "12-11",
+  "summary": "Fix finds a sail-sledge that carries the party to Omaha; trains rush them to New York, but the China left 45 minutes earlier.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "sir",
+        "that gentleman"
+      ],
+      "blurb": "Wagering gentleman; reaches New York just too late for the China",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "his servant",
+        "the servant"
+      ],
+      "blurb": "Fogg's valet; guilt-stricken and deeply grateful for his rescue",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "detective",
+        "the detective"
+      ],
+      "blurb": "Detective who finds the sledge to hurry Fogg to England",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow; refuses to separate from Fogg",
+      "onPage": true
+    },
+    {
+      "id": "mudge",
+      "name": "Mudge",
+      "aliases": [
+        "the American",
+        "the owner of this land-craft"
+      ],
+      "blurb": "American who sails Fogg's party by sledge to Omaha",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "fort-kearney-station",
+      "name": "Fort Kearney station",
+      "lat": 40.7,
+      "lon": -99.08,
+      "kind": "town"
+    },
+    {
+      "id": "mudge-hut",
+      "name": "Hut below Fort Kearney",
+      "lat": 40.698,
+      "lon": -99.082,
+      "kind": "building"
+    },
+    {
+      "id": "sail-sledge",
+      "name": "Mudge's sail-sledge",
+      "lat": 41,
+      "lon": -97.6,
+      "kind": "vehicle"
+    },
+    {
+      "id": "platte-river-crossing",
+      "name": "Platte River crossing",
+      "lat": 41.1,
+      "lon": -96.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "omaha-station",
+      "name": "Omaha railway station",
+      "lat": 41.2525,
+      "lon": -95.928,
+      "kind": "building"
+    },
+    {
+      "id": "rock-island-train",
+      "name": "Chicago and Rock Island train",
+      "lat": 41.6,
+      "lon": -91.5,
+      "kind": "vehicle"
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "kind": "city"
+    },
+    {
+      "id": "pittsburgh-train",
+      "name": "Pittsburgh, Fort Wayne and Chicago train",
+      "lat": 40.6,
+      "lon": -80.5,
+      "kind": "vehicle"
+    },
+    {
+      "id": "cunard-pier",
+      "name": "Cunard pier station, Hudson River",
+      "lat": 40.7155,
+      "lon": -74.033,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "fort-kearney-station",
+      "date": "12-09",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "fort-kearney-station",
+      "date": "12-09",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "fort-kearney-station",
+      "date": "12-09",
+      "order": 3
+    },
+    {
+      "character": "suttee-widow",
+      "place": "fort-kearney-station",
+      "date": "12-09",
+      "order": 4
+    },
+    {
+      "character": "mudge",
+      "place": "fort-kearney-station",
+      "date": "12-09",
+      "order": 5
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "mudge-hut",
+      "date": "12-09",
+      "order": 6
+    },
+    {
+      "character": "mudge",
+      "place": "mudge-hut",
+      "date": "12-09",
+      "order": 7
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sail-sledge",
+      "date": "12-09",
+      "order": 8
+    },
+    {
+      "character": "passepartout",
+      "place": "sail-sledge",
+      "date": "12-09",
+      "order": 9
+    },
+    {
+      "character": "fix",
+      "place": "sail-sledge",
+      "date": "12-09",
+      "order": 10
+    },
+    {
+      "character": "suttee-widow",
+      "place": "sail-sledge",
+      "date": "12-09",
+      "order": 11
+    },
+    {
+      "character": "mudge",
+      "place": "sail-sledge",
+      "date": "12-09",
+      "order": 12
+    },
+    {
+      "character": "mudge",
+      "place": "platte-river-crossing",
+      "date": "12-09",
+      "order": 13
+    },
+    {
+      "character": "mudge",
+      "place": "omaha-station",
+      "date": "12-09",
+      "order": 14
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "omaha-station",
+      "date": "12-09",
+      "order": 15
+    },
+    {
+      "character": "passepartout",
+      "place": "omaha-station",
+      "date": "12-09",
+      "order": 16
+    },
+    {
+      "character": "fix",
+      "place": "omaha-station",
+      "date": "12-09",
+      "order": 17
+    },
+    {
+      "character": "suttee-widow",
+      "place": "omaha-station",
+      "date": "12-09",
+      "order": 18
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "rock-island-train",
+      "date": "12-09",
+      "order": 19
+    },
+    {
+      "character": "passepartout",
+      "place": "rock-island-train",
+      "date": "12-09",
+      "order": 20
+    },
+    {
+      "character": "fix",
+      "place": "rock-island-train",
+      "date": "12-09",
+      "order": 21
+    },
+    {
+      "character": "suttee-widow",
+      "place": "rock-island-train",
+      "date": "12-09",
+      "order": 22
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "chicago",
+      "date": "12-10",
+      "order": 23
+    },
+    {
+      "character": "passepartout",
+      "place": "chicago",
+      "date": "12-10",
+      "order": 24
+    },
+    {
+      "character": "fix",
+      "place": "chicago",
+      "date": "12-10",
+      "order": 25
+    },
+    {
+      "character": "suttee-widow",
+      "place": "chicago",
+      "date": "12-10",
+      "order": 26
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "pittsburgh-train",
+      "date": "12-10",
+      "order": 27
+    },
+    {
+      "character": "passepartout",
+      "place": "pittsburgh-train",
+      "date": "12-10",
+      "order": 28
+    },
+    {
+      "character": "fix",
+      "place": "pittsburgh-train",
+      "date": "12-10",
+      "order": 29
+    },
+    {
+      "character": "suttee-widow",
+      "place": "pittsburgh-train",
+      "date": "12-10",
+      "order": 30
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 31
+    },
+    {
+      "character": "passepartout",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 32
+    },
+    {
+      "character": "fix",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 33
+    },
+    {
+      "character": "suttee-widow",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 34
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mudge",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Hired with a reward to sail him to Omaha",
+      "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix speeds Fogg to England to arrest him",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "fix",
+      "type": "ally",
+      "note": "Grateful for the sledge but still wary",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Will never forget Fogg's sacrifice to save him",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "friend",
+      "note": "Refuses to be separated from Fogg",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "text": "Fogg is twenty hours behind; Fix proposes a sail-sledge to Omaha",
+      "date": "12-09",
+      "place": "fort-kearney-station",
+      "characters": [
+        "fix",
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Fogg inspects Mudge's sledge and strikes a bargain",
+      "date": "12-09",
+      "place": "mudge-hut",
+      "characters": [
+        "phileas-fogg",
+        "mudge"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Aouda refuses to stay behind with Passepartout",
+      "date": "12-09",
+      "place": "fort-kearney-station",
+      "characters": [
+        "suttee-widow",
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Sledge races over frozen prairie at forty miles an hour, outrunning wolves",
+      "date": "12-09",
+      "place": "sail-sledge",
+      "characters": [
+        "mudge",
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Party reaches Omaha around one and catches a train east",
+      "date": "12-09",
+      "place": "omaha-station",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow",
+        "mudge"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Train reaches Chicago; Fogg changes at once for New York",
+      "date": "12-10",
+      "place": "chicago",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Arriving at 11:15 p.m., they find the China sailed 45 minutes earlier",
+      "date": "12-11",
+      "place": "cunard-pier",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 3
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

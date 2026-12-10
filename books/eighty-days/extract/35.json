@@ -1,0 +1,192 @@
+{
+  "chapter": 35,
+  "title": "In which Phileas Fogg does not have to repeat his orders to Passepartout twice",
+  "narrators": [],
+  "dateStart": "12-21",
+  "dateEnd": "12-22",
+  "summary": "Ruined, Fogg shuts himself in at Saville Row; that evening Aouda proposes marriage, Fogg declares his love, and Passepartout runs to arrange the wedding.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "my master",
+        "sir"
+      ],
+      "blurb": "Ruined wagerer; engaged to Aouda",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "a noble woman",
+        "madam",
+        "the young lady",
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow; proposes to Fogg and is accepted",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "my friend",
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's remorseful valet; sent to arrange the wedding",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the detective"
+      ],
+      "blurb": "Detective whose mistaken arrest ruined Fogg",
+      "onPage": false
+    },
+    {
+      "id": "samuel-wilson",
+      "name": "Reverend Samuel Wilson",
+      "aliases": [],
+      "blurb": "Clergyman of Marylebone parish, asked to marry Fogg",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "saville-row",
+      "name": "No. 7, Saville Row",
+      "lat": 51.5112,
+      "lon": -0.1405,
+      "kind": "building"
+    },
+    {
+      "id": "london-terminus",
+      "name": "London terminus",
+      "lat": 51.5282,
+      "lon": -0.1337,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "suttee-widow",
+      "type": "engaged",
+      "note": "Aouda proposes; Fogg declares his love",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Watches anxiously over his ruined master",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "suttee-widow",
+      "type": "friend",
+      "note": "Shares his grief and hopes with her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "12-21",
+      "place": "saville-row",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Ruined Fogg returns quietly to Saville Row with Aouda and Passepartout",
+      "weight": 2
+    },
+    {
+      "date": "12-21",
+      "place": "saville-row",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Passepartout puts out the gas burning eighty days and keeps watch all night",
+      "weight": 1
+    },
+    {
+      "date": "12-22",
+      "place": "saville-row",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Passepartout blames himself; Fogg says he blames no one",
+      "weight": 2
+    },
+    {
+      "date": "12-22",
+      "place": "saville-row",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Fogg stays home all Sunday putting his affairs in order",
+      "weight": 1
+    },
+    {
+      "date": "12-22",
+      "place": "saville-row",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Fogg offers Aouda what he has left; she asks him to marry her",
+      "weight": 3
+    },
+    {
+      "date": "12-22",
+      "place": "saville-row",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Fogg declares his love and accepts",
+      "weight": 3
+    },
+    {
+      "date": "12-22",
+      "place": "saville-row",
+      "characters": [
+        "passepartout",
+        "phileas-fogg",
+        "samuel-wilson"
+      ],
+      "text": "Passepartout rushes off to book Rev. Wilson for a Monday wedding",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

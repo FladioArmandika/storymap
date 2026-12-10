@@ -1,5 +1,12 @@
 [
   {
+    "slug": "eighty-days",
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "year": 1872,
+    "chapters": 37
+  },
+  {
     "slug": "dracula",
     "title": "Dracula",
     "author": "Bram Stoker",

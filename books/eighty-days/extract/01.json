@@ -1,0 +1,152 @@
+{
+  "chapter": 1,
+  "title": "In which Phileas Fogg and Passepartout accept each other, the one as master, the other as man",
+  "narrators": [],
+  "dateStart": "10-02",
+  "dateEnd": "10-02",
+  "summary": "The precise, mysterious Phileas Fogg dismisses his valet James Forster and hires the Frenchman Jean Passepartout at his Saville Row house.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Monsieur Phileas Fogg",
+        "Mr. Fogg",
+        "monsieur"
+      ],
+      "blurb": "Rich, taciturn, exacting English gentleman of the Reform Club",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Jean",
+        "John",
+        "Passepartout"
+      ],
+      "blurb": "Fogg's new French valet, former acrobat and Paris fireman",
+      "onPage": true
+    },
+    {
+      "id": "james-forster",
+      "name": "James Forster",
+      "aliases": [],
+      "blurb": "Fogg's dismissed servant; shaving water two degrees too cold",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "saville-row",
+      "name": "No. 7, Saville Row",
+      "lat": 51.5112,
+      "lon": -0.1405,
+      "kind": "building"
+    },
+    {
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1322,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "saville-row",
+      "date": "10-02",
+      "order": 1
+    },
+    {
+      "character": "james-forster",
+      "place": "saville-row",
+      "date": "10-02",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "saville-row",
+      "date": "10-02",
+      "order": 3
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Hired as Fogg's valet at 11:29 a.m.",
+      "status": "new"
+    },
+    {
+      "a": "james-forster",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Dismissed over shaving water temperature",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "text": "Fogg's precise, solitary routine and Reform Club life described",
+      "place": "saville-row",
+      "date": null,
+      "characters": [
+        "phileas-fogg"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg dismisses James Forster for shaving water at 84°F, not 86°F",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "james-forster"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Passepartout arrives and recounts his varied past trades",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "passepartout",
+        "phileas-fogg",
+        "james-forster"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg hires Passepartout, noting his watch is four minutes slow",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Fogg leaves for the Reform; Passepartout left alone in the house",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "james-forster"
+      ],
+      "weight": 1
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

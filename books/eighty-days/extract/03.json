@@ -1,0 +1,258 @@
+{
+  "chapter": 3,
+  "title": "In which a conversation takes place which seems likely to cost Phileas Fogg dear",
+  "narrators": [],
+  "dateStart": "10-02",
+  "dateEnd": "10-02",
+  "summary": "At the Reform Club, talk of a bank robbery leads Fogg to wager £20,000 he can circle the world in eighty days, leaving that evening.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Fogg",
+        "Mr. Fogg"
+      ],
+      "blurb": "Exact English gentleman betting £20,000 on an eighty-day world tour",
+      "onPage": true
+    },
+    {
+      "id": "andrew-stuart",
+      "name": "Andrew Stuart",
+      "aliases": [
+        "Mr. Stuart",
+        "Stuart"
+      ],
+      "blurb": "Engineer, whist partner; doubts the trip and starts the wager",
+      "onPage": true
+    },
+    {
+      "id": "john-sullivan",
+      "name": "John Sullivan",
+      "aliases": [
+        "Sullivan"
+      ],
+      "blurb": "Banker and whist partner who reads the eighty-day estimate",
+      "onPage": true
+    },
+    {
+      "id": "samuel-fallentin",
+      "name": "Samuel Fallentin",
+      "aliases": [
+        "Fallentin"
+      ],
+      "blurb": "Banker, Fogg's whist partner in the wager",
+      "onPage": true
+    },
+    {
+      "id": "thomas-flanagan",
+      "name": "Thomas Flanagan",
+      "aliases": [
+        "Flanagan"
+      ],
+      "blurb": "Brewer and whist partner who joins the wager",
+      "onPage": true
+    },
+    {
+      "id": "gauthier-ralph",
+      "name": "Gauthier Ralph",
+      "aliases": [
+        "Ralph"
+      ],
+      "blurb": "Bank of England director, confident the robber will be caught",
+      "onPage": true
+    },
+    {
+      "id": "bank-robber",
+      "name": "The bank robber",
+      "aliases": [
+        "a gentleman",
+        "the thief"
+      ],
+      "blurb": "Well-dressed gentleman who stole £55,000 from the Bank of England",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1322,
+      "kind": "building"
+    },
+    {
+      "id": "bank-of-england",
+      "name": "Bank of England",
+      "lat": 51.5142,
+      "lon": -0.0885,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 1
+    },
+    {
+      "character": "andrew-stuart",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 2
+    },
+    {
+      "character": "john-sullivan",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 3
+    },
+    {
+      "character": "samuel-fallentin",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 4
+    },
+    {
+      "character": "thomas-flanagan",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 5
+    },
+    {
+      "character": "gauthier-ralph",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "andrew-stuart",
+      "type": "rival",
+      "note": "Whist friend; takes the other side of the wager",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "samuel-fallentin",
+      "type": "friend",
+      "note": "Whist partner; bets against him",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "john-sullivan",
+      "type": "friend",
+      "note": "Whist friend; bets against him",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "thomas-flanagan",
+      "type": "friend",
+      "note": "Whist friend; bets against him",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "gauthier-ralph",
+      "type": "friend",
+      "note": "Whist friend; bets against him",
+      "status": "new"
+    },
+    {
+      "a": "gauthier-ralph",
+      "b": "bank-robber",
+      "type": "prey",
+      "note": "Bank detectives hunt the thief",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Fogg follows his exact club routine of meals and newspapers",
+      "weight": 1
+    },
+    {
+      "date": null,
+      "place": "bank-of-england",
+      "characters": [
+        "bank-robber"
+      ],
+      "text": "Three days earlier, a gentleman stole £55,000 from the Bank of England",
+      "weight": 3
+    },
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg",
+        "andrew-stuart",
+        "gauthier-ralph",
+        "john-sullivan",
+        "thomas-flanagan",
+        "samuel-fallentin"
+      ],
+      "text": "Whist players debate the robbery and whether the world has shrunk",
+      "weight": 2
+    },
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg",
+        "john-sullivan",
+        "andrew-stuart"
+      ],
+      "text": "Fogg claims the world can be circled in eighty days",
+      "weight": 2
+    },
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg",
+        "andrew-stuart",
+        "gauthier-ralph",
+        "john-sullivan",
+        "thomas-flanagan",
+        "samuel-fallentin"
+      ],
+      "text": "Fogg bets £20,000 he will return by 21 December, 8:45 p.m.",
+      "weight": 3
+    },
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Fogg plans to take the 8:45 Dover train that evening",
+      "weight": 2
+    },
+    {
+      "date": "10-02",
+      "place": "reform-club",
+      "characters": [
+        "phileas-fogg",
+        "andrew-stuart",
+        "samuel-fallentin",
+        "thomas-flanagan",
+        "john-sullivan",
+        "gauthier-ralph"
+      ],
+      "text": "Fogg calmly goes on playing whist after signing the wager",
+      "weight": 1
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

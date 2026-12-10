@@ -1,0 +1,349 @@
+{
+  "chapter": 21,
+  "title": "In which the master of the \"Tankadere\" runs great risk of losing a reward of two hundred pounds",
+  "narrators": [],
+  "dateStart": "11-07",
+  "dateEnd": "11-11",
+  "summary": "The Tankadere races up the China coast through a typhoon, arriving just short of Shanghai as the Yokohama steamer leaves; Fogg signals her.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "her protector",
+        "your honour"
+      ],
+      "blurb": "Calm traveller who steers on to Shanghai through a typhoon",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow; bravely weathers the typhoon beside Fogg",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Mr. Fix"
+      ],
+      "blurb": "Detective travelling at Fogg's expense, planning to follow him to America",
+      "onPage": true
+    },
+    {
+      "id": "john-bunsby",
+      "name": "John Bunsby",
+      "aliases": [
+        "the master",
+        "the pilot"
+      ],
+      "blurb": "Tankadere's master, fighting to earn the £200 reward",
+      "onPage": true
+    },
+    {
+      "id": "tankadere-crew",
+      "name": "Crew of the Tankadere",
+      "aliases": [
+        "the crew"
+      ],
+      "blurb": "Four sailors working hard for the reward",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's missing valet, perhaps aboard the Carnatic",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "tankadere",
+      "name": "Tankadere (pilot-boat No. 43)",
+      "lat": 22.28,
+      "lon": 114.17,
+      "kind": "ship"
+    },
+    {
+      "id": "hong-kong-quay",
+      "name": "Hong Kong quay",
+      "lat": 22.285,
+      "lon": 114.158,
+      "kind": "landmark"
+    },
+    {
+      "id": "straits-of-fo-kien",
+      "name": "Straits of Fo-Kien",
+      "lat": 24.5,
+      "lon": 119.8,
+      "kind": "region"
+    },
+    {
+      "id": "shanghai-river-mouth",
+      "name": "Mouth of the Shanghai River",
+      "lat": 31.38,
+      "lon": 121.5,
+      "kind": "landmark"
+    },
+    {
+      "id": "shanghai",
+      "name": "Shanghai",
+      "lat": 31.2304,
+      "lon": 121.4737,
+      "kind": "city"
+    },
+    {
+      "id": "china-coast",
+      "name": "Chinese coast at sea",
+      "lat": 27.5,
+      "lon": 121.5,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "tankadere",
+      "date": "11-07",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "tankadere",
+      "date": "11-07",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "tankadere",
+      "date": "11-07",
+      "order": 3
+    },
+    {
+      "character": "john-bunsby",
+      "place": "tankadere",
+      "date": "11-07",
+      "order": 4
+    },
+    {
+      "character": "tankadere-crew",
+      "place": "tankadere",
+      "date": "11-07",
+      "order": 5
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "straits-of-fo-kien",
+      "date": "11-08",
+      "order": 6
+    },
+    {
+      "character": "suttee-widow",
+      "place": "straits-of-fo-kien",
+      "date": "11-08",
+      "order": 7
+    },
+    {
+      "character": "fix",
+      "place": "straits-of-fo-kien",
+      "date": "11-08",
+      "order": 8
+    },
+    {
+      "character": "john-bunsby",
+      "place": "straits-of-fo-kien",
+      "date": "11-08",
+      "order": 9
+    },
+    {
+      "character": "tankadere-crew",
+      "place": "straits-of-fo-kien",
+      "date": "11-08",
+      "order": 10
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "china-coast",
+      "date": "11-09",
+      "order": 11
+    },
+    {
+      "character": "suttee-widow",
+      "place": "china-coast",
+      "date": "11-09",
+      "order": 12
+    },
+    {
+      "character": "fix",
+      "place": "china-coast",
+      "date": "11-09",
+      "order": 13
+    },
+    {
+      "character": "john-bunsby",
+      "place": "china-coast",
+      "date": "11-09",
+      "order": 14
+    },
+    {
+      "character": "tankadere-crew",
+      "place": "china-coast",
+      "date": "11-09",
+      "order": 15
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "shanghai-river-mouth",
+      "date": "11-11",
+      "order": 16
+    },
+    {
+      "character": "suttee-widow",
+      "place": "shanghai-river-mouth",
+      "date": "11-11",
+      "order": 17
+    },
+    {
+      "character": "fix",
+      "place": "shanghai-river-mouth",
+      "date": "11-11",
+      "order": 18
+    },
+    {
+      "character": "john-bunsby",
+      "place": "shanghai-river-mouth",
+      "date": "11-11",
+      "order": 19
+    },
+    {
+      "character": "tankadere-crew",
+      "place": "shanghai-river-mouth",
+      "date": "11-11",
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix resolves to shadow Fogg to America",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-bunsby",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Hired pilot sailing Fogg to Shanghai",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "friend",
+      "note": "Admires her protector's coolness; he shields her",
+      "status": "ongoing"
+    },
+    {
+      "a": "tankadere-crew",
+      "b": "john-bunsby",
+      "type": "servant",
+      "note": "Crew under Bunsby's command",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "passepartout",
+      "type": "servant",
+      "note": "Fogg hopes to find him at Yokohama",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-07",
+      "place": "tankadere",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "fix",
+        "john-bunsby"
+      ],
+      "text": "Tankadere leaves Hong Kong for Shanghai under full sail",
+      "weight": 2
+    },
+    {
+      "date": "11-07",
+      "place": "tankadere",
+      "characters": [
+        "fix",
+        "phileas-fogg"
+      ],
+      "text": "Fix plans to follow Fogg to America until extradition",
+      "weight": 2
+    },
+    {
+      "date": "11-08",
+      "place": "tankadere",
+      "characters": [
+        "fix",
+        "phileas-fogg"
+      ],
+      "text": "Fogg refuses Fix's offer to pay his share of passage",
+      "weight": 1
+    },
+    {
+      "date": "11-09",
+      "place": "china-coast",
+      "characters": [
+        "phileas-fogg",
+        "john-bunsby",
+        "suttee-widow",
+        "fix",
+        "tankadere-crew"
+      ],
+      "text": "A typhoon strikes; the boat scuds north through monstrous waves",
+      "weight": 3
+    },
+    {
+      "date": "11-09",
+      "place": "china-coast",
+      "characters": [
+        "phileas-fogg",
+        "john-bunsby"
+      ],
+      "text": "Bunsby suggests a port; Fogg insists on Shanghai",
+      "weight": 2
+    },
+    {
+      "date": "11-11",
+      "place": "shanghai-river-mouth",
+      "characters": [
+        "phileas-fogg",
+        "john-bunsby"
+      ],
+      "text": "Three miles short, they see the Yokohama steamer leaving",
+      "weight": 3
+    },
+    {
+      "date": "11-11",
+      "place": "shanghai-river-mouth",
+      "characters": [
+        "phileas-fogg",
+        "john-bunsby"
+      ],
+      "text": "Fogg hoists a distress flag and fires the signal cannon",
+      "weight": 3
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

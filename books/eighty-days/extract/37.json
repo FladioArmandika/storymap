@@ -1,0 +1,358 @@
+{
+  "chapter": 37,
+  "title": "In which it is shown that Phileas Fogg gained nothing by his tour around the world, unless it were happiness",
+  "narrators": [],
+  "dateStart": "12-21",
+  "dateEnd": "12-23",
+  "summary": "Passepartout learns it is Saturday, not Sunday; Fogg rushes to the Reform Club in time, wins the wager, and marries Aouda.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Dear Mr. Fogg",
+        "Mr. Fogg",
+        "My master",
+        "the eccentric gentleman"
+      ],
+      "blurb": "Wins the wager by a day gained eastward; marries Aouda",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "my servant"
+      ],
+      "blurb": "Fogg's valet; discovers the lost day and gives the bride away",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "Dear Aouda",
+        "madam",
+        "the bride",
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow, now Fogg's wife",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the unfortunate Fix"
+      ],
+      "blurb": "Detective given a share of Fogg's remaining winnings",
+      "onPage": false
+    },
+    {
+      "id": "samuel-wilson",
+      "name": "Reverend Samuel Wilson",
+      "aliases": [
+        "the clergyman",
+        "the reverend gentleman"
+      ],
+      "blurb": "Clergyman engaged to marry Fogg and Aouda",
+      "onPage": false
+    },
+    {
+      "id": "andrew-stuart",
+      "name": "Andrew Stuart",
+      "aliases": [
+        "Stuart"
+      ],
+      "blurb": "Engineer in the wager; loses to Fogg",
+      "onPage": true
+    },
+    {
+      "id": "gauthier-ralph",
+      "name": "Gauthier Ralph",
+      "aliases": [
+        "Ralph"
+      ],
+      "blurb": "Bank of England director in the wager; loses",
+      "onPage": true
+    },
+    {
+      "id": "john-sullivan",
+      "name": "John Sullivan",
+      "aliases": [
+        "Sullivan"
+      ],
+      "blurb": "Banker in the wager; loses",
+      "onPage": true
+    },
+    {
+      "id": "samuel-fallentin",
+      "name": "Samuel Fallentin",
+      "aliases": [
+        "Fallentin"
+      ],
+      "blurb": "Banker in the wager; loses",
+      "onPage": true
+    },
+    {
+      "id": "thomas-flanagan",
+      "name": "Thomas Flanagan",
+      "aliases": [
+        "Flanagan"
+      ],
+      "blurb": "Brewer in the wager; loses",
+      "onPage": true
+    },
+    {
+      "id": "london-cabman",
+      "name": "Cabman",
+      "aliases": [
+        "the cabman"
+      ],
+      "blurb": "Promised £100 to rush Fogg to the Reform Club",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "saville-row",
+      "name": "No. 7, Saville Row",
+      "lat": 51.5112,
+      "lon": -0.1405,
+      "kind": "building"
+    },
+    {
+      "id": "wilson-house",
+      "name": "Reverend Samuel Wilson's house",
+      "lat": 51.522,
+      "lon": -0.155,
+      "kind": "building"
+    },
+    {
+      "id": "london-cab",
+      "name": "Cab to the Reform Club",
+      "lat": 51.509,
+      "lon": -0.136,
+      "kind": "vehicle"
+    },
+    {
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1322,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "passepartout",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "wilson-house",
+      "date": "12-21",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 3
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 4
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "london-cab",
+      "date": "12-21",
+      "order": 5
+    },
+    {
+      "character": "london-cabman",
+      "place": "london-cab",
+      "date": "12-21",
+      "order": 6
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 7
+    },
+    {
+      "character": "andrew-stuart",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 8
+    },
+    {
+      "character": "gauthier-ralph",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 9
+    },
+    {
+      "character": "john-sullivan",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 10
+    },
+    {
+      "character": "samuel-fallentin",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 11
+    },
+    {
+      "character": "thomas-flanagan",
+      "place": "reform-club",
+      "date": "12-21",
+      "order": 12
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 13
+    },
+    {
+      "character": "suttee-widow",
+      "place": "saville-row",
+      "date": "12-21",
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "suttee-widow",
+      "type": "married",
+      "note": "Married forty-eight hours after the wager is won",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet who saves the wager by finding the error",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "fix",
+      "type": "ally",
+      "note": "Fogg bears no grudge, shares winnings with him",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "suttee-widow",
+      "type": "friend",
+      "note": "Gives the bride away as her rescuer",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "andrew-stuart",
+      "type": "rival",
+      "note": "Loses the £20,000 wager to Fogg",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "text": "At Wilson's house Passepartout learns that tomorrow is Sunday, not Monday",
+      "place": "wilson-house",
+      "date": "12-21",
+      "characters": [
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Passepartout races home and drags Fogg out; only ten minutes left",
+      "place": "saville-row",
+      "date": "12-21",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg's cab dashes across London, promising the cabman £100",
+      "place": "london-cab",
+      "date": "12-21",
+      "characters": [
+        "phileas-fogg",
+        "london-cabman"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg enters the Reform Club at 8:45 and wins the wager",
+      "place": "reform-club",
+      "date": "12-21",
+      "characters": [
+        "phileas-fogg",
+        "andrew-stuart",
+        "gauthier-ralph",
+        "john-sullivan",
+        "samuel-fallentin",
+        "thomas-flanagan"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Travelling eastward gained Fogg a day without his knowing",
+      "place": null,
+      "date": null,
+      "characters": [
+        "phileas-fogg"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg splits remaining £1,000 between Passepartout and Fix",
+      "place": "saville-row",
+      "date": "12-21",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg and Aouda declare their love and confirm the marriage",
+      "place": "saville-row",
+      "date": "12-21",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg marries Aouda; Passepartout gives the bride away",
+      "place": null,
+      "date": "12-23",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "weight": 3
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

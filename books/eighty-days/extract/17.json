@@ -1,0 +1,282 @@
+{
+  "chapter": 17,
+  "title": "Showing what happened on the voyage from Singapore to Hong Kong",
+  "narrators": [],
+  "dateStart": "10-30",
+  "dateEnd": null,
+  "summary": "Passepartout decides Fix is a Reform Club spy and teases him; after a Singapore stop, storms slow the Rangoon, and Fix plans to confide in Passepartout.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "his master",
+        "that mysterious gentleman"
+      ],
+      "blurb": "Impassive Englishman racing round the world; unmoved by Aouda's charms",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "a disturbing star"
+      ],
+      "blurb": "Rescued Parsee widow, deeply grateful to Fogg",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Mr. Fix",
+        "a sly dog",
+        "the detective"
+      ],
+      "blurb": "Detective shadowing Fogg; fears Passepartout has guessed his role",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the Frenchman",
+        "the worthy servant"
+      ],
+      "blurb": "Fogg's valet; thinks Fix is a Reform Club spy",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "rangoon",
+      "name": "Rangoon (steamer)",
+      "lat": 10,
+      "lon": 94.5,
+      "kind": "ship"
+    },
+    {
+      "id": "straits-of-malacca",
+      "name": "Straits of Malacca",
+      "lat": 4,
+      "lon": 100,
+      "kind": "region"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "lat": 1.2903,
+      "lon": 103.8519,
+      "kind": "city"
+    },
+    {
+      "id": "cochin-china-coast",
+      "name": "Coasts of Anam and Cochin China",
+      "lat": 11,
+      "lon": 109.5,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 3
+    },
+    {
+      "character": "passepartout",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 4
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "singapore",
+      "date": "10-31",
+      "order": 5
+    },
+    {
+      "character": "suttee-widow",
+      "place": "singapore",
+      "date": "10-31",
+      "order": 6
+    },
+    {
+      "character": "fix",
+      "place": "singapore",
+      "date": "10-31",
+      "order": 7
+    },
+    {
+      "character": "passepartout",
+      "place": "singapore",
+      "date": "10-31",
+      "order": 8
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "cochin-china-coast",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "suttee-widow",
+      "place": "cochin-china-coast",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "fix",
+      "place": "cochin-china-coast",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "passepartout",
+      "place": "cochin-china-coast",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix shadows Fogg ashore at Singapore",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "fix",
+      "type": "friend",
+      "note": "Friendly, but Passepartout thinks Fix a Reform spy",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Loyal valet, impatient at delays",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "ally",
+      "note": "Grateful companion; Fogg seems unmoved",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "suttee-widow",
+      "type": "friend",
+      "note": "Offers her mangoes",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Passepartout decides Fix is a Reform Club spy following Fogg",
+      "weight": 2
+    },
+    {
+      "date": "10-30",
+      "place": "straits-of-malacca",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "fix",
+        "passepartout"
+      ],
+      "text": "The Rangoon enters the Strait of Malacca",
+      "weight": 1
+    },
+    {
+      "date": "10-31",
+      "place": "singapore",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "fix"
+      ],
+      "text": "Fogg and Aouda drive round Singapore; Fix secretly follows",
+      "weight": 2
+    },
+    {
+      "date": "10-31",
+      "place": "singapore",
+      "characters": [
+        "passepartout",
+        "suttee-widow"
+      ],
+      "text": "Passepartout gives Aouda mangoes; the Rangoon sails for Hong Kong",
+      "weight": 1
+    },
+    {
+      "date": null,
+      "place": "cochin-china-coast",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Storms slow the Rangoon; Passepartout frets while Fogg stays calm",
+      "weight": 2
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Passepartout teases Fix, who fears his cover is blown",
+      "weight": 2
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "fix",
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Fix resolves to tell Passepartout all if Hong Kong arrest fails",
+      "weight": 3
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Passepartout marvels that Fogg seems untouched by Aouda's charms",
+      "weight": 1
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

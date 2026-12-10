@@ -1,0 +1,212 @@
+{
+  "chapter": 6,
+  "title": "In which Fix, the detective, betrays a very natural impatience",
+  "narrators": [],
+  "dateStart": "10-09",
+  "dateEnd": "10-09",
+  "summary": "At Suez, Fix waits impatiently for the Mongolia; a servant shows him his master's passport, which matches the bank robber's description.",
+  "characters": [
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Detective",
+        "Mr. Fix",
+        "the detective"
+      ],
+      "blurb": "Conceited English detective hunting the bank robber at Suez",
+      "onPage": true
+    },
+    {
+      "id": "british-consul-suez",
+      "name": "British consul at Suez",
+      "aliases": [
+        "consul",
+        "the consul"
+      ],
+      "blurb": "British consul at Suez; doubts Fix can spot his man",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the passenger"
+      ],
+      "blurb": "Fogg's French valet; seeks the consulate for a passport visa",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Fogg",
+        "his master"
+      ],
+      "blurb": "English gentleman on a world tour, now suspected bank robber",
+      "onPage": false
+    },
+    {
+      "id": "bank-robber",
+      "name": "The bank robber",
+      "aliases": [
+        "my thief",
+        "the robber",
+        "the thief"
+      ],
+      "blurb": "Thief of £55,000 from the Bank of England",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "suez",
+      "name": "Suez",
+      "lat": 29.9668,
+      "lon": 32.5498,
+      "kind": "city"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia (steamer)",
+      "lat": 29.955,
+      "lon": 32.56,
+      "kind": "ship"
+    },
+    {
+      "id": "suez-quay",
+      "name": "Suez quay",
+      "lat": 29.958,
+      "lon": 32.553,
+      "kind": "landmark"
+    },
+    {
+      "id": "british-consulate-suez",
+      "name": "British consulate, Suez",
+      "lat": 29.9675,
+      "lon": 32.5505,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "fix",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 1
+    },
+    {
+      "character": "british-consul-suez",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 2
+    },
+    {
+      "character": "british-consul-suez",
+      "place": "british-consulate-suez",
+      "date": "10-09",
+      "order": 3
+    },
+    {
+      "character": "passepartout",
+      "place": "mongolia",
+      "date": "10-09",
+      "order": 4
+    },
+    {
+      "character": "passepartout",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "mongolia",
+      "date": "10-09",
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "fix",
+      "b": "british-consul-suez",
+      "type": "colleague",
+      "note": "Consul waits with Fix for the Mongolia",
+      "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "bank-robber",
+      "type": "prey",
+      "note": "Fix hunts the robber for the reward",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Passport matches robber's description",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Fetches master to have passport visaed",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "fix",
+        "british-consul-suez"
+      ],
+      "text": "Fix and the consul pace the quay awaiting the Mongolia",
+      "weight": 2
+    },
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "fix",
+        "british-consul-suez"
+      ],
+      "text": "Fix boasts he can scent thieves; consul doubts the description",
+      "weight": 1
+    },
+    {
+      "date": "10-09",
+      "place": "suez",
+      "characters": [],
+      "text": "The Mongolia arrives at Suez at eleven o'clock",
+      "weight": 2
+    },
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "passepartout",
+        "fix",
+        "phileas-fogg"
+      ],
+      "text": "A servant shows Fix his master's passport, matching the robber's description",
+      "weight": 3
+    },
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Told his master must appear in person, the servant returns aboard",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

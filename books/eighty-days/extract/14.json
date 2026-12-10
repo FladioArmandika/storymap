@@ -1,0 +1,423 @@
+{
+  "chapter": 14,
+  "title": "In which Phileas Fogg descends the whole length of the beautiful valley of the Ganges without ever thinking of seeing it",
+  "narrators": [],
+  "dateStart": "10-24",
+  "dateEnd": "10-25",
+  "summary": "The party reaches Allahabad, Fogg gives Kiouni to the guide, Aouda wakes and accepts escort to Hong Kong, Cromarty leaves at Benares, Calcutta reached.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "Your honour",
+        "his master"
+      ],
+      "blurb": "Impassive Englishman racing round the world; now Aouda's protector",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's French valet, hero of Aouda's rescue",
+      "onPage": true
+    },
+    {
+      "id": "brigadier-general",
+      "name": "Sir Francis Cromarty",
+      "aliases": [
+        "Sir Francis",
+        "the gallant general"
+      ],
+      "blurb": "Brigadier-general who leaves the party at Benares",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "the young Indian woman",
+        "the young Parsee",
+        "the young woman"
+      ],
+      "blurb": "Rescued Parsee widow; Fogg escorts her to Hong Kong",
+      "onPage": true
+    },
+    {
+      "id": "parsee-guide",
+      "name": "Young Parsee",
+      "aliases": [
+        "Parsee",
+        "the guide"
+      ],
+      "blurb": "Elephant guide; Fogg rewards him with Kiouni",
+      "onPage": true
+    },
+    {
+      "id": "kiouni",
+      "name": "Kiouni",
+      "aliases": [
+        "the elephant"
+      ],
+      "blurb": "Elephant given to the Parsee guide at Allahabad",
+      "onPage": true
+    },
+    {
+      "id": "allahabad-dealer",
+      "name": "Elderly Jew of Allahabad",
+      "aliases": [
+        "crusty Jew"
+      ],
+      "blurb": "Second-hand dealer who sells Passepartout clothes for Aouda",
+      "onPage": true
+    },
+    {
+      "id": "aouda-relative",
+      "name": "Aouda's Parsee relation",
+      "aliases": [],
+      "blurb": "Principal merchant in Hong Kong, Aouda's kinsman",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "bundelcund-forest",
+      "name": "Forest near Allahabad",
+      "lat": 25.3,
+      "lon": 81.6,
+      "kind": "landmark"
+    },
+    {
+      "id": "allahabad",
+      "name": "Allahabad",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "kind": "city"
+    },
+    {
+      "id": "allahabad-station",
+      "name": "Allahabad railway station",
+      "lat": 25.4446,
+      "lon": 81.8253,
+      "kind": "building"
+    },
+    {
+      "id": "benares",
+      "name": "Benares",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "kind": "city"
+    },
+    {
+      "id": "ganges-train",
+      "name": "Train down the Ganges valley",
+      "lat": 25.6,
+      "lon": 85.1,
+      "kind": "vehicle"
+    },
+    {
+      "id": "calcutta",
+      "name": "Calcutta",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 2
+    },
+    {
+      "character": "brigadier-general",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 3
+    },
+    {
+      "character": "suttee-widow",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 4
+    },
+    {
+      "character": "parsee-guide",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 5
+    },
+    {
+      "character": "kiouni",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 6
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 7
+    },
+    {
+      "character": "passepartout",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 8
+    },
+    {
+      "character": "brigadier-general",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 9
+    },
+    {
+      "character": "suttee-widow",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 10
+    },
+    {
+      "character": "parsee-guide",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 11
+    },
+    {
+      "character": "kiouni",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 12
+    },
+    {
+      "character": "passepartout",
+      "place": "allahabad",
+      "date": "10-24",
+      "order": 13
+    },
+    {
+      "character": "allahabad-dealer",
+      "place": "allahabad",
+      "date": "10-24",
+      "order": 14
+    },
+    {
+      "character": "passepartout",
+      "place": "allahabad-station",
+      "date": "10-24",
+      "order": 15
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "benares",
+      "date": "10-24",
+      "order": 16
+    },
+    {
+      "character": "passepartout",
+      "place": "benares",
+      "date": "10-24",
+      "order": 17
+    },
+    {
+      "character": "suttee-widow",
+      "place": "benares",
+      "date": "10-24",
+      "order": 18
+    },
+    {
+      "character": "brigadier-general",
+      "place": "benares",
+      "date": "10-24",
+      "order": 19
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "ganges-train",
+      "date": "10-24",
+      "order": 20
+    },
+    {
+      "character": "passepartout",
+      "place": "ganges-train",
+      "date": "10-24",
+      "order": 21
+    },
+    {
+      "character": "suttee-widow",
+      "place": "ganges-train",
+      "date": "10-24",
+      "order": 22
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "calcutta",
+      "date": "10-25",
+      "order": 23
+    },
+    {
+      "character": "passepartout",
+      "place": "calcutta",
+      "date": "10-25",
+      "order": 24
+    },
+    {
+      "character": "suttee-widow",
+      "place": "calcutta",
+      "date": "10-25",
+      "order": 25
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "suttee-widow",
+      "type": "ally",
+      "note": "Fogg offers to escort her safely to Hong Kong",
+      "status": "new"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "passepartout",
+      "type": "ally",
+      "note": "She thanks her rescuers with tears",
+      "status": "new"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "brigadier-general",
+      "type": "friend",
+      "note": "Warm parting at Benares",
+      "status": "new"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "parsee-guide",
+      "type": "servant",
+      "note": "Paid wages, then given Kiouni for devotion",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "kiouni",
+      "type": "friend",
+      "note": "Feeds him sugar; elephant lifts him fondly",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "brigadier-general",
+      "type": "friend",
+      "note": "Cromarty wishes Fogg success at parting",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "aouda-relative",
+      "type": "family",
+      "note": "Parsee kinsman, merchant in Hong Kong",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Praised 'Well done!'; buys Aouda's clothes",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-24",
+      "place": "bundelcund-forest",
+      "characters": [
+        "brigadier-general",
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Cromarty warns Aouda will be recaptured unless she leaves India",
+      "weight": 2
+    },
+    {
+      "date": "10-24",
+      "place": "allahabad",
+      "characters": [
+        "passepartout",
+        "allahabad-dealer"
+      ],
+      "text": "Passepartout buys European clothes and furs for Aouda for £75",
+      "weight": 1
+    },
+    {
+      "date": "10-24",
+      "place": "allahabad-station",
+      "characters": [
+        "phileas-fogg",
+        "parsee-guide",
+        "kiouni",
+        "passepartout"
+      ],
+      "text": "Fogg pays the guide and gives him the elephant Kiouni",
+      "weight": 2
+    },
+    {
+      "date": "10-24",
+      "place": "ganges-train",
+      "characters": [
+        "suttee-widow",
+        "brigadier-general",
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "text": "Aouda wakes on the train and learns of her rescue",
+      "weight": 2
+    },
+    {
+      "date": "10-24",
+      "place": "ganges-train",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Fogg offers to escort Aouda to Hong Kong; she accepts",
+      "weight": 3
+    },
+    {
+      "date": "10-24",
+      "place": "benares",
+      "characters": [
+        "brigadier-general",
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Sir Francis Cromarty bids farewell and leaves at Benares",
+      "weight": 2
+    },
+    {
+      "date": "10-25",
+      "place": "calcutta",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "suttee-widow"
+      ],
+      "text": "They reach Calcutta exactly on schedule, the two days gained lost",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,296 @@
+{
+  "chapter": 16,
+  "title": "In which Fix does not seem to understand in the least what is said to him",
+  "narrators": [],
+  "dateStart": "10-25",
+  "dateEnd": "10-30",
+  "summary": "On the Rangoon, Aouda grows grateful to Fogg while hidden Fix plots a Hong Kong arrest, then meets Passepartout, feigning surprise.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Fogg",
+        "Mr. Fogg",
+        "her protector",
+        "my man",
+        "the phlegmatic gentleman",
+        "the rascal",
+        "the robber"
+      ],
+      "blurb": "Impassive Englishman racing round the world; Aouda's courteous protector",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "a young lady",
+        "the young woman",
+        "this charming damsel"
+      ],
+      "blurb": "Rescued Parsee widow going to her cousin in Hong Kong",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Mr. Passepartout",
+        "Passepartout",
+        "the worthy servant"
+      ],
+      "blurb": "Fogg's French valet; tells Fix the whole Indian adventure",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Monsieur Fix",
+        "detective Fix",
+        "the detective"
+      ],
+      "blurb": "Detective secretly aboard the Rangoon, plotting Fogg's arrest at Hong Kong",
+      "onPage": true
+    },
+    {
+      "id": "aouda-relative",
+      "name": "Jeejeeh",
+      "aliases": [
+        "Aouda's Parsee relation",
+        "a rich merchant at Hong Kong"
+      ],
+      "blurb": "Jeejeebhoy's cousin, Hong Kong merchant Aouda hopes to join",
+      "onPage": false
+    },
+    {
+      "id": "jametsee-jeejeebhoy",
+      "name": "Sir Jametsee Jeejeebhoy",
+      "aliases": [],
+      "blurb": "Rich Parsee cotton merchant made baronet; Aouda's relative",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "rangoon",
+      "name": "Rangoon (steamer)",
+      "lat": 10,
+      "lon": 94.5,
+      "kind": "ship"
+    },
+    {
+      "id": "andaman-islands",
+      "name": "Great Andaman (Saddle Peak)",
+      "lat": 13.15,
+      "lon": 93,
+      "kind": "landmark"
+    },
+    {
+      "id": "straits-of-malacca",
+      "name": "Straits of Malacca",
+      "lat": 4,
+      "lon": 100,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "rangoon",
+      "date": "10-25",
+      "order": 1
+    },
+    {
+      "character": "suttee-widow",
+      "place": "rangoon",
+      "date": "10-25",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "rangoon",
+      "date": "10-25",
+      "order": 3
+    },
+    {
+      "character": "fix",
+      "place": "rangoon",
+      "date": "10-25",
+      "order": 4
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "andaman-islands",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "suttee-widow",
+      "place": "andaman-islands",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "passepartout",
+      "place": "andaman-islands",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "fix",
+      "place": "andaman-islands",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 9
+    },
+    {
+      "character": "suttee-widow",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 10
+    },
+    {
+      "character": "passepartout",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 11
+    },
+    {
+      "character": "fix",
+      "place": "straits-of-malacca",
+      "date": "10-30",
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "ally",
+      "note": "Grateful Aouda; Fogg her cool, attentive protector",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet tells Aouda of master's wager",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix plans arrest or delay at Hong Kong",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "passepartout",
+      "type": "friend",
+      "note": "Fix renews false friendship to pump him",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "aouda-relative",
+      "type": "family",
+      "note": "Cousin of Jeejeebhoy she hopes to join",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "jametsee-jeejeebhoy",
+      "type": "family",
+      "note": "Aouda is a relative of the baronet",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-25",
+      "place": "rangoon",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout"
+      ],
+      "text": "Aouda grows acquainted with Fogg, who visits her daily with automaton precision",
+      "weight": 2
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "suttee-widow",
+        "aouda-relative",
+        "jametsee-jeejeebhoy"
+      ],
+      "text": "Aouda says she seeks her cousin Jeejeeh, a Hong Kong merchant",
+      "weight": 2
+    },
+    {
+      "date": null,
+      "place": "andaman-islands",
+      "characters": [
+        "phileas-fogg",
+        "suttee-widow",
+        "passepartout",
+        "fix"
+      ],
+      "text": "The Rangoon passes the Andaman Islands toward the Straits of Malacca",
+      "weight": 1
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "fix",
+        "phileas-fogg"
+      ],
+      "text": "Hidden Fix resolves Fogg must be arrested or delayed at Hong Kong",
+      "weight": 3
+    },
+    {
+      "date": null,
+      "place": "rangoon",
+      "characters": [
+        "fix",
+        "suttee-widow",
+        "phileas-fogg"
+      ],
+      "text": "Fix suspects an elopement and plans to telegraph Hong Kong from Singapore",
+      "weight": 2
+    },
+    {
+      "date": "10-30",
+      "place": "straits-of-malacca",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "text": "Fix shows himself to Passepartout, feigning surprise and sea-sickness",
+      "weight": 3
+    },
+    {
+      "date": "10-30",
+      "place": "straits-of-malacca",
+      "characters": [
+        "fix",
+        "passepartout",
+        "suttee-widow"
+      ],
+      "text": "Passepartout tells Fix all; Aouda is only going to her relative",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

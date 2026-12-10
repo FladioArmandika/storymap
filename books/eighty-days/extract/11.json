@@ -1,0 +1,325 @@
+{
+  "chapter": 11,
+  "title": "In which Phileas Fogg secures a curious means of conveyance at a fabulous price",
+  "narrators": [],
+  "dateStart": "10-20",
+  "dateEnd": "10-22",
+  "summary": "Crossing India by train with Sir Francis Cromarty, Fogg finds the line unfinished at Kholby and buys the elephant Kiouni for £2,000.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Fogg",
+        "Monsieur",
+        "Mr. Fogg"
+      ],
+      "blurb": "Impassive Englishman racing round the world; buys an elephant",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the worthy fellow",
+        "this worthy fellow"
+      ],
+      "blurb": "Fogg's French valet, now earnestly invested in the wager",
+      "onPage": true
+    },
+    {
+      "id": "brigadier-general",
+      "name": "Sir Francis Cromarty",
+      "aliases": [
+        "Sir Francis",
+        "officer",
+        "the brigadier",
+        "the brigadier-general",
+        "the general"
+      ],
+      "blurb": "Brigadier-general, India veteran, joining his corps at Benares",
+      "onPage": true
+    },
+    {
+      "id": "kholby-conductor",
+      "name": "Train conductor",
+      "aliases": [
+        "the conductor"
+      ],
+      "blurb": "Conductor who announces the railway ends at Kholby",
+      "onPage": true
+    },
+    {
+      "id": "elephant-owner",
+      "name": "Indian elephant owner",
+      "aliases": [
+        "the Indian"
+      ],
+      "blurb": "Avaricious Kholby villager who sells Kiouni for £2,000",
+      "onPage": true
+    },
+    {
+      "id": "kiouni",
+      "name": "Kiouni",
+      "aliases": [
+        "the animal",
+        "the beast",
+        "the elephant"
+      ],
+      "blurb": "Half-domesticated war elephant bought by Fogg",
+      "onPage": true
+    },
+    {
+      "id": "parsee-guide",
+      "name": "Young Parsee",
+      "aliases": [
+        "the Parsee"
+      ],
+      "blurb": "Intelligent young elephant driver hired as guide",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [],
+      "blurb": "Detective left behind in Bombay",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "calcutta-train",
+      "name": "Train to Calcutta",
+      "lat": 19.05,
+      "lon": 72.9,
+      "kind": "vehicle"
+    },
+    {
+      "id": "bombay",
+      "name": "Bombay",
+      "lat": 18.9388,
+      "lon": 72.8354,
+      "kind": "city"
+    },
+    {
+      "id": "callyan",
+      "name": "Callyan",
+      "lat": 19.2437,
+      "lon": 73.1355,
+      "kind": "town"
+    },
+    {
+      "id": "burhampoor",
+      "name": "Burhampoor",
+      "lat": 21.3099,
+      "lon": 76.2297,
+      "kind": "town"
+    },
+    {
+      "id": "kholby",
+      "name": "Kholby",
+      "lat": 23.3,
+      "lon": 80.2,
+      "kind": "town"
+    },
+    {
+      "id": "allahabad",
+      "name": "Allahabad",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "calcutta-train",
+      "date": "10-20",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "calcutta-train",
+      "date": "10-20",
+      "order": 2
+    },
+    {
+      "character": "brigadier-general",
+      "place": "calcutta-train",
+      "date": "10-20",
+      "order": 3
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "burhampoor",
+      "date": "10-21",
+      "order": 4
+    },
+    {
+      "character": "passepartout",
+      "place": "burhampoor",
+      "date": "10-21",
+      "order": 5
+    },
+    {
+      "character": "brigadier-general",
+      "place": "burhampoor",
+      "date": "10-21",
+      "order": 6
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 7
+    },
+    {
+      "character": "passepartout",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 8
+    },
+    {
+      "character": "brigadier-general",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 9
+    },
+    {
+      "character": "kholby-conductor",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 10
+    },
+    {
+      "character": "elephant-owner",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 11
+    },
+    {
+      "character": "kiouni",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 12
+    },
+    {
+      "character": "parsee-guide",
+      "place": "kholby",
+      "date": "10-22",
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet now personally invested in the wager",
+      "status": "changed"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "brigadier-general",
+      "type": "ally",
+      "note": "Travel companions; Fogg offers him a ride",
+      "status": "new"
+    },
+    {
+      "a": "parsee-guide",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Hired as elephant driver and guide",
+      "status": "new"
+    },
+    {
+      "a": "kiouni",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Elephant bought by Fogg for £2,000",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-20",
+      "place": "calcutta-train",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "brigadier-general"
+      ],
+      "text": "Fogg and Passepartout travel east with Sir Francis Cromarty",
+      "weight": 2
+    },
+    {
+      "date": "10-20",
+      "place": "calcutta-train",
+      "characters": [
+        "brigadier-general",
+        "phileas-fogg"
+      ],
+      "text": "Sir Francis warns the pagoda offence may cause trouble",
+      "weight": 1
+    },
+    {
+      "date": "10-21",
+      "place": "burhampoor",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Passepartout buys Indian slippers; comes to believe in the wager",
+      "weight": 1
+    },
+    {
+      "date": "10-21",
+      "place": "calcutta-train",
+      "characters": [
+        "passepartout",
+        "brigadier-general"
+      ],
+      "text": "Passepartout refuses to reset his London-time watch",
+      "weight": 1
+    },
+    {
+      "date": "10-22",
+      "place": "kholby",
+      "characters": [
+        "kholby-conductor",
+        "phileas-fogg",
+        "brigadier-general",
+        "passepartout"
+      ],
+      "text": "Railway ends at Kholby; fifty miles unbuilt to Allahabad",
+      "weight": 3
+    },
+    {
+      "date": "10-22",
+      "place": "kholby",
+      "characters": [
+        "phileas-fogg",
+        "elephant-owner",
+        "kiouni",
+        "passepartout"
+      ],
+      "text": "Fogg buys the elephant Kiouni for two thousand pounds",
+      "weight": 3
+    },
+    {
+      "date": "10-22",
+      "place": "kholby",
+      "characters": [
+        "phileas-fogg",
+        "parsee-guide",
+        "brigadier-general",
+        "passepartout",
+        "kiouni"
+      ],
+      "text": "With a Parsee guide, they set out by elephant for Allahabad",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

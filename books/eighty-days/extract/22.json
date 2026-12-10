@@ -1,0 +1,254 @@
+{
+  "chapter": 22,
+  "title": "In which Passepartout finds out that, even at the antipodes, it is convenient to have some money in one's pocket",
+  "narrators": [],
+  "dateStart": "11-07",
+  "dateEnd": "11-13",
+  "summary": "Drugged Passepartout staggers aboard the Carnatic alone, learns Fogg missed it, and lands penniless and hungry in Yokohama.",
+  "characters": [
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the Frenchman",
+        "the poor Frenchman",
+        "the poor fellow",
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's valet, stranded penniless in Yokohama without his master",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "his master"
+      ],
+      "blurb": "Passepartout's master, missed the Carnatic at Hong Kong",
+      "onPage": false
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued Parsee widow travelling with Fogg; not on the Carnatic",
+      "onPage": false
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "that rascal",
+        "the detective",
+        "the traitor"
+      ],
+      "blurb": "Detective whose trick separated Passepartout from Fogg",
+      "onPage": false
+    },
+    {
+      "id": "carnatic-purser",
+      "name": "Purser of the Carnatic",
+      "aliases": [
+        "the purser"
+      ],
+      "blurb": "Tells Passepartout no Fogg is on the passenger list",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "hong-kong-opium-den",
+      "name": "Opium tavern on the quay",
+      "lat": 22.2852,
+      "lon": 114.1565,
+      "kind": "building"
+    },
+    {
+      "id": "carnatic",
+      "name": "Carnatic (steamer)",
+      "lat": 28,
+      "lon": 127,
+      "kind": "ship"
+    },
+    {
+      "id": "yokohama",
+      "name": "Yokohama",
+      "lat": 35.4437,
+      "lon": 139.638,
+      "kind": "city"
+    },
+    {
+      "id": "yokohama-european-quarter",
+      "name": "European quarter, Yokohama",
+      "lat": 35.4445,
+      "lon": 139.645,
+      "kind": "region"
+    },
+    {
+      "id": "benten",
+      "name": "Benten (Japanese quarter)",
+      "lat": 35.449,
+      "lon": 139.634,
+      "kind": "region"
+    },
+    {
+      "id": "yokohama-rice-fields",
+      "name": "Rice fields outside Yokohama",
+      "lat": 35.43,
+      "lon": 139.61,
+      "kind": "region"
+    },
+    {
+      "id": "yokohama-harbour",
+      "name": "Yokohama harbour",
+      "lat": 35.452,
+      "lon": 139.642,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "passepartout",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "carnatic",
+      "date": "11-07",
+      "order": 2
+    },
+    {
+      "character": "carnatic-purser",
+      "place": "carnatic",
+      "date": "11-08",
+      "order": 3
+    },
+    {
+      "character": "passepartout",
+      "place": "yokohama",
+      "date": "11-13",
+      "order": 4
+    },
+    {
+      "character": "passepartout",
+      "place": "yokohama-european-quarter",
+      "date": "11-13",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "benten",
+      "date": "11-13",
+      "order": 6
+    },
+    {
+      "character": "passepartout",
+      "place": "yokohama-rice-fields",
+      "date": "11-13",
+      "order": 7
+    },
+    {
+      "character": "passepartout",
+      "place": "yokohama-harbour",
+      "date": "11-13",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Separated; blames himself for Fogg missing the steamer",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "fix",
+      "type": "enemy",
+      "note": "Sees Fix as traitor; vows a settling of accounts",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-07",
+      "place": "carnatic",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Drugged Passepartout staggers from the opium den onto the departing Carnatic",
+      "weight": 3
+    },
+    {
+      "date": "11-08",
+      "place": "carnatic",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Waking at sea, he recalls Fix's revelation and decides to find Fogg",
+      "weight": 2
+    },
+    {
+      "date": "11-08",
+      "place": "carnatic",
+      "characters": [
+        "passepartout",
+        "carnatic-purser",
+        "phileas-fogg",
+        "suttee-widow"
+      ],
+      "text": "Purser says Fogg isn't aboard; Passepartout realises Fix's trick",
+      "weight": 3
+    },
+    {
+      "date": null,
+      "place": "carnatic",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Penniless, he eats heartily on the prepaid voyage",
+      "weight": 1
+    },
+    {
+      "date": "11-13",
+      "place": "yokohama",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "The Carnatic reaches Yokohama at dawn; Passepartout goes ashore",
+      "weight": 2
+    },
+    {
+      "date": "11-13",
+      "place": "benten",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Avoiding the consuls, he wanders the European and Japanese quarters",
+      "weight": 2
+    },
+    {
+      "date": "11-13",
+      "place": "yokohama-harbour",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Hungry and without supper, he roams the lantern-lit streets at night",
+      "weight": 1
+    }
+  ],
+  "states": [
+    {
+      "character": "passepartout",
+      "state": "alive",
+      "note": "Found aboard Carnatic; stranded penniless in Yokohama"
+    }
+  ],
+  "reveals": []
+}

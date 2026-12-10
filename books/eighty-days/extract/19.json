@@ -1,0 +1,257 @@
+{
+  "chapter": 19,
+  "title": "In which Passepartout takes a too great interest in his master, and what comes of it",
+  "narrators": [],
+  "dateStart": "11-06",
+  "dateEnd": "11-06",
+  "summary": "In a Hong Kong opium den, Fix reveals he is a detective; Passepartout refuses to betray Fogg, and Fix drugs him unconscious.",
+  "characters": [
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "the Frenchman",
+        "the poor fellow",
+        "this cursed Frenchman"
+      ],
+      "blurb": "Fogg's loyal valet; refuses Fix's bribe, then drugged with opium",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Monsieur Fix",
+        "Mr. Fix",
+        "the detective"
+      ],
+      "blurb": "Detective who reveals himself and drugs Passepartout to delay Fogg",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Monsieur Fogg",
+        "Mr. Fogg",
+        "my master",
+        "the robber"
+      ],
+      "blurb": "Impassive Englishman Fix accuses of the bank robbery",
+      "onPage": false
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "onPage": false
+    },
+    {
+      "id": "steamer-office-clerk",
+      "name": "Steamer office clerk",
+      "aliases": [
+        "the clerk"
+      ],
+      "blurb": "Clerk who says the Carnatic sails this evening instead",
+      "onPage": true
+    },
+    {
+      "id": "bank-robber",
+      "name": "The bank robber",
+      "aliases": [
+        "the robber"
+      ],
+      "blurb": "Thief of £55,000 whose description matches Fogg",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "victoria-port",
+      "name": "Victoria port, Hong Kong",
+      "lat": 22.287,
+      "lon": 114.16,
+      "kind": "landmark"
+    },
+    {
+      "id": "hong-kong-quay",
+      "name": "Hong Kong quay",
+      "lat": 22.285,
+      "lon": 114.158,
+      "kind": "landmark"
+    },
+    {
+      "id": "hong-kong-steamer-office",
+      "name": "Steamer office, Hong Kong",
+      "lat": 22.2845,
+      "lon": 114.1575,
+      "kind": "building"
+    },
+    {
+      "id": "hong-kong-opium-den",
+      "name": "Opium tavern on the quay",
+      "lat": 22.2852,
+      "lon": 114.1565,
+      "kind": "building"
+    },
+    {
+      "id": "club-hotel-hong-kong",
+      "name": "Club Hotel, Hong Kong",
+      "lat": 22.282,
+      "lon": 114.157,
+      "kind": "building"
+    },
+    {
+      "id": "carnatic",
+      "name": "Carnatic (steamer)",
+      "lat": 22.29,
+      "lon": 114.165,
+      "kind": "ship"
+    }
+  ],
+  "movements": [
+    {
+      "character": "passepartout",
+      "place": "victoria-port",
+      "date": "11-06",
+      "order": 1
+    },
+    {
+      "character": "fix",
+      "place": "hong-kong-quay",
+      "date": "11-06",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "hong-kong-quay",
+      "date": "11-06",
+      "order": 3
+    },
+    {
+      "character": "passepartout",
+      "place": "hong-kong-steamer-office",
+      "date": "11-06",
+      "order": 4
+    },
+    {
+      "character": "fix",
+      "place": "hong-kong-steamer-office",
+      "date": "11-06",
+      "order": 5
+    },
+    {
+      "character": "steamer-office-clerk",
+      "place": "hong-kong-steamer-office",
+      "date": "11-06",
+      "order": 6
+    },
+    {
+      "character": "passepartout",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "order": 7
+    },
+    {
+      "character": "fix",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "fix",
+      "b": "passepartout",
+      "type": "enemy",
+      "note": "Fix reveals himself, fails to bribe him, drugs him",
+      "status": "changed"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Refuses to betray his master for any reward",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix schemes to keep Fogg in Hong Kong",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "text": "Passepartout wanders Hong Kong's Victoria port and gets shaved at a barber's",
+      "place": "victoria-port",
+      "date": "11-06",
+      "characters": [
+        "passepartout"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fix, still without a warrant, agrees to sail on to America",
+      "place": "hong-kong-quay",
+      "date": "11-06",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Clerk says the Carnatic now sails this evening, not tomorrow",
+      "place": "hong-kong-steamer-office",
+      "date": "11-06",
+      "characters": [
+        "steamer-office-clerk",
+        "passepartout",
+        "fix"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fix reveals he is a detective and accuses Fogg of the robbery",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Passepartout refuses Fix's bribe to help delay his master",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Fix gives Passepartout opium; he collapses and Fix leaves",
+      "place": "hong-kong-opium-den",
+      "date": "11-06",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "weight": 3
+    }
+  ],
+  "states": [
+    {
+      "character": "passepartout",
+      "state": "injured",
+      "note": "Drugged unconscious with opium in the tavern"
+    }
+  ],
+  "reveals": []
+}

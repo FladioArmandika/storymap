@@ -1,0 +1,290 @@
+{
+  "chapter": 32,
+  "title": "In which Phileas Fogg engages in a direct struggle with bad fortune",
+  "narrators": [],
+  "dateStart": "12-11",
+  "dateEnd": "12-12",
+  "summary": "With no liner available, Fogg finds the Henrietta at the Battery and pays Captain Speedy $8,000 to carry his party to Bordeaux.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "Phileas Fogg, of London"
+      ],
+      "blurb": "Wagering gentleman; buys passage on the Henrietta for Bordeaux",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout"
+      ],
+      "blurb": "Fogg's valet; blames himself for missing the China",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "the inseparable Fix"
+      ],
+      "blurb": "Detective still following Fogg; frets over the money spent",
+      "onPage": true
+    },
+    {
+      "id": "andrew-speedy",
+      "name": "Andrew Speedy",
+      "aliases": [
+        "Captain Speedy",
+        "a sort of sea-wolf",
+        "the captain"
+      ],
+      "blurb": "Gruff Cardiff captain-owner of the Henrietta, bound for Bordeaux",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "cunard-pier",
+      "name": "Cunard pier station, Hudson River",
+      "lat": 40.7155,
+      "lon": -74.033,
+      "kind": "landmark"
+    },
+    {
+      "id": "st-nicholas-hotel",
+      "name": "St. Nicholas Hotel, Broadway",
+      "lat": 40.7228,
+      "lon": -74.0008,
+      "kind": "building"
+    },
+    {
+      "id": "the-battery",
+      "name": "The Battery, New York",
+      "lat": 40.7033,
+      "lon": -74.017,
+      "kind": "landmark"
+    },
+    {
+      "id": "henrietta",
+      "name": "Henrietta (steamer)",
+      "lat": 40.7,
+      "lon": -74.022,
+      "kind": "ship"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 2
+    },
+    {
+      "character": "suttee-widow",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 3
+    },
+    {
+      "character": "fix",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "order": 4
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "st-nicholas-hotel",
+      "date": "12-11",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "st-nicholas-hotel",
+      "date": "12-11",
+      "order": 6
+    },
+    {
+      "character": "suttee-widow",
+      "place": "st-nicholas-hotel",
+      "date": "12-11",
+      "order": 7
+    },
+    {
+      "character": "fix",
+      "place": "st-nicholas-hotel",
+      "date": "12-11",
+      "order": 8
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "the-battery",
+      "date": "12-12",
+      "order": 9
+    },
+    {
+      "character": "andrew-speedy",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 10
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 11
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "st-nicholas-hotel",
+      "date": "12-12",
+      "order": 12
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 13
+    },
+    {
+      "character": "passepartout",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 14
+    },
+    {
+      "character": "suttee-widow",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 15
+    },
+    {
+      "character": "fix",
+      "place": "henrietta",
+      "date": "12-12",
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "phileas-fogg",
+      "b": "andrew-speedy",
+      "type": "ally",
+      "note": "Speedy takes four passengers for $2,000 each",
+      "status": "new"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Self-reproaching valet; Fogg does not blame him",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix still shadows Fogg back to England",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "friend",
+      "note": "Aouda stays at Fogg's side, anxious",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "text": "Bradshaw shows no other steamer can reach England in time",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Passepartout bitterly blames himself; Fogg makes no reproach",
+      "place": "cunard-pier",
+      "date": "12-11",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Party crosses the Hudson and stays at the St. Nicholas Hotel",
+      "place": "st-nicholas-hotel",
+      "date": "12-11",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "suttee-widow",
+        "fix"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg searches the Hudson for ships and finds the Henrietta",
+      "place": "the-battery",
+      "date": "12-12",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Captain Speedy refuses Liverpool, refuses to charter or sell",
+      "place": "henrietta",
+      "date": "12-12",
+      "characters": [
+        "phileas-fogg",
+        "andrew-speedy"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Speedy agrees to take four passengers to Bordeaux at $2,000 each",
+      "place": "henrietta",
+      "date": "12-12",
+      "characters": [
+        "phileas-fogg",
+        "andrew-speedy"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Fogg fetches his party; all board the Henrietta by nine",
+      "place": "henrietta",
+      "date": "12-12",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "suttee-widow",
+        "fix"
+      ],
+      "weight": 3
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,336 @@
+{
+  "chapter": 27,
+  "title": "In which Passepartout undergoes, at a speed of twenty miles an hour, a course of Mormon history",
+  "narrators": [],
+  "dateStart": "12-05",
+  "dateEnd": "12-05",
+  "summary": "On the train, Passepartout alone sits out Elder Hitch's Mormon lecture; the party visits Salt Lake City, and a fleeing Mormon boards.",
+  "characters": [
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "honest Passepartout",
+        "my brother"
+      ],
+      "blurb": "Fogg's valet, last listener at a Mormon lecture",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg"
+      ],
+      "blurb": "Wagering gentleman racing east to catch the New York steamer",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [],
+      "blurb": "Detective travelling with Fogg's party",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "his party"
+      ],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "onPage": true
+    },
+    {
+      "id": "william-hitch",
+      "name": "Elder William Hitch",
+      "aliases": [
+        "Elder Hitch",
+        "the Elder",
+        "the enthusiast",
+        "the missionary"
+      ],
+      "blurb": "Mormon missionary lecturing on the train",
+      "onPage": true
+    },
+    {
+      "id": "belated-mormon",
+      "name": "Belated Mormon",
+      "aliases": [
+        "amateur gymnast",
+        "the Mormon"
+      ],
+      "blurb": "Mormon fleeing his one wife after a domestic scene",
+      "onPage": true
+    },
+    {
+      "id": "joseph-smith",
+      "name": "Joseph Smith",
+      "aliases": [
+        "Joe Smith",
+        "Smith, junior",
+        "the inspired prophet"
+      ],
+      "blurb": "Murdered founder of the Mormon church",
+      "onPage": false
+    },
+    {
+      "id": "brigham-young",
+      "name": "Brigham Young",
+      "aliases": [],
+      "blurb": "Mormon leader, Smith's successor, imprisoned by the government",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "new-york-train",
+      "name": "Train to New York",
+      "lat": 41.3,
+      "lon": -112.7,
+      "kind": "vehicle"
+    },
+    {
+      "id": "great-salt-lake",
+      "name": "Great Salt Lake",
+      "lat": 41.1,
+      "lon": -112.5,
+      "kind": "landmark"
+    },
+    {
+      "id": "ogden",
+      "name": "Ogden",
+      "lat": 41.223,
+      "lon": -111.9738,
+      "kind": "town"
+    },
+    {
+      "id": "salt-lake-city",
+      "name": "Salt Lake City",
+      "lat": 40.7608,
+      "lon": -111.891,
+      "kind": "city"
+    },
+    {
+      "id": "salt-lake-temple",
+      "name": "Mormon temple, Salt Lake City",
+      "lat": 40.7704,
+      "lon": -111.8919,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "passepartout",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 1
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 3
+    },
+    {
+      "character": "suttee-widow",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 4
+    },
+    {
+      "character": "william-hitch",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "great-salt-lake",
+      "date": "12-05",
+      "order": 6
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "ogden",
+      "date": "12-05",
+      "order": 7
+    },
+    {
+      "character": "passepartout",
+      "place": "ogden",
+      "date": "12-05",
+      "order": 8
+    },
+    {
+      "character": "fix",
+      "place": "ogden",
+      "date": "12-05",
+      "order": 9
+    },
+    {
+      "character": "suttee-widow",
+      "place": "ogden",
+      "date": "12-05",
+      "order": 10
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "salt-lake-city",
+      "date": "12-05",
+      "order": 11
+    },
+    {
+      "character": "passepartout",
+      "place": "salt-lake-city",
+      "date": "12-05",
+      "order": 12
+    },
+    {
+      "character": "fix",
+      "place": "salt-lake-city",
+      "date": "12-05",
+      "order": 13
+    },
+    {
+      "character": "suttee-widow",
+      "place": "salt-lake-city",
+      "date": "12-05",
+      "order": 14
+    },
+    {
+      "character": "passepartout",
+      "place": "salt-lake-temple",
+      "date": "12-05",
+      "order": 15
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 16
+    },
+    {
+      "character": "passepartout",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 17
+    },
+    {
+      "character": "fix",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 18
+    },
+    {
+      "character": "suttee-widow",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 19
+    },
+    {
+      "character": "belated-mormon",
+      "place": "new-york-train",
+      "date": "12-05",
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet travelling with his master across Utah",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Detective still shadowing Fogg",
+      "status": "ongoing"
+    },
+    {
+      "a": "william-hitch",
+      "b": "passepartout",
+      "type": "rival",
+      "note": "Elder tries to convert him; Passepartout refuses",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "text": "Elder William Hitch posts notices of a Mormon lecture on the train",
+      "place": "new-york-train",
+      "date": "12-05",
+      "characters": [
+        "william-hitch",
+        "passepartout"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Hitch lectures on Mormon history as listeners leave one by one",
+      "place": "new-york-train",
+      "date": "12-05",
+      "characters": [
+        "william-hitch",
+        "passepartout"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Last listener Passepartout refuses to join the Mormons and walks out",
+      "place": "new-york-train",
+      "date": "12-05",
+      "characters": [
+        "passepartout",
+        "william-hitch"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Train passes the Great Salt Lake and reaches Ogden",
+      "place": "ogden",
+      "date": "12-05",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg's party spends two hours touring Salt Lake City",
+      "place": "salt-lake-city",
+      "date": "12-05",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Belated Mormon fleeing his one wife leaps aboard the departing train",
+      "place": "new-york-train",
+      "date": "12-05",
+      "characters": [
+        "belated-mormon",
+        "passepartout"
+      ],
+      "weight": 1
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

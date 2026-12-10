@@ -1,0 +1,297 @@
+{
+  "chapter": 4,
+  "title": "In which Phileas Fogg astounds Passepartout, his servant",
+  "narrators": [],
+  "dateStart": "10-02",
+  "dateEnd": "10-02",
+  "summary": "Fogg tells a stunned Passepartout they are going round the world, gives his winnings to a beggar, and takes the Dover train from Charing Cross.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Fogg",
+        "Mr. Fogg",
+        "his master",
+        "monsieur"
+      ],
+      "blurb": "Exact English gentleman starting an eighty-day world tour on a wager",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "young man"
+      ],
+      "blurb": "Fogg's French valet, stunned to be travelling round the world",
+      "onPage": true
+    },
+    {
+      "id": "gauthier-ralph",
+      "name": "Gauthier Ralph",
+      "aliases": [
+        "Ralph"
+      ],
+      "blurb": "Bank of England director; trusts Fogg's word as a gentleman",
+      "onPage": true
+    },
+    {
+      "id": "andrew-stuart",
+      "name": "Andrew Stuart",
+      "aliases": [
+        "Stuart"
+      ],
+      "blurb": "Engineer who started the wager; checks Fogg's return date",
+      "onPage": true
+    },
+    {
+      "id": "john-sullivan",
+      "name": "John Sullivan",
+      "aliases": [
+        "Sullivan"
+      ],
+      "blurb": "Banker in the wager; sees Fogg off at Charing Cross",
+      "onPage": true
+    },
+    {
+      "id": "samuel-fallentin",
+      "name": "Samuel Fallentin",
+      "aliases": [
+        "Fallentin"
+      ],
+      "blurb": "Banker in the wager; sees Fogg off at Charing Cross",
+      "onPage": true
+    },
+    {
+      "id": "thomas-flanagan",
+      "name": "Thomas Flanagan",
+      "aliases": [
+        "Flanagan"
+      ],
+      "blurb": "Brewer in the wager; sees Fogg off at Charing Cross",
+      "onPage": true
+    },
+    {
+      "id": "beggar-woman",
+      "name": "Beggar-woman",
+      "aliases": [
+        "my good woman"
+      ],
+      "blurb": "Poor woman with a child, given Fogg's twenty guineas",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1322,
+      "kind": "building"
+    },
+    {
+      "id": "saville-row",
+      "name": "No. 7, Saville Row",
+      "lat": 51.5112,
+      "lon": -0.1405,
+      "kind": "building"
+    },
+    {
+      "id": "charing-cross-station",
+      "name": "Charing Cross Station",
+      "lat": 51.508,
+      "lon": -0.1247,
+      "kind": "building"
+    },
+    {
+      "id": "sydenham",
+      "name": "Sydenham",
+      "lat": 51.4275,
+      "lon": -0.0545,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "saville-row",
+      "date": "10-02",
+      "order": 2
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "saville-row",
+      "date": "10-02",
+      "order": 3
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 4
+    },
+    {
+      "character": "passepartout",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 5
+    },
+    {
+      "character": "beggar-woman",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 6
+    },
+    {
+      "character": "gauthier-ralph",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 7
+    },
+    {
+      "character": "andrew-stuart",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 8
+    },
+    {
+      "character": "john-sullivan",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 9
+    },
+    {
+      "character": "samuel-fallentin",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 10
+    },
+    {
+      "character": "thomas-flanagan",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "order": 11
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sydenham",
+      "date": "10-02",
+      "order": 12
+    },
+    {
+      "character": "passepartout",
+      "place": "sydenham",
+      "date": "10-02",
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet ordered to join master round the world",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "gauthier-ralph",
+      "type": "rival",
+      "note": "Wager opponent; trusts Fogg's word",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "andrew-stuart",
+      "type": "rival",
+      "note": "Wager opponent; confirms return date",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "text": "Fogg leaves the Reform Club early and returns home at 7:25",
+      "place": "reform-club",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "weight": 1
+    },
+    {
+      "text": "Fogg tells Passepartout they leave at once to go round the world",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Fogg packs £20,000 in banknotes in the carpet-bag for Passepartout",
+      "place": "saville-row",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Fogg gives his twenty guineas whist winnings to a beggar-woman",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "beggar-woman",
+        "passepartout"
+      ],
+      "weight": 2
+    },
+    {
+      "text": "Friends see Fogg off; he is due back 21 December, 8:45 p.m.",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "gauthier-ralph",
+        "andrew-stuart",
+        "john-sullivan",
+        "samuel-fallentin",
+        "thomas-flanagan"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Train departs at 8:45 for Dover and Calais",
+      "place": "charing-cross-station",
+      "date": "10-02",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "weight": 3
+    },
+    {
+      "text": "Passepartout realises he left the gas burning in his room",
+      "place": "sydenham",
+      "date": "10-02",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "weight": 1
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

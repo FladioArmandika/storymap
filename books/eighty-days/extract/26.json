@@ -1,0 +1,392 @@
+{
+  "chapter": 26,
+  "title": "In which Phileas Fogg and party travel by the Pacific Railroad",
+  "narrators": [],
+  "dateStart": "12-03",
+  "dateEnd": "12-04",
+  "summary": "The Pacific Railroad carries Fogg's party from Oakland over the Sierra Nevada and across Nevada; a huge buffalo herd blocks them for three hours.",
+  "characters": [
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg"
+      ],
+      "blurb": "Wagering gentleman racing east to catch the New York steamer",
+      "onPage": true
+    },
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout"
+      ],
+      "blurb": "Fogg's valet, cold toward Fix, furious at the buffalo delay",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "his former friend",
+        "the detective"
+      ],
+      "blurb": "Detective travelling with Fogg; Passepartout now distrusts him",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "his companions"
+      ],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "oakland-station",
+      "name": "Oakland station",
+      "lat": 37.8085,
+      "lon": -122.3,
+      "kind": "building"
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento",
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "kind": "city"
+    },
+    {
+      "id": "cisco",
+      "name": "'Cisco",
+      "lat": 39.31,
+      "lon": -120.54,
+      "kind": "town"
+    },
+    {
+      "id": "reno",
+      "name": "Reno",
+      "lat": 39.5296,
+      "lon": -119.8138,
+      "kind": "town"
+    },
+    {
+      "id": "humboldt-river-plains",
+      "name": "Humboldt River prairies",
+      "lat": 40.85,
+      "lon": -117.2,
+      "kind": "region"
+    },
+    {
+      "id": "humboldt-range",
+      "name": "Humboldt Range defiles",
+      "lat": 41,
+      "lon": -114.6,
+      "kind": "landmark"
+    },
+    {
+      "id": "utah",
+      "name": "Utah",
+      "lat": 41.1,
+      "lon": -113.5,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "phileas-fogg",
+      "place": "oakland-station",
+      "date": "12-03",
+      "order": 1
+    },
+    {
+      "character": "passepartout",
+      "place": "oakland-station",
+      "date": "12-03",
+      "order": 2
+    },
+    {
+      "character": "fix",
+      "place": "oakland-station",
+      "date": "12-03",
+      "order": 3
+    },
+    {
+      "character": "suttee-widow",
+      "place": "oakland-station",
+      "date": "12-03",
+      "order": 4
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "sacramento",
+      "date": "12-03",
+      "order": 5
+    },
+    {
+      "character": "passepartout",
+      "place": "sacramento",
+      "date": "12-03",
+      "order": 6
+    },
+    {
+      "character": "fix",
+      "place": "sacramento",
+      "date": "12-03",
+      "order": 7
+    },
+    {
+      "character": "suttee-widow",
+      "place": "sacramento",
+      "date": "12-03",
+      "order": 8
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "cisco",
+      "date": "12-04",
+      "order": 9
+    },
+    {
+      "character": "passepartout",
+      "place": "cisco",
+      "date": "12-04",
+      "order": 10
+    },
+    {
+      "character": "fix",
+      "place": "cisco",
+      "date": "12-04",
+      "order": 11
+    },
+    {
+      "character": "suttee-widow",
+      "place": "cisco",
+      "date": "12-04",
+      "order": 12
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "reno",
+      "date": "12-04",
+      "order": 13
+    },
+    {
+      "character": "passepartout",
+      "place": "reno",
+      "date": "12-04",
+      "order": 14
+    },
+    {
+      "character": "fix",
+      "place": "reno",
+      "date": "12-04",
+      "order": 15
+    },
+    {
+      "character": "suttee-widow",
+      "place": "reno",
+      "date": "12-04",
+      "order": 16
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "humboldt-river-plains",
+      "date": "12-04",
+      "order": 17
+    },
+    {
+      "character": "passepartout",
+      "place": "humboldt-river-plains",
+      "date": "12-04",
+      "order": 18
+    },
+    {
+      "character": "fix",
+      "place": "humboldt-river-plains",
+      "date": "12-04",
+      "order": 19
+    },
+    {
+      "character": "suttee-widow",
+      "place": "humboldt-river-plains",
+      "date": "12-04",
+      "order": 20
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "humboldt-range",
+      "date": "12-04",
+      "order": 21
+    },
+    {
+      "character": "passepartout",
+      "place": "humboldt-range",
+      "date": "12-04",
+      "order": 22
+    },
+    {
+      "character": "fix",
+      "place": "humboldt-range",
+      "date": "12-04",
+      "order": 23
+    },
+    {
+      "character": "suttee-widow",
+      "place": "humboldt-range",
+      "date": "12-04",
+      "order": 24
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "utah",
+      "date": "12-04",
+      "order": 25
+    },
+    {
+      "character": "passepartout",
+      "place": "utah",
+      "date": "12-04",
+      "order": 26
+    },
+    {
+      "character": "fix",
+      "place": "utah",
+      "date": "12-04",
+      "order": 27
+    },
+    {
+      "character": "suttee-widow",
+      "place": "utah",
+      "date": "12-04",
+      "order": 28
+    }
+  ],
+  "relationships": [
+    {
+      "a": "passepartout",
+      "b": "fix",
+      "type": "enemy",
+      "note": "Cold, reserved; ready to strangle his former friend",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet travelling with his master",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix shadows Fogg across America",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "phileas-fogg",
+      "type": "ally",
+      "note": "Travels with Fogg's party",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "12-03",
+      "place": "oakland-station",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Train leaves Oakland at six in falling night; snow begins",
+      "weight": 2
+    },
+    {
+      "date": "12-03",
+      "place": "oakland-station",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Passepartout sits beside Fix but stays cold and silent",
+      "weight": 1
+    },
+    {
+      "date": "12-03",
+      "place": "sacramento",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Car becomes a dormitory; travellers sleep through Sacramento",
+      "weight": 1
+    },
+    {
+      "date": "12-04",
+      "place": "cisco",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Train winds through the Sierra Nevada passes past 'Cisco",
+      "weight": 1
+    },
+    {
+      "date": "12-04",
+      "place": "reno",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Twenty-minute breakfast stop at Reno",
+      "weight": 1
+    },
+    {
+      "date": "12-04",
+      "place": "humboldt-river-plains",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "text": "Huge buffalo herd blocks the track for three hours",
+      "weight": 3
+    },
+    {
+      "date": "12-04",
+      "place": "humboldt-river-plains",
+      "characters": [
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Passepartout rages at the delay; Fogg waits calmly in his seat",
+      "weight": 2
+    },
+    {
+      "date": "12-04",
+      "place": "utah",
+      "characters": [
+        "phileas-fogg",
+        "passepartout",
+        "fix",
+        "suttee-widow"
+      ],
+      "text": "Train passes Humboldt Range and enters Utah at half-past nine",
+      "weight": 2
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

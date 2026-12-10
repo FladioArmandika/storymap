@@ -1,0 +1,259 @@
+{
+  "chapter": 8,
+  "title": "In which Passepartout talks rather more, perhaps, than is prudent",
+  "narrators": [],
+  "dateStart": "10-09",
+  "dateEnd": "10-09",
+  "summary": "Fix pumps the chatty Passepartout about Fogg, becomes sure Fogg is the robber, asks London for a warrant, and boards the Mongolia.",
+  "characters": [
+    {
+      "id": "passepartout",
+      "name": "Jean Passepartout",
+      "aliases": [
+        "Passepartout",
+        "my friend",
+        "the worthy fellow"
+      ],
+      "blurb": "Fogg's talkative French valet who keeps his watch on London time",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Mr. Fix",
+        "the detective"
+      ],
+      "blurb": "English detective now sure Fogg is the bank robber",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Monsieur Fogg",
+        "Mr. Fogg",
+        "his master",
+        "my man",
+        "my rogue"
+      ],
+      "blurb": "English gentleman racing round the world, suspected by Fix",
+      "onPage": false
+    },
+    {
+      "id": "british-consul-suez",
+      "name": "British consul at Suez",
+      "aliases": [
+        "Consul",
+        "the consul"
+      ],
+      "blurb": "British consul at Suez; agrees appearances are against Fogg",
+      "onPage": true
+    },
+    {
+      "id": "bank-robber",
+      "name": "The bank robber",
+      "aliases": [
+        "this robber"
+      ],
+      "blurb": "Thief of £55,000 from the Bank of England",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "suez-quay",
+      "name": "Suez quay",
+      "lat": 29.958,
+      "lon": 32.553,
+      "kind": "landmark"
+    },
+    {
+      "id": "suez-shop",
+      "name": "Shop in Suez",
+      "lat": 29.963,
+      "lon": 32.551,
+      "kind": "building"
+    },
+    {
+      "id": "british-consulate-suez",
+      "name": "British consulate, Suez",
+      "lat": 29.9675,
+      "lon": 32.5505,
+      "kind": "building"
+    },
+    {
+      "id": "suez-telegraph-office",
+      "name": "Telegraph office, Suez",
+      "lat": 29.965,
+      "lon": 32.552,
+      "kind": "building"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia (steamer)",
+      "lat": 29.955,
+      "lon": 32.56,
+      "kind": "ship"
+    },
+    {
+      "id": "bombay",
+      "name": "Bombay",
+      "lat": 18.9388,
+      "lon": 72.8354,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "passepartout",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 1
+    },
+    {
+      "character": "fix",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 2
+    },
+    {
+      "character": "passepartout",
+      "place": "suez-shop",
+      "date": "10-09",
+      "order": 3
+    },
+    {
+      "character": "fix",
+      "place": "suez-shop",
+      "date": "10-09",
+      "order": 4
+    },
+    {
+      "character": "fix",
+      "place": "british-consulate-suez",
+      "date": "10-09",
+      "order": 5
+    },
+    {
+      "character": "british-consul-suez",
+      "place": "british-consulate-suez",
+      "date": "10-09",
+      "order": 6
+    },
+    {
+      "character": "fix",
+      "place": "suez-telegraph-office",
+      "date": "10-09",
+      "order": 7
+    },
+    {
+      "character": "fix",
+      "place": "mongolia",
+      "date": "10-09",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "fix",
+      "b": "passepartout",
+      "type": "friend",
+      "note": "Fix feigns friendship to pump Passepartout",
+      "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix follows Fogg to arrest him in India",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet who barely knows his new master",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "british-consul-suez",
+      "type": "colleague",
+      "note": "Fix shares his suspicions with the consul",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "text": "Fix joins Passepartout on the quay and offers to guide him to a shop",
+      "weight": 1
+    },
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "fix",
+        "passepartout"
+      ],
+      "text": "Passepartout refuses to reset his watch from London time",
+      "weight": 1
+    },
+    {
+      "date": "10-09",
+      "place": "suez-quay",
+      "characters": [
+        "fix",
+        "passepartout",
+        "phileas-fogg"
+      ],
+      "text": "Passepartout reveals the wager, Fogg's banknotes and their hasty departure",
+      "weight": 3
+    },
+    {
+      "date": "10-09",
+      "place": "suez-shop",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Passepartout worries about the gas-burner left on at home",
+      "weight": 1
+    },
+    {
+      "date": "10-09",
+      "place": "british-consulate-suez",
+      "characters": [
+        "fix",
+        "british-consul-suez"
+      ],
+      "text": "Fix tells the consul he is certain Fogg is the robber",
+      "weight": 2
+    },
+    {
+      "date": "10-09",
+      "place": "suez-telegraph-office",
+      "characters": [
+        "fix"
+      ],
+      "text": "Fix telegraphs London for an arrest warrant to be sent to Bombay",
+      "weight": 3
+    },
+    {
+      "date": "10-09",
+      "place": "mongolia",
+      "characters": [
+        "fix"
+      ],
+      "text": "Fix boards the Mongolia as it steams into the Red Sea",
+      "weight": 3
+    }
+  ],
+  "states": [],
+  "reveals": []
+}
