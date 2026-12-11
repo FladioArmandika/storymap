@@ -147,7 +147,8 @@ def check(ch: dict, states: dict) -> list:
     return problems
 
 
-def build(slug: str) -> int:
+def assemble(slug: str) -> tuple[dict | None, list]:
+    """The story for one book as the viewer gets it, plus data problems. None when nothing is extracted yet."""
     book = load_book(slug)
     src = BOOKS / slug / "extract"
     chapters, problems = [], []
@@ -160,8 +161,7 @@ def build(slug: str) -> int:
         problems += check(ch, book["states"])
         chapters.append(ch)
     if not chapters:
-        print(f"{slug}: no extracts in {src.relative_to(BOOKS.parent)}, skipped")
-        return 0
+        return None, problems
 
     chapters.sort(key=lambda c: c["chapter"])
     normalize(chapters, book.get("aliases", {}))
@@ -191,10 +191,18 @@ def build(slug: str) -> int:
         "chapters": chapters,
         "reveals": reveals,
     }
+    return story, problems
+
+
+def build(slug: str) -> int:
+    story, problems = assemble(slug)
+    if story is None:
+        print(f"{slug}: no extracts in books/{slug}/extract, skipped")
+        return 0
     STORIES.mkdir(parents=True, exist_ok=True)
     out = STORIES / f"{slug}.json"
     out.write_text(json.dumps(story, ensure_ascii=False, separators=(",", ":")))
-    print(f"{slug}: wrote {out.relative_to(BOOKS.parent)}, {len(chapters)} chapters, {len(reveals)} reveal(s), "
+    print(f"{slug}: wrote {out.relative_to(BOOKS.parent)}, {len(story['chapters'])} chapters, {len(story['reveals'])} reveal(s), "
           f"cast {', '.join(c['id'] for c in story['cast'])}")
     for p in problems:
         print("  warn:", p)

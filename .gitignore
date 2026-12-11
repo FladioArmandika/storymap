@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# scratch extraction used by scripts/compare.py (see README)
+books/dracula-auto/

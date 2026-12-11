@@ -32,6 +32,24 @@ It skips chapters that already have an extract, so an interrupted run picks up w
 
 If `fetch.py` can't find the chapters (headings that aren't "CHAPTER I" / "Chapter 12"), pass `--pattern` with a regex for a heading line, or `--file` for a local text.
 
+## Check the extraction
+
+*Dracula*'s hand-checked extracts are the yardstick for `extract.py`. Extract a fresh copy and compare:
+
+```sh
+python3 scripts/fetch.py --file books/dracula/source.txt --slug dracula-auto --title Dracula --author "Bram Stoker" --year 1897
+# copy "states" from books/dracula/book.json into books/dracula-auto/book.json, so both use the same vocabulary
+python3 scripts/extract.py dracula-auto
+python3 scripts/compare.py dracula dracula-auto -o compare.md
+```
+
+`compare.py` matches characters across the two runs by their names and aliases, then reports where the new run differs from the reference:
+- which characters are missing, extra, merged or split;
+- where the cast stands at the end of each chapter;
+- places, relationships, dates, narrators, states and reveals.
+
+It flags anyone named, or any relationship established, earlier than in the reference, since that is where spoilers show up. Run it again after changing the prompt to see what moved. A full *Dracula* run takes about 21 minutes, about $8 at API prices.
+
 ## How it works
 
 - `books/<book>/chapters/NN.txt`: the book split by chapter. `source.txt` is the original download.
@@ -39,7 +57,7 @@ If `fetch.py` can't find the chapters (headings that aren't "CHAPTER I" / "Chapt
 - **Spoiler safety**: each chapter is extracted with only what the earlier chapters established (characters, places, one-line summaries), never anything later, and Claude is told not to use what it knows of the book. Passing the earlier roster along also keeps ids consistent from chapter to chapter.
 - **Reveals** ("the driver was the Count"): from that chapter on, the two characters are shown as one. The extraction records them; `books/<book>/reveals.json` can add more by hand.
 - `books/<book>/book.json`: title, author, year, and optional overrides:
-  - `cast`: the principal characters and their colours. Without it, the build picks whoever is on the page in the most chapters.
+  - `cast`: the principal characters and their colours. Without it, the build picks the most prominent: on the page in the most chapters and in the biggest events.
   - `aliases`: plain duplicate ids two chapters coined for the same thing.
   - `states`: the book's vocabulary of conditions and how each is drawn. The default is alive, injured, captive, missing and dead; *Dracula* adds bitten, turning, undead and destroyed.
   - `notes`: extra guidance for the extraction prompt.
