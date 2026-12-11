@@ -4,32 +4,29 @@
   "narrators": [],
   "dateStart": "12-11",
   "dateEnd": "12-12",
-  "summary": "With no liner available, Fogg finds the Henrietta at the Battery and pays Captain Speedy $8,000 to carry his party to Bordeaux.",
+  "summary": "With no fast steamer left, Fogg persuades gruff Captain Speedy to carry his party to Bordeaux on the Henrietta for $8,000.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Mr. Fogg",
-        "Phileas Fogg, of London"
+        "Mr. Fogg"
       ],
-      "blurb": "Wagering gentleman; buys passage on the Henrietta for Bordeaux",
+      "blurb": "Traveller who buys passage to Bordeaux on the Henrietta",
       "onPage": true
     },
     {
       "id": "passepartout",
       "name": "Jean Passepartout",
-      "aliases": [
-        "Passepartout"
-      ],
-      "blurb": "Fogg's valet; blames himself for missing the China",
+      "aliases": [],
+      "blurb": "Fogg's valet, crushed with guilt over missing the China",
       "onPage": true
     },
     {
       "id": "suttee-widow",
       "name": "Aouda",
       "aliases": [],
-      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "blurb": "Rescued widow travelling with Fogg",
       "onPage": true
     },
     {
@@ -38,7 +35,7 @@
       "aliases": [
         "the inseparable Fix"
       ],
-      "blurb": "Detective still following Fogg; frets over the money spent",
+      "blurb": "Detective still trailing Fogg, counting the stolen money spent",
       "onPage": true
     },
     {
@@ -55,17 +52,17 @@
   ],
   "places": [
     {
-      "id": "cunard-pier",
-      "name": "Cunard pier station, Hudson River",
-      "lat": 40.7155,
-      "lon": -74.033,
+      "id": "cunard-pier-new-york",
+      "name": "Cunard pier, Hudson River, New York",
+      "lat": 40.716,
+      "lon": -74.035,
       "kind": "landmark"
     },
     {
       "id": "st-nicholas-hotel",
-      "name": "St. Nicholas Hotel, Broadway",
-      "lat": 40.7228,
-      "lon": -74.0008,
+      "name": "St. Nicholas Hotel, Broadway, New York",
+      "lat": 40.7237,
+      "lon": -74.0006,
       "kind": "building"
     },
     {
@@ -78,7 +75,7 @@
     {
       "id": "henrietta",
       "name": "Henrietta (steamer)",
-      "lat": 40.7,
+      "lat": 40.698,
       "lon": -74.022,
       "kind": "ship"
     }
@@ -86,25 +83,25 @@
   "movements": [
     {
       "character": "phileas-fogg",
-      "place": "cunard-pier",
+      "place": "cunard-pier-new-york",
       "date": "12-11",
       "order": 1
     },
     {
       "character": "passepartout",
-      "place": "cunard-pier",
+      "place": "cunard-pier-new-york",
       "date": "12-11",
       "order": 2
     },
     {
       "character": "suttee-widow",
-      "place": "cunard-pier",
+      "place": "cunard-pier-new-york",
       "date": "12-11",
       "order": 3
     },
     {
       "character": "fix",
-      "place": "cunard-pier",
+      "place": "cunard-pier-new-york",
       "date": "12-11",
       "order": 4
     },
@@ -183,56 +180,40 @@
   ],
   "relationships": [
     {
-      "a": "phileas-fogg",
-      "b": "andrew-speedy",
+      "a": "andrew-speedy",
+      "b": "phileas-fogg",
       "type": "ally",
-      "note": "Speedy takes four passengers for $2,000 each",
+      "note": "Speedy takes Fogg's party to Bordeaux for $8,000",
       "status": "new"
     },
     {
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Self-reproaching valet; Fogg does not blame him",
+      "note": "Guilty valet; Fogg does not reproach him",
       "status": "ongoing"
     },
     {
-      "a": "fix",
-      "b": "phileas-fogg",
+      "a": "phileas-fogg",
+      "b": "fix",
       "type": "prey",
-      "note": "Fix still shadows Fogg back to England",
-      "status": "ongoing"
-    },
-    {
-      "a": "suttee-widow",
-      "b": "phileas-fogg",
-      "type": "friend",
-      "note": "Aouda stays at Fogg's side, anxious",
+      "note": "Fix still tails Fogg, tallying the bank's losses",
       "status": "ongoing"
     }
   ],
   "events": [
     {
       "text": "Bradshaw shows no other steamer can reach England in time",
-      "place": "cunard-pier",
+      "place": "cunard-pier-new-york",
       "date": "12-11",
       "characters": [
-        "phileas-fogg"
+        "phileas-fogg",
+        "passepartout"
       ],
       "weight": 2
     },
     {
-      "text": "Passepartout bitterly blames himself; Fogg makes no reproach",
-      "place": "cunard-pier",
-      "date": "12-11",
-      "characters": [
-        "passepartout",
-        "phileas-fogg"
-      ],
-      "weight": 1
-    },
-    {
-      "text": "Party crosses the Hudson and stays at the St. Nicholas Hotel",
+      "text": "Party crosses the Hudson and spends the night at St. Nicholas Hotel",
       "place": "st-nicholas-hotel",
       "date": "12-11",
       "characters": [
@@ -244,7 +225,7 @@
       "weight": 1
     },
     {
-      "text": "Fogg searches the Hudson for ships and finds the Henrietta",
+      "text": "Fogg searches the Hudson alone and finds the steamer Henrietta",
       "place": "the-battery",
       "date": "12-12",
       "characters": [
@@ -253,7 +234,7 @@
       "weight": 2
     },
     {
-      "text": "Captain Speedy refuses Liverpool, refuses to charter or sell",
+      "text": "Captain Speedy refuses Liverpool, charter or sale of his ship",
       "place": "henrietta",
       "date": "12-12",
       "characters": [
@@ -263,7 +244,7 @@
       "weight": 2
     },
     {
-      "text": "Speedy agrees to take four passengers to Bordeaux at $2,000 each",
+      "text": "Fogg buys four passages to Bordeaux at $2,000 apiece",
       "place": "henrietta",
       "date": "12-12",
       "characters": [
@@ -273,7 +254,7 @@
       "weight": 3
     },
     {
-      "text": "Fogg fetches his party; all board the Henrietta by nine",
+      "text": "Fogg's party boards the Henrietta just before nine o'clock",
       "place": "henrietta",
       "date": "12-12",
       "characters": [
@@ -282,7 +263,7 @@
         "suttee-widow",
         "fix"
       ],
-      "weight": 3
+      "weight": 2
     }
   ],
   "states": [],

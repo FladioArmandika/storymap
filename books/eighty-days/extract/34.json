@@ -4,17 +4,18 @@
   "narrators": [],
   "dateStart": "12-21",
   "dateEnd": "12-21",
-  "summary": "Fogg, jailed at Liverpool, is freed when the real robber is caught, knocks Fix down, but reaches London five minutes late.",
+  "summary": "Fogg is jailed at Liverpool until Fix learns the real robber was caught; a special train reaches London five minutes late, losing the wager.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg",
-        "sir"
+        "her protector",
+        "sir",
+        "that gentleman"
       ],
-      "blurb": "Wagering gentleman; freed, but reaches London five minutes late",
+      "blurb": "Traveller freed after wrongful arrest; reaches London five minutes late",
       "onPage": true
     },
     {
@@ -23,7 +24,7 @@
       "aliases": [
         "his faithful servant"
       ],
-      "blurb": "Fogg's valet; blames himself for hiding Fix's purpose",
+      "blurb": "Fogg's valet, blames himself for hiding Fix's purpose",
       "onPage": true
     },
     {
@@ -32,7 +33,7 @@
       "aliases": [
         "the young woman"
       ],
-      "blurb": "Rescued Parsee widow; weeps over her protector's arrest",
+      "blurb": "Rescued widow who weeps over her protector's arrest",
       "onPage": true
     },
     {
@@ -41,53 +42,44 @@
       "aliases": [
         "the detective"
       ],
-      "blurb": "Detective who arrested the wrong man; knocked down by Fogg",
+      "blurb": "Detective who wrongly arrested Fogg; knocked down by him",
       "onPage": true
     },
     {
       "id": "bank-robber",
-      "name": "The bank robber",
+      "name": "The Bank of England robber",
       "aliases": [
         "robber arrested three days ago"
       ],
-      "blurb": "Real thief of £55,000, arrested three days ago",
+      "blurb": "Real thief, arrested three days earlier; resembled Fogg",
       "onPage": false
-    },
-    {
-      "id": "special-train-engineer",
-      "name": "Special train engineer",
-      "aliases": [
-        "the engineer"
-      ],
-      "blurb": "Engineer offered a generous reward to drive Fogg to London",
-      "onPage": true
     }
   ],
   "places": [
     {
       "id": "liverpool-custom-house",
       "name": "Custom House, Liverpool",
-      "lat": 53.4035,
-      "lon": -2.9905,
+      "lat": 53.4025,
+      "lon": -2.9895,
       "kind": "building"
     },
     {
       "id": "liverpool-station",
-      "name": "Liverpool railway station",
-      "lat": 53.4077,
-      "lon": -2.9779,
+      "name": "Railway station, Liverpool",
+      "lat": 53.4076,
+      "lon": -2.9777,
       "kind": "building"
     },
     {
       "id": "london-special-train",
       "name": "Special train to London",
-      "lat": 52.6,
-      "lon": -1.9,
+      "lat": 52.7,
+      "lon": -2,
       "kind": "vehicle"
     },
     {
       "id": "london-terminus",
-      "name": "London terminus",
+      "name": "London railway terminus",
       "lat": 51.5282,
       "lon": -0.1337,
       "kind": "building"
@@ -155,28 +147,22 @@
       "order": 10
     },
     {
-      "character": "special-train-engineer",
-      "place": "london-special-train",
-      "date": "12-21",
-      "order": 11
-    },
-    {
       "character": "phileas-fogg",
       "place": "london-terminus",
       "date": "12-21",
-      "order": 12
+      "order": 11
     },
     {
       "character": "passepartout",
       "place": "london-terminus",
       "date": "12-21",
-      "order": 13
+      "order": 12
     },
     {
       "character": "suttee-widow",
       "place": "london-terminus",
       "date": "12-21",
-      "order": 14
+      "order": 13
     }
   ],
   "relationships": [
@@ -191,21 +177,21 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Grieves for master, blames himself",
+      "note": "Faithful servant, blames himself for master's arrest",
       "status": "ongoing"
     },
     {
       "a": "suttee-widow",
       "b": "phileas-fogg",
-      "type": "friend",
-      "note": "Weeps for her arrested protector",
+      "type": "ally",
+      "note": "Weeps for her protector, stays by him",
       "status": "ongoing"
     },
     {
       "a": "passepartout",
       "b": "fix",
       "type": "enemy",
-      "note": "Held back from attacking Fix",
+      "note": "Would have attacked Fix; cheers his knockdown",
       "status": "changed"
     }
   ],
@@ -216,8 +202,8 @@
       "characters": [
         "phileas-fogg"
       ],
-      "text": "Fogg is locked in the Liverpool Custom House, calmly watching his watch",
-      "weight": 2
+      "text": "Fogg is locked in the Liverpool Custom House, to go to London tomorrow",
+      "weight": 3
     },
     {
       "date": "12-21",
@@ -226,7 +212,16 @@
         "passepartout",
         "suttee-widow"
       ],
-      "text": "Passepartout explains the charge to Aouda and blames himself",
+      "text": "Passepartout blames himself; he and Aouda wait under the portico",
+      "weight": 2
+    },
+    {
+      "date": "12-21",
+      "place": "liverpool-custom-house",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Fogg finds his watch two hours fast; London still reachable",
       "weight": 1
     },
     {
@@ -237,7 +232,7 @@
         "phileas-fogg",
         "bank-robber"
       ],
-      "text": "Fix rushes in: real robber caught three days ago; Fogg is free",
+      "text": "Fix announces real robber arrested three days ago; Fogg is free",
       "weight": 3
     },
     {
@@ -248,19 +243,18 @@
         "fix",
         "passepartout"
       ],
-      "text": "Fogg knocks Fix down with one precise blow",
-      "weight": 3
+      "text": "Fogg knocks Fix down with one rapid blow",
+      "weight": 2
     },
     {
       "date": "12-21",
       "place": "liverpool-station",
       "characters": [
         "phileas-fogg",
-        "suttee-widow",
         "passepartout",
-        "special-train-engineer"
+        "suttee-widow"
       ],
-      "text": "Express missed, Fogg orders a special train, leaving at three",
+      "text": "Express missed; Fogg orders a special train leaving at three",
       "weight": 2
     },
     {
@@ -268,10 +262,10 @@
       "place": "london-terminus",
       "characters": [
         "phileas-fogg",
-        "suttee-widow",
-        "passepartout"
+        "passepartout",
+        "suttee-widow"
       ],
-      "text": "Fogg reaches London at 8:50 p.m., five minutes late: wager lost",
+      "text": "Fogg reaches London at 8.50, five minutes late; wager lost",
       "weight": 3
     }
   ],
@@ -279,12 +273,17 @@
     {
       "character": "phileas-fogg",
       "state": "alive",
-      "note": "Released from custody, cleared of robbery"
+      "note": "Freed after real robber's arrest"
     },
     {
       "character": "bank-robber",
       "state": "captive",
-      "note": "Arrested three days earlier"
+      "note": "Arrested three days before"
+    },
+    {
+      "character": "fix",
+      "state": "injured",
+      "note": "Knocked down by Fogg"
     }
   ],
   "reveals": []

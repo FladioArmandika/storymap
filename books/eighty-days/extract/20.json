@@ -4,16 +4,18 @@
   "narrators": [],
   "dateStart": "11-06",
   "dateEnd": "11-07",
-  "summary": "Finding the Carnatic gone and Passepartout missing, Fogg hires John Bunsby's pilot-boat Tankadere for Shanghai, and invites Fix aboard.",
+  "summary": "Missing the Carnatic and Passepartout, Fogg hires John Bunsby's pilot-boat Tankadere for Shanghai and invites Fix aboard with Aouda.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
         "Mr. Fogg",
+        "her protector",
+        "his master",
         "your honour"
       ],
-      "blurb": "Unruffled traveller who hires a pilot-boat to reach Shanghai",
+      "blurb": "Unflappable traveller who charters the Tankadere for Shanghai",
       "onPage": true
     },
     {
@@ -23,7 +25,7 @@
         "his fair companion",
         "madam"
       ],
-      "blurb": "Rescued Parsee widow; trusts Fogg, worried about Passepartout",
+      "blurb": "Rescued Parsee widow travelling with Fogg; worried for Passepartout",
       "onPage": true
     },
     {
@@ -32,29 +34,32 @@
       "aliases": [
         "the detective"
       ],
-      "blurb": "Detective who joins Fogg on the Tankadere to keep shadowing him",
+      "blurb": "Detective who sails with Fogg, posing as a stranded passenger",
       "onPage": true
     },
     {
       "id": "passepartout",
       "name": "Jean Passepartout",
       "aliases": [
+        "Passepartout",
+        "his domestic",
+        "his servant",
         "poor Passepartout",
-        "the Frenchman",
-        "the servant"
+        "the Frenchman"
       ],
-      "blurb": "Fogg's valet, missing, still drugged in the opium den",
+      "blurb": "Fogg's valet, left behind in Hong Kong in an opium stupor",
       "onPage": false
     },
     {
       "id": "john-bunsby",
       "name": "John Bunsby",
       "aliases": [
+        "Pilot",
         "master of the Tankadere",
         "the pilot",
         "the sailor"
       ],
-      "blurb": "Pilot-boat master hired to sail Fogg to Shanghai",
+      "blurb": "Sunburnt master of pilot-boat Tankadere, hired by Fogg",
       "onPage": true
     }
   ],
@@ -63,43 +68,43 @@
       "id": "club-hotel-hong-kong",
       "name": "Club Hotel, Hong Kong",
       "lat": 22.282,
-      "lon": 114.157,
+      "lon": 114.16,
       "kind": "building"
     },
     {
       "id": "hong-kong-quay",
-      "name": "Hong Kong quay",
-      "lat": 22.285,
+      "name": "Quay, Hong Kong harbour",
+      "lat": 22.286,
       "lon": 114.158,
-      "kind": "landmark"
-    },
-    {
-      "id": "hong-kong-docks",
-      "name": "Hong Kong docks",
-      "lat": 22.2865,
-      "lon": 114.152,
       "kind": "landmark"
     },
     {
       "id": "hong-kong-police-station",
       "name": "Police station, Hong Kong",
-      "lat": 22.2818,
-      "lon": 114.1545,
+      "lat": 22.2815,
+      "lon": 114.155,
       "kind": "building"
     },
     {
       "id": "french-consulate-hong-kong",
       "name": "French consulate, Hong Kong",
-      "lat": 22.2805,
-      "lon": 114.158,
+      "lat": 22.2795,
+      "lon": 114.159,
       "kind": "building"
     },
     {
       "id": "tankadere",
-      "name": "Tankadere (pilot-boat No. 43)",
-      "lat": 22.28,
-      "lon": 114.17,
+      "name": "Tankadere (pilot-boat)",
+      "lat": 22.27,
+      "lon": 114.2,
       "kind": "ship"
+    },
+    {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "lat": 22.2783,
+      "lon": 114.1747,
+      "kind": "city"
     }
   ],
   "movements": [
@@ -134,103 +139,73 @@
       "order": 5
     },
     {
-      "character": "phileas-fogg",
-      "place": "hong-kong-docks",
+      "character": "john-bunsby",
+      "place": "hong-kong-quay",
       "date": "11-07",
       "order": 6
     },
     {
-      "character": "suttee-widow",
-      "place": "hong-kong-docks",
+      "character": "fix",
+      "place": "tankadere",
       "date": "11-07",
       "order": 7
     },
     {
-      "character": "fix",
-      "place": "hong-kong-docks",
+      "character": "phileas-fogg",
+      "place": "hong-kong-police-station",
       "date": "11-07",
       "order": 8
     },
     {
-      "character": "john-bunsby",
-      "place": "hong-kong-docks",
+      "character": "suttee-widow",
+      "place": "hong-kong-police-station",
       "date": "11-07",
       "order": 9
     },
     {
-      "character": "fix",
-      "place": "tankadere",
+      "character": "phileas-fogg",
+      "place": "french-consulate-hong-kong",
       "date": "11-07",
       "order": 10
     },
     {
-      "character": "phileas-fogg",
-      "place": "hong-kong-police-station",
+      "character": "suttee-widow",
+      "place": "french-consulate-hong-kong",
       "date": "11-07",
       "order": 11
     },
     {
-      "character": "suttee-widow",
-      "place": "hong-kong-police-station",
+      "character": "phileas-fogg",
+      "place": "tankadere",
       "date": "11-07",
       "order": 12
     },
     {
-      "character": "phileas-fogg",
-      "place": "french-consulate-hong-kong",
+      "character": "suttee-widow",
+      "place": "tankadere",
       "date": "11-07",
       "order": 13
-    },
-    {
-      "character": "suttee-widow",
-      "place": "french-consulate-hong-kong",
-      "date": "11-07",
-      "order": 14
-    },
-    {
-      "character": "phileas-fogg",
-      "place": "club-hotel-hong-kong",
-      "date": "11-07",
-      "order": 15
-    },
-    {
-      "character": "suttee-widow",
-      "place": "club-hotel-hong-kong",
-      "date": "11-07",
-      "order": 16
     },
     {
       "character": "john-bunsby",
       "place": "tankadere",
       "date": "11-07",
-      "order": 17
-    },
-    {
-      "character": "phileas-fogg",
-      "place": "tankadere",
-      "date": "11-07",
-      "order": 18
-    },
-    {
-      "character": "suttee-widow",
-      "place": "tankadere",
-      "date": "11-07",
-      "order": 19
+      "order": 14
     }
   ],
   "relationships": [
     {
-      "a": "fix",
-      "b": "phileas-fogg",
-      "type": "prey",
-      "note": "Fix shadows Fogg, hoping to delay him",
-      "status": "ongoing"
-    },
-    {
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Fogg provides for Aouda; she trusts him fully",
+      "note": "Fogg provides for her; she trusts him fully",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix shadows Fogg, now sailing as his guest",
       "status": "ongoing"
     },
     {
@@ -244,7 +219,7 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Fogg leaves money to search for him",
+      "note": "Left behind; Fogg pays for a search",
       "status": "ongoing"
     }
   ],
@@ -256,7 +231,7 @@
         "phileas-fogg",
         "suttee-widow"
       ],
-      "text": "Fogg buys Aouda travel things; Passepartout fails to return",
+      "text": "Fogg buys travel goods for Aouda and dines at the hotel",
       "weight": 1
     },
     {
@@ -266,7 +241,7 @@
         "phileas-fogg",
         "suttee-widow"
       ],
-      "text": "Fogg learns the Carnatic sailed the evening before",
+      "text": "Passepartout gone; Fogg finds the Carnatic sailed the evening before",
       "weight": 3
     },
     {
@@ -277,29 +252,27 @@
         "phileas-fogg",
         "suttee-widow"
       ],
-      "text": "Fix approaches Fogg, feigning surprise at Passepartout's absence",
+      "text": "Fix meets Fogg face to face, hoping for a week's delay",
       "weight": 2
     },
     {
       "date": "11-07",
-      "place": "hong-kong-docks",
+      "place": "hong-kong-quay",
       "characters": [
         "phileas-fogg",
-        "john-bunsby",
-        "fix",
-        "suttee-widow"
+        "john-bunsby"
       ],
-      "text": "Fogg hires Bunsby's Tankadere to reach Shanghai by the 11th",
+      "text": "Fogg hires Bunsby's Tankadere to catch the San Francisco steamer at Shanghai",
       "weight": 3
     },
     {
       "date": "11-07",
-      "place": "hong-kong-docks",
+      "place": "hong-kong-quay",
       "characters": [
         "phileas-fogg",
         "fix"
       ],
-      "text": "Fogg offers Fix passage; Fix accepts",
+      "text": "Fogg offers Fix passage, which he accepts",
       "weight": 2
     },
     {
@@ -309,7 +282,7 @@
         "phileas-fogg",
         "suttee-widow"
       ],
-      "text": "Fogg leaves money for police and consulate to find Passepartout",
+      "text": "Fogg pays police and French consulate to search for Passepartout",
       "weight": 2
     },
     {
@@ -321,16 +294,10 @@
         "fix",
         "john-bunsby"
       ],
-      "text": "The Tankadere sails from Hong Kong at 3:10 pm",
+      "text": "The Tankadere sails from Hong Kong at ten past three",
       "weight": 3
     }
   ],
-  "states": [
-    {
-      "character": "passepartout",
-      "state": "missing",
-      "note": "Not seen since opium den; left behind in Hong Kong"
-    }
-  ],
+  "states": [],
   "reveals": []
 }

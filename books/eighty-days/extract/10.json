@@ -4,20 +4,18 @@
   "narrators": [],
   "dateStart": "10-20",
   "dateEnd": "10-20",
-  "summary": "In Bombay, Passepartout is beaten for entering a temple; Fogg boards the Calcutta train, while Fix stays, planning to use the offence.",
+  "summary": "In Bombay, Passepartout loses his shoes fleeing angry priests at a Malabar Hill pagoda; Fogg boards the Calcutta train while Fix stays behind.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg",
-        "his master",
         "my lord",
         "the mysterious rogue",
         "the supposed robber"
       ],
-      "blurb": "Impassive English gentleman racing round the world, now bound for Calcutta",
+      "blurb": "Impassive gentleman racing round the world; leaves Bombay for Calcutta",
       "onPage": true
     },
     {
@@ -25,50 +23,30 @@
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
-        "Poor Passepartout",
-        "the agile Frenchman",
-        "the servant"
+        "his servant",
+        "the agile Frenchman"
       ],
-      "blurb": "Fogg's French valet; lost his shoes in a Bombay temple scuffle",
+      "blurb": "Fogg's French valet; loses shoes after entering a sacred pagoda",
       "onPage": true
     },
     {
       "id": "fix",
       "name": "Fix",
       "aliases": [
-        "London detective",
+        "a London detective",
         "the detective"
       ],
-      "blurb": "Detective awaiting a warrant; stays in Bombay to exploit Passepartout's offence",
+      "blurb": "Detective shadowing Fogg; plans arrest over Passepartout's temple offence",
       "onPage": true
     },
     {
-      "id": "bombay-station-landlord",
-      "name": "Station landlord",
-      "aliases": [
-        "the landlord",
-        "the rogue"
-      ],
-      "blurb": "Bombay station restaurateur who serves Fogg cat as 'native rabbit'",
-      "onPage": true
-    },
-    {
-      "id": "bombay-police-director",
-      "name": "Director of the Bombay police",
-      "aliases": [
-        "the director"
-      ],
-      "blurb": "Refuses Fix an arrest order without the London warrant",
-      "onPage": true
-    },
-    {
-      "id": "malabar-hill-priests",
-      "name": "Three priests",
+      "id": "pagoda-priests",
+      "name": "Three priests of the Malabar Hill pagoda",
       "aliases": [
         "long-gowned adversaries",
         "three enraged priests"
       ],
-      "blurb": "Temple priests who beat Passepartout and tear off his shoes",
+      "blurb": "Brahmin priests who beat Passepartout for entering their temple",
       "onPage": true
     }
   ],
@@ -76,50 +54,50 @@
     {
       "id": "bombay",
       "name": "Bombay",
-      "lat": 18.9388,
-      "lon": 72.8354,
+      "lat": 18.94,
+      "lon": 72.835,
       "kind": "city"
     },
     {
       "id": "bombay-passport-office",
       "name": "Passport office, Bombay",
       "lat": 18.932,
-      "lon": 72.834,
-      "kind": "building"
-    },
-    {
-      "id": "bombay-railway-station",
-      "name": "Bombay railway station",
-      "lat": 18.9398,
-      "lon": 72.8355,
+      "lon": 72.835,
       "kind": "building"
     },
     {
       "id": "bombay-police-hq",
       "name": "Bombay police headquarters",
-      "lat": 18.9465,
+      "lat": 18.938,
       "lon": 72.833,
+      "kind": "building"
+    },
+    {
+      "id": "bombay-railway-station",
+      "name": "Railway station, Bombay",
+      "lat": 18.9405,
+      "lon": 72.8365,
       "kind": "building"
     },
     {
       "id": "malabar-hill-pagoda",
       "name": "Pagoda on Malabar Hill",
-      "lat": 18.9548,
-      "lon": 72.7985,
+      "lat": 18.955,
+      "lon": 72.805,
       "kind": "building"
     },
     {
       "id": "calcutta-train",
       "name": "Train to Calcutta",
-      "lat": 19.05,
-      "lon": 72.9,
+      "lat": 19,
+      "lon": 72.95,
       "kind": "vehicle"
     }
   ],
   "movements": [
     {
       "character": "phileas-fogg",
-      "place": "bombay",
+      "place": "bombay-passport-office",
       "date": "10-20",
       "order": 1
     },
@@ -131,57 +109,51 @@
     },
     {
       "character": "fix",
-      "place": "bombay",
+      "place": "bombay-police-hq",
       "date": "10-20",
       "order": 3
     },
     {
       "character": "phileas-fogg",
-      "place": "bombay-passport-office",
-      "date": "10-20",
-      "order": 4
-    },
-    {
-      "character": "phileas-fogg",
       "place": "bombay-railway-station",
       "date": "10-20",
-      "order": 5
-    },
-    {
-      "character": "fix",
-      "place": "bombay-police-hq",
-      "date": "10-20",
-      "order": 6
+      "order": 4
     },
     {
       "character": "passepartout",
       "place": "malabar-hill-pagoda",
       "date": "10-20",
-      "order": 7
+      "order": 5
+    },
+    {
+      "character": "pagoda-priests",
+      "place": "malabar-hill-pagoda",
+      "date": "10-20",
+      "order": 6
     },
     {
       "character": "fix",
       "place": "bombay-railway-station",
       "date": "10-20",
-      "order": 8
+      "order": 7
     },
     {
       "character": "passepartout",
       "place": "bombay-railway-station",
       "date": "10-20",
-      "order": 9
+      "order": 8
     },
     {
       "character": "phileas-fogg",
       "place": "calcutta-train",
       "date": "10-20",
-      "order": 10
+      "order": 9
     },
     {
       "character": "passepartout",
       "place": "calcutta-train",
       "date": "10-20",
-      "order": 11
+      "order": 10
     }
   ],
   "relationships": [
@@ -189,111 +161,93 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Fogg coldly rebukes him for the temple trouble",
+      "note": "Fogg coldly rebukes him for the pagoda trouble",
       "status": "ongoing"
     },
     {
-      "a": "fix",
-      "b": "phileas-fogg",
+      "a": "phileas-fogg",
+      "b": "fix",
       "type": "prey",
-      "note": "Fix still awaits warrant to arrest Fogg",
+      "note": "Fix still lacks warrant, seeks other grounds",
       "status": "ongoing"
     },
     {
-      "a": "malabar-hill-priests",
-      "b": "passepartout",
+      "a": "passepartout",
+      "b": "pagoda-priests",
       "type": "enemy",
-      "note": "Priests beat him for entering their temple",
-      "status": "new"
-    },
-    {
-      "a": "fix",
-      "b": "bombay-police-director",
-      "type": "colleague",
-      "note": "Director refuses Fix an arrest order",
+      "note": "Priests beat him; he knocks two down",
       "status": "new"
     }
   ],
   "events": [
     {
-      "characters": [
-        "phileas-fogg",
-        "passepartout",
-        "fix"
-      ],
       "date": "10-20",
       "place": "bombay",
-      "text": "Mongolia passengers land at Bombay; the Calcutta train leaves at eight",
+      "characters": [
+        "phileas-fogg",
+        "passepartout"
+      ],
+      "text": "Mongolia passengers land at Bombay; train for Calcutta leaves at eight",
       "weight": 2
     },
     {
-      "characters": [
-        "phileas-fogg",
-        "bombay-station-landlord"
-      ],
       "date": "10-20",
       "place": "bombay-railway-station",
-      "text": "Fogg exposes the landlord's 'native rabbit' as cat",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Fogg suspects his 'native rabbit' dinner is cat and rebukes the landlord",
       "weight": 1
     },
     {
-      "characters": [
-        "fix",
-        "bombay-police-director"
-      ],
       "date": "10-20",
       "place": "bombay-police-hq",
-      "text": "No warrant has arrived; police director refuses Fix an arrest order",
+      "characters": [
+        "fix"
+      ],
+      "text": "No warrant has arrived; Bombay police director refuses Fix an arrest order",
       "weight": 2
     },
     {
+      "date": "10-20",
+      "place": "bombay",
       "characters": [
         "passepartout"
       ],
-      "date": "10-20",
-      "place": "bombay",
-      "text": "Passepartout shops and gapes at a Parsee festival carnival",
+      "text": "Passepartout wanders through a Parsee festival carnival",
       "weight": 1
     },
     {
-      "characters": [
-        "passepartout",
-        "malabar-hill-priests"
-      ],
       "date": "10-20",
       "place": "malabar-hill-pagoda",
-      "text": "Passepartout enters the pagoda shod; priests beat him, he flees shoeless",
+      "characters": [
+        "passepartout",
+        "pagoda-priests"
+      ],
+      "text": "Passepartout enters pagoda shod; priests beat him and take his shoes",
       "weight": 3
     },
     {
-      "characters": [
-        "phileas-fogg",
-        "passepartout",
-        "fix"
-      ],
       "date": "10-20",
       "place": "bombay-railway-station",
-      "text": "Passepartout reaches the station just in time; Fix overhears his tale",
+      "characters": [
+        "passepartout",
+        "phileas-fogg",
+        "fix"
+      ],
+      "text": "Shoeless Passepartout reaches station; Fix overhears his story",
       "weight": 2
     },
     {
-      "characters": [
-        "fix"
-      ],
       "date": "10-20",
       "place": "bombay-railway-station",
-      "text": "Fix stays behind, planning to use the temple offence against them",
-      "weight": 3
-    },
-    {
       "characters": [
+        "fix",
         "phileas-fogg",
         "passepartout"
       ],
-      "date": "10-20",
-      "place": "calcutta-train",
-      "text": "Fogg and Passepartout depart by night train for Calcutta",
-      "weight": 2
+      "text": "Fogg and Passepartout leave by train; Fix stays, planning an arrest",
+      "weight": 3
     }
   ],
   "states": [],

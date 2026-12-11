@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "10-25",
   "dateEnd": "10-25",
-  "summary": "In Calcutta, Fix gets Fogg and Passepartout tried for the Bombay temple offence; Fogg pays £2,000 bail and boards the Rangoon.",
+  "summary": "Fix has Fogg and Passepartout tried in Calcutta for the Bombay temple offence; Fogg pays £2,000 bail and boards the Rangoon.",
   "characters": [
     {
       "id": "phileas-fogg",
@@ -16,7 +16,7 @@
         "the rascal",
         "the robber"
       ],
-      "blurb": "Impassive Englishman racing round the world; jumps bail in Calcutta",
+      "blurb": "Impassive gentleman racing round the world; jumps bail to keep schedule",
       "onPage": true
     },
     {
@@ -24,10 +24,11 @@
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
-        "the man Passepartout",
-        "the poor fellow"
+        "his servant",
+        "the desecrator",
+        "the man Passepartout"
       ],
-      "blurb": "Fogg's French valet, sentenced for the Malabar Hill temple offence",
+      "blurb": "Fogg's French valet; convicted of sacrilege at Malabar Hill",
       "onPage": true
     },
     {
@@ -36,8 +37,8 @@
       "aliases": [
         "a young woman",
         "his fair companion",
-        "our young lady",
-        "this young lady"
+        "the young lady",
+        "the young widow"
       ],
       "blurb": "Rescued Parsee widow travelling with Fogg to Hong Kong",
       "onPage": true
@@ -49,17 +50,18 @@
         "Fix the detective",
         "the detective"
       ],
-      "blurb": "Detective who has Fogg arrested in Calcutta; still lacks warrant",
+      "blurb": "Detective who engineered Fogg's Calcutta arrest; vows to follow him",
       "onPage": true
     },
     {
-      "id": "calcutta-policeman",
-      "name": "Calcutta policeman",
+      "id": "pagoda-priests",
+      "name": "Three priests of the Malabar Hill pagoda",
       "aliases": [
-        "the constable",
-        "the policeman"
+        "the complainants",
+        "the priests",
+        "three Indian priests"
       ],
-      "blurb": "Policeman who arrests Fogg and Passepartout at the station",
+      "blurb": "Bombay priests, paid by Fix, who charge Fogg's party with sacrilege",
       "onPage": true
     },
     {
@@ -75,26 +77,23 @@
     },
     {
       "id": "oysterpuff",
-      "name": "Mr. Oysterpuff",
+      "name": "Oysterpuff",
       "aliases": [
+        "Mr. Oysterpuff",
         "the clerk"
       ],
-      "blurb": "Judge Obadiah's clerk; produces Passepartout's shoes",
-      "onPage": true
-    },
-    {
-      "id": "malabar-hill-priests",
-      "name": "Three priests",
-      "aliases": [
-        "the complainants",
-        "the priests of Malabar Hill",
-        "three Indian priests"
-      ],
-      "blurb": "Malabar Hill priests Fix brought to Calcutta as complainants",
+      "blurb": "Judge Obadiah's clerk; produces Passepartout's shoes as evidence",
       "onPage": true
     }
   ],
   "places": [
+    {
+      "id": "bombay",
+      "name": "Bombay",
+      "lat": 18.94,
+      "lon": 72.835,
+      "kind": "city"
+    },
     {
       "id": "calcutta",
       "name": "Calcutta",
@@ -104,116 +103,116 @@
     },
     {
       "id": "calcutta-station",
-      "name": "Calcutta railway station",
+      "name": "Railway station, Calcutta",
       "lat": 22.5839,
-      "lon": 88.3424,
+      "lon": 88.3426,
       "kind": "building"
     },
     {
-      "id": "calcutta-court",
-      "name": "Judge Obadiah's court-house",
-      "lat": 22.5685,
-      "lon": 88.349,
+      "id": "calcutta-courthouse",
+      "name": "Judge Obadiah's court, Calcutta",
+      "lat": 22.5695,
+      "lon": 88.3495,
       "kind": "building"
     },
     {
       "id": "calcutta-quay",
-      "name": "Calcutta quay",
-      "lat": 22.565,
-      "lon": 88.341,
+      "name": "Quay, Calcutta harbour",
+      "lat": 22.5755,
+      "lon": 88.3455,
       "kind": "landmark"
     },
     {
       "id": "rangoon",
       "name": "Rangoon (steamer)",
-      "lat": 22.56,
-      "lon": 88.335,
+      "lat": 22.58,
+      "lon": 88.34,
       "kind": "ship"
     },
     {
-      "id": "bombay",
-      "name": "Bombay",
-      "lat": 18.9388,
-      "lon": 72.8354,
-      "kind": "city"
+      "id": "malabar-hill-pagoda",
+      "name": "Pagoda on Malabar Hill",
+      "lat": 18.955,
+      "lon": 72.805,
+      "kind": "building"
     }
   ],
   "movements": [
     {
       "character": "fix",
-      "place": "calcutta-station",
-      "date": "10-25",
+      "place": "bombay",
+      "date": "10-20",
       "order": 1
     },
     {
-      "character": "phileas-fogg",
-      "place": "calcutta-station",
-      "date": "10-25",
+      "character": "pagoda-priests",
+      "place": "calcutta",
+      "date": null,
       "order": 2
     },
     {
-      "character": "passepartout",
+      "character": "fix",
       "place": "calcutta-station",
-      "date": "10-25",
+      "date": null,
       "order": 3
     },
     {
-      "character": "suttee-widow",
+      "character": "phileas-fogg",
       "place": "calcutta-station",
       "date": "10-25",
       "order": 4
     },
     {
-      "character": "calcutta-policeman",
+      "character": "passepartout",
       "place": "calcutta-station",
       "date": "10-25",
       "order": 5
     },
     {
-      "character": "phileas-fogg",
-      "place": "calcutta-court",
+      "character": "suttee-widow",
+      "place": "calcutta-station",
       "date": "10-25",
       "order": 6
     },
     {
-      "character": "passepartout",
-      "place": "calcutta-court",
+      "character": "phileas-fogg",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 7
     },
     {
-      "character": "suttee-widow",
-      "place": "calcutta-court",
+      "character": "passepartout",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 8
     },
     {
-      "character": "calcutta-policeman",
-      "place": "calcutta-court",
+      "character": "suttee-widow",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 9
     },
     {
-      "character": "judge-obadiah",
-      "place": "calcutta-court",
+      "character": "fix",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 10
     },
     {
-      "character": "oysterpuff",
-      "place": "calcutta-court",
+      "character": "pagoda-priests",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 11
     },
     {
-      "character": "malabar-hill-priests",
-      "place": "calcutta-court",
+      "character": "judge-obadiah",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 12
     },
     {
-      "character": "fix",
-      "place": "calcutta-court",
+      "character": "oysterpuff",
+      "place": "calcutta-courthouse",
       "date": "10-25",
       "order": 13
     },
@@ -265,100 +264,98 @@
       "a": "fix",
       "b": "phileas-fogg",
       "type": "prey",
-      "note": "Fix has Fogg arrested, then vows pursuit",
+      "note": "Fix has Fogg arrested; vows to follow him anywhere",
       "status": "ongoing"
     },
     {
       "a": "fix",
-      "b": "malabar-hill-priests",
+      "b": "pagoda-priests",
       "type": "ally",
-      "note": "Fix pays priests to press charges",
+      "note": "Fix pays priests to press charges in Calcutta",
       "status": "new"
     },
     {
-      "a": "phileas-fogg",
+      "a": "pagoda-priests",
       "b": "passepartout",
-      "type": "servant",
-      "note": "Fogg pays bail for his valet",
+      "type": "enemy",
+      "note": "Priests accuse him of sacrilege in court",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Fogg refuses to abandon her",
+      "note": "Fogg refuses to abandon her; escorts her onward",
       "status": "ongoing"
     },
     {
-      "a": "judge-obadiah",
-      "b": "oysterpuff",
-      "type": "colleague",
-      "note": "Judge and clerk swap mixed-up wigs",
-      "status": "new"
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Fogg held responsible for his servant's offence",
+      "status": "ongoing"
     },
     {
-      "a": "malabar-hill-priests",
-      "b": "passepartout",
-      "type": "enemy",
-      "note": "Priests accuse him of sacrilege",
-      "status": "changed"
+      "a": "oysterpuff",
+      "b": "judge-obadiah",
+      "type": "colleague",
+      "note": "Clerk to the judge; they swap wigs",
+      "status": "new"
     }
   ],
   "events": [
     {
+      "date": "10-20",
+      "place": "bombay",
+      "characters": [
+        "fix",
+        "pagoda-priests"
+      ],
+      "text": "Fix bribes Malabar Hill priests and sends them to Calcutta",
+      "weight": 3
+    },
+    {
       "date": "10-25",
       "place": "calcutta-station",
       "characters": [
-        "calcutta-policeman",
         "phileas-fogg",
         "passepartout",
         "suttee-widow",
         "fix"
       ],
-      "text": "Policeman arrests Fogg and Passepartout on arrival at Calcutta",
-      "weight": 3
+      "text": "Policeman summoned by Fix arrests Fogg and Passepartout at the station",
+      "weight": 2
     },
     {
       "date": "10-25",
-      "place": "calcutta-court",
+      "place": "calcutta-courthouse",
       "characters": [
         "judge-obadiah",
         "oysterpuff",
-        "malabar-hill-priests",
+        "pagoda-priests",
         "phileas-fogg",
         "passepartout"
       ],
-      "text": "Malabar Hill priests charge them with sacrilege; Passepartout's shoes shown",
-      "weight": 2
-    },
-    {
-      "date": null,
-      "place": "bombay",
-      "characters": [
-        "fix",
-        "malabar-hill-priests"
-      ],
-      "text": "Fix had paid the Bombay priests and sent them ahead to Calcutta",
+      "text": "Sacrilege charge read; Passepartout's lost shoes produced as evidence",
       "weight": 2
     },
     {
       "date": "10-25",
-      "place": "calcutta-court",
+      "place": "calcutta-courthouse",
       "characters": [
         "judge-obadiah",
         "passepartout",
-        "phileas-fogg",
-        "fix"
+        "phileas-fogg"
       ],
-      "text": "Judge jails Passepartout fifteen days, Fogg one week, with fines",
+      "text": "Passepartout gets fifteen days and £300; Fogg a week and £150",
       "weight": 3
     },
     {
       "date": "10-25",
-      "place": "calcutta-court",
+      "place": "calcutta-courthouse",
       "characters": [
         "phileas-fogg",
-        "judge-obadiah",
+        "passepartout",
         "fix"
       ],
       "text": "Fogg pays £2,000 bail and walks free",
@@ -366,15 +363,15 @@
     },
     {
       "date": "10-25",
-      "place": "calcutta-quay",
+      "place": "rangoon",
       "characters": [
         "phileas-fogg",
         "passepartout",
         "suttee-widow",
         "fix"
       ],
-      "text": "Party boards the Rangoon; Fix vows to follow Fogg anywhere",
-      "weight": 2
+      "text": "Party boards the Rangoon early; Fix vows to pursue Fogg",
+      "weight": 3
     }
   ],
   "states": [],

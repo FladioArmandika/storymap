@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "11-11",
   "dateEnd": "12-03",
-  "summary": "Fogg finds Passepartout in Yokohama and sails on the General Grant; on board, Passepartout thrashes Fix, then agrees to a wary alliance.",
+  "summary": "Reunited in Yokohama, Fogg's party crosses the Pacific on the General Grant; Passepartout thrashes Fix, who confesses and becomes an uneasy ally.",
   "characters": [
     {
       "id": "phileas-fogg",
@@ -16,7 +16,7 @@
         "his master",
         "the rogue"
       ],
-      "blurb": "Wagering gentleman, crossing the Pacific exactly on schedule",
+      "blurb": "Calm traveller, halfway round the globe and on schedule",
       "onPage": true
     },
     {
@@ -26,7 +26,7 @@
         "his young companion",
         "the lady"
       ],
-      "blurb": "Rescued Parsee widow, growing in love with Fogg",
+      "blurb": "Rescued Parsee widow, falling in love with Fogg",
       "onPage": true
     },
     {
@@ -38,7 +38,7 @@
         "his man",
         "the Frenchman"
       ],
-      "blurb": "Fogg's loyal valet, now a wary ally of Fix",
+      "blurb": "Fogg's valet; thrashes Fix, then accepts him as ally",
       "onPage": true
     },
     {
@@ -59,7 +59,7 @@
         "John Busby",
         "that worthy"
       ],
-      "blurb": "Tankadere's master, paid well beyond his reward",
+      "blurb": "Tankadere's master, richly rewarded by Fogg",
       "onPage": true
     },
     {
@@ -68,23 +68,30 @@
       "aliases": [
         "the Honourable Mr. Batulcar"
       ],
-      "blurb": "Showman whose theatre led Fogg to Passepartout",
+      "blurb": "Yokohama showman in whose theatre Fogg found Passepartout",
       "onPage": false
     }
   ],
   "places": [
     {
       "id": "shanghai-river-mouth",
-      "name": "Mouth of the Shanghai River",
-      "lat": 31.38,
-      "lon": 121.5,
+      "name": "Mouth of Shanghai River",
+      "lat": 31.4,
+      "lon": 121.6,
       "kind": "landmark"
+    },
+    {
+      "id": "tankadere",
+      "name": "Tankadere (pilot-boat)",
+      "lat": 31.4,
+      "lon": 121.7,
+      "kind": "ship"
     },
     {
       "id": "yokohama-steamer",
       "name": "Yokohama steamer",
-      "lat": 32,
-      "lon": 126,
+      "lat": 31.5,
+      "lon": 125,
       "kind": "ship"
     },
     {
@@ -104,37 +111,30 @@
     {
       "id": "carnatic",
       "name": "Carnatic (steamer)",
-      "lat": 28,
-      "lon": 127,
+      "lat": 35.452,
+      "lon": 139.645,
       "kind": "ship"
-    },
-    {
-      "id": "batulcar-theatre",
-      "name": "Batulcar's establishment",
-      "lat": 35.4495,
-      "lon": 139.6325,
-      "kind": "building"
     },
     {
       "id": "english-consulate-yokohama",
       "name": "English consulate, Yokohama",
-      "lat": 35.4455,
-      "lon": 139.646,
+      "lat": 35.4465,
+      "lon": 139.6425,
+      "kind": "building"
+    },
+    {
+      "id": "batulcar-theatre",
+      "name": "Batulcar's theatre, Yokohama",
+      "lat": 35.447,
+      "lon": 139.631,
       "kind": "building"
     },
     {
       "id": "american-steamer",
       "name": "General Grant (steamer)",
-      "lat": 35.453,
-      "lon": 139.645,
-      "kind": "ship"
-    },
-    {
-      "id": "pacific-180th-meridian",
-      "name": "180th meridian, Pacific",
-      "lat": 38,
+      "lat": 40,
       "lon": 180,
-      "kind": "landmark"
+      "kind": "ship"
     },
     {
       "id": "san-francisco",
@@ -146,80 +146,80 @@
   ],
   "movements": [
     {
-      "character": "phileas-fogg",
+      "character": "john-bunsby",
       "place": "shanghai-river-mouth",
       "date": "11-11",
       "order": 1
     },
     {
-      "character": "suttee-widow",
-      "place": "shanghai-river-mouth",
+      "character": "phileas-fogg",
+      "place": "yokohama-steamer",
       "date": "11-11",
       "order": 2
     },
     {
-      "character": "fix",
-      "place": "shanghai-river-mouth",
+      "character": "suttee-widow",
+      "place": "yokohama-steamer",
       "date": "11-11",
       "order": 3
     },
     {
-      "character": "john-bunsby",
-      "place": "shanghai-river-mouth",
+      "character": "fix",
+      "place": "yokohama-steamer",
       "date": "11-11",
       "order": 4
     },
     {
       "character": "phileas-fogg",
-      "place": "yokohama-steamer",
-      "date": "11-11",
+      "place": "nagasaki",
+      "date": null,
       "order": 5
     },
     {
       "character": "suttee-widow",
-      "place": "yokohama-steamer",
-      "date": "11-11",
+      "place": "nagasaki",
+      "date": null,
       "order": 6
     },
     {
       "character": "fix",
-      "place": "yokohama-steamer",
-      "date": "11-11",
+      "place": "nagasaki",
+      "date": null,
       "order": 7
     },
     {
       "character": "phileas-fogg",
-      "place": "nagasaki",
-      "date": null,
+      "place": "yokohama",
+      "date": "11-14",
       "order": 8
     },
     {
-      "character": "phileas-fogg",
+      "character": "suttee-widow",
       "place": "yokohama",
       "date": "11-14",
       "order": 9
     },
     {
-      "character": "suttee-widow",
-      "place": "yokohama",
+      "character": "fix",
+      "place": "english-consulate-yokohama",
       "date": "11-14",
       "order": 10
     },
     {
-      "character": "fix",
-      "place": "yokohama",
+      "character": "phileas-fogg",
+      "place": "carnatic",
       "date": "11-14",
       "order": 11
     },
     {
-      "character": "fix",
-      "place": "english-consulate-yokohama",
+      "character": "phileas-fogg",
+      "place": "batulcar-theatre",
       "date": "11-14",
       "order": 12
     },
     {
-      "character": "phileas-fogg",
-      "place": "carnatic",
+      "character": "passepartout",
+      "place": "batulcar-theatre",
       "date": "11-14",
       "order": 13
     },
@@ -231,81 +231,45 @@
     },
     {
       "character": "phileas-fogg",
-      "place": "batulcar-theatre",
+      "place": "american-steamer",
       "date": "11-14",
       "order": 15
     },
     {
-      "character": "passepartout",
-      "place": "batulcar-theatre",
+      "character": "suttee-widow",
+      "place": "american-steamer",
       "date": "11-14",
       "order": 16
     },
     {
-      "character": "phileas-fogg",
+      "character": "passepartout",
       "place": "american-steamer",
       "date": "11-14",
       "order": 17
     },
     {
-      "character": "suttee-widow",
-      "place": "american-steamer",
-      "date": "11-14",
+      "character": "phileas-fogg",
+      "place": "san-francisco",
+      "date": "12-03",
       "order": 18
     },
     {
-      "character": "passepartout",
-      "place": "american-steamer",
-      "date": "11-14",
+      "character": "suttee-widow",
+      "place": "san-francisco",
+      "date": "12-03",
       "order": 19
     },
     {
-      "character": "phileas-fogg",
-      "place": "pacific-180th-meridian",
-      "date": "11-23",
+      "character": "passepartout",
+      "place": "san-francisco",
+      "date": "12-03",
       "order": 20
     },
     {
-      "character": "suttee-widow",
-      "place": "pacific-180th-meridian",
-      "date": "11-23",
+      "character": "fix",
+      "place": "san-francisco",
+      "date": "12-03",
       "order": 21
-    },
-    {
-      "character": "passepartout",
-      "place": "pacific-180th-meridian",
-      "date": "11-23",
-      "order": 22
-    },
-    {
-      "character": "fix",
-      "place": "pacific-180th-meridian",
-      "date": "11-23",
-      "order": 23
-    },
-    {
-      "character": "phileas-fogg",
-      "place": "san-francisco",
-      "date": "12-03",
-      "order": 24
-    },
-    {
-      "character": "suttee-widow",
-      "place": "san-francisco",
-      "date": "12-03",
-      "order": 25
-    },
-    {
-      "character": "passepartout",
-      "place": "san-francisco",
-      "date": "12-03",
-      "order": 26
-    },
-    {
-      "character": "fix",
-      "place": "san-francisco",
-      "date": "12-03",
-      "order": 27
     }
   ],
   "relationships": [
@@ -313,8 +277,15 @@
       "a": "passepartout",
       "b": "fix",
       "type": "ally",
-      "note": "Not friends, but allies after a thrashing",
+      "note": "Not friends, but allies after the thrashing",
       "status": "changed"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "prey",
+      "note": "Fix will now speed Fogg home to arrest him",
+      "status": "ongoing"
     },
     {
       "a": "suttee-widow",
@@ -327,108 +298,100 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Reunited; keeps Fix's plotting secret",
-      "status": "ongoing"
-    },
-    {
-      "a": "fix",
-      "b": "phileas-fogg",
-      "type": "prey",
-      "note": "Fix will follow Fogg to arrest him in England",
+      "note": "Reunited; Fogg funds new clothes",
       "status": "ongoing"
     },
     {
       "a": "passepartout",
       "b": "suttee-widow",
       "type": "friend",
-      "note": "Chats often, praises Fogg to her",
+      "note": "Praises Fogg to her, calms her doubts",
       "status": "ongoing"
     }
   ],
   "events": [
     {
-      "text": "Yokohama steamer picks up the Tankadere; Fogg pays Bunsby generously",
-      "place": "shanghai-river-mouth",
       "date": "11-11",
+      "place": "shanghai-river-mouth",
       "characters": [
         "phileas-fogg",
         "john-bunsby",
         "suttee-widow",
         "fix"
       ],
+      "text": "Yokohama steamer picks up the party; Fogg richly rewards Bunsby",
       "weight": 2
     },
     {
-      "text": "In Yokohama, Fogg learns Passepartout arrived and finds him at the theatre",
-      "place": "batulcar-theatre",
       "date": "11-14",
+      "place": "batulcar-theatre",
       "characters": [
         "phileas-fogg",
-        "passepartout",
-        "suttee-widow"
+        "passepartout"
       ],
+      "text": "Fogg searches Yokohama and finds Passepartout at Batulcar's theatre",
       "weight": 2
     },
     {
-      "text": "Passepartout blames opium for his absence, hiding Fix's scheme",
-      "place": "yokohama",
       "date": "11-14",
-      "characters": [
-        "passepartout",
-        "phileas-fogg"
-      ],
-      "weight": 2
-    },
-    {
-      "text": "Fix finds his warrant at the consulate, now useless outside British ground",
       "place": "english-consulate-yokohama",
-      "date": "11-14",
       "characters": [
         "fix"
       ],
+      "text": "Fix finally gets his warrant, now useless outside British soil",
       "weight": 3
     },
     {
-      "text": "The General Grant sails for San Francisco; Aouda falls for Fogg",
-      "place": "american-steamer",
       "date": "11-14",
+      "place": "american-steamer",
       "characters": [
         "phileas-fogg",
         "suttee-widow",
         "passepartout",
         "fix"
       ],
+      "text": "Party sails on the General Grant; Fix hides aboard",
       "weight": 2
     },
     {
-      "text": "Crossing the 180th meridian, Passepartout's London watch matches the ship's clocks",
-      "place": "pacific-180th-meridian",
       "date": "11-23",
+      "place": "american-steamer",
       "characters": [
         "passepartout"
       ],
+      "text": "Ship crosses 180th meridian; Passepartout's watch matches ship's time",
       "weight": 1
     },
     {
-      "text": "Passepartout thrashes Fix on deck; they agree to be allies",
+      "date": null,
       "place": "american-steamer",
-      "date": "11-23",
       "characters": [
         "passepartout",
         "fix"
       ],
+      "text": "Passepartout spots Fix on deck and gives him a thrashing",
       "weight": 3
     },
     {
-      "text": "The General Grant reaches San Francisco, neither gaining nor losing a day",
-      "place": "san-francisco",
+      "date": null,
+      "place": "american-steamer",
+      "characters": [
+        "passepartout",
+        "fix"
+      ],
+      "text": "Fix confesses his schemes, promises to help Fogg reach England",
+      "weight": 3
+    },
+    {
       "date": "12-03",
+      "place": "san-francisco",
       "characters": [
         "phileas-fogg",
         "suttee-widow",
         "passepartout",
         "fix"
       ],
+      "text": "General Grant reaches San Francisco, neither gaining nor losing a day",
       "weight": 2
     }
   ],

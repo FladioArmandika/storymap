@@ -4,18 +4,17 @@
   "narrators": [],
   "dateStart": "10-23",
   "dateEnd": "10-24",
-  "summary": "After a failed night attempt to break into the pagoda, Passepartout poses as the risen rajah at dawn and carries Aouda off the pyre.",
+  "summary": "The party fails to break into the Pillaji pagoda; at dawn Passepartout, posing as the risen rajah, snatches Aouda from the pyre.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg",
         "the tranquil Fogg",
         "this cool Englishman"
       ],
-      "blurb": "Impassive Englishman racing round the world; helps rescue Aouda",
+      "blurb": "Impassive gentleman racing round the world; risks all to save Aouda",
       "onPage": true
     },
     {
@@ -25,7 +24,7 @@
         "Passepartout",
         "the resuscitated rajah"
       ],
-      "blurb": "Fogg's French valet; rescues Aouda disguised as the risen rajah",
+      "blurb": "Fogg's French valet; rescues Aouda disguised as the dead rajah",
       "onPage": true
     },
     {
@@ -40,25 +39,50 @@
     },
     {
       "id": "parsee-guide",
-      "name": "Young Parsee",
+      "name": "Young Parsee guide",
       "aliases": [
         "the Parsee",
         "the guide",
         "the worthy Indian"
       ],
-      "blurb": "Parsee elephant driver who leads the rescue party",
+      "blurb": "Parsee guide who leads the rescue attempt",
       "onPage": true
     },
     {
       "id": "suttee-widow",
       "name": "Aouda",
       "aliases": [
-        "the inanimate victim",
+        "his wife",
         "the victim",
+        "the young widow",
         "the young woman"
       ],
-      "blurb": "Parsee beauty, Bombay merchant's daughter, rescued from the pyre",
+      "blurb": "English-educated Parsee beauty, rescued from the suttee pyre",
       "onPage": true
+    },
+    {
+      "id": "suttee-brahmins",
+      "name": "Brahmins of the suttee procession",
+      "aliases": [
+        "fakirs",
+        "the Indians",
+        "the guards",
+        "the priests",
+        "the soldiers"
+      ],
+      "blurb": "Priests, fakirs and guards who pursue the fleeing rescuers",
+      "onPage": true
+    },
+    {
+      "id": "bundelcund-rajah",
+      "name": "Rajah of Bundelcund",
+      "aliases": [
+        "her husband",
+        "the old rajah",
+        "the rajah's corpse"
+      ],
+      "blurb": "Dead old rajah forced on Aouda in marriage",
+      "onPage": false
     },
     {
       "id": "kiouni",
@@ -66,30 +90,7 @@
       "aliases": [
         "the elephant"
       ],
-      "blurb": "Elephant carrying the party away from the pagoda",
-      "onPage": true
-    },
-    {
-      "id": "brahmins",
-      "name": "Brahmin procession",
-      "aliases": [
-        "guards of the rajah",
-        "the Indians",
-        "the fakirs",
-        "the guards",
-        "the priests"
-      ],
-      "blurb": "Priests, fakirs and guards who fire on the fleeing rescuers",
-      "onPage": true
-    },
-    {
-      "id": "dead-rajah",
-      "name": "Rajah of Bundelcund",
-      "aliases": [
-        "her husband",
-        "the old rajah"
-      ],
-      "blurb": "Dead rajah Aouda was forced to marry; burned on the pyre",
+      "blurb": "Elephant that carries the party away from the pagoda",
       "onPage": true
     }
   ],
@@ -98,14 +99,14 @@
       "id": "bundelcund-forest",
       "name": "Forest near Allahabad",
       "lat": 25.3,
-      "lon": 81.6,
-      "kind": "landmark"
+      "lon": 81.7,
+      "kind": "region"
     },
     {
-      "id": "pagoda-of-pillaji",
+      "id": "pillaji-pagoda",
       "name": "Pagoda of Pillaji",
       "lat": 25.32,
-      "lon": 81.63,
+      "lon": 81.72,
       "kind": "building"
     }
   ],
@@ -142,37 +143,37 @@
     },
     {
       "character": "suttee-widow",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "date": "10-23",
       "order": 6
     },
     {
-      "character": "brahmins",
-      "place": "pagoda-of-pillaji",
+      "character": "suttee-brahmins",
+      "place": "pillaji-pagoda",
       "date": "10-23",
       "order": 7
     },
     {
       "character": "phileas-fogg",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "date": "10-24",
       "order": 8
     },
     {
       "character": "passepartout",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "date": "10-24",
       "order": 9
     },
     {
       "character": "brigadier-general",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "date": "10-24",
       "order": 10
     },
     {
       "character": "parsee-guide",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "date": "10-24",
       "order": 11
     },
@@ -205,6 +206,12 @@
       "place": "bundelcund-forest",
       "date": "10-24",
       "order": 16
+    },
+    {
+      "character": "kiouni",
+      "place": "bundelcund-forest",
+      "date": "10-24",
+      "order": 17
     }
   ],
   "relationships": [
@@ -216,45 +223,45 @@
       "status": "changed"
     },
     {
-      "a": "brigadier-general",
-      "b": "phileas-fogg",
+      "a": "phileas-fogg",
+      "b": "brigadier-general",
       "type": "ally",
-      "note": "Enthusiastic ally in the rescue",
+      "note": "Sir Francis enthusiastically joins the rescue",
       "status": "changed"
     },
     {
       "a": "parsee-guide",
-      "b": "suttee-widow",
+      "b": "phileas-fogg",
       "type": "ally",
-      "note": "Fellow Parsee; joins rescue willingly",
+      "note": "Fellow Parsee, guide pledges to help save her",
       "status": "new"
     },
     {
       "a": "passepartout",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Carries her off the pyre",
-      "status": "new"
-    },
-    {
-      "a": "phileas-fogg",
-      "b": "suttee-widow",
-      "type": "ally",
-      "note": "Rescuer and protector",
-      "status": "new"
-    },
-    {
-      "a": "brahmins",
-      "b": "phileas-fogg",
-      "type": "enemy",
-      "note": "Fire on the fleeing rescuers",
+      "note": "Passepartout snatches her from the pyre",
       "status": "new"
     },
     {
       "a": "suttee-widow",
-      "b": "dead-rajah",
+      "b": "bundelcund-rajah",
       "type": "married",
-      "note": "Married against her will",
+      "note": "Married against her will to the old rajah",
+      "status": "ongoing"
+    },
+    {
+      "a": "suttee-brahmins",
+      "b": "phileas-fogg",
+      "type": "enemy",
+      "note": "Pursue and fire on the fleeing rescuers",
+      "status": "new"
+    },
+    {
+      "a": "suttee-widow",
+      "b": "suttee-brahmins",
+      "type": "prey",
+      "note": "Rajah's kin devoted her to sacrifice",
       "status": "ongoing"
     }
   ],
@@ -266,51 +273,51 @@
         "parsee-guide",
         "suttee-widow"
       ],
-      "text": "Guide joins rescue and reveals the victim is Aouda, a Parsee",
+      "text": "Guide reveals the victim is Aouda, an English-educated Parsee orphan",
       "weight": 2
     },
     {
       "date": "10-23",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "characters": [
         "phileas-fogg",
+        "passepartout",
         "brigadier-general",
         "parsee-guide",
-        "passepartout",
-        "brahmins"
+        "suttee-brahmins"
       ],
-      "text": "Armed guards at the doors block a night entry",
+      "text": "Armed guards at the pagoda doors foil a night entry",
       "weight": 1
     },
     {
       "date": "10-24",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "characters": [
-        "parsee-guide",
         "passepartout",
-        "brahmins"
+        "parsee-guide",
+        "suttee-brahmins"
       ],
-      "text": "Attempt to dig through rear wall halted by alarm",
+      "text": "Attempt to dig through rear wall interrupted by alarm",
       "weight": 2
     },
     {
       "date": "10-24",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "characters": [
         "suttee-widow",
-        "dead-rajah",
-        "brahmins"
+        "suttee-brahmins",
+        "phileas-fogg"
       ],
-      "text": "At dawn Aouda is laid on the pyre and it is lit",
-      "weight": 3
+      "text": "At dawn Aouda is laid on the burning pyre; Fogg nearly rushes in",
+      "weight": 2
     },
     {
       "date": "10-24",
-      "place": "pagoda-of-pillaji",
+      "place": "pillaji-pagoda",
       "characters": [
         "passepartout",
         "suttee-widow",
-        "brahmins"
+        "suttee-brahmins"
       ],
       "text": "Passepartout, posing as the risen rajah, carries Aouda off the pyre",
       "weight": 3
@@ -325,9 +332,9 @@
         "parsee-guide",
         "suttee-widow",
         "kiouni",
-        "brahmins"
+        "suttee-brahmins"
       ],
-      "text": "Party flees on Kiouni; a bullet pierces Fogg's hat",
+      "text": "Party escapes on Kiouni under fire; a ball pierces Fogg's hat",
       "weight": 2
     }
   ],
@@ -336,11 +343,6 @@
       "character": "suttee-widow",
       "state": "alive",
       "note": "Rescued from the pyre, still unconscious"
-    },
-    {
-      "character": "dead-rajah",
-      "state": "dead",
-      "note": "Body burned on the pyre"
     }
   ],
   "reveals": []

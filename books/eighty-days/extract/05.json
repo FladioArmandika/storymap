@@ -4,17 +4,16 @@
   "narrators": [],
   "dateStart": "10-03",
   "dateEnd": "10-09",
-  "summary": "London bets wildly on Fogg's wager until odds collapse; then detective Fix telegraphs from Suez naming Fogg as the bank robber.",
+  "summary": "London mocks and bets on Fogg's wager until detective Fix wires from Suez that Fogg is the bank robber.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg",
         "the rash tourist"
       ],
-      "blurb": "English gentleman on a world tour, now suspected bank robber",
+      "blurb": "Gentleman travelling the world, now suspected as the bank robber",
       "onPage": false
     },
     {
@@ -23,7 +22,7 @@
       "aliases": [
         "noble lord"
       ],
-      "blurb": "Elderly paralytic lord, Fogg's last backer, betting £5,000",
+      "blurb": "Elderly paralytic lord, Fogg's last backer, bets £5,000",
       "onPage": false
     },
     {
@@ -32,25 +31,25 @@
       "aliases": [
         "commissioner of police"
       ],
-      "blurb": "Commissioner of police at Scotland Yard",
+      "blurb": "Scotland Yard police commissioner who receives Fix's telegram",
       "onPage": true
     },
     {
       "id": "fix",
       "name": "Fix",
       "aliases": [
-        "Detective"
+        "Detective Fix"
       ],
-      "blurb": "Detective at Suez who believes Fogg is the bank robber",
-      "onPage": false
+      "blurb": "Detective at Suez who claims Fogg is the bank robber",
+      "onPage": true
     },
     {
       "id": "bank-robber",
-      "name": "The bank robber",
+      "name": "The Bank of England robber",
       "aliases": [
-        "the thief"
+        "the bank robber"
       ],
-      "blurb": "Thief of £55,000 from the Bank of England",
+      "blurb": "Gentleman thief of £55,000; Fix believes he is Fogg",
       "onPage": false
     }
   ],
@@ -59,14 +58,14 @@
       "id": "reform-club",
       "name": "Reform Club",
       "lat": 51.5065,
-      "lon": -0.1322,
+      "lon": -0.1316,
       "kind": "building"
     },
     {
       "id": "scotland-yard",
       "name": "Scotland Yard",
-      "lat": 51.5058,
-      "lon": -0.1262,
+      "lat": 51.5063,
+      "lon": -0.1243,
       "kind": "building"
     },
     {
@@ -75,103 +74,95 @@
       "lat": 29.9668,
       "lon": 32.5498,
       "kind": "city"
-    },
-    {
-      "id": "bombay",
-      "name": "Bombay",
-      "lat": 18.9388,
-      "lon": 72.8354,
-      "kind": "city"
     }
   ],
   "movements": [
     {
+      "character": "fix",
+      "place": "suez",
+      "date": "10-09",
+      "order": 1
+    },
+    {
       "character": "rowan",
       "place": "scotland-yard",
       "date": "10-09",
-      "order": 1
+      "order": 2
     }
   ],
   "relationships": [
     {
-      "a": "lord-albemarle",
-      "b": "phileas-fogg",
-      "type": "ally",
-      "note": "Last backer, bets £5,000 on Fogg",
-      "status": "new"
-    },
-    {
       "a": "fix",
       "b": "phileas-fogg",
       "type": "prey",
-      "note": "Fix hunts Fogg as the bank robber",
+      "note": "Fix hunts Fogg as the suspected bank robber",
       "status": "new"
     },
     {
       "a": "fix",
       "b": "rowan",
       "type": "colleague",
-      "note": "Detective reporting to the police commissioner",
+      "note": "Detective reporting to police commissioner",
       "status": "new"
     }
   ],
   "events": [
     {
-      "text": "News of the wager spreads; most newspapers call Fogg mad",
-      "place": "reform-club",
       "date": null,
+      "place": "reform-club",
       "characters": [
         "phileas-fogg"
       ],
-      "weight": 2
-    },
-    {
-      "text": "Royal Geographical Society article declares the journey utter folly",
-      "place": null,
-      "date": "10-07",
-      "characters": [
-        "phileas-fogg"
-      ],
+      "text": "News of the wager spreads; most newspapers call Fogg mad",
       "weight": 1
     },
     {
-      "text": "Phileas Fogg bonds traded on 'Change, then collapse in value",
+      "date": "10-07",
       "place": null,
-      "date": null,
       "characters": [
         "phileas-fogg"
       ],
+      "text": "Royal Geographical Society article declares the journey utter folly",
       "weight": 2
     },
     {
-      "text": "Lord Albemarle remains Fogg's only backer, betting £5,000",
-      "place": null,
       "date": null,
+      "place": null,
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "\"Phileas Fogg bonds\" trade on 'Change, then collapse in value",
+      "weight": 1
+    },
+    {
+      "date": null,
+      "place": null,
       "characters": [
         "lord-albemarle",
         "phileas-fogg"
       ],
+      "text": "Lord Albemarle, last backer, bets £5,000 on Fogg",
       "weight": 1
     },
     {
-      "text": "Fix telegraphs from Suez: Fogg is the bank robber, send warrant to Bombay",
-      "place": "scotland-yard",
       "date": "10-09",
+      "place": "scotland-yard",
       "characters": [
-        "fix",
         "rowan",
+        "fix",
         "phileas-fogg"
       ],
+      "text": "Fix wires Rowan from Suez: Fogg is the bank robber",
       "weight": 3
     },
     {
-      "text": "Fogg's photograph seems to match robber; public now believes him guilty",
-      "place": "reform-club",
       "date": "10-09",
+      "place": "reform-club",
       "characters": [
         "phileas-fogg",
         "bank-robber"
       ],
+      "text": "Fogg's club photograph seems to match the robber's description",
       "weight": 2
     }
   ],

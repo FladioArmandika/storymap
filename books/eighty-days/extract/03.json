@@ -4,16 +4,15 @@
   "narrators": [],
   "dateStart": "10-02",
   "dateEnd": "10-02",
-  "summary": "At the Reform Club, talk of a bank robbery leads Fogg to wager £20,000 he can circle the world in eighty days, leaving that evening.",
+  "summary": "At the Reform Club, talk of a bank robbery leads Fogg to wager £20,000 that he can go round the world in eighty days.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg"
       ],
-      "blurb": "Exact English gentleman betting £20,000 on an eighty-day world tour",
+      "blurb": "Precise gentleman who bets half his fortune on circling the world",
       "onPage": true
     },
     {
@@ -23,7 +22,7 @@
         "Mr. Stuart",
         "Stuart"
       ],
-      "blurb": "Engineer, whist partner; doubts the trip and starts the wager",
+      "blurb": "Engineer, whist partner; first to wager against Fogg",
       "onPage": true
     },
     {
@@ -32,7 +31,7 @@
       "aliases": [
         "Sullivan"
       ],
-      "blurb": "Banker and whist partner who reads the eighty-day estimate",
+      "blurb": "Banker and whist partner; reads the eighty-day estimate",
       "onPage": true
     },
     {
@@ -41,7 +40,7 @@
       "aliases": [
         "Fallentin"
       ],
-      "blurb": "Banker, Fogg's whist partner in the wager",
+      "blurb": "Banker, Fogg's whist partner; accepts the wager",
       "onPage": true
     },
     {
@@ -50,7 +49,7 @@
       "aliases": [
         "Flanagan"
       ],
-      "blurb": "Brewer and whist partner who joins the wager",
+      "blurb": "Brewer and whist partner; accepts the wager",
       "onPage": true
     },
     {
@@ -64,21 +63,28 @@
     },
     {
       "id": "bank-robber",
-      "name": "The bank robber",
+      "name": "The Bank of England robber",
       "aliases": [
         "a gentleman",
         "the thief"
       ],
-      "blurb": "Well-dressed gentleman who stole £55,000 from the Bank of England",
+      "blurb": "Well-dressed gentleman suspected of stealing £55,000 from the Bank",
       "onPage": false
     }
   ],
   "places": [
     {
+      "id": "saville-row",
+      "name": "No. 7, Saville Row",
+      "lat": 51.5107,
+      "lon": -0.1405,
+      "kind": "building"
+    },
+    {
       "id": "reform-club",
       "name": "Reform Club",
       "lat": 51.5065,
-      "lon": -0.1322,
+      "lon": -0.1316,
       "kind": "building"
     },
     {
@@ -92,39 +98,45 @@
   "movements": [
     {
       "character": "phileas-fogg",
-      "place": "reform-club",
+      "place": "saville-row",
       "date": "10-02",
       "order": 1
     },
     {
-      "character": "andrew-stuart",
+      "character": "phileas-fogg",
       "place": "reform-club",
       "date": "10-02",
       "order": 2
     },
     {
-      "character": "john-sullivan",
+      "character": "andrew-stuart",
       "place": "reform-club",
       "date": "10-02",
       "order": 3
     },
     {
-      "character": "samuel-fallentin",
+      "character": "john-sullivan",
       "place": "reform-club",
       "date": "10-02",
       "order": 4
     },
     {
-      "character": "thomas-flanagan",
+      "character": "samuel-fallentin",
       "place": "reform-club",
       "date": "10-02",
       "order": 5
     },
     {
-      "character": "gauthier-ralph",
+      "character": "thomas-flanagan",
       "place": "reform-club",
       "date": "10-02",
       "order": 6
+    },
+    {
+      "character": "gauthier-ralph",
+      "place": "reform-club",
+      "date": "10-02",
+      "order": 7
     }
   ],
   "relationships": [
@@ -132,7 +144,7 @@
       "a": "phileas-fogg",
       "b": "andrew-stuart",
       "type": "rival",
-      "note": "Whist friend; takes the other side of the wager",
+      "note": "Whist friend who wagers against his journey",
       "status": "new"
     },
     {
@@ -146,28 +158,28 @@
       "a": "phileas-fogg",
       "b": "john-sullivan",
       "type": "friend",
-      "note": "Whist friend; bets against him",
+      "note": "Whist partner; bets against him",
       "status": "new"
     },
     {
       "a": "phileas-fogg",
       "b": "thomas-flanagan",
       "type": "friend",
-      "note": "Whist friend; bets against him",
+      "note": "Whist partner; bets against him",
       "status": "new"
     },
     {
       "a": "phileas-fogg",
       "b": "gauthier-ralph",
       "type": "friend",
-      "note": "Whist friend; bets against him",
+      "note": "Whist partner; bets against him",
       "status": "new"
     },
     {
       "a": "gauthier-ralph",
       "b": "bank-robber",
       "type": "prey",
-      "note": "Bank detectives hunt the thief",
+      "note": "Bank director hopes detectives catch the thief",
       "status": "new"
     }
   ],
@@ -178,16 +190,16 @@
       "characters": [
         "phileas-fogg"
       ],
-      "text": "Fogg follows his exact club routine of meals and newspapers",
+      "text": "Fogg walks to the Reform Club and follows his usual routine",
       "weight": 1
     },
     {
-      "date": null,
+      "date": "09-29",
       "place": "bank-of-england",
       "characters": [
         "bank-robber"
       ],
-      "text": "Three days earlier, a gentleman stole £55,000 from the Bank of England",
+      "text": "Gentleman thief steals £55,000 in banknotes from the Bank",
       "weight": 3
     },
     {
@@ -195,24 +207,22 @@
       "place": "reform-club",
       "characters": [
         "phileas-fogg",
-        "andrew-stuart",
         "gauthier-ralph",
-        "john-sullivan",
-        "thomas-flanagan",
-        "samuel-fallentin"
+        "andrew-stuart",
+        "thomas-flanagan"
       ],
-      "text": "Whist players debate the robbery and whether the world has shrunk",
+      "text": "Whist players debate whether the robber can escape",
       "weight": 2
     },
     {
       "date": "10-02",
       "place": "reform-club",
       "characters": [
-        "phileas-fogg",
         "john-sullivan",
+        "phileas-fogg",
         "andrew-stuart"
       ],
-      "text": "Fogg claims the world can be circled in eighty days",
+      "text": "Sullivan reads the Telegraph's eighty-day route round the world",
       "weight": 2
     },
     {
@@ -221,12 +231,12 @@
       "characters": [
         "phileas-fogg",
         "andrew-stuart",
-        "gauthier-ralph",
         "john-sullivan",
+        "samuel-fallentin",
         "thomas-flanagan",
-        "samuel-fallentin"
+        "gauthier-ralph"
       ],
-      "text": "Fogg bets £20,000 he will return by 21 December, 8:45 p.m.",
+      "text": "Fogg bets £20,000 he will circle the world in eighty days",
       "weight": 3
     },
     {
@@ -235,8 +245,8 @@
       "characters": [
         "phileas-fogg"
       ],
-      "text": "Fogg plans to take the 8:45 Dover train that evening",
-      "weight": 2
+      "text": "Fogg will take the 8:45 Dover train; due back 21 December",
+      "weight": 3
     },
     {
       "date": "10-02",
@@ -245,11 +255,9 @@
         "phileas-fogg",
         "andrew-stuart",
         "samuel-fallentin",
-        "thomas-flanagan",
-        "john-sullivan",
-        "gauthier-ralph"
+        "thomas-flanagan"
       ],
-      "text": "Fogg calmly goes on playing whist after signing the wager",
+      "text": "Fogg calmly continues the whist game",
       "weight": 1
     }
   ],

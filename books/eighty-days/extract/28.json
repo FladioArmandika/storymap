@@ -4,39 +4,29 @@
   "narrators": [],
   "dateStart": "12-06",
   "dateEnd": "12-07",
-  "summary": "Aouda spots Colonel Proctor aboard; Fix keeps Fogg busy at whist; the train races at full speed over Medicine Bow's failing bridge.",
+  "summary": "Aouda spots Colonel Proctor aboard; whist keeps Fogg seated while the train races over the failing Medicine Bow bridge, which then collapses.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
         "Mr. Fogg",
+        "her protector",
         "my master",
         "sir"
       ],
-      "blurb": "Wagering gentleman racing east; absorbed in whist on the train",
+      "blurb": "Calm traveller, absorbed in whist on the train",
       "onPage": true
     },
     {
       "id": "passepartout",
       "name": "Jean Passepartout",
       "aliases": [
-        "Passepartout",
         "the poor fellow",
         "the worthy Frenchman",
         "this fellow"
       ],
-      "blurb": "Fogg's valet, ignored when he suggests crossing the bridge on foot",
-      "onPage": true
-    },
-    {
-      "id": "suttee-widow",
-      "name": "Aouda",
-      "aliases": [
-        "madam",
-        "the young woman"
-      ],
-      "blurb": "Rescued Parsee widow, unknowingly falling in love with Fogg",
+      "blurb": "Fogg's valet; his prudent idea is ignored",
       "onPage": true
     },
     {
@@ -46,7 +36,17 @@
         "Mr. Fix",
         "the detective"
       ],
-      "blurb": "Detective who wants Fogg back in Europe alive; skilled whist player",
+      "blurb": "Detective now determined to get Fogg back to Europe",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "madam",
+        "the young woman"
+      ],
+      "blurb": "Rescued widow, secretly growing to love Fogg",
       "onPage": true
     },
     {
@@ -57,7 +57,7 @@
         "the colonel",
         "this confounded American"
       ],
-      "blurb": "Insolent rioter from San Francisco, by chance on Fogg's train",
+      "blurb": "Insolent American who insulted Fogg, riding the same train",
       "onPage": true
     },
     {
@@ -67,35 +67,7 @@
         "a true Yankee",
         "the engineer"
       ],
-      "blurb": "Train engineer who drives full speed over the shaky bridge",
-      "onPage": true
-    },
-    {
-      "id": "train-conductor-pacific",
-      "name": "Train conductor",
-      "aliases": [
-        "the conductor"
-      ],
-      "blurb": "Conductor who telegraphs Omaha for a relief train",
-      "onPage": true
-    },
-    {
-      "id": "medicine-bow-signalman",
-      "name": "Signal-man",
-      "aliases": [
-        "the signal-man"
-      ],
-      "blurb": "Sent to warn that the Medicine Bow bridge is unsafe",
-      "onPage": true
-    },
-    {
-      "id": "train-passengers",
-      "name": "Train passengers",
-      "aliases": [
-        "the American",
-        "the passengers"
-      ],
-      "blurb": "Passengers who back the engineer's reckless plan",
+      "blurb": "Train engineer who speeds across the shaky bridge",
       "onPage": true
     }
   ],
@@ -104,7 +76,7 @@
       "id": "new-york-train",
       "name": "Train to New York",
       "lat": 41.88,
-      "lon": -106.25,
+      "lon": -106.22,
       "kind": "vehicle"
     },
     {
@@ -117,21 +89,21 @@
     {
       "id": "weber-river",
       "name": "Weber River",
-      "lat": 41.14,
-      "lon": -111.92,
+      "lat": 41.13,
+      "lon": -111.9,
       "kind": "landmark"
     },
     {
       "id": "fort-bridger",
       "name": "Fort Bridger station",
-      "lat": 41.317,
+      "lat": 41.316,
       "lon": -110.388,
       "kind": "town"
     },
     {
       "id": "green-river-station",
       "name": "Green River station",
-      "lat": 41.528,
+      "lat": 41.529,
       "lon": -109.466,
       "kind": "town"
     },
@@ -139,28 +111,28 @@
       "id": "bridger-pass",
       "name": "Bridger Pass",
       "lat": 41.43,
-      "lon": -107.5,
+      "lon": -107.33,
       "kind": "landmark"
     },
     {
       "id": "fort-halleck",
       "name": "Fort Halleck",
-      "lat": 41.66,
-      "lon": -106.43,
+      "lat": 41.64,
+      "lon": -106.6,
       "kind": "building"
     },
     {
       "id": "medicine-bow-bridge",
       "name": "Medicine Bow suspension bridge",
-      "lat": 41.89,
+      "lat": 41.88,
       "lon": -106.22,
       "kind": "landmark"
     },
     {
       "id": "medicine-bow",
       "name": "Medicine Bow",
-      "lat": 41.896,
-      "lon": -106.2,
+      "lat": 41.897,
+      "lon": -106.204,
       "kind": "town"
     }
   ],
@@ -178,13 +150,13 @@
       "order": 2
     },
     {
-      "character": "suttee-widow",
+      "character": "fix",
       "place": "weber-river",
       "date": "12-06",
       "order": 3
     },
     {
-      "character": "fix",
+      "character": "suttee-widow",
       "place": "weber-river",
       "date": "12-06",
       "order": 4
@@ -202,68 +174,68 @@
       "order": 6
     },
     {
-      "character": "phileas-fogg",
-      "place": "green-river-station",
-      "date": "12-07",
+      "character": "fix",
+      "place": "fort-bridger",
+      "date": "12-06",
       "order": 7
     },
     {
-      "character": "passepartout",
-      "place": "green-river-station",
-      "date": "12-07",
+      "character": "suttee-widow",
+      "place": "fort-bridger",
+      "date": "12-06",
       "order": 8
     },
     {
-      "character": "suttee-widow",
+      "character": "phileas-fogg",
       "place": "green-river-station",
       "date": "12-07",
       "order": 9
     },
     {
-      "character": "fix",
+      "character": "passepartout",
       "place": "green-river-station",
       "date": "12-07",
       "order": 10
     },
     {
-      "character": "stamp-proctor",
+      "character": "fix",
       "place": "green-river-station",
       "date": "12-07",
       "order": 11
     },
     {
-      "character": "phileas-fogg",
-      "place": "bridger-pass",
+      "character": "suttee-widow",
+      "place": "green-river-station",
       "date": "12-07",
       "order": 12
     },
     {
-      "character": "phileas-fogg",
-      "place": "fort-halleck",
+      "character": "stamp-proctor",
+      "place": "green-river-station",
       "date": "12-07",
       "order": 13
     },
     {
       "character": "phileas-fogg",
-      "place": "new-york-train",
+      "place": "bridger-pass",
       "date": "12-07",
       "order": 14
     },
     {
-      "character": "suttee-widow",
-      "place": "new-york-train",
+      "character": "passepartout",
+      "place": "bridger-pass",
       "date": "12-07",
       "order": 15
     },
     {
       "character": "fix",
-      "place": "new-york-train",
+      "place": "bridger-pass",
       "date": "12-07",
       "order": 16
     },
     {
-      "character": "passepartout",
-      "place": "medicine-bow-bridge",
+      "character": "suttee-widow",
+      "place": "bridger-pass",
       "date": "12-07",
       "order": 17
     },
@@ -274,43 +246,43 @@
       "order": 18
     },
     {
-      "character": "engineer-forster",
+      "character": "passepartout",
       "place": "medicine-bow-bridge",
       "date": "12-07",
       "order": 19
     },
     {
-      "character": "train-conductor-pacific",
+      "character": "engineer-forster",
       "place": "medicine-bow-bridge",
       "date": "12-07",
       "order": 20
     },
     {
-      "character": "medicine-bow-signalman",
-      "place": "medicine-bow-bridge",
+      "character": "phileas-fogg",
+      "place": "new-york-train",
       "date": "12-07",
       "order": 21
     },
     {
-      "character": "train-passengers",
-      "place": "medicine-bow-bridge",
+      "character": "suttee-widow",
+      "place": "new-york-train",
       "date": "12-07",
       "order": 22
+    },
+    {
+      "character": "fix",
+      "place": "new-york-train",
+      "date": "12-07",
+      "order": 23
     },
     {
       "character": "phileas-fogg",
       "place": "medicine-bow",
       "date": "12-07",
-      "order": 23
-    },
-    {
-      "character": "passepartout",
-      "place": "medicine-bow",
-      "date": "12-07",
       "order": 24
     },
     {
-      "character": "suttee-widow",
+      "character": "passepartout",
       "place": "medicine-bow",
       "date": "12-07",
       "order": 25
@@ -322,17 +294,29 @@
       "order": 26
     },
     {
-      "character": "stamp-proctor",
+      "character": "suttee-widow",
       "place": "medicine-bow",
       "date": "12-07",
       "order": 27
+    },
+    {
+      "character": "stamp-proctor",
+      "place": "medicine-bow",
+      "date": "12-07",
+      "order": 28
+    },
+    {
+      "character": "engineer-forster",
+      "place": "medicine-bow",
+      "date": "12-07",
+      "order": 29
     }
   ],
   "relationships": [
     {
       "a": "suttee-widow",
       "b": "phileas-fogg",
-      "type": "suitor",
+      "type": "friend",
       "note": "Her gratitude is unknowingly becoming love",
       "status": "changed"
     },
@@ -340,58 +324,46 @@
       "a": "phileas-fogg",
       "b": "stamp-proctor",
       "type": "enemy",
-      "note": "Fogg vows to call Proctor to account",
+      "note": "Fogg means to call Proctor to account",
       "status": "ongoing"
     },
     {
       "a": "fix",
       "b": "stamp-proctor",
       "type": "enemy",
-      "note": "Fix wants to settle Proctor's insult himself",
+      "note": "Fix vows to settle with Proctor first",
       "status": "new"
+    },
+    {
+      "a": "fix",
+      "b": "phileas-fogg",
+      "type": "ally",
+      "note": "Would do anything to get Fogg to Europe",
+      "status": "ongoing"
     },
     {
       "a": "fix",
       "b": "passepartout",
       "type": "ally",
-      "note": "Plot together to keep Fogg from Proctor",
-      "status": "ongoing"
-    },
-    {
-      "a": "fix",
-      "b": "phileas-fogg",
-      "type": "prey",
-      "note": "Fix will do anything to get Fogg to Europe",
+      "note": "Conspire to keep Fogg inside the car",
       "status": "ongoing"
     },
     {
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Hides the bridge danger from his master",
+      "note": "Shields his master from Proctor and bad news",
       "status": "ongoing"
     },
     {
-      "a": "stamp-proctor",
-      "b": "passepartout",
+      "a": "passepartout",
+      "b": "stamp-proctor",
       "type": "rival",
-      "note": "Proctor taunts Passepartout as afraid",
+      "note": "Proctor goads him into accepting the risk",
       "status": "new"
     }
   ],
   "events": [
-    {
-      "date": "12-06",
-      "place": "fort-bridger",
-      "characters": [
-        "phileas-fogg",
-        "passepartout",
-        "suttee-widow",
-        "fix"
-      ],
-      "text": "Train climbs through the Wahsatch region and reaches Fort Bridger",
-      "weight": 1
-    },
     {
       "date": "12-07",
       "place": "green-river-station",
@@ -399,7 +371,7 @@
         "suttee-widow",
         "stamp-proctor"
       ],
-      "text": "Aouda recognises Colonel Proctor on the platform at Green River",
+      "text": "Aouda spots Colonel Proctor among passengers at Green River",
       "weight": 3
     },
     {
@@ -419,23 +391,20 @@
       "characters": [
         "fix",
         "phileas-fogg",
-        "suttee-widow",
-        "passepartout"
+        "suttee-widow"
       ],
-      "text": "Fix starts a whist game to keep Fogg in the car",
+      "text": "Fix proposes whist to keep Fogg absorbed in the car",
       "weight": 2
     },
     {
       "date": "12-07",
       "place": "medicine-bow-bridge",
       "characters": [
-        "medicine-bow-signalman",
-        "train-conductor-pacific",
         "passepartout",
         "stamp-proctor"
       ],
-      "text": "Signal-man stops the train: Medicine Bow bridge is too shaky",
-      "weight": 3
+      "text": "Red signal stops train: Medicine Bow bridge too shaky to cross",
+      "weight": 2
     },
     {
       "date": "12-07",
@@ -443,10 +412,9 @@
       "characters": [
         "engineer-forster",
         "stamp-proctor",
-        "train-passengers",
         "passepartout"
       ],
-      "text": "Forster proposes crossing at full speed; Passepartout's prudent idea is ignored",
+      "text": "Engineer Forster proposes crossing at full speed; passengers ignore Passepartout's idea",
       "weight": 2
     },
     {
@@ -456,11 +424,11 @@
         "engineer-forster",
         "phileas-fogg",
         "passepartout",
-        "suttee-widow",
         "fix",
+        "suttee-widow",
         "stamp-proctor"
       ],
-      "text": "Train leaps the bridge at full speed; the bridge collapses behind",
+      "text": "Train leaps the bridge at full speed; bridge collapses behind it",
       "weight": 3
     }
   ],

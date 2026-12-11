@@ -4,17 +4,16 @@
   "narrators": [],
   "dateStart": "10-02",
   "dateEnd": "10-02",
-  "summary": "The precise, mysterious Phileas Fogg dismisses his valet James Forster and hires the Frenchman Jean Passepartout at his Saville Row house.",
+  "summary": "The precise, mysterious Phileas Fogg dismisses his servant James Forster and hires the Frenchman Jean Passepartout at his Saville Row house.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
         "Monsieur Phileas Fogg",
-        "Mr. Fogg",
-        "monsieur"
+        "Mr. Fogg"
       ],
-      "blurb": "Rich, taciturn, exacting English gentleman of the Reform Club",
+      "blurb": "Rich, taciturn, exacting Reform Club member living in Saville Row",
       "onPage": true
     },
     {
@@ -25,14 +24,14 @@
         "John",
         "Passepartout"
       ],
-      "blurb": "Fogg's new French valet, former acrobat and Paris fireman",
+      "blurb": "Frenchman of thirty, ex-acrobat and fireman, Fogg's new valet",
       "onPage": true
     },
     {
       "id": "james-forster",
       "name": "James Forster",
       "aliases": [],
-      "blurb": "Fogg's dismissed servant; shaving water two degrees too cold",
+      "blurb": "Fogg's servant, dismissed over shaving water two degrees too cool",
       "onPage": true
     }
   ],
@@ -40,7 +39,7 @@
     {
       "id": "saville-row",
       "name": "No. 7, Saville Row",
-      "lat": 51.5112,
+      "lat": 51.5107,
       "lon": -0.1405,
       "kind": "building"
     },
@@ -48,7 +47,7 @@
       "id": "reform-club",
       "name": "Reform Club",
       "lat": 51.5065,
-      "lon": -0.1322,
+      "lon": -0.1316,
       "kind": "building"
     }
   ],
@@ -83,67 +82,66 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Hired as Fogg's valet at 11:29 a.m.",
+      "note": "Hired as Fogg's valet",
       "status": "new"
     },
     {
       "a": "james-forster",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Dismissed over shaving water temperature",
+      "note": "Dismissed for shaving water at wrong temperature",
       "status": "changed"
     }
   ],
   "events": [
     {
-      "text": "Fogg's precise, solitary routine and Reform Club life described",
-      "place": "saville-row",
       "date": null,
+      "place": "reform-club",
       "characters": [
         "phileas-fogg"
       ],
+      "text": "Fogg keeps a rigidly fixed routine at the Reform Club",
       "weight": 1
     },
     {
-      "text": "Fogg dismisses James Forster for shaving water at 84°F, not 86°F",
-      "place": "saville-row",
       "date": "10-02",
+      "place": "saville-row",
       "characters": [
         "phileas-fogg",
         "james-forster"
       ],
+      "text": "Fogg dismisses James Forster over shaving water two degrees too cool",
       "weight": 2
     },
     {
-      "text": "Passepartout arrives and recounts his varied past trades",
-      "place": "saville-row",
       "date": "10-02",
+      "place": "saville-row",
       "characters": [
         "passepartout",
-        "phileas-fogg",
-        "james-forster"
+        "phileas-fogg"
       ],
+      "text": "Passepartout describes his past trades and his hope for a quiet life",
       "weight": 2
     },
     {
-      "text": "Fogg hires Passepartout, noting his watch is four minutes slow",
-      "place": "saville-row",
       "date": "10-02",
+      "place": "saville-row",
       "characters": [
         "phileas-fogg",
         "passepartout"
       ],
+      "text": "Fogg hires Passepartout at 11:29 a.m. and says his watch is slow",
       "weight": 3
     },
     {
-      "text": "Fogg leaves for the Reform; Passepartout left alone in the house",
-      "place": "saville-row",
       "date": "10-02",
+      "place": "saville-row",
       "characters": [
         "phileas-fogg",
-        "passepartout",
-        "james-forster"
+        "james-forster",
+        "passepartout"
       ],
+      "text": "Fogg leaves for the club; Forster departs; Passepartout is left alone",
       "weight": 1
     }
   ],

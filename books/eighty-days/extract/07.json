@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "10-09",
   "dateEnd": "10-09",
-  "summary": "At the Suez consulate Fogg gets his passport visaed while Fix watches him; Fix then goes after Passepartout as Fogg checks his schedule aboard.",
+  "summary": "Fogg has his passport visaed at the Suez consulate while Fix watches him, then returns to the Mongolia and checks his itinerary.",
   "characters": [
     {
       "id": "fix",
@@ -13,17 +13,17 @@
         "Mr. Fix",
         "the detective"
       ],
-      "blurb": "English detective convinced Fogg is the bank robber",
+      "blurb": "Detective convinced Fogg is the bank robber; wants him held",
       "onPage": true
     },
     {
-      "id": "british-consul-suez",
+      "id": "british-consul",
       "name": "British consul at Suez",
       "aliases": [
         "consul",
         "the consul"
       ],
-      "blurb": "British consul at Suez; visas Fogg's passport, finds him honest",
+      "blurb": "British consul at Suez; visas Fogg's passport, thinks him honest",
       "onPage": true
     },
     {
@@ -31,12 +31,11 @@
       "name": "Phileas Fogg",
       "aliases": [
         "Mr. Fogg",
-        "Mr. Phileas Fogg",
         "his master",
-        "the stranger",
-        "this phlegmatic gentleman"
+        "phlegmatic gentleman",
+        "the stranger"
       ],
-      "blurb": "English gentleman racing round the world, suspected by Fix",
+      "blurb": "Methodical gentleman travelling the world, suspected by Fix of robbery",
       "onPage": true
     },
     {
@@ -44,20 +43,30 @@
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
+        "a Frenchman",
         "the servant"
       ],
-      "blurb": "Fogg's French valet, now sought out by Fix",
+      "blurb": "Fogg's French valet, Fix's next target for questioning",
+      "onPage": true
+    },
+    {
+      "id": "mongolia-passenger",
+      "name": "Passenger from the Mongolia",
+      "aliases": [
+        "the servant whom Fix had met on the quay"
+      ],
+      "blurb": "Servant seeking a visa; turns out to be Passepartout",
       "onPage": true
     },
     {
       "id": "bank-robber",
-      "name": "The bank robber",
+      "name": "The Bank of England robber",
       "aliases": [
         "my man",
         "the rascal",
         "the robber"
       ],
-      "blurb": "Thief of £55,000 from the Bank of England",
+      "blurb": "Gentleman thief Fix believes is Fogg",
       "onPage": false
     }
   ],
@@ -65,166 +74,207 @@
     {
       "id": "suez-quay",
       "name": "Suez quay",
-      "lat": 29.958,
-      "lon": 32.553,
+      "lat": 29.955,
+      "lon": 32.555,
       "kind": "landmark"
     },
     {
       "id": "british-consulate-suez",
       "name": "British consulate, Suez",
-      "lat": 29.9675,
-      "lon": 32.5505,
+      "lat": 29.966,
+      "lon": 32.549,
       "kind": "building"
     },
     {
       "id": "mongolia",
       "name": "Mongolia (steamer)",
-      "lat": 29.955,
+      "lat": 29.94,
       "lon": 32.56,
       "kind": "ship"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    },
+    {
+      "id": "turin",
+      "name": "Turin",
+      "lat": 45.0703,
+      "lon": 7.6869,
+      "kind": "city"
+    },
+    {
+      "id": "brindisi",
+      "name": "Brindisi",
+      "lat": 40.6327,
+      "lon": 17.9418,
+      "kind": "city"
     }
   ],
   "movements": [
     {
-      "character": "fix",
-      "place": "suez-quay",
-      "date": "10-09",
+      "character": "phileas-fogg",
+      "place": "paris",
+      "date": "10-03",
       "order": 1
     },
     {
-      "character": "fix",
-      "place": "british-consulate-suez",
-      "date": "10-09",
+      "character": "passepartout",
+      "place": "paris",
+      "date": "10-03",
       "order": 2
     },
     {
-      "character": "british-consul-suez",
-      "place": "british-consulate-suez",
-      "date": "10-09",
+      "character": "phileas-fogg",
+      "place": "turin",
+      "date": "10-04",
       "order": 3
     },
     {
-      "character": "phileas-fogg",
-      "place": "british-consulate-suez",
-      "date": "10-09",
+      "character": "passepartout",
+      "place": "turin",
+      "date": "10-04",
       "order": 4
     },
     {
-      "character": "passepartout",
-      "place": "british-consulate-suez",
-      "date": "10-09",
+      "character": "phileas-fogg",
+      "place": "brindisi",
+      "date": "10-05",
       "order": 5
     },
     {
-      "character": "phileas-fogg",
-      "place": "suez-quay",
-      "date": "10-09",
+      "character": "passepartout",
+      "place": "brindisi",
+      "date": "10-05",
       "order": 6
     },
     {
-      "character": "passepartout",
-      "place": "suez-quay",
+      "character": "fix",
+      "place": "british-consulate-suez",
       "date": "10-09",
       "order": 7
     },
     {
       "character": "phileas-fogg",
-      "place": "mongolia",
+      "place": "british-consulate-suez",
       "date": "10-09",
       "order": 8
+    },
+    {
+      "character": "passepartout",
+      "place": "british-consulate-suez",
+      "date": "10-09",
+      "order": 9
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 10
+    },
+    {
+      "character": "passepartout",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 11
+    },
+    {
+      "character": "phileas-fogg",
+      "place": "mongolia",
+      "date": "10-09",
+      "order": 12
+    },
+    {
+      "character": "fix",
+      "place": "suez-quay",
+      "date": "10-09",
+      "order": 13
     }
   ],
   "relationships": [
     {
-      "a": "fix",
-      "b": "phileas-fogg",
-      "type": "prey",
-      "note": "Fix suspects Fogg is the robber, plans arrest",
-      "status": "new"
-    },
-    {
-      "a": "fix",
-      "b": "british-consul-suez",
-      "type": "colleague",
-      "note": "Fix asks consul not to visa the passport",
-      "status": "ongoing"
-    },
-    {
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Fogg names him his French servant",
+      "note": "Fogg names him as his French servant",
       "status": "ongoing"
     },
     {
       "a": "fix",
-      "b": "passepartout",
+      "b": "phileas-fogg",
       "type": "prey",
-      "note": "Fix goes to question the talkative servant",
-      "status": "new"
+      "note": "Fix wants Fogg held until a warrant arrives",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "british-consul",
+      "type": "colleague",
+      "note": "Consul refuses to block a genuine passport",
+      "status": "ongoing"
     }
   ],
   "events": [
     {
-      "text": "Fix tells the consul his man is aboard the Mongolia",
-      "place": "british-consulate-suez",
       "date": "10-09",
+      "place": "british-consulate-suez",
       "characters": [
         "fix",
-        "british-consul-suez"
+        "british-consul"
       ],
+      "text": "Fix tells the consul his man is aboard; asks him to refuse visa",
       "weight": 2
     },
     {
-      "text": "Fogg and Passepartout arrive; consul visas Fogg's passport",
-      "place": "british-consulate-suez",
       "date": "10-09",
+      "place": "british-consulate-suez",
       "characters": [
         "phileas-fogg",
         "passepartout",
-        "british-consul-suez",
+        "british-consul",
         "fix"
       ],
+      "text": "Fogg has his passport visaed to prove he came by Suez",
       "weight": 3
     },
     {
-      "text": "Consul thinks Fogg honest; Fix insists he matches robber's description",
-      "place": "british-consulate-suez",
       "date": "10-09",
+      "place": "british-consulate-suez",
       "characters": [
         "fix",
-        "british-consul-suez"
+        "british-consul"
       ],
+      "text": "Consul thinks Fogg honest but concedes he matches the description",
       "weight": 2
     },
     {
-      "text": "Fix sets off to question Passepartout",
-      "place": "british-consulate-suez",
       "date": "10-09",
+      "place": "suez-quay",
       "characters": [
         "fix"
       ],
+      "text": "Fix sets off to question the talkative French servant",
       "weight": 2
     },
     {
-      "text": "Fogg returns to the Mongolia; notebook shows him exactly on schedule",
-      "place": "mongolia",
       "date": "10-09",
+      "place": "mongolia",
       "characters": [
         "phileas-fogg"
       ],
+      "text": "Fogg's notebook shows him exactly on schedule after six and a half days",
       "weight": 2
-    },
-    {
-      "text": "Fogg breakfasts in his cabin, not bothering to see Suez",
-      "place": "mongolia",
-      "date": "10-09",
-      "characters": [
-        "phileas-fogg"
-      ],
-      "weight": 1
     }
   ],
   "states": [],
-  "reveals": []
+  "reveals": [
+    {
+      "from": "mongolia-passenger",
+      "into": "passepartout",
+      "text": "The servant Fix met on the quay is Passepartout."
+    }
+  ]
 }

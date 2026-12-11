@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "10-02",
   "dateEnd": "10-02",
-  "summary": "Left alone at Saville Row, Passepartout looks over Fogg's orderly house and timetable and decides he has found the regular master he wanted.",
+  "summary": "Left alone at Saville Row, Passepartout inspects the orderly house, finds Fogg's strict daily timetable, and happily decides he has found his ideal master.",
   "characters": [
     {
       "id": "passepartout",
@@ -12,7 +12,7 @@
       "aliases": [
         "Passepartout"
       ],
-      "blurb": "Fogg's new French valet, seeking a quiet, regular master",
+      "blurb": "Parisian valet craving a quiet, regular household; Fogg's new servant",
       "onPage": true
     },
     {
@@ -21,16 +21,14 @@
       "aliases": [
         "Mr. Fogg"
       ],
-      "blurb": "Exact, solitary English gentleman, about forty, as regular as clockwork",
+      "blurb": "About forty, calm, exact as a chronometer; lives alone",
       "onPage": false
     },
     {
       "id": "lord-longferry",
       "name": "Lord Longferry",
-      "aliases": [
-        "young Lord Longferry"
-      ],
-      "blurb": "Passepartout's former master, a hard-drinking young MP",
+      "aliases": [],
+      "blurb": "Young dissipated MP, Passepartout's previous master",
       "onPage": false
     }
   ],
@@ -38,15 +36,8 @@
     {
       "id": "saville-row",
       "name": "No. 7, Saville Row",
-      "lat": 51.5112,
+      "lat": 51.5107,
       "lon": -0.1405,
-      "kind": "building"
-    },
-    {
-      "id": "reform-club",
-      "name": "Reform Club",
-      "lat": 51.5065,
-      "lon": -0.1322,
       "kind": "building"
     }
   ],
@@ -63,14 +54,14 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Passepartout is pleased to serve his machine-like master",
+      "note": "New valet delighted with his methodical master",
       "status": "ongoing"
     },
     {
       "a": "passepartout",
       "b": "lord-longferry",
       "type": "servant",
-      "note": "Former valet; left over the lord's drunken nights",
+      "note": "Former master; Passepartout left after remonstrating",
       "status": "new"
     }
   ],
@@ -82,7 +73,7 @@
         "passepartout",
         "phileas-fogg"
       ],
-      "text": "Passepartout thinks over his new master's precise, composed character",
+      "text": "Passepartout reflects on Fogg's composure and perfect exactitude",
       "weight": 1
     },
     {
@@ -92,7 +83,7 @@
         "passepartout",
         "lord-longferry"
       ],
-      "text": "Passepartout's past: ten English houses, last with the dissolute Lord Longferry",
+      "text": "Passepartout left Lord Longferry's service over his drunken nights",
       "weight": 1
     },
     {
@@ -101,7 +92,7 @@
       "characters": [
         "passepartout"
       ],
-      "text": "Passepartout looks over the house from cellar to garret",
+      "text": "Passepartout inspects the house from cellar to garret",
       "weight": 2
     },
     {
@@ -111,17 +102,16 @@
         "passepartout",
         "phileas-fogg"
       ],
-      "text": "He finds a card giving the house's daily timetable to the minute",
+      "text": "He finds a card listing Fogg's exact daily routine",
       "weight": 2
     },
     {
       "date": "10-02",
       "place": "saville-row",
       "characters": [
-        "passepartout",
-        "phileas-fogg"
+        "passepartout"
       ],
-      "text": "Passepartout happily decides he will get on with his machine-like master",
+      "text": "Passepartout joyfully decides he has found his ideal master",
       "weight": 2
     }
   ],

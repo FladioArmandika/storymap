@@ -4,16 +4,15 @@
   "narrators": [],
   "dateStart": "10-22",
   "dateEnd": "10-23",
-  "summary": "Riding Kiouni through Bundelcund forests, the travellers see a suttee procession taking a drugged young widow to be burned; Fogg proposes rescuing her.",
+  "summary": "Crossing Bundelcund by elephant, the travellers secretly watch a suttee procession; Fogg proposes rescuing the drugged young widow.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg"
       ],
-      "blurb": "Impassive Englishman racing round the world; resolves to save a widow",
+      "blurb": "Impassive gentleman racing round the world; resolves to save a widow",
       "onPage": true
     },
     {
@@ -21,10 +20,9 @@
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
-        "the worthy fellow",
         "the worthy servant"
       ],
-      "blurb": "Fogg's cheerful French valet, fond of Kiouni",
+      "blurb": "Fogg's cheerful French valet, riding the elephant's back",
       "onPage": true
     },
     {
@@ -40,23 +38,22 @@
     },
     {
       "id": "parsee-guide",
-      "name": "Young Parsee",
+      "name": "Young Parsee guide",
       "aliases": [
         "the Parsee",
         "the guide"
       ],
-      "blurb": "Elephant driver guiding them through Bundelcund forests",
+      "blurb": "Guide who knows the local paths and the suttee affair",
       "onPage": true
     },
     {
       "id": "kiouni",
       "name": "Kiouni",
       "aliases": [
-        "the animal",
         "the beast",
         "the elephant"
       ],
-      "blurb": "Tireless elephant carrying the travellers toward Allahabad",
+      "blurb": "Tireless elephant carrying the party toward Allahabad",
       "onPage": true
     },
     {
@@ -64,33 +61,32 @@
       "name": "Young widow",
       "aliases": [
         "the poor wretch",
-        "the woman",
-        "the wretched creature"
+        "the wretched creature",
+        "the young woman"
       ],
-      "blurb": "Drugged, jewelled young widow to be burned at dawn",
+      "blurb": "Drugged young widow to be burned at dawn against her will",
       "onPage": true
     },
     {
-      "id": "dead-rajah",
+      "id": "bundelcund-rajah",
       "name": "Rajah of Bundelcund",
       "aliases": [
         "her husband",
         "the corpse",
         "the prince"
       ],
-      "blurb": "Dead independent rajah, borne on a palanquin",
+      "blurb": "Dead independent rajah, the widow's husband",
       "onPage": true
     },
     {
-      "id": "brahmins",
-      "name": "Brahmin procession",
+      "id": "suttee-brahmins",
+      "name": "Brahmins of the suttee procession",
       "aliases": [
         "the Brahmins",
-        "the fakirs",
-        "the guards",
-        "the priests"
+        "the priests",
+        "the procession"
       ],
-      "blurb": "Priests, fakirs and guards taking the widow to sacrifice",
+      "blurb": "Priests, fakirs and guards leading the widow to sacrifice",
       "onPage": true
     }
   ],
@@ -98,43 +94,43 @@
     {
       "id": "kholby",
       "name": "Kholby",
-      "lat": 23.3,
-      "lon": 80.2,
+      "lat": 25.3,
+      "lon": 81.1,
       "kind": "town"
     },
     {
       "id": "vindhia-mountains",
       "name": "Vindhia Mountains",
-      "lat": 24,
-      "lon": 80.5,
+      "lat": 24.8,
+      "lon": 80.6,
       "kind": "region"
     },
     {
       "id": "ruined-bungalow",
-      "name": "Ruined bungalow",
-      "lat": 24.3,
-      "lon": 80.6,
+      "name": "Ruined bungalow, northern Vindhias",
+      "lat": 25.05,
+      "lon": 80.75,
       "kind": "building"
     },
     {
       "id": "kallenger",
       "name": "Kallenger",
       "lat": 25,
-      "lon": 80.48,
+      "lon": 80.49,
       "kind": "town"
     },
     {
       "id": "bundelcund-forest",
       "name": "Forest near Allahabad",
       "lat": 25.3,
-      "lon": 81.6,
-      "kind": "landmark"
+      "lon": 81.7,
+      "kind": "region"
     },
     {
-      "id": "pagoda-of-pillaji",
+      "id": "pillaji-pagoda",
       "name": "Pagoda of Pillaji",
       "lat": 25.32,
-      "lon": 81.63,
+      "lon": 81.72,
       "kind": "building"
     },
     {
@@ -178,111 +174,159 @@
     },
     {
       "character": "phileas-fogg",
-      "place": "ruined-bungalow",
+      "place": "vindhia-mountains",
       "date": "10-22",
       "order": 6
     },
     {
       "character": "passepartout",
-      "place": "ruined-bungalow",
+      "place": "vindhia-mountains",
       "date": "10-22",
       "order": 7
     },
     {
       "character": "brigadier-general",
-      "place": "ruined-bungalow",
+      "place": "vindhia-mountains",
       "date": "10-22",
       "order": 8
     },
     {
       "character": "parsee-guide",
-      "place": "ruined-bungalow",
+      "place": "vindhia-mountains",
       "date": "10-22",
       "order": 9
     },
     {
       "character": "kiouni",
-      "place": "ruined-bungalow",
+      "place": "vindhia-mountains",
       "date": "10-22",
       "order": 10
     },
     {
       "character": "phileas-fogg",
-      "place": "kallenger",
-      "date": "10-23",
+      "place": "ruined-bungalow",
+      "date": "10-22",
       "order": 11
     },
     {
       "character": "passepartout",
-      "place": "kallenger",
-      "date": "10-23",
+      "place": "ruined-bungalow",
+      "date": "10-22",
       "order": 12
     },
     {
       "character": "brigadier-general",
-      "place": "kallenger",
-      "date": "10-23",
+      "place": "ruined-bungalow",
+      "date": "10-22",
       "order": 13
     },
     {
       "character": "parsee-guide",
-      "place": "kallenger",
-      "date": "10-23",
+      "place": "ruined-bungalow",
+      "date": "10-22",
       "order": 14
     },
     {
       "character": "kiouni",
-      "place": "kallenger",
-      "date": "10-23",
+      "place": "ruined-bungalow",
+      "date": "10-22",
       "order": 15
     },
     {
       "character": "phileas-fogg",
-      "place": "bundelcund-forest",
+      "place": "kallenger",
       "date": "10-23",
       "order": 16
     },
     {
       "character": "passepartout",
-      "place": "bundelcund-forest",
+      "place": "kallenger",
       "date": "10-23",
       "order": 17
     },
     {
       "character": "brigadier-general",
-      "place": "bundelcund-forest",
+      "place": "kallenger",
       "date": "10-23",
       "order": 18
     },
     {
       "character": "parsee-guide",
-      "place": "bundelcund-forest",
+      "place": "kallenger",
       "date": "10-23",
       "order": 19
     },
     {
       "character": "kiouni",
-      "place": "bundelcund-forest",
+      "place": "kallenger",
       "date": "10-23",
       "order": 20
     },
     {
-      "character": "brahmins",
+      "character": "phileas-fogg",
       "place": "bundelcund-forest",
       "date": "10-23",
       "order": 21
     },
     {
-      "character": "suttee-widow",
+      "character": "passepartout",
       "place": "bundelcund-forest",
       "date": "10-23",
       "order": 22
     },
     {
-      "character": "dead-rajah",
+      "character": "brigadier-general",
       "place": "bundelcund-forest",
       "date": "10-23",
       "order": 23
+    },
+    {
+      "character": "parsee-guide",
+      "place": "bundelcund-forest",
+      "date": "10-23",
+      "order": 24
+    },
+    {
+      "character": "kiouni",
+      "place": "bundelcund-forest",
+      "date": "10-23",
+      "order": 25
+    },
+    {
+      "character": "suttee-widow",
+      "place": "bundelcund-forest",
+      "date": "10-23",
+      "order": 26
+    },
+    {
+      "character": "suttee-brahmins",
+      "place": "bundelcund-forest",
+      "date": "10-23",
+      "order": 27
+    },
+    {
+      "character": "bundelcund-rajah",
+      "place": "bundelcund-forest",
+      "date": "10-23",
+      "order": 28
+    },
+    {
+      "character": "suttee-widow",
+      "place": "pillaji-pagoda",
+      "date": "10-23",
+      "order": 29
+    },
+    {
+      "character": "suttee-brahmins",
+      "place": "pillaji-pagoda",
+      "date": "10-23",
+      "order": 30
+    },
+    {
+      "character": "bundelcund-rajah",
+      "place": "pillaji-pagoda",
+      "date": "10-23",
+      "order": 31
     }
   ],
   "relationships": [
@@ -290,49 +334,42 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Valet travelling with his master",
-      "status": "ongoing"
-    },
-    {
-      "a": "parsee-guide",
-      "b": "phileas-fogg",
-      "type": "servant",
-      "note": "Hired guide and elephant driver",
+      "note": "Valet worries what Fogg will do with Kiouni",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "brigadier-general",
       "type": "ally",
-      "note": "Travelling companions crossing India",
+      "note": "Fogg asks Sir Francis to help save the woman",
       "status": "ongoing"
     },
     {
-      "a": "passepartout",
-      "b": "kiouni",
-      "type": "friend",
-      "note": "Feeds the elephant sugar, worries about its fate",
-      "status": "new"
+      "a": "parsee-guide",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Hired guide steering elephant through forest",
+      "status": "ongoing"
     },
     {
       "a": "suttee-widow",
-      "b": "dead-rajah",
+      "b": "bundelcund-rajah",
       "type": "married",
       "note": "Widow of the dead rajah",
       "status": "new"
     },
     {
       "a": "suttee-widow",
-      "b": "brahmins",
+      "b": "suttee-brahmins",
       "type": "prey",
-      "note": "Brahmins lead her, drugged, to be burned",
+      "note": "Drugged and led to forced sacrifice",
       "status": "new"
     },
     {
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Fogg proposes to rescue her",
+      "note": "Fogg resolves to rescue her",
       "status": "new"
     }
   ],
@@ -341,13 +378,13 @@
       "date": "10-22",
       "place": "vindhia-mountains",
       "characters": [
-        "phileas-fogg",
-        "passepartout",
-        "brigadier-general",
         "parsee-guide",
+        "phileas-fogg",
+        "brigadier-general",
+        "passepartout",
         "kiouni"
       ],
-      "text": "Party rides Kiouni through the forest, crossing the Vindhias",
+      "text": "Party rides Kiouni through forest and hostile Bundelcund, crossing the Vindhias",
       "weight": 2
     },
     {
@@ -355,12 +392,12 @@
       "place": "ruined-bungalow",
       "characters": [
         "phileas-fogg",
-        "passepartout",
         "brigadier-general",
+        "passepartout",
         "parsee-guide",
         "kiouni"
       ],
-      "text": "Night halt in a ruined bungalow on the northern slope",
+      "text": "Travellers spend a cold night in a ruined bungalow",
       "weight": 1
     },
     {
@@ -368,12 +405,12 @@
       "place": "kallenger",
       "characters": [
         "phileas-fogg",
-        "passepartout",
         "brigadier-general",
+        "passepartout",
         "parsee-guide",
         "kiouni"
       ],
-      "text": "They pass Kallenger, twelve miles from Allahabad",
+      "text": "They pass Kallenger; Allahabad only twelve miles away",
       "weight": 1
     },
     {
@@ -381,15 +418,14 @@
       "place": "bundelcund-forest",
       "characters": [
         "phileas-fogg",
-        "passepartout",
         "brigadier-general",
+        "passepartout",
         "parsee-guide",
-        "kiouni",
-        "brahmins",
+        "suttee-brahmins",
         "suttee-widow",
-        "dead-rajah"
+        "bundelcund-rajah"
       ],
-      "text": "Hidden in a thicket, they watch a Brahmin procession pass",
+      "text": "Hidden in a thicket, they watch a Kali procession with a young widow",
       "weight": 3
     },
     {
@@ -398,19 +434,9 @@
       "characters": [
         "brigadier-general",
         "parsee-guide",
-        "phileas-fogg",
-        "passepartout"
+        "phileas-fogg"
       ],
-      "text": "Cromarty explains the suttee; guide says the drugged widow is unwilling",
-      "weight": 2
-    },
-    {
-      "date": "10-23",
-      "place": "bundelcund-forest",
-      "characters": [
-        "parsee-guide"
-      ],
-      "text": "Widow to spend night at Pillaji pagoda, burned at dawn",
+      "text": "Sir Francis explains suttee; guide says the drugged widow is unwilling",
       "weight": 2
     },
     {
@@ -420,7 +446,7 @@
         "phileas-fogg",
         "brigadier-general"
       ],
-      "text": "Fogg proposes using his twelve spare hours to save her",
+      "text": "Fogg proposes saving the woman with his twelve spare hours",
       "weight": 3
     }
   ],
@@ -428,7 +454,12 @@
     {
       "character": "suttee-widow",
       "state": "captive",
-      "note": "Drugged and led to sacrifice by Brahmins"
+      "note": "Drugged; held at Pillaji pagoda for dawn burning"
+    },
+    {
+      "character": "bundelcund-rajah",
+      "state": "dead",
+      "note": "Corpse carried in the funeral procession"
     }
   ],
   "reveals": []

@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "12-21",
   "dateEnd": "12-22",
-  "summary": "Ruined, Fogg shuts himself in at Saville Row; that evening Aouda proposes marriage, Fogg declares his love, and Passepartout runs to arrange the wedding.",
+  "summary": "Ruined, Fogg shuts himself up at Saville Row; that Sunday evening Aouda proposes marriage, Fogg declares his love, and Passepartout runs to fetch the clergyman.",
   "characters": [
     {
       "id": "phileas-fogg",
@@ -12,31 +12,29 @@
       "aliases": [
         "Mr. Fogg",
         "my master",
-        "sir"
+        "the gentleman"
       ],
-      "blurb": "Ruined wagerer; engaged to Aouda",
-      "onPage": true
-    },
-    {
-      "id": "suttee-widow",
-      "name": "Aouda",
-      "aliases": [
-        "a noble woman",
-        "madam",
-        "the young lady",
-        "the young woman"
-      ],
-      "blurb": "Rescued Parsee widow; proposes to Fogg and is accepted",
+      "blurb": "Ruined traveller who declares his love for Aouda",
       "onPage": true
     },
     {
       "id": "passepartout",
       "name": "Jean Passepartout",
       "aliases": [
-        "my friend",
         "the worthy fellow"
       ],
-      "blurb": "Fogg's remorseful valet; sent to arrange the wedding",
+      "blurb": "Remorseful valet, overjoyed at his master's engagement",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [
+        "madam",
+        "the young lady",
+        "the young woman"
+      ],
+      "blurb": "Rescued widow who proposes marriage to Fogg",
       "onPage": true
     },
     {
@@ -45,14 +43,14 @@
       "aliases": [
         "the detective"
       ],
-      "blurb": "Detective whose mistaken arrest ruined Fogg",
+      "blurb": "Detective whose blunder ruined Fogg; Passepartout no longer angry",
       "onPage": false
     },
     {
       "id": "samuel-wilson",
       "name": "Reverend Samuel Wilson",
       "aliases": [],
-      "blurb": "Clergyman of Marylebone parish, asked to marry Fogg",
+      "blurb": "Marylebone clergyman asked to marry Fogg and Aouda",
       "onPage": false
     }
   ],
@@ -60,15 +58,15 @@
     {
       "id": "saville-row",
       "name": "No. 7, Saville Row",
-      "lat": 51.5112,
+      "lat": 51.5107,
       "lon": -0.1405,
       "kind": "building"
     },
     {
-      "id": "london-terminus",
-      "name": "London terminus",
-      "lat": 51.5282,
-      "lon": -0.1337,
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1316,
       "kind": "building"
     }
   ],
@@ -97,21 +95,21 @@
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "engaged",
-      "note": "Aouda proposes; Fogg declares his love",
+      "note": "Aouda proposes; Fogg declares love, wedding set for Monday",
       "status": "new"
     },
     {
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Watches anxiously over his ruined master",
+      "note": "Watches over master fearing suicide",
       "status": "ongoing"
     },
     {
       "a": "passepartout",
       "b": "suttee-widow",
       "type": "friend",
-      "note": "Shares his grief and hopes with her",
+      "note": "Shares grief and asks her to influence Fogg",
       "status": "ongoing"
     }
   ],
@@ -121,10 +119,10 @@
       "place": "saville-row",
       "characters": [
         "phileas-fogg",
-        "suttee-widow",
-        "passepartout"
+        "passepartout",
+        "suttee-widow"
       ],
-      "text": "Ruined Fogg returns quietly to Saville Row with Aouda and Passepartout",
+      "text": "Ruined Fogg quietly returns home with Aouda and Passepartout",
       "weight": 2
     },
     {
@@ -133,7 +131,7 @@
       "characters": [
         "passepartout"
       ],
-      "text": "Passepartout puts out the gas burning eighty days and keeps watch all night",
+      "text": "Passepartout turns off gas burner left burning eighty days",
       "weight": 1
     },
     {
@@ -143,7 +141,7 @@
         "passepartout",
         "phileas-fogg"
       ],
-      "text": "Passepartout blames himself; Fogg says he blames no one",
+      "text": "Passepartout begs blame; Fogg says he blames no one",
       "weight": 2
     },
     {
@@ -152,7 +150,7 @@
       "characters": [
         "phileas-fogg"
       ],
-      "text": "Fogg stays home all Sunday putting his affairs in order",
+      "text": "Fogg skips the Reform Club and settles his affairs",
       "weight": 1
     },
     {
@@ -162,17 +160,7 @@
         "phileas-fogg",
         "suttee-widow"
       ],
-      "text": "Fogg offers Aouda what he has left; she asks him to marry her",
-      "weight": 3
-    },
-    {
-      "date": "12-22",
-      "place": "saville-row",
-      "characters": [
-        "phileas-fogg",
-        "suttee-widow"
-      ],
-      "text": "Fogg declares his love and accepts",
+      "text": "Aouda proposes marriage; Fogg declares he loves her",
       "weight": 3
     },
     {
@@ -183,7 +171,7 @@
         "phileas-fogg",
         "samuel-wilson"
       ],
-      "text": "Passepartout rushes off to book Rev. Wilson for a Monday wedding",
+      "text": "Passepartout runs to notify Rev. Samuel Wilson for Monday wedding",
       "weight": 2
     }
   ],

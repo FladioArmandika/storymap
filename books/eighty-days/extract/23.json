@@ -4,18 +4,36 @@
   "narrators": [],
   "dateStart": "11-14",
   "dateEnd": "11-14",
-  "summary": "Starving Passepartout joins Batulcar's acrobat troupe in Yokohama, wrecks the Long Noses pyramid on spotting Fogg, and boards the American steamer with him.",
+  "summary": "Hungry Passepartout joins Batulcar's acrobatic troupe, wrecks the Long Noses pyramid on spotting Fogg in the audience, and boards the American steamer with him.",
   "characters": [
     {
       "id": "passepartout",
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
+        "a Frenchman",
         "a Parisian of Paris",
         "the poor fellow",
         "young man"
       ],
       "blurb": "Fogg's valet, reunited with his master after a stint as clown",
+      "onPage": true
+    },
+    {
+      "id": "phileas-fogg",
+      "name": "Phileas Fogg",
+      "aliases": [
+        "Mr. Fogg",
+        "my master"
+      ],
+      "blurb": "Finds Passepartout at a Yokohama show; boards the American steamer",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued Parsee widow travelling with Fogg",
       "onPage": true
     },
     {
@@ -27,92 +45,61 @@
         "a sort of Barnum",
         "the Honourable Mr. Batulcar"
       ],
-      "blurb": "Grey-bearded American showman of a Japanese acrobat troupe",
+      "blurb": "Grey-bearded showman whose acrobatic troupe is leaving for America",
       "onPage": true
     },
     {
       "id": "long-noses",
       "name": "The Long Noses",
       "aliases": [
-        "acrobatic Japanese troupe",
+        "Long Noses of the god Tingou",
         "sectaries of Tingou",
         "the troupe"
       ],
-      "blurb": "Acrobats who perform on long bamboo noses",
-      "onPage": true
-    },
-    {
-      "id": "yokohama-clothes-dealer",
-      "name": "Native old-clothes dealer",
-      "aliases": [],
-      "blurb": "Swaps Passepartout's European clothes for Japanese ones and silver",
-      "onPage": true
-    },
-    {
-      "id": "phileas-fogg",
-      "name": "Phileas Fogg",
-      "aliases": [
-        "Mr. Fogg",
-        "my master"
-      ],
-      "blurb": "Passepartout's master, found in the theatre audience at Yokohama",
-      "onPage": true
-    },
-    {
-      "id": "suttee-widow",
-      "name": "Aouda",
-      "aliases": [],
-      "blurb": "Rescued Parsee widow travelling with Fogg",
+      "blurb": "Japanese acrobats performing on long bamboo noses",
       "onPage": true
     }
   ],
   "places": [
     {
-      "id": "yokohama",
-      "name": "Yokohama",
-      "lat": 35.4437,
-      "lon": 139.638,
-      "kind": "city"
+      "id": "benten-quarter",
+      "name": "Benten, Japanese quarter of Yokohama",
+      "lat": 35.4485,
+      "lon": 139.633,
+      "kind": "region"
     },
     {
-      "id": "yokohama-clothes-shop",
-      "name": "Old-clothes shop, Yokohama",
-      "lat": 35.447,
-      "lon": 139.637,
-      "kind": "building"
-    },
-    {
-      "id": "yokohama-tea-house",
-      "name": "Tea-house, Yokohama",
-      "lat": 35.446,
-      "lon": 139.639,
-      "kind": "building"
+      "id": "yokohama-harbour",
+      "name": "Yokohama harbour",
+      "lat": 35.452,
+      "lon": 139.645,
+      "kind": "landmark"
     },
     {
       "id": "batulcar-theatre",
-      "name": "Batulcar's establishment",
-      "lat": 35.4495,
-      "lon": 139.6325,
+      "name": "Batulcar's theatre, Yokohama",
+      "lat": 35.447,
+      "lon": 139.631,
       "kind": "building"
     },
     {
       "id": "american-steamer",
       "name": "American steamer to San Francisco",
-      "lat": 35.453,
-      "lon": 139.645,
+      "lat": 35.451,
+      "lon": 139.647,
       "kind": "ship"
     }
   ],
   "movements": [
     {
       "character": "passepartout",
-      "place": "yokohama-clothes-shop",
+      "place": "benten-quarter",
       "date": "11-14",
       "order": 1
     },
     {
       "character": "passepartout",
-      "place": "yokohama-tea-house",
+      "place": "yokohama-harbour",
       "date": "11-14",
       "order": 2
     },
@@ -123,46 +110,34 @@
       "order": 3
     },
     {
-      "character": "william-batulcar",
+      "character": "phileas-fogg",
       "place": "batulcar-theatre",
       "date": "11-14",
       "order": 4
     },
     {
-      "character": "long-noses",
+      "character": "suttee-widow",
       "place": "batulcar-theatre",
       "date": "11-14",
       "order": 5
     },
     {
       "character": "phileas-fogg",
-      "place": "batulcar-theatre",
+      "place": "american-steamer",
       "date": "11-14",
       "order": 6
     },
     {
       "character": "suttee-widow",
-      "place": "batulcar-theatre",
+      "place": "american-steamer",
       "date": "11-14",
       "order": 7
-    },
-    {
-      "character": "phileas-fogg",
-      "place": "american-steamer",
-      "date": "11-14",
-      "order": 8
-    },
-    {
-      "character": "suttee-widow",
-      "place": "american-steamer",
-      "date": "11-14",
-      "order": 9
     },
     {
       "character": "passepartout",
       "place": "american-steamer",
       "date": "11-14",
-      "order": 10
+      "order": 8
     }
   ],
   "relationships": [
@@ -177,87 +152,86 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Reunited with his master at the theatre",
+      "note": "Reunited with his master in Yokohama",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Still travelling together",
+      "note": "Travelling together to America",
       "status": "ongoing"
     }
   ],
   "events": [
     {
-      "text": "Passepartout swaps his European clothes for Japanese ones and some silver",
-      "place": "yokohama-clothes-shop",
       "date": "11-14",
-      "characters": [
-        "passepartout",
-        "yokohama-clothes-dealer"
-      ],
-      "weight": 1
-    },
-    {
-      "text": "A placard about a troupe bound for the United States catches his eye",
-      "place": "yokohama",
-      "date": "11-14",
+      "place": "benten-quarter",
       "characters": [
         "passepartout"
       ],
+      "text": "Passepartout trades his clothes for Japanese garb and a little silver",
       "weight": 1
     },
     {
-      "text": "Batulcar hires Passepartout as a clown for the trip to America",
-      "place": "batulcar-theatre",
       "date": "11-14",
+      "place": "yokohama-harbour",
+      "characters": [
+        "passepartout"
+      ],
+      "text": "Heading for the docks, he sees a placard for Batulcar's troupe",
+      "weight": 1
+    },
+    {
+      "date": "11-14",
+      "place": "batulcar-theatre",
       "characters": [
         "passepartout",
         "william-batulcar"
       ],
+      "text": "Batulcar hires Passepartout as a clown bound for the United States",
       "weight": 2
     },
     {
-      "text": "Passepartout forms the base of the Long Noses' human pyramid",
-      "place": "batulcar-theatre",
       "date": "11-14",
+      "place": "batulcar-theatre",
       "characters": [
         "passepartout",
         "long-noses"
       ],
-      "weight": 2
+      "text": "Passepartout forms the base of the Long Noses' human pyramid",
+      "weight": 1
     },
     {
-      "text": "Spotting Fogg in the audience, Passepartout collapses the pyramid and rejoins him",
-      "place": "batulcar-theatre",
       "date": "11-14",
+      "place": "batulcar-theatre",
       "characters": [
         "passepartout",
         "phileas-fogg",
-        "suttee-widow"
+        "long-noses"
       ],
+      "text": "Spotting Fogg in the audience, Passepartout topples the pyramid",
       "weight": 3
     },
     {
-      "text": "Fogg pays furious Batulcar banknotes for the ruined pyramid",
-      "place": "batulcar-theatre",
       "date": "11-14",
+      "place": "batulcar-theatre",
       "characters": [
         "phileas-fogg",
         "william-batulcar"
       ],
+      "text": "Fogg pays the furious Batulcar for the damage",
       "weight": 1
     },
     {
-      "text": "Fogg, Aouda and Passepartout board the American steamer at half-past six",
-      "place": "american-steamer",
       "date": "11-14",
+      "place": "american-steamer",
       "characters": [
         "phileas-fogg",
         "suttee-widow",
         "passepartout"
       ],
+      "text": "The three board the American steamer, Passepartout still in wings and nose",
       "weight": 3
     }
   ],

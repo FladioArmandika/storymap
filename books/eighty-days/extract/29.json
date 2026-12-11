@@ -2,9 +2,9 @@
   "chapter": 29,
   "title": "In which certain incidents are narrated which are only to be met with on American railroads",
   "narrators": [],
-  "dateStart": "12-06",
-  "dateEnd": "12-07",
-  "summary": "Proctor insults Fogg at whist and they arrange a duel on the train, but Sioux attack; Passepartout uncouples the train near Fort Kearney and disappears.",
+  "dateStart": "12-07",
+  "dateEnd": "12-08",
+  "summary": "Proctor challenges Fogg to a duel aboard the train; Sioux attack it, Passepartout uncouples the engine near Fort Kearney, then goes missing.",
   "characters": [
     {
       "id": "phileas-fogg",
@@ -15,26 +15,7 @@
         "monsieur",
         "son of John Bull"
       ],
-      "blurb": "Wagering gentleman; accepts Proctor's duel, then fights off Sioux",
-      "onPage": true
-    },
-    {
-      "id": "suttee-widow",
-      "name": "Aouda",
-      "aliases": [
-        "true heroine"
-      ],
-      "blurb": "Rescued Parsee widow; fights Sioux bravely with a revolver",
-      "onPage": true
-    },
-    {
-      "id": "fix",
-      "name": "Fix",
-      "aliases": [
-        "Mr. Fix",
-        "the detective"
-      ],
-      "blurb": "Detective acting as Fogg's second in the duel",
+      "blurb": "Calm traveller who accepts Proctor's duel, then fights the Sioux",
       "onPage": true
     },
     {
@@ -44,7 +25,24 @@
         "the brave fellow",
         "the courageous Frenchman"
       ],
-      "blurb": "Fogg's valet; uncoupled the engine, then went missing",
+      "blurb": "Fogg's valet; uncoupled the engine, now missing",
+      "onPage": true
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "aliases": [
+        "Mr. Fix",
+        "the detective"
+      ],
+      "blurb": "Detective, Fogg's whist partner and second in the duel",
+      "onPage": true
+    },
+    {
+      "id": "suttee-widow",
+      "name": "Aouda",
+      "aliases": [],
+      "blurb": "Rescued widow who fights the Sioux bravely with a revolver",
       "onPage": true
     },
     {
@@ -52,28 +50,32 @@
       "name": "Colonel Stamp Proctor",
       "aliases": [
         "Colonel Proctor",
+        "Stamp Proctor",
         "the American",
         "the colonel"
       ],
-      "blurb": "Insolent American who challenges Fogg to a duel on the train",
+      "blurb": "Insolent American who challenges Fogg to a duel",
       "onPage": true
     },
     {
-      "id": "proctor-second",
-      "name": "Proctor's second",
-      "aliases": [
-        "a Yankee of his own stamp"
-      ],
-      "blurb": "Yankee acting as Proctor's second",
-      "onPage": true
-    },
-    {
-      "id": "train-conductor-pacific",
+      "id": "train-conductor",
       "name": "Train conductor",
       "aliases": [
         "the conductor"
       ],
-      "blurb": "Conductor who arranges the duel on board; shot by Sioux",
+      "blurb": "Obliging conductor who arranges the duel; shot by Sioux",
+      "onPage": true
+    },
+    {
+      "id": "sioux-raiders",
+      "name": "The Sioux",
+      "aliases": [
+        "a Sioux chief",
+        "a band of Sioux",
+        "the Indians",
+        "the savages"
+      ],
+      "blurb": "Band of about a hundred Sioux who attack the train",
       "onPage": true
     },
     {
@@ -82,38 +84,7 @@
       "aliases": [
         "the engineer"
       ],
-      "blurb": "Train engineer half-stunned by the Sioux",
-      "onPage": true
-    },
-    {
-      "id": "sioux",
-      "name": "Sioux war band",
-      "aliases": [
-        "a Sioux chief",
-        "savages",
-        "the Indians",
-        "the Sioux"
-      ],
-      "blurb": "About a hundred Sioux who attack and loot the train",
-      "onPage": true
-    },
-    {
-      "id": "train-passengers",
-      "name": "Train passengers",
-      "aliases": [
-        "the passengers",
-        "travellers"
-      ],
-      "blurb": "Armed passengers who defend the cars against the Sioux",
-      "onPage": true
-    },
-    {
-      "id": "fort-kearney-soldiers",
-      "name": "Soldiers of Fort Kearney",
-      "aliases": [
-        "the soldiers of the fort"
-      ],
-      "blurb": "Garrison troops whose arrival drives off the Sioux",
+      "blurb": "Train engineer stunned by Sioux musket blows",
       "onPage": true
     }
   ],
@@ -121,22 +92,22 @@
     {
       "id": "new-york-train",
       "name": "Train to New York",
-      "lat": 41.88,
-      "lon": -106.25,
+      "lat": 40.72,
+      "lon": -99.3,
       "kind": "vehicle"
     },
     {
-      "id": "fort-saunders",
+      "id": "fort-sanders",
       "name": "Fort Saunders",
-      "lat": 41.29,
-      "lon": -105.57,
+      "lat": 41.28,
+      "lon": -105.6,
       "kind": "building"
     },
     {
       "id": "evans-pass",
       "name": "Evans Pass",
       "lat": 41.13,
-      "lon": -105.39,
+      "lon": -105.4,
       "kind": "landmark"
     },
     {
@@ -147,10 +118,17 @@
       "kind": "town"
     },
     {
+      "id": "fort-mcpherson",
+      "name": "Fort McPherson",
+      "lat": 41,
+      "lon": -100.52,
+      "kind": "building"
+    },
+    {
       "id": "north-platte",
       "name": "North Platte",
-      "lat": 41.1239,
-      "lon": -100.7654,
+      "lat": 41.124,
+      "lon": -100.765,
       "kind": "town"
     },
     {
@@ -171,141 +149,105 @@
   "movements": [
     {
       "character": "phileas-fogg",
-      "place": "fort-saunders",
-      "date": "12-06",
+      "place": "evans-pass",
+      "date": "12-07",
       "order": 1
     },
     {
-      "character": "suttee-widow",
-      "place": "fort-saunders",
-      "date": "12-06",
+      "character": "passepartout",
+      "place": "evans-pass",
+      "date": "12-07",
       "order": 2
     },
     {
       "character": "fix",
-      "place": "fort-saunders",
-      "date": "12-06",
+      "place": "evans-pass",
+      "date": "12-07",
       "order": 3
     },
     {
-      "character": "passepartout",
-      "place": "fort-saunders",
-      "date": "12-06",
+      "character": "suttee-widow",
+      "place": "evans-pass",
+      "date": "12-07",
       "order": 4
     },
     {
       "character": "stamp-proctor",
-      "place": "fort-saunders",
-      "date": "12-06",
+      "place": "evans-pass",
+      "date": "12-07",
       "order": 5
     },
     {
       "character": "phileas-fogg",
-      "place": "evans-pass",
-      "date": "12-06",
+      "place": "julesburg",
+      "date": "12-07",
       "order": 6
     },
     {
       "character": "phileas-fogg",
-      "place": "julesburg",
-      "date": "12-06",
+      "place": "north-platte",
+      "date": "12-08",
       "order": 7
     },
     {
       "character": "phileas-fogg",
-      "place": "north-platte",
-      "date": "12-07",
+      "place": "plum-creek",
+      "date": "12-08",
       "order": 8
     },
     {
-      "character": "suttee-widow",
-      "place": "north-platte",
-      "date": "12-07",
+      "character": "stamp-proctor",
+      "place": "plum-creek",
+      "date": "12-08",
       "order": 9
     },
     {
-      "character": "fix",
-      "place": "north-platte",
-      "date": "12-07",
+      "character": "train-conductor",
+      "place": "plum-creek",
+      "date": "12-08",
       "order": 10
     },
     {
-      "character": "passepartout",
-      "place": "north-platte",
-      "date": "12-07",
+      "character": "sioux-raiders",
+      "place": "new-york-train",
+      "date": "12-08",
       "order": 11
     },
     {
-      "character": "stamp-proctor",
-      "place": "north-platte",
-      "date": "12-07",
+      "character": "engineer-forster",
+      "place": "new-york-train",
+      "date": "12-08",
       "order": 12
     },
     {
       "character": "phileas-fogg",
-      "place": "plum-creek",
-      "date": "12-07",
+      "place": "fort-kearney-station",
+      "date": "12-08",
       "order": 13
-    },
-    {
-      "character": "stamp-proctor",
-      "place": "plum-creek",
-      "date": "12-07",
-      "order": 14
-    },
-    {
-      "character": "proctor-second",
-      "place": "plum-creek",
-      "date": "12-07",
-      "order": 15
-    },
-    {
-      "character": "train-conductor-pacific",
-      "place": "plum-creek",
-      "date": "12-07",
-      "order": 16
-    },
-    {
-      "character": "sioux",
-      "place": "new-york-train",
-      "date": "12-07",
-      "order": 17
-    },
-    {
-      "character": "phileas-fogg",
-      "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 18
-    },
-    {
-      "character": "suttee-widow",
-      "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 19
     },
     {
       "character": "fix",
       "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 20
+      "date": "12-08",
+      "order": 14
+    },
+    {
+      "character": "suttee-widow",
+      "place": "fort-kearney-station",
+      "date": "12-08",
+      "order": 15
     },
     {
       "character": "stamp-proctor",
       "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 21
+      "date": "12-08",
+      "order": 16
     },
     {
-      "character": "train-passengers",
+      "character": "train-conductor",
       "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 22
-    },
-    {
-      "character": "fort-kearney-soldiers",
-      "place": "fort-kearney-station",
-      "date": "12-07",
-      "order": 23
+      "date": "12-08",
+      "order": 17
     }
   ],
   "relationships": [
@@ -313,15 +255,8 @@
       "a": "phileas-fogg",
       "b": "stamp-proctor",
       "type": "enemy",
-      "note": "Insulted again at whist; they agree to a duel",
+      "note": "Proctor insults Fogg at whist; duel arranged",
       "status": "changed"
-    },
-    {
-      "a": "fix",
-      "b": "stamp-proctor",
-      "type": "enemy",
-      "note": "Fix claims the quarrel, having been struck",
-      "status": "ongoing"
     },
     {
       "a": "fix",
@@ -341,110 +276,102 @@
       "a": "suttee-widow",
       "b": "phileas-fogg",
       "type": "friend",
-      "note": "Fearful for Fogg; tries to hold him back",
+      "note": "Fearfully tries to hold Fogg back from duel",
       "status": "ongoing"
     },
     {
-      "a": "proctor-second",
-      "b": "stamp-proctor",
-      "type": "ally",
-      "note": "Acts as Proctor's second",
+      "a": "sioux-raiders",
+      "b": "phileas-fogg",
+      "type": "enemy",
+      "note": "Sioux attack the train Fogg rides",
       "status": "new"
     }
   ],
   "events": [
     {
-      "characters": [
-        "phileas-fogg",
-        "suttee-widow",
-        "fix",
-        "passepartout"
-      ],
-      "date": "12-06",
+      "date": "12-07",
       "place": "evans-pass",
-      "text": "Train crosses the line's highest point and heads down onto the plains",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Train crosses Evans Pass, highest point, and enters Nebraska",
       "weight": 1
     },
     {
+      "date": "12-08",
+      "place": "new-york-train",
       "characters": [
-        "phileas-fogg",
         "stamp-proctor",
+        "phileas-fogg",
         "fix",
         "suttee-widow",
         "passepartout"
       ],
-      "date": "12-07",
-      "place": "north-platte",
-      "text": "Proctor insults Fogg's whist play; Fogg accepts a duel",
-      "weight": 3
-    },
-    {
-      "characters": [
-        "phileas-fogg",
-        "stamp-proctor",
-        "train-conductor-pacific",
-        "fix",
-        "passepartout",
-        "proctor-second"
-      ],
-      "date": "12-07",
-      "place": "plum-creek",
-      "text": "Train won't stop at Plum Creek; conductor offers rear car for the duel",
+      "text": "Proctor interrupts Fogg's whist game and insults him again",
       "weight": 2
     },
     {
+      "date": "12-08",
+      "place": "new-york-train",
       "characters": [
-        "sioux",
         "phileas-fogg",
         "stamp-proctor",
-        "suttee-widow",
-        "train-passengers",
-        "engineer-forster"
+        "fix"
       ],
-      "date": "12-07",
+      "text": "Fogg accepts a duel at Plum Creek, Fix as his second",
+      "weight": 2
+    },
+    {
+      "date": "12-08",
+      "place": "plum-creek",
+      "characters": [
+        "train-conductor",
+        "phileas-fogg",
+        "stamp-proctor"
+      ],
+      "text": "Train won't stop; conductor offers the rear car for the duel",
+      "weight": 2
+    },
+    {
+      "date": "12-08",
       "place": "new-york-train",
-      "text": "Sioux attack the train before the duel starts and stun the engineer",
+      "characters": [
+        "sioux-raiders",
+        "engineer-forster",
+        "phileas-fogg",
+        "stamp-proctor",
+        "suttee-widow"
+      ],
+      "text": "Sioux attack the speeding train before the duel begins",
       "weight": 3
     },
     {
+      "date": "12-08",
+      "place": "new-york-train",
       "characters": [
-        "suttee-widow",
-        "train-conductor-pacific",
+        "train-conductor",
         "phileas-fogg"
       ],
-      "date": "12-07",
-      "place": "new-york-train",
-      "text": "Aouda fights bravely; the conductor is shot",
+      "text": "Conductor shot, warns the train must stop within five minutes",
       "weight": 2
     },
     {
+      "date": "12-08",
+      "place": "fort-kearney-station",
       "characters": [
         "passepartout"
       ],
-      "date": "12-07",
-      "place": "new-york-train",
-      "text": "Passepartout creeps beneath the cars and uncouples the runaway engine",
+      "text": "Passepartout crawls under cars and uncouples the runaway engine",
       "weight": 3
     },
     {
-      "characters": [
-        "fort-kearney-soldiers",
-        "sioux",
-        "train-passengers"
-      ],
-      "date": "12-07",
+      "date": "12-08",
       "place": "fort-kearney-station",
-      "text": "Train halts near Fort Kearney; soldiers drive off the Sioux",
-      "weight": 2
-    },
-    {
       "characters": [
-        "passepartout",
-        "train-passengers"
+        "sioux-raiders",
+        "passepartout"
       ],
-      "date": "12-07",
-      "place": "fort-kearney-station",
-      "text": "Passepartout and several passengers are found missing",
+      "text": "Soldiers drive off the Sioux; Passepartout and others are missing",
       "weight": 3
     }
   ],
@@ -455,7 +382,7 @@
       "note": "Missing after the Sioux attack"
     },
     {
-      "character": "train-conductor-pacific",
+      "character": "train-conductor",
       "state": "injured",
       "note": "Shot by the Sioux"
     },

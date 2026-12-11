@@ -4,18 +4,17 @@
   "narrators": [],
   "dateStart": "11-03",
   "dateEnd": "11-06",
-  "summary": "A storm delays the Rangoon, but the Carnatic's postponed sailing saves Fogg; Aouda's cousin has left Hong Kong, so she continues to Europe.",
+  "summary": "A storm delays the Rangoon, but the Carnatic's repairs save Fogg; Jeejeeh has left Hong Kong, so Aouda will travel on to Europe.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Monsieur",
         "Mr. Fogg",
-        "the gentleman",
-        "this man of nerve"
+        "his master",
+        "the gentleman"
       ],
-      "blurb": "Impassive Englishman racing round the world; takes Aouda on to Europe",
+      "blurb": "Calm gentleman racing round the world; invites Aouda to continue with him",
       "onPage": true
     },
     {
@@ -23,10 +22,9 @@
       "name": "Jean Passepartout",
       "aliases": [
         "Passepartout",
-        "Poor fellow",
         "his servant"
       ],
-      "blurb": "Fogg's excitable valet; furious at the storm, delighted Aouda stays",
+      "blurb": "Fogg's valet, furious at the storm, sent to book cabins",
       "onPage": true
     },
     {
@@ -35,7 +33,7 @@
       "aliases": [
         "the sly rascal"
       ],
-      "blurb": "Detective hoping the storm will strand Fogg in Hong Kong",
+      "blurb": "Detective delighted by the storm's delays",
       "onPage": true
     },
     {
@@ -44,7 +42,7 @@
       "aliases": [
         "the young woman"
       ],
-      "blurb": "Rescued Parsee widow; her cousin gone, she travels on with Fogg",
+      "blurb": "Rescued Parsee widow; will go on to Europe with Fogg",
       "onPage": true
     },
     {
@@ -54,26 +52,7 @@
         "her cousin Jeejeeh",
         "the Parsee merchant"
       ],
-      "blurb": "Aouda's wealthy cousin; retired to Europe, probably Holland",
-      "onPage": false
-    },
-    {
-      "id": "hong-kong-pilot",
-      "name": "Hong Kong pilot",
-      "aliases": [
-        "Pilot",
-        "the pilot"
-      ],
-      "blurb": "Pilot who says the Carnatic sails tomorrow",
-      "onPage": true
-    },
-    {
-      "id": "hong-kong-broker",
-      "name": "Broker at the Exchange",
-      "aliases": [
-        "a broker"
-      ],
-      "blurb": "Tells Fogg that Jeejeeh left China two years ago",
+      "blurb": "Aouda's rich cousin, retired from Hong Kong, probably in Holland",
       "onPage": true
     }
   ],
@@ -81,14 +60,21 @@
     {
       "id": "rangoon",
       "name": "Rangoon (steamer)",
-      "lat": 10,
-      "lon": 94.5,
+      "lat": 10.5,
+      "lon": 109.5,
       "kind": "ship"
     },
     {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "lat": 22.2783,
+      "lon": 114.1747,
+      "kind": "city"
+    },
+    {
       "id": "hong-kong-quay",
-      "name": "Hong Kong quay",
-      "lat": 22.285,
+      "name": "Quay, Hong Kong harbour",
+      "lat": 22.286,
       "lon": 114.158,
       "kind": "landmark"
     },
@@ -96,22 +82,29 @@
       "id": "club-hotel-hong-kong",
       "name": "Club Hotel, Hong Kong",
       "lat": 22.282,
-      "lon": 114.157,
+      "lon": 114.16,
       "kind": "building"
     },
     {
       "id": "hong-kong-exchange",
       "name": "Exchange, Hong Kong",
-      "lat": 22.2835,
-      "lon": 114.1595,
+      "lat": 22.2805,
+      "lon": 114.157,
       "kind": "building"
     },
     {
       "id": "carnatic",
       "name": "Carnatic (steamer)",
       "lat": 22.29,
-      "lon": 114.165,
+      "lon": 114.17,
       "kind": "ship"
+    },
+    {
+      "id": "holland",
+      "name": "Holland",
+      "lat": 52.1,
+      "lon": 5.3,
+      "kind": "region"
     }
   ],
   "movements": [
@@ -140,113 +133,106 @@
       "order": 4
     },
     {
-      "character": "hong-kong-pilot",
-      "place": "rangoon",
+      "character": "phileas-fogg",
+      "place": "hong-kong-quay",
       "date": "11-06",
       "order": 5
     },
     {
-      "character": "phileas-fogg",
+      "character": "passepartout",
       "place": "hong-kong-quay",
       "date": "11-06",
       "order": 6
     },
     {
-      "character": "suttee-widow",
+      "character": "fix",
       "place": "hong-kong-quay",
       "date": "11-06",
       "order": 7
     },
     {
-      "character": "passepartout",
+      "character": "suttee-widow",
       "place": "hong-kong-quay",
       "date": "11-06",
       "order": 8
     },
     {
-      "character": "fix",
-      "place": "hong-kong-quay",
-      "date": "11-06",
-      "order": 9
-    },
-    {
       "character": "phileas-fogg",
       "place": "club-hotel-hong-kong",
       "date": "11-06",
-      "order": 10
+      "order": 9
     },
     {
       "character": "suttee-widow",
       "place": "club-hotel-hong-kong",
       "date": "11-06",
-      "order": 11
+      "order": 10
     },
     {
       "character": "passepartout",
       "place": "club-hotel-hong-kong",
       "date": "11-06",
-      "order": 12
+      "order": 11
     },
     {
       "character": "phileas-fogg",
       "place": "hong-kong-exchange",
       "date": "11-06",
-      "order": 13
+      "order": 12
     },
     {
-      "character": "hong-kong-broker",
-      "place": "hong-kong-exchange",
-      "date": "11-06",
-      "order": 14
+      "character": "aouda-relative",
+      "place": "holland",
+      "date": null,
+      "order": 13
     },
     {
       "character": "phileas-fogg",
       "place": "club-hotel-hong-kong",
+      "date": "11-06",
+      "order": 14
+    },
+    {
+      "character": "passepartout",
+      "place": "carnatic",
       "date": "11-06",
       "order": 15
     }
   ],
   "relationships": [
     {
-      "a": "passepartout",
-      "b": "phileas-fogg",
-      "type": "servant",
-      "note": "Sent to book three cabins on the Carnatic",
-      "status": "ongoing"
-    },
-    {
       "a": "fix",
       "b": "phileas-fogg",
       "type": "prey",
-      "note": "Fix welcomes every delay to Fogg",
-      "status": "ongoing"
-    },
-    {
-      "a": "fix",
-      "b": "passepartout",
-      "type": "friend",
-      "note": "Fix feigns sympathy, hides his glee",
+      "note": "Fix rejoices at delays that may trap Fogg",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "suttee-widow",
       "type": "ally",
-      "note": "Fogg invites her to continue to Europe",
+      "note": "Fogg invites her to travel on to Europe",
       "status": "changed"
     },
     {
       "a": "passepartout",
       "b": "suttee-widow",
       "type": "friend",
-      "note": "Delighted the gracious lady travels on",
+      "note": "Delighted she will continue the journey",
       "status": "ongoing"
     },
     {
-      "a": "suttee-widow",
-      "b": "aouda-relative",
-      "type": "family",
-      "note": "Cousin has left Hong Kong for Holland",
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Anxious for master's wager; books Carnatic cabins",
+      "status": "ongoing"
+    },
+    {
+      "a": "fix",
+      "b": "passepartout",
+      "type": "enemy",
+      "note": "Fix hides his glee, falsely consoles Passepartout",
       "status": "ongoing"
     }
   ],
@@ -256,11 +242,11 @@
       "place": "rangoon",
       "characters": [
         "phileas-fogg",
-        "passepartout",
         "fix",
+        "passepartout",
         "suttee-widow"
       ],
-      "text": "A storm delays the Rangoon; Fogg stays calm, Fix rejoices, Passepartout rages",
+      "text": "Storm delays the Rangoon; Fogg calm, Fix pleased, Passepartout enraged",
       "weight": 2
     },
     {
@@ -269,10 +255,9 @@
       "characters": [
         "phileas-fogg",
         "passepartout",
-        "fix",
-        "hong-kong-pilot"
+        "fix"
       ],
-      "text": "Pilot says the Carnatic's sailing was postponed till tomorrow for boiler repairs",
+      "text": "Pilot reveals the Carnatic's departure delayed by boiler repairs",
       "weight": 3
     },
     {
@@ -284,7 +269,7 @@
         "fix",
         "suttee-widow"
       ],
-      "text": "The Rangoon docks at Hong Kong, twenty-four hours late",
+      "text": "Rangoon docks at Hong Kong, twenty-four hours late",
       "weight": 2
     },
     {
@@ -295,7 +280,7 @@
         "suttee-widow",
         "passepartout"
       ],
-      "text": "Fogg takes Aouda to the Club Hotel, leaving Passepartout with her",
+      "text": "Fogg lodges Aouda at the Club Hotel",
       "weight": 1
     },
     {
@@ -303,10 +288,9 @@
       "place": "hong-kong-exchange",
       "characters": [
         "phileas-fogg",
-        "hong-kong-broker",
         "aouda-relative"
       ],
-      "text": "A broker says Jeejeeh retired to Europe, probably Holland",
+      "text": "Fogg learns Jeejeeh left China, probably living in Holland",
       "weight": 3
     },
     {
@@ -317,7 +301,7 @@
         "suttee-widow",
         "passepartout"
       ],
-      "text": "Fogg tells Aouda to come on to Europe; Passepartout books three cabins",
+      "text": "Fogg invites Aouda to Europe; Passepartout sent to book three cabins",
       "weight": 3
     }
   ],

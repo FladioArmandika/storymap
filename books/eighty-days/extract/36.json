@@ -4,16 +4,15 @@
   "narrators": [],
   "dateStart": "12-17",
   "dateEnd": "12-21",
-  "summary": "After the real robber's arrest, betting on Fogg revives; his five opponents wait at the Reform Club, and Fogg walks in on time.",
+  "summary": "The real robber's arrest revives the wager; as the Reform Club rivals count the final seconds, Fogg walks in: \"Here I am, gentlemen!\"",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
         "Mr. Fogg"
       ],
-      "blurb": "Cleared wagerer who appears at the Reform Club exactly on time",
+      "blurb": "Cleared traveller who appears at the Reform Club on time",
       "onPage": true
     },
     {
@@ -22,7 +21,16 @@
       "aliases": [
         "Stuart"
       ],
-      "blurb": "Engineer in the wager, sure Fogg has lost",
+      "blurb": "Engineer and wager rival, sure Fogg has lost",
+      "onPage": true
+    },
+    {
+      "id": "gauthier-ralph",
+      "name": "Gauthier Ralph",
+      "aliases": [
+        "Ralph"
+      ],
+      "blurb": "Bank of England director awaiting Fogg at the club",
       "onPage": true
     },
     {
@@ -31,7 +39,7 @@
       "aliases": [
         "Sullivan"
       ],
-      "blurb": "Banker in the wager, waiting at the club",
+      "blurb": "Banker and wager rival awaiting Fogg",
       "onPage": true
     },
     {
@@ -41,16 +49,7 @@
         "Fallentin",
         "Mr. Fallentin"
       ],
-      "blurb": "Banker in the wager; expects Fogg at the last minute",
-      "onPage": true
-    },
-    {
-      "id": "gauthier-ralph",
-      "name": "Gauthier Ralph",
-      "aliases": [
-        "Ralph"
-      ],
-      "blurb": "Bank of England director in the wager",
+      "blurb": "Banker who expects Fogg at the last minute",
       "onPage": true
     },
     {
@@ -59,25 +58,14 @@
       "aliases": [
         "Flanagan"
       ],
-      "blurb": "Brewer in the wager, thinks Fogg's plan absurd",
+      "blurb": "Brewer and wager rival awaiting Fogg",
       "onPage": true
-    },
-    {
-      "id": "bank-robber",
-      "name": "James Strand",
-      "aliases": [
-        "the real bankrobber"
-      ],
-      "blurb": "Real bank robber, arrested at Edinburgh on December 17",
-      "onPage": false
     },
     {
       "id": "lord-albemarle",
       "name": "Lord Albemarle",
-      "aliases": [
-        "paralytic old Lord Albemarle"
-      ],
-      "blurb": "Elderly lord who bets £5,000 on Fogg",
+      "aliases": [],
+      "blurb": "Paralytic lord backing Fogg with £5,000",
       "onPage": false
     },
     {
@@ -90,24 +78,16 @@
       "onPage": false
     },
     {
-      "id": "london-crowd",
-      "name": "London crowd",
+      "id": "bank-robber",
+      "name": "James Strand",
       "aliases": [
-        "a multitude of brokers",
-        "an excited crowd"
+        "the real bankrobber"
       ],
-      "blurb": "Betting crowd massed around the Reform Club",
+      "blurb": "Real Bank of England robber, arrested at Edinburgh",
       "onPage": true
     }
   ],
   "places": [
-    {
-      "id": "reform-club",
-      "name": "Reform Club",
-      "lat": 51.5065,
-      "lon": -0.1322,
-      "kind": "building"
-    },
     {
       "id": "edinburgh",
       "name": "Edinburgh",
@@ -116,25 +96,25 @@
       "kind": "city"
     },
     {
-      "id": "pall-mall",
-      "name": "Pall Mall",
-      "lat": 51.5062,
-      "lon": -0.1335,
-      "kind": "landmark"
+      "id": "reform-club",
+      "name": "Reform Club",
+      "lat": 51.5065,
+      "lon": -0.1316,
+      "kind": "building"
     },
     {
       "id": "saville-row",
       "name": "No. 7, Saville Row",
-      "lat": 51.5112,
+      "lat": 51.5107,
       "lon": -0.1405,
       "kind": "building"
     }
   ],
   "movements": [
     {
-      "character": "london-crowd",
-      "place": "pall-mall",
-      "date": "12-21",
+      "character": "bank-robber",
+      "place": "edinburgh",
+      "date": "12-17",
       "order": 1
     },
     {
@@ -144,19 +124,19 @@
       "order": 2
     },
     {
-      "character": "john-sullivan",
+      "character": "gauthier-ralph",
       "place": "reform-club",
       "date": "12-21",
       "order": 3
     },
     {
-      "character": "samuel-fallentin",
+      "character": "john-sullivan",
       "place": "reform-club",
       "date": "12-21",
       "order": 4
     },
     {
-      "character": "gauthier-ralph",
+      "character": "samuel-fallentin",
       "place": "reform-club",
       "date": "12-21",
       "order": 5
@@ -172,12 +152,6 @@
       "place": "reform-club",
       "date": "12-21",
       "order": 7
-    },
-    {
-      "character": "london-crowd",
-      "place": "reform-club",
-      "date": "12-21",
-      "order": 8
     }
   ],
   "relationships": [
@@ -185,42 +159,42 @@
       "a": "phileas-fogg",
       "b": "andrew-stuart",
       "type": "rival",
-      "note": "Opponent in the wager, sure he has won",
-      "status": "ongoing"
-    },
-    {
-      "a": "phileas-fogg",
-      "b": "john-sullivan",
-      "type": "rival",
-      "note": "Opponent in the wager",
-      "status": "ongoing"
-    },
-    {
-      "a": "phileas-fogg",
-      "b": "samuel-fallentin",
-      "type": "rival",
-      "note": "Opponent in the wager",
+      "note": "Wager opponent counting down Fogg's deadline",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "gauthier-ralph",
       "type": "rival",
-      "note": "Opponent in the wager",
+      "note": "Wager opponent ready to cash Fogg's cheque",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "john-sullivan",
+      "type": "rival",
+      "note": "Wager opponent awaiting the deadline",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "samuel-fallentin",
+      "type": "rival",
+      "note": "Wager opponent who expects last-minute arrival",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "thomas-flanagan",
       "type": "rival",
-      "note": "Opponent in the wager",
+      "note": "Wager opponent who calls project absurd",
       "status": "ongoing"
     },
     {
       "a": "lord-albemarle",
       "b": "phileas-fogg",
       "type": "ally",
-      "note": "Bets in Fogg's favour",
+      "note": "Still bets in Fogg's favour",
       "status": "ongoing"
     }
   ],
@@ -231,26 +205,24 @@
       "characters": [
         "bank-robber"
       ],
-      "text": "Real bank robber James Strand is arrested at Edinburgh",
+      "text": "Real bank robber James Strand arrested at Edinburgh",
       "weight": 3
     },
     {
-      "date": "12-17",
-      "place": null,
+      "date": null,
+      "place": "saville-row",
       "characters": [
         "phileas-fogg",
         "lord-albemarle"
       ],
-      "text": "Fogg's name cleared; betting on his wager revives in London",
+      "text": "Fogg bonds revive; London anxiously seeks news; Albemarle bets again",
       "weight": 2
     },
     {
       "date": "12-21",
-      "place": "pall-mall",
-      "characters": [
-        "london-crowd"
-      ],
-      "text": "Huge crowd of bettors gathers around the Reform Club",
+      "place": "reform-club",
+      "characters": [],
+      "text": "Huge crowd gathers in Pall Mall around the Reform Club",
       "weight": 1
     },
     {
@@ -258,12 +230,12 @@
       "place": "reform-club",
       "characters": [
         "andrew-stuart",
+        "gauthier-ralph",
         "john-sullivan",
         "samuel-fallentin",
-        "gauthier-ralph",
         "thomas-flanagan"
       ],
-      "text": "Five opponents wait; Stuart declares the bet as good as won",
+      "text": "Five rivals wait; Stuart declares the bet as good as won",
       "weight": 2
     },
     {
@@ -271,12 +243,12 @@
       "place": "reform-club",
       "characters": [
         "andrew-stuart",
+        "gauthier-ralph",
         "john-sullivan",
         "samuel-fallentin",
-        "gauthier-ralph",
         "thomas-flanagan"
       ],
-      "text": "They play whist, counting the final seconds on the clock",
+      "text": "Rivals start a rubber of whist, counting the final seconds",
       "weight": 1
     },
     {
@@ -284,14 +256,13 @@
       "place": "reform-club",
       "characters": [
         "phileas-fogg",
-        "london-crowd",
         "andrew-stuart",
+        "gauthier-ralph",
         "john-sullivan",
         "samuel-fallentin",
-        "gauthier-ralph",
         "thomas-flanagan"
       ],
-      "text": "At the last second Fogg enters: \"Here I am, gentlemen!\"",
+      "text": "Fogg enters at the last second: \"Here I am, gentlemen!\"",
       "weight": 3
     }
   ],

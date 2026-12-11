@@ -4,18 +4,16 @@
   "narrators": [],
   "dateStart": "10-02",
   "dateEnd": "10-02",
-  "summary": "Fogg tells a stunned Passepartout they are going round the world, gives his winnings to a beggar, and takes the Dover train from Charing Cross.",
+  "summary": "Fogg tells a stunned Passepartout they are going round the world, gives his winnings to a beggar and leaves Charing Cross by train.",
   "characters": [
     {
       "id": "phileas-fogg",
       "name": "Phileas Fogg",
       "aliases": [
-        "Fogg",
-        "Mr. Fogg",
-        "his master",
-        "monsieur"
+        "Monsieur",
+        "Mr. Fogg"
       ],
-      "blurb": "Exact English gentleman starting an eighty-day world tour on a wager",
+      "blurb": "Precise gentleman setting off to circle the world in eighty days",
       "onPage": true
     },
     {
@@ -25,7 +23,16 @@
         "Passepartout",
         "young man"
       ],
-      "blurb": "Fogg's French valet, stunned to be travelling round the world",
+      "blurb": "Fogg's French valet, dismayed to be dragged round the world",
+      "onPage": true
+    },
+    {
+      "id": "andrew-stuart",
+      "name": "Andrew Stuart",
+      "aliases": [
+        "Stuart"
+      ],
+      "blurb": "Engineer and wager rival; reminds Fogg of his due date",
       "onPage": true
     },
     {
@@ -38,21 +45,12 @@
       "onPage": true
     },
     {
-      "id": "andrew-stuart",
-      "name": "Andrew Stuart",
-      "aliases": [
-        "Stuart"
-      ],
-      "blurb": "Engineer who started the wager; checks Fogg's return date",
-      "onPage": true
-    },
-    {
       "id": "john-sullivan",
       "name": "John Sullivan",
       "aliases": [
         "Sullivan"
       ],
-      "blurb": "Banker in the wager; sees Fogg off at Charing Cross",
+      "blurb": "Banker and wager party; sees Fogg off",
       "onPage": true
     },
     {
@@ -61,7 +59,7 @@
       "aliases": [
         "Fallentin"
       ],
-      "blurb": "Banker in the wager; sees Fogg off at Charing Cross",
+      "blurb": "Banker and wager party; sees Fogg off",
       "onPage": true
     },
     {
@@ -70,16 +68,7 @@
       "aliases": [
         "Flanagan"
       ],
-      "blurb": "Brewer in the wager; sees Fogg off at Charing Cross",
-      "onPage": true
-    },
-    {
-      "id": "beggar-woman",
-      "name": "Beggar-woman",
-      "aliases": [
-        "my good woman"
-      ],
-      "blurb": "Poor woman with a child, given Fogg's twenty guineas",
+      "blurb": "Brewer and wager party; sees Fogg off",
       "onPage": true
     }
   ],
@@ -88,19 +77,19 @@
       "id": "reform-club",
       "name": "Reform Club",
       "lat": 51.5065,
-      "lon": -0.1322,
+      "lon": -0.1316,
       "kind": "building"
     },
     {
       "id": "saville-row",
       "name": "No. 7, Saville Row",
-      "lat": 51.5112,
+      "lat": 51.5107,
       "lon": -0.1405,
       "kind": "building"
     },
     {
       "id": "charing-cross-station",
-      "name": "Charing Cross Station",
+      "name": "Charing Cross station",
       "lat": 51.508,
       "lon": -0.1247,
       "kind": "building"
@@ -108,8 +97,8 @@
     {
       "id": "sydenham",
       "name": "Sydenham",
-      "lat": 51.4275,
-      "lon": -0.0545,
+      "lat": 51.427,
+      "lon": -0.054,
       "kind": "town"
     }
   ],
@@ -121,13 +110,13 @@
       "order": 1
     },
     {
-      "character": "passepartout",
+      "character": "phileas-fogg",
       "place": "saville-row",
       "date": "10-02",
       "order": 2
     },
     {
-      "character": "phileas-fogg",
+      "character": "passepartout",
       "place": "saville-row",
       "date": "10-02",
       "order": 3
@@ -145,7 +134,7 @@
       "order": 5
     },
     {
-      "character": "beggar-woman",
+      "character": "andrew-stuart",
       "place": "charing-cross-station",
       "date": "10-02",
       "order": 6
@@ -157,40 +146,34 @@
       "order": 7
     },
     {
-      "character": "andrew-stuart",
+      "character": "john-sullivan",
       "place": "charing-cross-station",
       "date": "10-02",
       "order": 8
     },
     {
-      "character": "john-sullivan",
+      "character": "samuel-fallentin",
       "place": "charing-cross-station",
       "date": "10-02",
       "order": 9
     },
     {
-      "character": "samuel-fallentin",
+      "character": "thomas-flanagan",
       "place": "charing-cross-station",
       "date": "10-02",
       "order": 10
     },
     {
-      "character": "thomas-flanagan",
-      "place": "charing-cross-station",
-      "date": "10-02",
-      "order": 11
-    },
-    {
       "character": "phileas-fogg",
       "place": "sydenham",
       "date": "10-02",
-      "order": 12
+      "order": 11
     },
     {
       "character": "passepartout",
       "place": "sydenham",
       "date": "10-02",
-      "order": 13
+      "order": 12
     }
   ],
   "relationships": [
@@ -198,97 +181,77 @@
       "a": "passepartout",
       "b": "phileas-fogg",
       "type": "servant",
-      "note": "Valet ordered to join master round the world",
-      "status": "ongoing"
-    },
-    {
-      "a": "phileas-fogg",
-      "b": "gauthier-ralph",
-      "type": "rival",
-      "note": "Wager opponent; trusts Fogg's word",
+      "note": "Valet carries the £20,000 carpet-bag",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "andrew-stuart",
       "type": "rival",
-      "note": "Wager opponent; confirms return date",
+      "note": "Wager opponent; confirms the return date",
+      "status": "ongoing"
+    },
+    {
+      "a": "phileas-fogg",
+      "b": "gauthier-ralph",
+      "type": "rival",
+      "note": "Wager opponent who trusts Fogg's honour",
       "status": "ongoing"
     }
   ],
   "events": [
     {
-      "text": "Fogg leaves the Reform Club early and returns home at 7:25",
-      "place": "reform-club",
       "date": "10-02",
-      "characters": [
-        "phileas-fogg"
-      ],
-      "weight": 1
-    },
-    {
-      "text": "Fogg tells Passepartout they leave at once to go round the world",
       "place": "saville-row",
-      "date": "10-02",
       "characters": [
         "phileas-fogg",
         "passepartout"
       ],
+      "text": "Fogg returns early and announces a trip round the world",
       "weight": 3
     },
     {
-      "text": "Fogg packs £20,000 in banknotes in the carpet-bag for Passepartout",
+      "date": "10-02",
       "place": "saville-row",
-      "date": "10-02",
       "characters": [
         "phileas-fogg",
         "passepartout"
       ],
+      "text": "Fogg packs £20,000 in notes into the carpet-bag",
       "weight": 2
     },
     {
-      "text": "Fogg gives his twenty guineas whist winnings to a beggar-woman",
-      "place": "charing-cross-station",
       "date": "10-02",
+      "place": "charing-cross-station",
       "characters": [
         "phileas-fogg",
-        "beggar-woman",
         "passepartout"
       ],
+      "text": "Fogg gives his twenty guineas' winnings to a beggar-woman",
       "weight": 2
     },
     {
-      "text": "Friends see Fogg off; he is due back 21 December, 8:45 p.m.",
-      "place": "charing-cross-station",
       "date": "10-02",
+      "place": "charing-cross-station",
       "characters": [
         "phileas-fogg",
-        "gauthier-ralph",
         "andrew-stuart",
+        "gauthier-ralph",
         "john-sullivan",
         "samuel-fallentin",
         "thomas-flanagan"
       ],
+      "text": "Friends see Fogg off; due back 21 December, 8:45 p.m.",
       "weight": 3
     },
     {
-      "text": "Train departs at 8:45 for Dover and Calais",
-      "place": "charing-cross-station",
       "date": "10-02",
+      "place": "sydenham",
       "characters": [
         "phileas-fogg",
         "passepartout"
       ],
-      "weight": 3
-    },
-    {
-      "text": "Passepartout realises he left the gas burning in his room",
-      "place": "sydenham",
-      "date": "10-02",
-      "characters": [
-        "passepartout",
-        "phileas-fogg"
-      ],
+      "text": "Train departs; Passepartout realises he left his gas burning",
       "weight": 1
     }
   ],

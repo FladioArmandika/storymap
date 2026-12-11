@@ -4,59 +4,48 @@
   "narrators": [],
   "dateStart": "10-09",
   "dateEnd": "10-09",
-  "summary": "At Suez, Fix waits impatiently for the Mongolia; a servant shows him his master's passport, which matches the bank robber's description.",
+  "summary": "At Suez, Fix waits for the steamer Mongolia; a landing passenger shows him his master's passport, which matches the robber's description.",
   "characters": [
     {
       "id": "fix",
       "name": "Fix",
       "aliases": [
-        "Detective",
+        "Detective Fix",
         "Mr. Fix",
         "the detective"
       ],
-      "blurb": "Conceited English detective hunting the bank robber at Suez",
+      "blurb": "Conceited, impatient detective hunting the bank robber for the reward",
       "onPage": true
     },
     {
-      "id": "british-consul-suez",
+      "id": "british-consul",
       "name": "British consul at Suez",
       "aliases": [
         "consul",
         "the consul"
       ],
-      "blurb": "British consul at Suez; doubts Fix can spot his man",
+      "blurb": "British consul at Suez who doubts Fix's description",
       "onPage": true
-    },
-    {
-      "id": "passepartout",
-      "name": "Jean Passepartout",
-      "aliases": [
-        "Passepartout",
-        "the passenger"
-      ],
-      "blurb": "Fogg's French valet; seeks the consulate for a passport visa",
-      "onPage": true
-    },
-    {
-      "id": "phileas-fogg",
-      "name": "Phileas Fogg",
-      "aliases": [
-        "Fogg",
-        "his master"
-      ],
-      "blurb": "English gentleman on a world tour, now suspected bank robber",
-      "onPage": false
     },
     {
       "id": "bank-robber",
-      "name": "The bank robber",
+      "name": "The Bank of England robber",
       "aliases": [
         "my thief",
         "the robber",
         "the thief"
       ],
-      "blurb": "Thief of £55,000 from the Bank of England",
+      "blurb": "Gentleman thief of £55,000 whom Fix hunts",
       "onPage": false
+    },
+    {
+      "id": "mongolia-passenger",
+      "name": "Passenger from the Mongolia",
+      "aliases": [
+        "the passenger"
+      ],
+      "blurb": "Servant seeking a visa for his master's passport",
+      "onPage": true
     }
   ],
   "places": [
@@ -68,25 +57,25 @@
       "kind": "city"
     },
     {
-      "id": "mongolia",
-      "name": "Mongolia (steamer)",
-      "lat": 29.955,
-      "lon": 32.56,
-      "kind": "ship"
-    },
-    {
       "id": "suez-quay",
       "name": "Suez quay",
-      "lat": 29.958,
-      "lon": 32.553,
+      "lat": 29.955,
+      "lon": 32.555,
       "kind": "landmark"
     },
     {
       "id": "british-consulate-suez",
       "name": "British consulate, Suez",
-      "lat": 29.9675,
-      "lon": 32.5505,
+      "lat": 29.966,
+      "lon": 32.549,
       "kind": "building"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia (steamer)",
+      "lat": 29.94,
+      "lon": 32.56,
+      "kind": "ship"
     }
   ],
   "movements": [
@@ -97,31 +86,31 @@
       "order": 1
     },
     {
-      "character": "british-consul-suez",
+      "character": "british-consul",
       "place": "suez-quay",
       "date": "10-09",
       "order": 2
     },
     {
-      "character": "british-consul-suez",
+      "character": "british-consul",
       "place": "british-consulate-suez",
       "date": "10-09",
       "order": 3
     },
     {
-      "character": "passepartout",
+      "character": "mongolia-passenger",
       "place": "mongolia",
       "date": "10-09",
       "order": 4
     },
     {
-      "character": "passepartout",
+      "character": "mongolia-passenger",
       "place": "suez-quay",
       "date": "10-09",
       "order": 5
     },
     {
-      "character": "passepartout",
+      "character": "mongolia-passenger",
       "place": "mongolia",
       "date": "10-09",
       "order": 6
@@ -130,31 +119,17 @@
   "relationships": [
     {
       "a": "fix",
-      "b": "british-consul-suez",
-      "type": "colleague",
-      "note": "Consul waits with Fix for the Mongolia",
-      "status": "new"
-    },
-    {
-      "a": "fix",
       "b": "bank-robber",
       "type": "prey",
-      "note": "Fix hunts the robber for the reward",
+      "note": "Fix watches arrivals at Suez for the robber",
       "status": "ongoing"
     },
     {
       "a": "fix",
-      "b": "phileas-fogg",
-      "type": "prey",
-      "note": "Passport matches robber's description",
+      "b": "british-consul",
+      "type": "ally",
+      "note": "Consul keeps Fix company awaiting the steamer",
       "status": "new"
-    },
-    {
-      "a": "passepartout",
-      "b": "phileas-fogg",
-      "type": "servant",
-      "note": "Fetches master to have passport visaed",
-      "status": "ongoing"
     }
   ],
   "events": [
@@ -163,9 +138,9 @@
       "place": "suez-quay",
       "characters": [
         "fix",
-        "british-consul-suez"
+        "british-consul"
       ],
-      "text": "Fix and the consul pace the quay awaiting the Mongolia",
+      "text": "Fix impatiently awaits the Mongolia with the British consul",
       "weight": 2
     },
     {
@@ -173,38 +148,46 @@
       "place": "suez-quay",
       "characters": [
         "fix",
-        "british-consul-suez"
+        "british-consul"
       ],
-      "text": "Fix boasts he can scent thieves; consul doubts the description",
+      "text": "Consul warns the robber's description resembles an honest man",
       "weight": 1
     },
     {
       "date": "10-09",
       "place": "suez",
       "characters": [],
-      "text": "The Mongolia arrives at Suez at eleven o'clock",
+      "text": "The Mongolia anchors at Suez at eleven o'clock",
       "weight": 2
     },
     {
       "date": "10-09",
       "place": "suez-quay",
       "characters": [
-        "passepartout",
         "fix",
-        "phileas-fogg"
+        "mongolia-passenger"
       ],
-      "text": "A servant shows Fix his master's passport, matching the robber's description",
+      "text": "Passenger shows Fix his master's passport, matching the robber's description",
       "weight": 3
     },
     {
       "date": "10-09",
       "place": "suez-quay",
       "characters": [
-        "passepartout",
-        "fix"
+        "fix",
+        "mongolia-passenger"
       ],
-      "text": "Told his master must appear in person, the servant returns aboard",
+      "text": "Fix insists the master must visit the consulate in person",
       "weight": 2
+    },
+    {
+      "date": "10-09",
+      "place": "mongolia",
+      "characters": [
+        "mongolia-passenger"
+      ],
+      "text": "Passenger returns to the steamer to fetch his master",
+      "weight": 1
     }
   ],
   "states": [],

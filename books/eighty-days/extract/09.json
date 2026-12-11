@@ -4,7 +4,7 @@
   "narrators": [],
   "dateStart": "10-10",
   "dateEnd": "10-20",
-  "summary": "The Mongolia speeds via Mocha and Aden to Bombay two days early; Fogg plays whist while Fix befriends Passepartout.",
+  "summary": "The Mongolia speeds via Aden to Bombay two days early; Fogg plays whist while Fix, posing as a company agent, befriends Passepartout.",
   "characters": [
     {
       "id": "phileas-fogg",
@@ -12,9 +12,10 @@
       "aliases": [
         "Mr. Fogg",
         "his master",
+        "the strange Englishman",
         "this eccentric personage"
       ],
-      "blurb": "Impassive English gentleman racing round the world, two days ahead",
+      "blurb": "Impassive gentleman racing round the world; two days ahead at Bombay",
       "onPage": true
     },
     {
@@ -25,7 +26,7 @@
         "Passepartout",
         "the worthy man"
       ],
-      "blurb": "Fogg's French valet, enjoying the voyage and trusting Fix",
+      "blurb": "Fogg's French valet; enjoys the voyage, trusts Fix",
       "onPage": true
     },
     {
@@ -46,17 +47,17 @@
       "onPage": true
     },
     {
-      "id": "goa-tax-collector",
-      "name": "Tax-collector bound for Goa",
-      "aliases": [],
-      "blurb": "Official heading to his post at Goa; whist partner",
-      "onPage": true
-    },
-    {
       "id": "brigadier-general",
       "name": "Brigadier-general",
       "aliases": [],
       "blurb": "English officer rejoining his brigade at Benares; whist partner",
+      "onPage": true
+    },
+    {
+      "id": "goa-tax-collector",
+      "name": "Tax-collector bound for Goa",
+      "aliases": [],
+      "blurb": "Official heading to his post at Goa; whist partner",
       "onPage": true
     }
   ],
@@ -64,29 +65,29 @@
     {
       "id": "mongolia",
       "name": "Mongolia (steamer)",
-      "lat": 20.5,
+      "lat": 20,
       "lon": 38.5,
       "kind": "ship"
     },
     {
       "id": "mocha",
       "name": "Mocha",
-      "lat": 13.3203,
-      "lon": 43.2496,
+      "lat": 13.3196,
+      "lon": 43.2497,
       "kind": "town"
     },
     {
       "id": "bab-el-mandeb",
       "name": "Strait of Bab-el-Mandeb",
-      "lat": 12.585,
+      "lat": 12.583,
       "lon": 43.333,
       "kind": "landmark"
     },
     {
       "id": "steamer-point",
       "name": "Steamer Point, Aden",
-      "lat": 12.7869,
-      "lon": 44.9759,
+      "lat": 12.787,
+      "lon": 44.973,
       "kind": "landmark"
     },
     {
@@ -99,8 +100,8 @@
     {
       "id": "bombay",
       "name": "Bombay",
-      "lat": 18.9388,
-      "lon": 72.8354,
+      "lat": 18.94,
+      "lon": 72.835,
       "kind": "city"
     }
   ],
@@ -130,107 +131,113 @@
       "order": 4
     },
     {
-      "character": "goa-tax-collector",
+      "character": "brigadier-general",
       "place": "mongolia",
       "date": "10-10",
       "order": 5
     },
     {
-      "character": "brigadier-general",
+      "character": "goa-tax-collector",
       "place": "mongolia",
       "date": "10-10",
       "order": 6
     },
     {
       "character": "phileas-fogg",
-      "place": "steamer-point",
+      "place": "aden",
       "date": "10-14",
       "order": 7
     },
     {
-      "character": "phileas-fogg",
+      "character": "passepartout",
       "place": "aden",
       "date": "10-14",
       "order": 8
     },
     {
-      "character": "passepartout",
+      "character": "fix",
       "place": "aden",
       "date": "10-14",
       "order": 9
     },
     {
-      "character": "fix",
-      "place": "aden",
-      "date": "10-14",
-      "order": 10
-    },
-    {
       "character": "phileas-fogg",
       "place": "bombay",
       "date": "10-20",
-      "order": 11
+      "order": 10
     },
     {
       "character": "passepartout",
       "place": "bombay",
       "date": "10-20",
-      "order": 12
+      "order": 11
     },
     {
       "character": "fix",
       "place": "bombay",
       "date": "10-20",
-      "order": 13
+      "order": 12
     },
     {
       "character": "decimus-smith",
       "place": "bombay",
       "date": "10-20",
+      "order": 13
+    },
+    {
+      "character": "brigadier-general",
+      "place": "bombay",
+      "date": "10-20",
       "order": 14
+    },
+    {
+      "character": "goa-tax-collector",
+      "place": "bombay",
+      "date": "10-20",
+      "order": 15
     }
   ],
   "relationships": [
     {
-      "a": "passepartout",
-      "b": "phileas-fogg",
-      "type": "servant",
-      "note": "Valet hoping the tour ends at Bombay",
-      "status": "ongoing"
-    },
-    {
       "a": "fix",
       "b": "passepartout",
       "type": "friend",
-      "note": "Fix cultivates Passepartout's trust over drinks",
-      "status": "changed"
+      "note": "Fix cultivates Passepartout's trust under false pretences",
+      "status": "new"
     },
     {
-      "a": "phileas-fogg",
-      "b": "fix",
+      "a": "fix",
+      "b": "phileas-fogg",
       "type": "prey",
-      "note": "Fix secretly follows Fogg ashore at Aden",
+      "note": "Fix secretly shadows Fogg, even at Aden",
+      "status": "ongoing"
+    },
+    {
+      "a": "passepartout",
+      "b": "phileas-fogg",
+      "type": "servant",
+      "note": "Valet hopes the tour ends at Bombay",
       "status": "ongoing"
     },
     {
       "a": "phileas-fogg",
       "b": "decimus-smith",
-      "type": "friend",
-      "note": "Whist partners aboard the Mongolia",
+      "type": "colleague",
+      "note": "Whist partners on the Mongolia",
       "status": "new"
     },
     {
       "a": "phileas-fogg",
       "b": "brigadier-general",
-      "type": "friend",
-      "note": "Whist partners aboard the Mongolia",
+      "type": "colleague",
+      "note": "Whist partners on the Mongolia",
       "status": "new"
     },
     {
       "a": "phileas-fogg",
       "b": "goa-tax-collector",
-      "type": "friend",
-      "note": "Whist partners aboard the Mongolia",
+      "type": "colleague",
+      "note": "Whist partners on the Mongolia",
       "status": "new"
     }
   ],
@@ -241,10 +248,10 @@
       "characters": [
         "phileas-fogg",
         "decimus-smith",
-        "goa-tax-collector",
-        "brigadier-general"
+        "brigadier-general",
+        "goa-tax-collector"
       ],
-      "text": "Fogg ignores the Red Sea, playing whist with three partners",
+      "text": "Fogg ignores the Red Sea, playing whist with three fellow passengers",
       "weight": 1
     },
     {
@@ -254,18 +261,8 @@
         "passepartout",
         "fix"
       ],
-      "text": "Passepartout meets Fix on deck; Fix claims to be a Company agent",
+      "text": "Passepartout meets Fix on deck; Fix poses as Peninsular Company agent",
       "weight": 3
-    },
-    {
-      "date": null,
-      "place": "mongolia",
-      "characters": [
-        "fix",
-        "passepartout"
-      ],
-      "text": "Fix gains Passepartout's confidence with frequent drinks",
-      "weight": 2
     },
     {
       "date": "10-13",
@@ -278,13 +275,22 @@
     },
     {
       "date": "10-14",
+      "place": "steamer-point",
+      "characters": [
+        "phileas-fogg"
+      ],
+      "text": "Ship coals at Steamer Point, reaching Aden fifteen hours early",
+      "weight": 1
+    },
+    {
+      "date": "10-14",
       "place": "aden",
       "characters": [
         "phileas-fogg",
         "passepartout",
         "fix"
       ],
-      "text": "Fogg gets passport visaed at Aden, followed unseen by Fix",
+      "text": "Fogg gets passport visaed at Aden; Fix follows unobserved",
       "weight": 2
     },
     {
