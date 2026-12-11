@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Merge each book's chapter extracts into web/stories/<slug>.json and report data problems.
 
-    python3 scripts/build.py            # every book under books/
+    python3 scripts/build.py            # every book under books/ that isn't a draft
     python3 scripts/build.py dracula    # just one
+    python3 scripts/build.py --check    # write nothing; exit 1 if web/stories is stale or the data has problems
 """
+import argparse
 import collections
 import json
 import sys
@@ -209,22 +211,73 @@ def build(slug: str) -> int:
     return len(problems)
 
 
+def index_entries(stories: dict) -> list:
+    """The viewer's book picker: one entry per story, by title."""
+    entries = [{"slug": slug, "title": s["title"], "author": s.get("author"), "year": s.get("year"),
+                "chapters": len(s["chapters"])} for slug, s in stories.items()]
+    entries.sort(key=lambda e: e["title"])
+    return entries
+
+
+def built_stories() -> dict:
+    """Every story already in web/stories, by slug."""
+    return {f.stem: json.loads(f.read_text()) for f in sorted(STORIES.glob("*.json")) if f.name != "index.json"}
+
+
 def write_index() -> None:
     """web/stories/index.json lists every built story for the viewer's book picker."""
-    entries = []
-    for f in sorted(STORIES.glob("*.json")):
-        if f.name == "index.json":
+    STORIES.mkdir(parents=True, exist_ok=True)
+    (STORIES / "index.json").write_text(json.dumps(index_entries(built_stories()), ensure_ascii=False, indent=2) + "\n")
+
+
+def check_built(slugs: list, every: bool = False) -> int:
+    """Rebuild in memory and compare with what's committed in web/stories, so CI catches extracts that
+    changed without a rebuild, and data problems that a plain build only prints as warnings. With every,
+    a story in web/stories that no book builds (a draft, or a book since removed) is a problem too: the
+    viewer would offer it."""
+    stale, problems = [], []
+    built = built_stories()
+    if every:
+        problems += [f"{slug}: web/stories/{slug}.json is not built from any book; delete it"
+                     for slug in sorted(set(built) - set(slugs))]
+    expected = dict(built)
+    for slug in slugs:
+        story, probs = assemble(slug)
+        problems += [f"{slug}: {p}" for p in probs]
+        if story is None:
+            print(f"{slug}: no extracts in books/{slug}/extract, skipped")
             continue
-        s = json.loads(f.read_text())
-        entries.append({"slug": f.stem, "title": s["title"], "author": s.get("author"),
-                        "year": s.get("year"), "chapters": len(s["chapters"])})
-    entries.sort(key=lambda e: e["title"])
-    (STORIES / "index.json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
+        expected[slug] = json.loads(json.dumps(story))  # as it would read back from the file
+        if built.get(slug) != expected[slug]:
+            stale.append(f"web/stories/{slug}.json")
+    index = STORIES / "index.json"
+    if not index.exists() or json.loads(index.read_text()) != index_entries(expected):
+        stale.append("web/stories/index.json")
+    for f in stale:
+        print(f"stale: {f}")
+    for p in problems:
+        print(f"problem: {p}")
+    if stale or problems:
+        if stale:
+            print("run python3 scripts/build.py to rebuild")
+        return 1
+    print(f"ok: {len(slugs)} book(s) built and up to date, no data problems")
+    return 0
+
+
+def default_slugs() -> list:
+    return sorted(p.name for p in BOOKS.iterdir() if (p / "book.json").exists() and not load_book(p.name).get("draft"))
 
 
 def main() -> int:
-    slugs = sys.argv[1:] or sorted(p.name for p in BOOKS.iterdir()
-                                   if (p / "book.json").exists() and not load_book(p.name).get("draft"))
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("books", nargs="*", metavar="book", help="books to build (default: every book that isn't a draft)")
+    ap.add_argument("--check", action="store_true",
+                    help="write nothing; exit 1 if web/stories is out of date or the data has problems")
+    args = ap.parse_args()
+    slugs = args.books or default_slugs()
+    if args.check:
+        return check_built(slugs, every=not args.books)
     for slug in slugs:
         build(slug)
     write_index()
