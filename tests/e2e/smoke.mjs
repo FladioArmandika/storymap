@@ -215,10 +215,12 @@ await test("a missing story shows an error, not a blank page", async () => {
 await test("phone: no sideways scrolling and the scrubber fits", async () => {
   const page = await open({ width: 390, height: 844 });
   for (const { slug, chapters: count } of books) {
-    await ready(page, `${ORIGIN}/?${slug}#book=${slug}&ch=${count}`);
-    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, slug);
-    const track = await page.locator("#track").boundingBox();
-    assert.ok(track.x >= 0 && track.x + track.width <= 390, `${slug}: track inside the screen`);
+    for (const n of [1, count]) {
+      await ready(page, `${ORIGIN}/?${slug}-${n}#book=${slug}&ch=${n}`);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${slug} ch${n}: sideways scroll`);
+      const track = await page.locator("#track").boundingBox();
+      assert.ok(track.x >= 0 && track.x + track.width <= 390, `${slug}: track inside the screen`);
+    }
   }
   assert.deepEqual(page.problems, []);
   await page.close();

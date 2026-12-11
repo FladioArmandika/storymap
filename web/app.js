@@ -318,7 +318,7 @@ async function main() {
     labels.sort((a, b) => (b.d.active - a.d.active) || ((b.d.kind === "city") - (a.d.kind === "city")));
     for (const { n, d, xy: [x, y] } of labels) {
       const t = n.querySelector("text");
-      const w = mapName(d.name).length * 6.75 + 6, h = 13;
+      const w = mapName(d.name).length * 7.05 + 6, h = 14;
       const wanted = d.active || showMinorLabels || d.kind === "city";
       let placed = false;
       if (wanted) {
