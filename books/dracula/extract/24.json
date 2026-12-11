@@ -49,12 +49,13 @@
     { "character": "arthur-holmwood", "place": "doolittles-wharf", "date": "10-04", "order": 2 },
     { "character": "quincey-morris", "place": "doolittles-wharf", "date": "10-04", "order": 3 },
     { "character": "john-seward", "place": "doolittles-wharf", "date": "10-04", "order": 4 },
-    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-04", "order": 5 },
-    { "character": "mina-murray", "place": "seward-asylum", "date": "10-04", "order": 6 },
-    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-05", "order": 7 },
-    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-05", "order": 8 },
-    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-05", "order": 9 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "10-05", "order": 10 }
+    { "character": "dracula", "place": "czarina-catherine", "date": "10-04", "order": 5 },
+    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-04", "order": 6 },
+    { "character": "mina-murray", "place": "seward-asylum", "date": "10-04", "order": 7 },
+    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-05", "order": 8 },
+    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-05", "order": 9 },
+    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-05", "order": 10 },
+    { "character": "john-seward", "place": "seward-asylum", "date": "10-05", "order": 11 }
   ],
   "relationships": [
     { "a": "jonathan-harker", "b": "mina-murray", "type": "married",

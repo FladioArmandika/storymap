@@ -1,6 +1,8 @@
 [
   { "from": "caleche-driver", "into": "dracula", "chapter": 3,
     "text": "The calèche driver was the Count himself." },
+  { "from": "bloofer-lady", "into": "lucy-westenra", "chapter": 14,
+    "text": "The bloofer lady wounding the Hampstead children is Lucy." },
   { "from": "renfields-master", "into": "dracula", "chapter": 17,
     "text": "Renfield's Master is the Count, hiding next door at Carfax." },
   { "from": "demeter-stowaway", "into": "dracula", "chapter": 18,

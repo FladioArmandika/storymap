@@ -140,6 +140,13 @@
       "lat": 47.3,
       "lon": 25.1,
       "kind": "building"
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "lat": 51.186,
+      "lon": -0.615,
+      "kind": "building"
     }
   ],
   "movements": [
@@ -180,16 +187,22 @@
       "order": 6
     },
     {
+      "character": "arthur-holmwood",
+      "place": "ring",
+      "date": "07-27",
+      "order": 7
+    },
+    {
       "character": "lucy-westenra",
       "place": "whitby-churchyard",
       "date": "08-01",
-      "order": 7
+      "order": 8
     },
     {
       "character": "mina-murray",
       "place": "whitby-churchyard",
       "date": "08-06",
-      "order": 8
+      "order": 9
     }
   ],
   "relationships": [

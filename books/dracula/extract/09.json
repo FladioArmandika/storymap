@@ -196,6 +196,13 @@
       "lat": 52.37,
       "lon": 4.895,
       "kind": "city"
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "lat": 51.186,
+      "lon": -0.615,
+      "kind": "building"
     }
   ],
   "movements": [
@@ -296,58 +303,64 @@
       "order": 16
     },
     {
-      "character": "john-seward",
-      "place": "hillingham",
+      "character": "arthur-holmwood",
+      "place": "ring",
       "date": "09-01",
       "order": 17
     },
     {
-      "character": "lucy-westenra",
+      "character": "john-seward",
       "place": "hillingham",
       "date": "09-01",
       "order": 18
     },
     {
-      "character": "mrs-westenra",
+      "character": "lucy-westenra",
       "place": "hillingham",
       "date": "09-01",
       "order": 19
     },
     {
-      "character": "abraham-van-helsing",
-      "place": "amsterdam",
-      "date": "09-02",
+      "character": "mrs-westenra",
+      "place": "hillingham",
+      "date": "09-01",
       "order": 20
     },
     {
       "character": "abraham-van-helsing",
-      "place": "hillingham",
-      "date": "09-03",
+      "place": "amsterdam",
+      "date": "09-02",
       "order": 21
     },
     {
-      "character": "john-seward",
+      "character": "abraham-van-helsing",
       "place": "hillingham",
       "date": "09-03",
       "order": 22
     },
     {
-      "character": "abraham-van-helsing",
-      "place": "london",
+      "character": "john-seward",
+      "place": "hillingham",
       "date": "09-03",
       "order": 23
     },
     {
       "character": "abraham-van-helsing",
+      "place": "london",
+      "date": "09-03",
+      "order": 24
+    },
+    {
+      "character": "abraham-van-helsing",
       "place": "amsterdam",
       "date": "09-04",
-      "order": 24
+      "order": 25
     },
     {
       "character": "john-seward",
       "place": "seward-asylum",
       "date": "09-04",
-      "order": 25
+      "order": 26
     }
   ],
   "relationships": [

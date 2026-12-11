@@ -49,7 +49,15 @@
     { "id": "peter-hawkins", "name": "Peter Hawkins",
       "aliases": ["Mr. Hawkins"],
       "blurb": "Buried in London beside his father",
-      "onPage": false }
+      "onPage": false },
+    { "id": "hampstead-children", "name": "Hampstead children",
+      "aliases": ["the little children", "the children"],
+      "blurb": "Children lured off at night, found with small throat wounds",
+      "onPage": true },
+    { "id": "bloofer-lady", "name": "The bloofer lady",
+      "aliases": ["bloofer lady"],
+      "blurb": "Lady the children say led them away on the Heath",
+      "onPage": true }
   ],
   "places": [
     { "id": "hillingham", "name": "Hillingham", "lat": 51.590, "lon": -0.200, "kind": "building" },
@@ -58,7 +66,8 @@
     { "id": "exeter", "name": "Exeter", "lat": 50.718, "lon": -3.533, "kind": "city" },
     { "id": "westenra-tomb", "name": "Westenra family tomb", "lat": 51.565, "lon": -0.185, "kind": "landmark" },
     { "id": "seward-asylum", "name": "Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "hampstead-heath", "name": "Hampstead Heath", "lat": 51.560, "lon": -0.163, "kind": "landmark" }
+    { "id": "hampstead-heath", "name": "Hampstead Heath", "lat": 51.560, "lon": -0.163, "kind": "landmark" },
+    { "id": "ring", "name": "Ring", "lat": 51.186, "lon": -0.615, "kind": "building" }
   ],
   "movements": [
     { "character": "john-seward", "place": "hillingham", "date": "09-20", "order": 1 },
@@ -76,10 +85,14 @@
     { "character": "quincey-morris", "place": "westenra-tomb", "date": "09-22", "order": 13 },
     { "character": "john-seward", "place": "westenra-tomb", "date": "09-22", "order": 14 },
     { "character": "abraham-van-helsing", "place": "westenra-tomb", "date": "09-22", "order": 15 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "09-22", "order": 16 },
-    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "09-22", "order": 17 },
-    { "character": "jonathan-harker", "place": "exeter", "date": "09-22", "order": 18 },
-    { "character": "mina-murray", "place": "exeter", "date": "09-22", "order": 19 }
+    { "character": "arthur-holmwood", "place": "ring", "date": "09-22", "order": 16 },
+    { "character": "quincey-morris", "place": "ring", "date": "09-22", "order": 17 },
+    { "character": "john-seward", "place": "seward-asylum", "date": "09-22", "order": 18 },
+    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "09-22", "order": 19 },
+    { "character": "jonathan-harker", "place": "exeter", "date": "09-22", "order": 20 },
+    { "character": "mina-murray", "place": "exeter", "date": "09-22", "order": 21 },
+    { "character": "hampstead-children", "place": "hampstead-heath", "date": "09-25", "order": 22 },
+    { "character": "bloofer-lady", "place": "hampstead-heath", "date": "09-25", "order": 23 }
   ],
   "relationships": [
     { "a": "arthur-holmwood", "b": "lucy-westenra", "type": "engaged",
@@ -95,7 +108,9 @@
     { "a": "jonathan-harker", "b": "mina-murray", "type": "married",
       "note": "Mina worries over Jonathan's relapse", "status": "ongoing" },
     { "a": "jonathan-harker", "b": "dracula", "type": "enemy",
-      "note": "Jonathan recognises the Count in Piccadilly", "status": "ongoing" }
+      "note": "Jonathan recognises the Count in Piccadilly", "status": "ongoing" },
+    { "a": "bloofer-lady", "b": "hampstead-children", "type": "prey",
+      "note": "Lures the children away at night", "status": "new" }
   ],
   "events": [
     { "date": "09-20", "place": "hillingham", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra"],
@@ -114,8 +129,10 @@
       "text": "Lucy and her mother are buried in the family tomb", "weight": 2 },
     { "date": "09-22", "place": "exeter", "characters": ["mina-murray"],
       "text": "Van Helsing's telegram tells Mina that Lucy and her mother died", "weight": 1 },
-    { "date": "09-25", "place": "hampstead-heath", "characters": [],
+    { "date": "09-25", "place": "hampstead-heath", "characters": ["hampstead-children", "bloofer-lady"],
       "text": "Children lured away by a 'bloofer lady' found with throat wounds", "weight": 3 }
   ],
-  "states": []
+  "states": [
+    { "character": "hampstead-children", "state": "bitten", "note": "Found with small wounds in the throat" }
+  ]
 }

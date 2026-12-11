@@ -66,7 +66,9 @@
     { "character": "abraham-van-helsing", "place": "varna", "date": "10-15", "order": 15 },
     { "character": "john-seward", "place": "varna", "date": "10-15", "order": 16 },
     { "character": "arthur-holmwood", "place": "varna", "date": "10-15", "order": 17 },
-    { "character": "quincey-morris", "place": "varna", "date": "10-15", "order": 18 }
+    { "character": "quincey-morris", "place": "varna", "date": "10-15", "order": 18 },
+    { "character": "dracula", "place": "dardanelles", "date": "10-24", "order": 19 },
+    { "character": "dracula", "place": "czarina-catherine", "date": "10-28", "order": 20 }
   ],
   "relationships": [
     { "a": "quincey-morris", "b": "mina-murray", "type": "friend",
