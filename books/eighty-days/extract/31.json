@@ -469,6 +469,12 @@
       "weight": 3
     }
   ],
-  "states": [],
+  "states": [
+    {
+      "character": "fix",
+      "state": "alive",
+      "note": "Arm wound slight; finds the sledge to Omaha"
+    }
+  ],
   "reveals": []
 }
