@@ -223,7 +223,8 @@ def write_index() -> None:
 
 
 def main() -> int:
-    slugs = sys.argv[1:] or sorted(p.name for p in BOOKS.iterdir() if (p / "book.json").exists())
+    slugs = sys.argv[1:] or sorted(p.name for p in BOOKS.iterdir()
+                                   if (p / "book.json").exists() and not load_book(p.name).get("draft"))
     for slug in slugs:
         build(slug)
     write_index()

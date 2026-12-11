@@ -36,6 +36,7 @@ def load_book(slug: str) -> dict:
     aliases  {duplicate-id: id}: ids two chapters coined for the same thing
     states   {state: style}: the condition vocabulary (default DEFAULT_STATES)
     notes    extra guidance for the extraction prompt
+    draft    true for a scratch copy (see compare.py): build.py skips it unless named
     """
     book = json.loads((book_dir(slug) / "book.json").read_text())
     book.setdefault("states", DEFAULT_STATES)

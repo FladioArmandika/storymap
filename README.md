@@ -38,7 +38,8 @@ If `fetch.py` can't find the chapters (headings that aren't "CHAPTER I" / "Chapt
 
 ```sh
 python3 scripts/fetch.py --file books/dracula/source.txt --slug dracula-auto --title Dracula --author "Bram Stoker" --year 1897
-# copy "states" from books/dracula/book.json into books/dracula-auto/book.json, so both use the same vocabulary
+# in books/dracula-auto/book.json: copy "states" from books/dracula/book.json, so both use the same vocabulary,
+# and add "draft": true, so build.py leaves it out of the viewer
 python3 scripts/extract.py dracula-auto
 python3 scripts/compare.py dracula dracula-auto -o compare.md
 ```
