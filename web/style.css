@@ -6,9 +6,10 @@
   --land-edge: #3a302a;
   --ink: #e9e1d3;
   --ink-2: #a89c8a;
-  --ink-3: #6d6357;
+  --ink-3: #887d70;
   --blood: #c8323c;
   --blood-dim: #7a1f26;
+  --blood-text: #e0545d;
   --gold: #d4a55a;
   --display: "Cormorant Garamond", Georgia, serif;
   --body: "Spectral", Georgia, serif;
@@ -36,7 +37,7 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
   border-bottom: 1px solid var(--line);
 }
 .book { position: relative; display: flex; align-items: baseline; gap: 12px; white-space: nowrap; min-width: 0; }
-.book-title { font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: .02em; overflow: hidden; text-overflow: ellipsis; }
+.book-title { margin: 0; font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: .02em; overflow: hidden; text-overflow: ellipsis; }
 /* with more than one book, an invisible native select over the title switches between them */
 .book-caret { display: none; flex: none; margin-left: -6px; font-size: 13px; color: var(--ink-3); }
 .book.multi .book-caret { display: inline; }
@@ -59,7 +60,7 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
   font-family: var(--mono); font-size: 11px; color: var(--ink-2); letter-spacing: .06em;
   border: 1px solid var(--line); padding: 6px 10px; border-radius: 999px;
 }
-.shield-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+.shield-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
 
 /* ---------- stage ---------- */
 .stage {
@@ -98,18 +99,19 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 }
 .reveal span {
   font-family: var(--mono); font-style: normal; font-size: 10px; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--blood); margin-right: 10px;
+  color: var(--blood-text); margin-right: 10px;
 }
 .events { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
 .events li {
   display: grid; grid-template-columns: 52px 1fr; gap: 10px; padding: 6px 8px; margin: 0 -8px;
   border-radius: 4px; cursor: default; transition: background .15s;
 }
-.events li:hover { background: var(--bg-2); }
+.events li:hover, .events li:focus-visible { background: var(--bg-2); }
+.events li:focus-visible { outline: 1px solid var(--gold); outline-offset: -1px; }
 .ev-date { font-family: var(--mono); font-size: 11px; color: var(--ink-3); padding-top: 3px; }
 .ev-text { font-size: 14px; color: var(--ink-2); }
 .events li[data-w="3"] .ev-text { color: var(--ink); }
-.events li[data-w="3"] .ev-date { color: var(--blood); }
+.events li[data-w="3"] .ev-date { color: var(--blood-text); }
 .ev-place { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); margin-left: 6px; }
 
 /* ---------- scrubber ---------- */
@@ -121,7 +123,8 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
   width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--land-edge);
   background: transparent; color: var(--ink); font-size: 13px; cursor: pointer; margin-bottom: 2px;
 }
-.play:hover { border-color: var(--blood); color: var(--blood); }
+.play:hover { border-color: var(--blood); color: var(--blood-text); }
+.play:focus-visible { outline: 1px solid var(--gold); outline-offset: 2px; }
 .track { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; height: 64px; cursor: pointer; outline: none; touch-action: none; }
 .track:focus-visible { box-shadow: 0 0 0 1px var(--gold); border-radius: 2px; }
 .tick { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; gap: 4px; min-width: 0; }
@@ -161,6 +164,8 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 .node { cursor: pointer; transition: opacity .2s; }
 .node.dim { opacity: .15; }
 .node .halo { fill: none; stroke-width: 1.5; }
+.node:focus { outline: none; }
+.node:focus-visible .body { stroke: var(--gold); stroke-width: 2.5; }
 .node text { font-family: var(--mono); font-size: 10.5px; fill: var(--ink-2); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; pointer-events: none; }
 .node.major text { fill: var(--ink); font-size: 11.5px; }
 
@@ -174,6 +179,18 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 .card .state { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
 .card p { margin: 6px 0 0; font-size: 13.5px; color: var(--ink-2); }
 .card .aka { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); margin-top: 6px; }
+
+/* ---------- loading and errors ---------- */
+.status {
+  position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 24px;
+  background: var(--bg); color: var(--ink-2); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-align: center;
+}
+.status[hidden] { display: none; }
+.status.error { color: var(--ink); font-family: var(--body); font-size: 16px; letter-spacing: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
 
 @media (max-width: 1180px) {
   .book-meta { display: none; }

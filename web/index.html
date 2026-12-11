@@ -3,23 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- everything is served from this site; style-src allows the inline styles D3 and the cards set -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Storymap</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="Spoiler-safe story maps of classic novels: scrub through the chapters and watch characters meet, travel and change, without seeing anything past where you are.">
+<meta name="theme-color" content="#0b0908">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Storymap">
+<meta property="og:description" content="Spoiler-safe story maps of classic novels, chapter by chapter.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/fonts/spectral-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/jetbrains-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="app">
   <header class="top">
     <div class="book" id="book">
-      <span class="book-title" id="bookTitle"></span>
+      <h1 class="book-title" id="bookTitle">Storymap</h1>
       <span class="book-caret" aria-hidden="true">▾</span>
       <span class="book-meta" id="bookMeta"></span>
       <select class="book-pick" id="bookPick" aria-label="Choose a book" hidden></select>
     </div>
-    <div class="chapter-head">
-      <span class="ch-num" id="chNum">I</span>
+    <div class="chapter-head" aria-live="polite">
+      <span class="ch-num" id="chNum"></span>
       <div class="ch-text">
         <span class="ch-title" id="chTitle"></span>
         <span class="ch-meta" id="chMeta"></span>
@@ -31,8 +42,8 @@
   </header>
 
   <main class="stage">
-    <section class="map-wrap" aria-label="Map">
-      <svg id="map"></svg>
+    <section class="map-wrap" aria-label="Map of where everyone is">
+      <svg id="map" role="img" aria-label="Map"></svg>
       <div class="map-caption" id="mapCaption"></div>
     </section>
 
@@ -52,15 +63,17 @@
   </main>
 
   <footer class="scrub">
-    <button class="play" id="play" aria-label="Play">▶</button>
+    <button class="play" id="play" type="button" aria-label="Play">▶</button>
     <div class="track" id="track" role="slider" tabindex="0" aria-label="Chapter" aria-valuemin="1"></div>
   </footer>
 
-  <div class="card" id="card" hidden></div>
+  <div class="card" id="card" role="tooltip" hidden></div>
+  <div class="status" id="status" role="status">Loading…</div>
+  <noscript><div class="status">Storymap needs JavaScript to draw its maps.</div></noscript>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="vendor/d3-7.8.5.min.js"></script>
+<script src="vendor/topojson-client-3.1.0.min.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

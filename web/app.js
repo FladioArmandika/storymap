@@ -1,24 +1,50 @@
-/* Storymap prototype: a spoiler-safe, chapter-scrubbable story world. */
-(async function () {
+/* Storymap: a spoiler-safe, chapter-scrubbable story world. */
+(function () {
+  const status = document.getElementById("status");
+  function fail(message) {
+    status.textContent = message;
+    status.classList.add("error");
+    status.hidden = false;
+  }
+  // an error whose message is meant for the reader
+  const readerError = (message) => Object.assign(new Error(message), { forReader: true });
+
+  if (!window.d3 || !window.topojson) {
+    fail("Storymap could not load its scripts. Reload the page to try again.");
+    return;
+  }
+  main().then(() => { status.hidden = true; }, (err) => {
+    console.error(err);
+    fail(err.forReader ? err.message : "Something went wrong drawing this story. Reload the page to try again.");
+  });
+
+async function main() {
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const NUMERALS = [[100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
   const roman = (n) => NUMERALS.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v; } return s; }, "");
+  // story text goes into markup in a few places; none of it may become markup itself
+  const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ESC[c]);
+  const load = (url, what) => d3.json(url).catch((err) => {
+    console.error(err);
+    throw readerError(`Storymap could not load ${what}. Check your connection and reload the page.`);
+  });
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const dur = (ms) => (reduceMotion.matches ? 0 : ms);
 
   // ---------- which book: #book=<slug>&ch=<n> ----------
   const hashParams = () => new URLSearchParams(location.hash.slice(1));
-  const books = await d3.json("stories/index.json");
+  const books = await load("stories/index.json", "its list of books");
+  if (!Array.isArray(books) || !books.length) throw readerError("There are no stories here yet.");
   const wanted = hashParams().get("book");
   const slug = books.some((b) => b.slug === wanted) ? wanted : books[0].slug;
-  window.addEventListener("hashchange", () => {
-    const b = hashParams().get("book");
-    if (b && b !== slug) location.reload();
-  });
 
   const [story, world] = await Promise.all([
-    d3.json(`stories/${slug}.json`),
-    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json"),
+    load(`stories/${encodeURIComponent(slug)}.json`, "this story"),
+    load("vendor/world-atlas-2.0.2-countries-50m.json", "its map"),
   ]);
-  const chapters = story.chapters;
+  const chapters = story.chapters || [];
+  if (!chapters.length) throw readerError(`${story.title || "This story"} has no chapters yet.`);
   const LAST = chapters.length;
 
   // Principal cast gets its own colour; everyone else is ink.
@@ -27,7 +53,7 @@
   // each book names its own conditions (bitten, captive...) and says how each one is drawn
   const STATE_STYLE = story.states || { alive: "normal", dead: "gone" };
   const styleOf = (state) => STATE_STYLE[state] || "normal";
-  const MINOR = "#6d6357";
+  const MINOR = "#887d70";
   const REL = {
     love: { types: ["engaged", "married", "suitor"], color: "#e7a1b0", label: "love" },
     family: { types: ["family"], color: "#d4a55a", label: "family" },
@@ -158,7 +184,8 @@
     worldG.attr("transform", zt);
     positionOverlay();
   });
-  mapSvg.call(zoom).on("dblclick.zoom", null);
+  mapSvg.call(zoom).on("dblclick.zoom", null)
+    .on("click.card", (e) => { if (!e.target.closest("g.token")) unfocus(); });
 
   function sizeMap() {
     const r = mapSvg.node().getBoundingClientRect();
@@ -253,13 +280,13 @@
     tokenG.selectAll("g.token").data(tokens, (d) => d.id).join((enter) => {
       const g = enter.append("g").attr("class", "token").style("opacity", 0);
       g.append("circle");
-      g.on("mouseenter", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus);
+      g.on("mouseenter click", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus);
       return g;
     }).each(function (d) {
       const g = d3.select(this);
       g.select("circle").attr("r", d.here ? 5.5 : 4).attr("fill", colorOf(d.id))
         .attr("fill-opacity", d.here ? 1 : 0.45);
-    }).transition().duration(400).style("opacity", 1);
+    }).transition().duration(dur(400)).style("opacity", 1);
 
     const names = [...new Set([...activePlaces].map((id) => placeAt(current, id)?.name).filter(Boolean).map(mapName))];
     const caption = $("mapCaption");
@@ -404,7 +431,7 @@
     });
 
     linkG.selectAll("line.link").data(links, (d) => d.key).join(
-      (enter) => enter.append("line").attr("class", "link").style("opacity", 0).call((s) => s.transition().duration(600).style("opacity", 1)),
+      (enter) => enter.append("line").attr("class", "link").style("opacity", 0).call((s) => s.transition().duration(dur(600)).style("opacity", 1)),
       (update) => update,
       (exit) => exit.remove()
     ).attr("stroke", (d) => relGroup(d.type).color)
@@ -418,7 +445,16 @@
       g.append("circle").attr("class", "halo");
       g.append("circle").attr("class", "body");
       g.append("text").attr("dy", 4);
-      g.on("mouseenter", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus);
+      g.attr("tabindex", 0).attr("role", "button").attr("aria-describedby", "card");
+      g.on("mouseenter", (e, d) => focusChar(d.id, e)).on("mousemove", moveCard).on("mouseleave", unfocus)
+        .on("focus", function (e, d) { focusChar(d.id, beside(this)); })
+        .on("blur", unfocus)
+        .on("click", function () { this.focus(); })
+        .on("keydown", function (e, d) {
+          if (e.key !== "Enter" && e.key !== " ") return;
+          e.preventDefault();
+          if (card.hidden) focusChar(d.id, beside(this)); else unfocus();
+        });
       g.call(d3.drag()
         .on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
         .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
@@ -431,7 +467,7 @@
         const g = d3.select(this).classed("node", false).attr("class", "node-leaving");
         if (target) {
           g.select("text").remove();
-          g.transition().delay(500).duration(1200).ease(d3.easeCubicIn)
+          g.transition().delay(dur(500)).duration(dur(1200)).ease(d3.easeCubicIn)
             .attrTween("transform", () => (t) => `translate(${d.x + (target.x - d.x) * t},${d.y + (target.y - d.y) * t}) scale(${1 - 0.7 * t})`)
             .remove();
         } else g.remove();
@@ -447,6 +483,7 @@
       g.select(".halo").attr("r", d.r + 4).attr("stroke", "var(--blood)")
         .attr("stroke-dasharray", marked ? "2 2" : null).style("display", marked || changed ? null : "none");
       const label = g.select("text").attr("x", d.r + 5).text(shortName(d.name, d.id) + (gone ? " †" : ""));
+      g.attr("aria-label", `${d.name}, ${d.state}`);
       d.lw = d.r + 5 + label.node().getComputedTextLength(); // room the label needs to the right
     });
 
@@ -503,7 +540,7 @@
     $("chMeta").title = narrIds.length ? `Told by ${narrIds.map(fullName).join(", ")}` : "";
     $("shieldText").innerHTML = `<span class="shield-long">Spoiler-safe · chapters </span>1–${ch.chapter} of ${LAST}`;
     $("summary").textContent = ch.summary || "";
-    $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${r.text}`).join("<br>");
+    $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${esc(r.text)}`).join("<br>");
     $("reveal").hidden = !S.reveal.length;
 
     const ol = d3.select("#events");
@@ -515,8 +552,9 @@
       t.append("span").attr("class", "ev-place");
       return li;
     }).attr("data-w", (d) => d.weight || 1)
-      .on("mouseenter", (e, d) => focusEvent(d))
-      .on("mouseleave", unfocus)
+      .attr("tabindex", 0)
+      .on("mouseenter focus", (e, d) => focusEvent(d))
+      .on("mouseleave blur", unfocus)
       .each(function (d) {
         const li = d3.select(this);
         li.select(".ev-date").text(fmtDate(d.date));
@@ -553,22 +591,37 @@
   track.addEventListener("pointerdown", (e) => { dragging = true; track.setPointerCapture(e.pointerId); go(chapterFromX(e.clientX)); });
   track.addEventListener("pointermove", (e) => { if (dragging) go(chapterFromX(e.clientX)); });
   track.addEventListener("pointerup", () => { dragging = false; });
+  const TRACK_KEYS = {
+    ArrowRight: () => current + 1, ArrowUp: () => current + 1, ArrowLeft: () => current - 1, ArrowDown: () => current - 1,
+    PageUp: () => current + 5, PageDown: () => current - 5, Home: () => 1, End: () => LAST,
+  };
+  const modified = (e) => e.altKey || e.ctrlKey || e.metaKey;
   track.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowRight") go(current + 1);
-    if (e.key === "ArrowLeft") go(current - 1);
+    if (modified(e) || !(e.key in TRACK_KEYS)) return;
+    e.preventDefault();
+    go(TRACK_KEYS[e.key]());
   });
+  // anywhere else on the page: left and right turn the page, space plays, escape closes the card.
+  // Keys meant for a control (the book picker, a button, a focused name) are left to it.
   document.addEventListener("keydown", (e) => {
-    if (e.target === track) return;
+    if (modified(e) || e.defaultPrevented) return;
+    if (e.key === "Escape") { unfocus(); return; }
+    const el = e.target instanceof Element ? e.target : null;
+    if (el === track || el?.closest("input, select, textarea, [contenteditable]")) return;
     if (e.key === "ArrowRight") go(current + 1);
-    if (e.key === "ArrowLeft") go(current - 1);
-    if (e.key === " ") { e.preventDefault(); togglePlay(); }
+    else if (e.key === "ArrowLeft") go(current - 1);
+    else if (e.key === " " && !el?.closest("button, [role=button], [tabindex]")) { e.preventDefault(); togglePlay(); }
   });
 
   let timer = null;
+  function setPlaying(on) {
+    $("play").textContent = on ? "❚❚" : "▶";
+    $("play").setAttribute("aria-label", on ? "Pause" : "Play");
+  }
   function togglePlay() {
-    if (timer) { clearInterval(timer); timer = null; $("play").textContent = "▶"; return; }
+    if (timer) { clearInterval(timer); timer = null; setPlaying(false); return; }
     if (current === LAST) go(1);
-    $("play").textContent = "❚❚";
+    setPlaying(true);
     timer = setInterval(() => { if (current >= LAST) togglePlay(); else go(current + 1); }, 3200);
   }
   $("play").addEventListener("click", togglePlay);
@@ -587,15 +640,20 @@
     nodeG.selectAll("g.node").classed("dim", (d) => !connected.has(d.id));
     linkG.selectAll("line.link").classed("dim", (d) => d.source.id !== id && d.target.id !== id);
     const aka = [...c.aliases].filter((a) => a !== c.name).slice(0, 6);
-    const stateColor = { normal: "var(--ink-3)", marked: "var(--blood)", changed: "var(--blood)", gone: "var(--ink-2)" }[styleOf(c.state)];
+    const stateColor = { normal: "var(--ink-3)", marked: "var(--blood-text)", changed: "var(--blood-text)", gone: "var(--ink-2)" }[styleOf(c.state)];
     const where = S.pos.get(id);
-    card.innerHTML = `<h4 style="color:${colorOf(id)}">${c.name}</h4>
-      <div class="state" style="color:${stateColor}">${c.state}${c.stateNote ? " · " + c.stateNote : ""}</div>
-      ${c.blurb ? `<p>${c.blurb}</p>` : ""}
-      ${where ? `<div class="aka">last seen · ${placeAt(current, where.place)?.name || where.place} (ch. ${roman(where.ch)})</div>` : ""}
-      ${aka.length ? `<div class="aka">also called · ${aka.join(", ")}</div>` : ""}`;
+    card.innerHTML = `<h4 style="color:${esc(colorOf(id))}">${esc(c.name)}</h4>
+      <div class="state" style="color:${stateColor}">${esc(c.state)}${c.stateNote ? " · " + esc(c.stateNote) : ""}</div>
+      ${c.blurb ? `<p>${esc(c.blurb)}</p>` : ""}
+      ${where ? `<div class="aka">last seen · ${esc(placeAt(current, where.place)?.name || where.place)} (ch. ${roman(where.ch)})</div>` : ""}
+      ${aka.length ? `<div class="aka">also called · ${esc(aka.join(", "))}</div>` : ""}`;
     card.hidden = false;
     moveCard(e);
+  }
+  // where the card goes for a keyboard focus: just right of the element
+  function beside(el) {
+    const r = el.getBoundingClientRect();
+    return { clientX: r.right - 8, clientY: r.top + r.height / 2 - 8 };
   }
   function moveCard(e) {
     if (!e) return;
@@ -624,7 +682,7 @@
 
   // ---------- navigation ----------
   function go(n, opts = {}) {
-    n = Math.max(1, Math.min(LAST, n));
+    n = Math.max(1, Math.min(LAST, Math.round(n) || 1));
     if (n === current && !opts.force) return;
     current = n;
     S = stateAt(n);
@@ -635,12 +693,13 @@
       t.classList.toggle("future", i > n - 1);
     });
     track.setAttribute("aria-valuenow", n);
+    track.setAttribute("aria-valuetext", `Chapter ${n} of ${LAST}${S.chapter.title ? ": " + S.chapter.title : ""}`);
     history.replaceState(null, "", `#book=${slug}&ch=${n}`);
     unfocus();
     renderChapter();
     renderMap();
     renderGraph();
-    mapSvg.transition().duration(opts.instant ? 0 : 1100).ease(d3.easeCubicInOut).call(zoom.transform, frameFor(S.chapter));
+    mapSvg.transition().duration(opts.instant ? 0 : dur(1100)).ease(d3.easeCubicInOut).call(zoom.transform, frameFor(S.chapter));
   }
 
   function resize() {
@@ -656,4 +715,13 @@
   sizeGraph();
   fitTickLabels();
   go(Number(hashParams().get("ch")) || 1, { force: true, instant: true });
+
+  // another book reloads the page; another chapter of this one (a pasted link, back and forward) just turns to it
+  window.addEventListener("hashchange", () => {
+    const p = hashParams();
+    const b = p.get("book");
+    if (b && b !== slug) location.reload();
+    else go(Number(p.get("ch")) || current);
+  });
+}
 })();
