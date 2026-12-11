@@ -47,20 +47,6 @@
       "onPage": true
     },
     {
-      "id": "dracula",
-      "name": "Count Dracula",
-      "aliases": [
-        "a tall, thin man",
-        "It",
-        "He",
-        "Him",
-        "an immense dog",
-        "the great dog"
-      ],
-      "blurb": "Tall, pale presence haunting the Demeter; a huge dog leaps ashore",
-      "onPage": true
-    },
-    {
       "id": "mina-murray",
       "name": "Mina Murray",
       "aliases": [
@@ -106,6 +92,28 @@
       ],
       "blurb": "Whitby solicitor who takes possession of the Demeter's boxes of earth",
       "onPage": false
+    },
+    {
+      "id": "demeter-stowaway",
+      "name": "The presence aboard the Demeter",
+      "aliases": [
+        "a tall, thin man",
+        "It",
+        "He",
+        "Him"
+      ],
+      "blurb": "Tall, thin figure glimpsed aboard; the crew vanish one by one",
+      "onPage": true
+    },
+    {
+      "id": "whitby-dog",
+      "name": "The great dog",
+      "aliases": [
+        "an immense dog",
+        "the great dog"
+      ],
+      "blurb": "Huge dog that leapt from the wrecked Demeter and vanished",
+      "onPage": true
     }
   ],
   "places": [
@@ -244,7 +252,7 @@
       "order": 8
     },
     {
-      "character": "dracula",
+      "character": "demeter-stowaway",
       "place": "mediterranean-sea",
       "date": "07-17",
       "order": 9
@@ -292,7 +300,7 @@
       "order": 16
     },
     {
-      "character": "dracula",
+      "character": "demeter-stowaway",
       "place": "north-sea",
       "date": "08-03",
       "order": 17
@@ -304,7 +312,7 @@
       "order": 18
     },
     {
-      "character": "dracula",
+      "character": "whitby-dog",
       "place": "demeter",
       "date": "08-08",
       "order": 19
@@ -336,14 +344,14 @@
   ],
   "relationships": [
     {
-      "a": "dracula",
+      "a": "demeter-stowaway",
       "b": "demeter-crew",
       "type": "prey",
       "note": "Sailors vanish one by one from their watches",
       "status": "new"
     },
     {
-      "a": "dracula",
+      "a": "demeter-stowaway",
       "b": "captain-of-demeter",
       "type": "prey",
       "note": "Captain sees “It” and binds himself to the wheel",
@@ -389,7 +397,7 @@
       "characters": [
         "demeter-crew",
         "captain-of-demeter",
-        "dracula"
+        "demeter-stowaway"
       ],
       "text": "A sailor sees a tall, thin stranger aboard; a full search finds nobody",
       "weight": 2
@@ -410,7 +418,7 @@
       "characters": [
         "demeter-mate",
         "captain-of-demeter",
-        "dracula"
+        "demeter-stowaway"
       ],
       "text": "The mate hunts “It” among the boxes, then leaps into the sea",
       "weight": 2
@@ -420,7 +428,7 @@
       "place": "north-sea",
       "characters": [
         "captain-of-demeter",
-        "dracula"
+        "demeter-stowaway"
       ],
       "text": "Alone, the captain ties his hands to the wheel with a crucifix",
       "weight": 2
@@ -430,7 +438,7 @@
       "place": "demeter",
       "characters": [
         "captain-of-demeter",
-        "dracula"
+        "demeter-stowaway"
       ],
       "text": "Storm drives the Demeter into Whitby, dead captain lashed to the wheel",
       "weight": 3
@@ -439,7 +447,7 @@
       "date": "08-08",
       "place": "demeter",
       "characters": [
-        "dracula"
+        "whitby-dog"
       ],
       "text": "An immense dog leaps ashore and vanishes toward the churchyard cliff",
       "weight": 3

@@ -115,14 +115,22 @@
       "onPage": true
     },
     {
-      "id": "dracula",
-      "name": "Count Dracula",
+      "id": "great-bat",
+      "name": "The big bat",
       "aliases": [
-        "a big bat",
+        "a big bat"
+      ],
+      "blurb": "Bat that flaps west from Carfax as Renfield calms",
+      "onPage": true
+    },
+    {
+      "id": "renfields-master",
+      "name": "Renfield's Master",
+      "aliases": [
         "He"
       ],
-      "blurb": "Unnamed; a lone bat flies west from Carfax, calming Renfield",
-      "onPage": true
+      "blurb": "The Master who Renfield says has deserted him",
+      "onPage": false
     }
   ],
   "places": [
@@ -228,7 +236,7 @@
       "order": 6
     },
     {
-      "character": "dracula",
+      "character": "great-bat",
       "place": "carfax",
       "date": "08-23",
       "order": 7
@@ -387,9 +395,9 @@
     },
     {
       "a": "renfield",
-      "b": "dracula",
+      "b": "renfields-master",
       "type": "servant",
-      "note": "Renfield calms as the bat passes; later feels deserted",
+      "note": "Renfield waits on his master, then feels deserted",
       "status": "ongoing"
     },
     {
@@ -407,7 +415,7 @@
       "characters": [
         "renfield",
         "john-seward",
-        "dracula"
+        "great-bat"
       ],
       "text": "Renfield escapes to Carfax chapel again; calms as a bat flies west",
       "weight": 3

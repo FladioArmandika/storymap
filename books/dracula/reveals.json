@@ -1,4 +1,16 @@
 [
   { "from": "caleche-driver", "into": "dracula", "chapter": 3,
-    "text": "The calèche driver was the Count himself." }
+    "text": "The calèche driver was the Count himself." },
+  { "from": "renfields-master", "into": "dracula", "chapter": 17,
+    "text": "Renfield's Master is the Count, hiding next door at Carfax." },
+  { "from": "demeter-stowaway", "into": "dracula", "chapter": 18,
+    "text": "The presence aboard the Demeter was the Count, in his mist." },
+  { "from": "whitby-dog", "into": "dracula", "chapter": 18,
+    "text": "The great dog that leapt ashore at Whitby was the Count, as a wolf." },
+  { "from": "churchyard-figure", "into": "dracula", "chapter": 18,
+    "text": "The red-eyed figure over Lucy at Whitby was the Count." },
+  { "from": "great-bat", "into": "dracula", "chapter": 18,
+    "text": "The bat at Lucy's window and over Carfax was the Count." },
+  { "from": "zoo-stranger", "into": "dracula", "chapter": 18,
+    "text": "The tall, thin stranger at the zoo was the Count." }
 ]

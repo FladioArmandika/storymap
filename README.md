@@ -4,7 +4,7 @@ Turn any story into an explorable, spoiler-safe world: drag through the chapters
 
 Books so far, both public domain from Project Gutenberg:
 
-- Bram Stoker's *Dracula* (#345). Its chapter data was extracted by hand-run agents and checked against the text.
+- Bram Stoker's *Dracula* (#345). Its chapter data was extracted by hand-run agents, checked against the text, and corrected where `compare.py` turned up spoilers.
 - Jules Verne's *Around the World in Eighty Days* (#103). Extracted end to end by `scripts/extract.py`.
 
 ## Run it

@@ -35,15 +35,11 @@
       "id": "dracula",
       "name": "Count Dracula",
       "aliases": [
-        "something, long and black",
-        "a dark figure",
-        "something that looked like a good-sized bird",
         "our client",
-        "the proprietor",
-        "the Master"
+        "the proprietor"
       ],
-      "blurb": "Red-eyed dark figure over Lucy; his boxes of earth reach Carfax",
-      "onPage": true
+      "blurb": "Owner of Carfax, where his boxes of earth arrive",
+      "onPage": false
     },
     {
       "id": "mrs-westenra",
@@ -124,6 +120,35 @@
         "Mr. Peter Hawkins"
       ],
       "blurb": "Jonathan's employer in Exeter; forwards news of Jonathan to Mina",
+      "onPage": false
+    },
+    {
+      "id": "churchyard-figure",
+      "name": "The red-eyed figure",
+      "aliases": [
+        "something, long and black",
+        "a dark figure"
+      ],
+      "blurb": "Dark shape bent over sleepwalking Lucy in the churchyard",
+      "onPage": true
+    },
+    {
+      "id": "great-bat",
+      "name": "The big bat",
+      "aliases": [
+        "something that looked like a good-sized bird"
+      ],
+      "blurb": "Large bird-like shape at Lucy's window",
+      "onPage": true
+    },
+    {
+      "id": "renfields-master",
+      "name": "Renfield's Master",
+      "aliases": [
+        "the Master",
+        "Master"
+      ],
+      "blurb": "Unseen lord Renfield awaits at the Carfax chapel door",
       "onPage": false
     }
   ],
@@ -244,7 +269,7 @@
       "order": 6
     },
     {
-      "character": "dracula",
+      "character": "churchyard-figure",
       "place": "whitby-churchyard",
       "date": "08-11",
       "order": 7
@@ -316,7 +341,7 @@
       "order": 18
     },
     {
-      "character": "dracula",
+      "character": "great-bat",
       "place": "whitby-crescent",
       "date": "08-14",
       "order": 19
@@ -384,7 +409,7 @@
   ],
   "relationships": [
     {
-      "a": "dracula",
+      "a": "churchyard-figure",
       "b": "lucy-westenra",
       "type": "prey",
       "note": "Dark shape bends over sleepwalking Lucy on the seat",
@@ -392,7 +417,7 @@
     },
     {
       "a": "renfield",
-      "b": "dracula",
+      "b": "renfields-master",
       "type": "servant",
       "note": "Renfield calls himself the Master's faithful slave",
       "status": "new"
@@ -440,7 +465,7 @@
       "characters": [
         "mina-murray",
         "lucy-westenra",
-        "dracula"
+        "churchyard-figure"
       ],
       "text": "Mina finds sleepwalking Lucy on their seat, a red-eyed figure bent over her",
       "weight": 3
@@ -470,7 +495,7 @@
       "place": "whitby-crescent",
       "characters": [
         "lucy-westenra",
-        "dracula",
+        "great-bat",
         "mina-murray"
       ],
       "text": "Lucy sleeps at the open window, a large bird-like shape beside her",
