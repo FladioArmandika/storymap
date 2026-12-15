@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "templates/viewer.html"
+        ],
+        "createdAt": "2026-12-15T16:17:33.524Z",
+        "reason": "Template is read without its CSS; real sizes are 40px chapter number, 34px recap title, 26px book title, 15px body"
+      }
+    ]
+  }
+}

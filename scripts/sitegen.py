@@ -241,8 +241,8 @@ def book_page(site: dict, story: dict) -> str:
     n = len(story["chapters"])
     grid = "".join(f'<li><a href="{c["chapter"]}/" aria-label="Chapter {e(label(c))}">{e(label(c))}</a></li>' for c in story["chapters"])
     main = f"""<article class="book-page">
-  <p class="eyebrow">{e(byline(story))} · {n} chapters</p>
   <h1 class="display">{e(story["title"])}</h1>
+  <p class="byline">{e(byline(story))} · {n} chapters</p>
   {f'<p class="lede">{e(story["blurb"])}</p>' if story.get("blurb") else ""}
   <p class="trust{' checked' if story.get('checked') else ''}">{e(trust(story))}</p>
   <section class="where" aria-labelledby="where">
@@ -296,7 +296,6 @@ def not_found_page(site: dict) -> str:
     # served at any missing address, so its links can't be relative: they start from the site's root
     root = urllib.parse.urlparse(site["url"]).path if site.get("url") else "/"
     main = f"""<article class="prose">
-  <p class="eyebrow">Not found</p>
   <h1>There’s no page here.</h1>
   <p class="lede">The link may be old, or the book may have moved. <a href="{e(root)}">See all the books</a>.</p>
 </article>"""
