@@ -48,6 +48,11 @@ def roman(n: int) -> str:
     return out
 
 
+def shelf_order(title: str) -> str:
+    """Titles sort as a bookshop shelves them: "The Great Gatsby" under G, "A Tale of Two Cities" under T."""
+    return re.sub(r"^(the|a|an)\s+", "", title.strip(), flags=re.I).lower()
+
+
 def label(ch: dict) -> str:
     """How the book numbers a chapter: its own label (Frankenstein's letters, "II.3") or a roman numeral."""
     return ch.get("label") or roman(ch["chapter"])
@@ -302,7 +307,7 @@ def not_found_page(site: dict) -> str:
 def pages(stories: dict) -> dict:
     """Every generated file, as {path under web/: content}."""
     site = load_site()
-    ordered = sorted(stories.values(), key=lambda s: s["title"])
+    ordered = sorted(stories.values(), key=lambda s: shelf_order(s["title"]))
     out = {"index.html": home_page(site, ordered), "about/index.html": about_page(site), "404.html": not_found_page(site)}
     for s in ordered:
         out[f"{s['slug']}/index.html"] = book_page(site, s)

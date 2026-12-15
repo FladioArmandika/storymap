@@ -39,6 +39,11 @@ class Pages(unittest.TestCase):
         web = root / "web"
         return root, {str(p.relative_to(web)): p.read_text() for p in web.rglob("*") if p.is_file() and p.suffix in (".html", ".txt", ".xml")}
 
+    def test_shelf_order_ignores_leading_articles(self):
+        titles = ["The War of the Worlds", "A Tale of Two Cities", "Dracula", "The Great Gatsby", "Frankenstein"]
+        self.assertEqual(sorted(titles, key=sitegen.shelf_order),
+                         ["Dracula", "Frankenstein", "The Great Gatsby", "A Tale of Two Cities", "The War of the Worlds"])
+
     def test_every_page_exists(self):
         _, pages = self.built({"tiny": (BOOK, TINY)})
         for path in ("index.html", "about/index.html", "404.html", "robots.txt", "tiny/index.html", "tiny/1/index.html", "tiny/2/index.html"):

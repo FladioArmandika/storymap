@@ -226,7 +226,7 @@ def index_entries(stories: dict) -> list:
     """The viewer's book picker: one entry per story, by title."""
     entries = [{"slug": slug, "title": s["title"], "author": s.get("author"), "year": s.get("year"),
                 "chapters": len(s["chapters"])} for slug, s in stories.items()]
-    entries.sort(key=lambda e: e["title"])
+    entries.sort(key=lambda e: sitegen.shelf_order(e["title"]))
     return entries
 
 
