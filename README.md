@@ -23,7 +23,7 @@ The books are public domain, from Project Gutenberg. *Dracula*'s data was checke
 }
 ```
 
-`url` turns on canonical links, the social preview image (`web/social.png`, drawn by `node scripts/social-card.mjs`) and the sitemap. `feedback` is where "Spotted a mistake in this chapter?" goes; `{title}`, `{body}`, `{book}` and `{chapter}` are filled in. Without it the link is hidden.
+`url` turns on canonical links, link-preview pictures and the sitemap. The pictures are `web/social.png` for the site and `web/<book>/social.png` for each book's pages; `node scripts/social-card.mjs` draws them all, from the title, author and year only, and rebuilds the pages to use them. Run it again after adding a book. `feedback` is where "Spotted a mistake in this chapter?" goes; `{title}`, `{body}`, `{book}` and `{chapter}` are filled in. Without it the link is hidden.
 
 ## Requirements
 

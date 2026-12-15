@@ -129,7 +129,12 @@ def chapter_meta(story: dict, ch: dict) -> str:
 
 # ---------- pieces ----------
 
-def head(site: dict, root: str, path: str, title: str, description: str) -> str:
+def card(slug: str) -> str:
+    """The link-preview picture for a book's pages: its own once scripts/social-card.mjs has drawn it."""
+    return f"{slug}/social.png" if (WEB / slug / "social.png").exists() else "social.png"
+
+
+def head(site: dict, root: str, path: str, title: str, description: str, image: str = "social.png") -> str:
     lines = [
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -148,7 +153,7 @@ def head(site: dict, root: str, path: str, title: str, description: str) -> str:
     if site.get("url"):
         url = site["url"] + path
         lines += [f'<link rel="canonical" href="{e(url)}">', f'<meta property="og:url" content="{e(url)}">',
-                  f'<meta property="og:image" content="{e(site["url"])}social.png">',
+                  f'<meta property="og:image" content="{e(site["url"] + image)}">',
                   '<meta name="twitter:card" content="summary_large_image">']
     lines.append(f'<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">')
     lines += [f'<link rel="preload" href="{root}vendor/fonts/{f}.woff2" as="font" type="font/woff2" crossorigin>' for f in FONTS]
@@ -219,7 +224,7 @@ def chapter_page(site: dict, story: dict, n: int) -> str:
     desc = f"{ch.get('summary') or ''} A spoiler-free map, recap and cast list of {story['title']} up to chapter {label(ch)}.".strip()
     return template(
         "viewer.html",
-        head=head(site, root, path, f"{title} · Storymap", desc),
+        head=head(site, root, path, f"{title} · Storymap", desc, card(slug)),
         root=root, slug=e(slug), chapter=n,
         feedback_attr=f' data-feedback="{e(site["feedback"])}"' if site.get("feedback") else "",
         book_title=e(story["title"]), book_meta=e(byline(story)),
@@ -254,7 +259,7 @@ def book_page(site: dict, story: dict) -> str:
   </section>
 </article>"""
     desc = f"{story.get('blurb') or story['title']} A spoiler-free map, recap and cast list, chapter by chapter."
-    return template("page.html", head=head(site, root, f"{slug}/", f"{story['title']}: map, recap and characters, chapter by chapter · Storymap", desc),
+    return template("page.html", head=head(site, root, f"{slug}/", f"{story['title']}: map, recap and characters, chapter by chapter · Storymap", desc, card(slug)),
                     root=root, main=main, footer=footer(root, site))
 
 
@@ -323,14 +328,20 @@ def pages(stories: dict) -> dict:
 
 
 def generated_on_disk() -> set:
-    """Pages an earlier build wrote (they carry the generator tag), plus the sitemap and robots.txt."""
+    """Pages an earlier build wrote (they carry the generator tag), the sitemap and robots.txt, and books' preview cards."""
     found = {str(p.relative_to(WEB)) for p in WEB.rglob("*.html") if GENERATOR in p.read_text(errors="ignore")}
+    found |= {str(p.relative_to(WEB)) for p in WEB.glob("*/social.png")}
     return found | {f for f in ("sitemap.xml", "robots.txt") if (WEB / f).exists()}
+
+
+def leftovers(stories: dict, out: dict) -> set:
+    """Generated files no build makes any more: a book that is gone, or a chapter that no longer exists."""
+    return generated_on_disk() - set(out) - {f"{slug}/social.png" for slug in stories}
 
 
 def write(stories: dict) -> None:
     out = pages(stories)
-    for rel in generated_on_disk() - set(out):  # a book that is gone, or a chapter that no longer exists
+    for rel in leftovers(stories, out):
         (WEB / rel).unlink()
         for d in (WEB / rel).parents:
             if d == WEB or any(d.iterdir()):
@@ -347,4 +358,4 @@ def stale(stories: dict) -> list:
     """Generated files that a build would change, add or delete."""
     out = pages(stories)
     changed = [rel for rel, text in out.items() if not (WEB / rel).exists() or (WEB / rel).read_text() != text]
-    return sorted(changed + sorted(generated_on_disk() - set(out)))
+    return sorted(changed + sorted(leftovers(stories, out)))

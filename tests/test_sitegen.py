@@ -100,6 +100,16 @@ class Pages(unittest.TestCase):
         self.assertIn("Sitemap: https://example.org/maps/sitemap.xml", pages["robots.txt"])
         self.assertIn('href="https://example.org/report?title=Tiny%2C%20chapter%20II', pages["tiny/2/index.html"])
         self.assertIn('href="/maps/"', pages["404.html"])  # served at any address, so it links from the site's root
+        self.assertIn('og:image" content="https://example.org/maps/social.png"', pages["tiny/2/index.html"])
+
+    def test_a_book_with_its_own_card_uses_it(self):
+        root, _ = self.built({"tiny": (BOOK, TINY)}, {"url": "https://example.org/"})
+        (root / "web" / "tiny" / "social.png").write_bytes(b"png")
+        build.write_site()
+        for page in ("tiny/index.html", "tiny/1/index.html"):
+            self.assertIn('og:image" content="https://example.org/tiny/social.png"', (root / "web" / page).read_text())
+        self.assertIn('og:image" content="https://example.org/social.png"', (root / "web" / "index.html").read_text())
+        self.assertEqual(sitegen.stale(build.built_stories()), [])
 
     def test_no_feedback_address_hides_the_link(self):
         _, pages = self.built({"tiny": (BOOK, TINY)})
@@ -107,8 +117,10 @@ class Pages(unittest.TestCase):
 
     def test_a_removed_book_loses_its_pages(self):
         root, _ = self.built({"tiny": (BOOK, TINY)})
+        (root / "web" / "tiny" / "social.png").write_bytes(b"png")
         (root / "web" / "stories" / "tiny.json").unlink()
         self.assertIn("tiny/1/index.html", sitegen.stale({}))
+        self.assertIn("tiny/social.png", sitegen.stale({}))
         build.write_site()
         self.assertFalse((root / "web" / "tiny").exists())
         self.assertEqual(sitegen.stale({}), [])

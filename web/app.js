@@ -616,10 +616,18 @@ async function main() {
   track.setAttribute("aria-valuemax", LAST);
   const weights = chapters.map((c) => d3.sum(c.events || [], (e) => e.weight || 1));
   const wMax = d3.max(weights) || 1;
+  // the ticks that keep their label when not all fit: the first, every fifth, and in a book of parts
+  // ("II.3", Frankenstein's "L2") the first of each part, counting fives within it
+  const partOf = (c) => /^(.*?)(\d*)$/.exec(c.label || "");
+  const isMark = (c, i) => {
+    if (!c.label) return c.chapter === 1 || c.chapter % 5 === 0;
+    const [, part, num] = partOf(c);
+    return i === 0 || part !== partOf(chapters[i - 1])[1] || Number(num) % 5 === 0;
+  };
   chapters.forEach((c, i) => {
     const t = document.createElement("div");
     t.className = "tick";
-    t.classList.toggle("mark", c.chapter === 1 || c.chapter % 5 === 0);
+    t.classList.toggle("mark", isMark(c, i));
     t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab"><span>${esc(labelOf(c))}</span></div>`;
     track.appendChild(t);
   });
