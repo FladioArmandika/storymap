@@ -134,7 +134,7 @@ class BuildAndCheck(unittest.TestCase):
             self.assertIn("stale: web/stories/index.json", out)
 
             self.run_quietly(build.build, "tiny")
-            build.write_index()
+            build.write_site()
             self.assertEqual(json.loads((stories / "index.json").read_text()),
                              [{"slug": "tiny", "title": "Tiny", "author": "Anon", "year": 1900, "chapters": 2}])
             code, out = self.run_quietly(build.check_built, ["tiny"])
@@ -152,7 +152,7 @@ class BuildAndCheck(unittest.TestCase):
         broken = [chapter(1, characters=[char("a")], movements=[{"character": "a", "place": "nowhere", "date": None, "order": 1}])]
         with temp_books({"broken": (BOOK, broken)}):
             self.run_quietly(build.build, "broken")
-            build.write_index()
+            build.write_site()
             code, out = self.run_quietly(build.check_built, ["broken"])
             self.assertEqual(code, 1)
             self.assertIn("problem: broken: ch1: movement to unlisted place nowhere", out)
@@ -171,7 +171,7 @@ class BuildAndCheck(unittest.TestCase):
         with temp_books({"tiny": (BOOK, TINY), "tiny-auto": (dict(BOOK, draft=True), TINY)}):
             self.run_quietly(build.build, "tiny")
             self.run_quietly(build.build, "tiny-auto")
-            build.write_index()
+            build.write_site()
             code, out = self.run_quietly(build.check_built, ["tiny"], True)
             self.assertEqual(code, 1)
             self.assertIn("problem: tiny-auto: web/stories/tiny-auto.json is not built from any book", out)

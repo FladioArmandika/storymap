@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- everything is served from this site; style-src allows the inline styles D3 and the cards set -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Storymap</title>
-<meta name="description" content="Spoiler-safe story maps of classic novels: scrub through the chapters and watch characters meet, travel and change, without seeing anything past where you are.">
+<meta name="generator" content="storymap build">
+<title>Storymap: spoiler-free maps and recaps of classic novels</title>
+<meta name="description" content="Maps, recaps and character guides for classic novels that stop exactly where you stopped reading.">
 <meta name="theme-color" content="#0b0908">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Storymap">
-<meta property="og:description" content="Spoiler-safe story maps of classic novels, chapter by chapter.">
+<meta property="og:site_name" content="Storymap">
+<meta property="og:title" content="Storymap: spoiler-free maps and recaps of classic novels">
+<meta property="og:description" content="Maps, recaps and character guides for classic novels that stop exactly where you stopped reading.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="vendor/fonts/spectral-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,60 +21,43 @@
 <link rel="stylesheet" href="vendor/fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="app">
-  <header class="top">
-    <div class="book" id="book">
-      <h1 class="book-title" id="bookTitle">Storymap</h1>
-      <span class="book-caret" aria-hidden="true">▾</span>
-      <span class="book-meta" id="bookMeta"></span>
-      <select class="book-pick" id="bookPick" aria-label="Choose a book" hidden></select>
-    </div>
-    <div class="chapter-head" aria-live="polite">
-      <span class="ch-num" id="chNum"></span>
-      <div class="ch-text">
-        <span class="ch-title" id="chTitle"></span>
-        <span class="ch-meta" id="chMeta"></span>
-      </div>
-    </div>
-    <div class="shield" id="shield" title="Nothing after this chapter is shown">
-      <span class="shield-dot"></span><span id="shieldText"></span>
-    </div>
-  </header>
-
-  <main class="stage">
-    <section class="map-wrap" aria-label="Map of where everyone is">
-      <svg id="map" role="img" aria-label="Map"></svg>
-      <div class="map-caption" id="mapCaption"></div>
-    </section>
-
-    <aside class="side">
-      <section class="graph-wrap" aria-label="Relationships">
-        <div class="panel-label">Who knows whom</div>
-        <svg id="graph"></svg>
-        <div class="legend" id="legend"></div>
-      </section>
-      <section class="chapter-panel" aria-label="This chapter">
-        <div class="panel-label">This chapter</div>
-        <p class="summary" id="summary"></p>
-        <p class="reveal" id="reveal" hidden></p>
-        <ol class="events" id="events"></ol>
-      </section>
-    </aside>
-  </main>
-
-  <footer class="scrub">
-    <button class="play" id="play" type="button" aria-label="Play">▶</button>
-    <div class="track" id="track" role="slider" tabindex="0" aria-label="Chapter" aria-valuemin="1"></div>
-  </footer>
-
-  <div class="card" id="card" role="tooltip" hidden></div>
-  <div class="status" id="status" role="status">Loading…</div>
-  <noscript><div class="status">Storymap needs JavaScript to draw its maps.</div></noscript>
-</div>
-
-<script src="vendor/d3-7.8.5.min.js"></script>
-<script src="vendor/topojson-client-3.1.0.min.js"></script>
-<script src="app.js"></script>
+<body class="page" data-root="">
+<header class="site-top">
+  <a class="brand" href="">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 23 Q 13 9 25 10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="25" cy="10" r="3.6" fill="currentColor"/></svg>
+    Storymap
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="#books">Books</a>
+    <a href="about/">About</a>
+  </nav>
+</header>
+<main class="page-main">
+<section class="hero">
+  <h1 class="display">The story so far, on a map.</h1>
+  <p class="lede">Tell Storymap where you are in a classic novel. It shows where everyone is, who knows whom and what has happened, and stops exactly there.</p>
+  <ol class="how">
+    <li><span class="how-n">1</span><strong>Pick your chapter.</strong> Nothing after it is shown.</li>
+    <li><span class="how-n">2</span><strong>See the story.</strong> A map of where everyone is and a graph of who knows whom.</li>
+    <li><span class="how-n">3</span><strong>Catch up.</strong> Every chapter so far in a sentence, and everyone you have met.</li>
+  </ol>
+</section>
+<section class="library" id="books" aria-labelledby="books-h">
+  <h2 id="books-h">The books</h2>
+  <ul class="shelf"><li class="shelf-book">
+  <a class="shelf-link" href="eighty-days/"><span class="shelf-title">Around the World in Eighty Days</span>
+  <span class="shelf-meta">Jules Verne · 1872 · 37 chapters · not yet checked</span>
+  <span class="shelf-blurb">A precise London gentleman bets half his fortune that he can go around the world in eighty days, and leaves that same evening with his new French valet.</span></a>
+  <a class="continue small" data-continue="eighty-days" href="eighty-days/1/" hidden>Continue</a>
+</li><li class="shelf-book">
+  <a class="shelf-link" href="dracula/"><span class="shelf-title">Dracula</span>
+  <span class="shelf-meta">Bram Stoker · 1897 · 27 chapters</span>
+  <span class="shelf-blurb">A young English solicitor travels to a castle in the Carpathian mountains to help a Transylvanian count buy a house in England.</span></a>
+  <a class="continue small" data-continue="dracula" href="dracula/1/" hidden>Continue</a>
+</li></ul>
+</section>
+</main>
+<footer class="site-foot"><p>Storymap · maps of the story so far, without spoilers.</p><p><a href="">Books</a> · <a href="about/">About</a> · Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></p></footer>
+<script src="site.js"></script>
 </body>
 </html>

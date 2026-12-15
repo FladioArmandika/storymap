@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build  # noqa: E402
+import sitegen  # noqa: E402
 import common  # noqa: E402
 import extract  # noqa: E402
 
@@ -55,4 +56,6 @@ def temp_books(books: dict):
             stack.enter_context(mock.patch.object(module, "BOOKS", books_dir))
         for module in (common, build):
             stack.enter_context(mock.patch.object(module, "STORIES", stories))
+        stack.enter_context(mock.patch.object(sitegen, "WEB", root / "web"))
+        stack.enter_context(mock.patch.object(sitegen, "SITE_FILE", root / "site.json"))
         yield root

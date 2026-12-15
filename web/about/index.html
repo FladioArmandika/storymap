@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="generator" content="storymap build">
+<title>About Storymap</title>
+<meta name="description" content="How Storymap works, how its data is made, and its limits.">
+<meta name="theme-color" content="#0b0908">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Storymap">
+<meta property="og:title" content="About Storymap">
+<meta property="og:description" content="How Storymap works, how its data is made, and its limits.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../vendor/fonts/spectral-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../vendor/fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../vendor/fonts/jetbrains-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../vendor/fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page" data-root="../">
+<header class="site-top">
+  <a class="brand" href="../">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 23 Q 13 9 25 10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="25" cy="10" r="3.6" fill="currentColor"/></svg>
+    Storymap
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="../#books">Books</a>
+    <a href="../about/">About</a>
+  </nav>
+</header>
+<main class="page-main">
+<article class="prose">
+  <p class="eyebrow">About</p>
+  <h1>A map of the story so far</h1>
+  <p class="lede">Storymap turns a novel into a map and a cast list that you move through chapter by chapter. Tell it where you are in the book and it shows where everyone is, who knows whom and what has happened, and nothing past that point.</p>
+
+  <h2>How to use it</h2>
+  <ul>
+    <li><strong>Pick a book and the last chapter you finished.</strong> The site remembers your place on this device.</li>
+    <li><strong>Read the map.</strong> Coloured dots are the main characters, standing where they were last seen. Their trails fade with time. The places in the current chapter are labelled.</li>
+    <li><strong>Read the graph.</strong> Lines join people who know each other, coloured by the kind of bond: love, family, friends and allies, hunter and prey, servant. Hover or tab to a name for who they are so far.</li>
+    <li><strong>Catch up.</strong> Below the map, the recap lists every chapter so far in a sentence and everyone you have met.</li>
+    <li><strong>Move through the book</strong> with the bar at the bottom, the arrow keys, or play.</li>
+  </ul>
+
+  <h2>How it is made</h2>
+  <p>Each book is a public-domain text from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a>. Claude, an AI model made by Anthropic, reads it one chapter at a time and records who appears, where they go, who they know, what happens and when. It is given only the chapters before, never the rest of the book, and is told not to use what it knows of the story, so the data for chapter 12 holds what a first-time reader knows after chapter 12.</p>
+  <p>Places are given real coordinates. Fictional places get the best estimate the text allows.</p>
+  <p>Each event comes with the passage of the book it is based on, checked word for word against the text, so you can see where it comes from. Each book page says whether that book’s data has been checked against the text by a person or only extracted automatically.</p>
+
+  <h2>Mistakes and spoilers</h2>
+  <p>The data can be wrong: a misread relationship, a place in the wrong spot, a character split in two. If you find one, please tell whoever runs this site.</p>
+  <p>Everything on the page stops at your chapter. The data for the whole book is downloaded with it, though, so opening the browser’s developer tools would show the ending.</p>
+
+  <h2>Privacy</h2>
+  <p>No accounts, no cookies, no tracking, and nothing is loaded from other sites. Your place in each book is saved in your browser’s local storage and never leaves your device.</p>
+
+  <h2>Credits</h2>
+  <ul>
+    <li>Texts: <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a>.</li>
+    <li>Maps: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, by way of <a href="https://github.com/topojson/world-atlas" rel="noopener">world-atlas</a>.</li>
+    <li>Drawing: <a href="https://d3js.org/" rel="noopener">D3</a> and <a href="https://github.com/topojson/topojson-client" rel="noopener">TopoJSON</a>.</li>
+    <li>Type: Cormorant Garamond, Spectral and JetBrains Mono, under the SIL Open Font License.</li>
+  </ul>
+</article>
+
+</main>
+<footer class="site-foot"><p>Storymap · maps of the story so far, without spoilers.</p><p><a href="../">Books</a> · <a href="../about/">About</a> · Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></p></footer>
+<script src="../site.js"></script>
+</body>
+</html>

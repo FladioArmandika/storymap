@@ -13,7 +13,7 @@
     fail("Storymap could not load its scripts. Reload the page to try again.");
     return;
   }
-  main().then(() => { status.hidden = true; }, (err) => {
+  main().then(() => { document.body.classList.add("ready"); }, (err) => {
     console.error(err);
     fail(err.forReader ? err.message : "Something went wrong drawing this story. Reload the page to try again.");
   });
@@ -32,16 +32,20 @@ async function main() {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const dur = (ms) => (reduceMotion.matches ? 0 : ms);
 
-  // ---------- which book: #book=<slug>&ch=<n> ----------
+  // ---------- which book and chapter: the page says (web/<book>/<n>/), a #ch=<n> in the address overrides ----------
+  // ROOT leads from this page back to web/, so the site works from any folder of any host
+  const page = document.body.dataset;
+  const ROOT = page.root || "";
   const hashParams = () => new URLSearchParams(location.hash.slice(1));
-  const books = await load("stories/index.json", "its list of books");
+  const books = await load(`${ROOT}stories/index.json`, "its list of books");
   if (!Array.isArray(books) || !books.length) throw readerError("There are no stories here yet.");
-  const wanted = hashParams().get("book");
+  const wanted = page.book || hashParams().get("book");
   const slug = books.some((b) => b.slug === wanted) ? wanted : books[0].slug;
+  const chapterUrl = (n) => `${ROOT}${slug}/${n}/`;
 
   const [story, world] = await Promise.all([
-    load(`stories/${encodeURIComponent(slug)}.json`, "this story"),
-    load("vendor/world-atlas-2.0.2-countries-50m.json", "its map"),
+    load(`${ROOT}stories/${encodeURIComponent(slug)}.json`, "this story"),
+    load(`${ROOT}vendor/world-atlas-2.0.2-countries-50m.json`, "its map"),
   ]);
   const chapters = story.chapters || [];
   if (!chapters.length) throw readerError(`${story.title || "This story"} has no chapters yet.`);
@@ -65,15 +69,17 @@ async function main() {
   const colorOf = (id) => CAST[id] || MINOR;
   const isMajor = (id) => id in CAST;
 
+  // the chapter as the book numbers it: Frankenstein's letters, "II.3" in a book of books, else a roman numeral
+  const labelOf = (ch) => ch.label || roman(ch.chapter);
+
   // ---------- book header and picker ----------
-  document.title = `Storymap · ${story.title}`;
   document.getElementById("bookTitle").textContent = story.title;
   document.getElementById("bookMeta").textContent = [story.author, story.year].filter(Boolean).join(" · ");
   if (books.length > 1) {
     const pick = d3.select("#bookPick").property("hidden", false);
     pick.selectAll("option").data(books).join("option").attr("value", (b) => b.slug).text((b) => b.title);
-    // the hashchange listener above reloads into the chosen book
-    pick.property("value", slug).on("change", function () { location.hash = `book=${this.value}`; });
+    // another book opens on its own page, which asks where the reader is in it
+    pick.property("value", slug).on("change", function () { location.href = `${ROOT}${encodeURIComponent(this.value)}/`; });
     document.getElementById("book").classList.add("multi");
   }
 
@@ -528,7 +534,7 @@ async function main() {
 
   function renderChapter() {
     const ch = S.chapter;
-    $("chNum").textContent = roman(ch.chapter);
+    $("chNum").textContent = labelOf(ch);
     $("chTitle").textContent = ch.title || "";
     const narrIds = (ch.narrators || []).map(S.canon);
     const fullName = (id) => S.chars.get(id)?.name || id;
@@ -543,6 +549,14 @@ async function main() {
     $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${esc(r.text)}`).join("<br>");
     $("reveal").hidden = !S.reveal.length;
 
+    // an event with a quote opens to show the passage it comes from
+    const toggleQuote = function (e, d) {
+      if (!d.quote || (e.type === "keydown" && e.key !== "Enter" && e.key !== " ")) return;
+      e.preventDefault();
+      const open = this.getAttribute("aria-expanded") !== "true";
+      this.setAttribute("aria-expanded", open);
+      this.querySelector(".ev-quote").hidden = !open;
+    };
     const ol = d3.select("#events");
     ol.selectAll("li").data(ch.events || []).join((enter) => {
       const li = enter.append("li");
@@ -550,17 +564,51 @@ async function main() {
       const t = li.append("span").attr("class", "ev-text");
       t.append("span").attr("class", "ev-body");
       t.append("span").attr("class", "ev-place");
+      t.append("q").attr("class", "ev-quote");
       return li;
     }).attr("data-w", (d) => d.weight || 1)
       .attr("tabindex", 0)
+      .classed("has-quote", (d) => !!d.quote)
+      .attr("aria-expanded", (d) => (d.quote ? "false" : null))
+      .attr("title", (d) => (d.quote ? "Show the passage" : null))
       .on("mouseenter focus", (e, d) => focusEvent(d))
       .on("mouseleave blur", unfocus)
+      .on("click keydown", toggleQuote)
       .each(function (d) {
         const li = d3.select(this);
         li.select(".ev-date").text(fmtDate(d.date));
         li.select(".ev-body").text(d.text);
         li.select(".ev-place").text(d.place ? placeAt(current, d.place)?.name || "" : "");
+        li.select(".ev-quote").text(d.quote || "").property("hidden", true);
       });
+
+    // where "Spotted a mistake?" goes, for this chapter
+    if (page.feedback) {
+      const title = `${story.title}, chapter ${labelOf(ch)}: `;
+      const body = `Page: ${new URL(chapterUrl(ch.chapter), location.href).href}\n\nWhat's wrong, and what does the book say?\n`;
+      $("reportLink").href = page.feedback.replaceAll("{title}", encodeURIComponent(title)).replaceAll("{body}", encodeURIComponent(body))
+        .replaceAll("{book}", encodeURIComponent(slug)).replaceAll("{chapter}", ch.chapter);
+      $("report").hidden = false;
+    }
+  }
+
+  // ---------- recap: every chapter so far in a sentence, and everyone met (mirrors scripts/sitegen.py) ----------
+  function renderRecap() {
+    const n = current;
+    $("recapTitle").textContent = `${story.title}, up to chapter ${labelOf(S.chapter)}`;
+    $("soFar").innerHTML = chapters.slice(0, n).map((c) =>
+      `<li${c.chapter === n ? ' class="now"' : ""}><span class="sf-num">${esc(labelOf(c))}</span>` +
+      `<span class="sf-text"><span class="sf-title">${esc(c.title || "")}</span> ${esc(c.summary || "")}</span></li>`).join("");
+    const castOrder = (story.cast || []).map((c) => c.id);
+    const rank = (id) => (castOrder.includes(id) ? castOrder.indexOf(id) : castOrder.length);
+    const people = [...S.chars.values()].sort((a, b) => rank(a.id) - rank(b.id) || (b.lastOnPage ?? 0) - (a.lastOnPage ?? 0) ||
+      (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    $("whosWho").innerHTML = people.map((k, i) =>
+      (i > 0 && !isMajor(k.id) && isMajor(people[i - 1].id) ? '<li class="ww-group">Everyone else</li>' : "") +
+      `<li><span class="ww-dot" style="--c:${esc(colorOf(k.id))}"></span><span class="ww-text">` +
+      `<span class="ww-name">${esc(k.name)}</span>` +
+      (k.state !== "alive" ? ` <span class="ww-state" data-style="${esc(styleOf(k.state))}">${esc(k.state)}</span>` : "") +
+      (k.blurb ? ` <span class="ww-blurb">${esc(k.blurb)}</span>` : "") + "</span></li>").join("");
   }
 
   // ---------- scrubber ----------
@@ -572,7 +620,7 @@ async function main() {
     const t = document.createElement("div");
     t.className = "tick";
     t.classList.toggle("mark", c.chapter === 1 || c.chapter % 5 === 0);
-    t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab"><span>${roman(c.chapter)}</span></div>`;
+    t.innerHTML = `<div class="bar" style="height:${8 + Math.round((weights[i] / wMax) * 36)}px"></div><div class="lab"><span>${esc(labelOf(c))}</span></div>`;
     track.appendChild(t);
   });
   const ticks = [...track.children];
@@ -645,7 +693,7 @@ async function main() {
     card.innerHTML = `<h4 style="color:${esc(colorOf(id))}">${esc(c.name)}</h4>
       <div class="state" style="color:${stateColor}">${esc(c.state)}${c.stateNote ? " · " + esc(c.stateNote) : ""}</div>
       ${c.blurb ? `<p>${esc(c.blurb)}</p>` : ""}
-      ${where ? `<div class="aka">last seen · ${esc(placeAt(current, where.place)?.name || where.place)} (ch. ${roman(where.ch)})</div>` : ""}
+      ${where ? `<div class="aka">last seen · ${esc(placeAt(current, where.place)?.name || where.place)} (ch. ${esc(labelOf(chapters[where.ch - 1]))})</div>` : ""}
       ${aka.length ? `<div class="aka">also called · ${esc(aka.join(", "))}</div>` : ""}`;
     card.hidden = false;
     moveCard(e);
@@ -693,10 +741,14 @@ async function main() {
       t.classList.toggle("future", i > n - 1);
     });
     track.setAttribute("aria-valuenow", n);
-    track.setAttribute("aria-valuetext", `Chapter ${n} of ${LAST}${S.chapter.title ? ": " + S.chapter.title : ""}`);
-    history.replaceState(null, "", `#book=${slug}&ch=${n}`);
+    track.setAttribute("aria-valuetext", `Chapter ${labelOf(S.chapter)}, ${n} of ${LAST}${S.chapter.title ? ": " + S.chapter.title : ""}`);
+    // the address is this chapter's own page, so a reload or a shared link opens right here
+    history.replaceState(null, "", chapterUrl(n));
+    document.title = `${story.title}, chapter ${labelOf(S.chapter)}${S.chapter.title ? ": " + S.chapter.title : ""} · Storymap`;
+    try { localStorage.setItem(`storymap:${slug}`, String(n)); } catch { /* storage off: nothing to remember */ }
     unfocus();
     renderChapter();
+    renderRecap();
     renderMap();
     renderGraph();
     mapSvg.transition().duration(opts.instant ? 0 : dur(1100)).ease(d3.easeCubicInOut).call(zoom.transform, frameFor(S.chapter));
@@ -714,14 +766,9 @@ async function main() {
   sizeMap();
   sizeGraph();
   fitTickLabels();
-  go(Number(hashParams().get("ch")) || 1, { force: true, instant: true });
+  go(Number(hashParams().get("ch")) || Number(page.chapter) || 1, { force: true, instant: true });
 
-  // another book reloads the page; another chapter of this one (a pasted link, back and forward) just turns to it
-  window.addEventListener("hashchange", () => {
-    const p = hashParams();
-    const b = p.get("book");
-    if (b && b !== slug) location.reload();
-    else go(Number(p.get("ch")) || current);
-  });
+  // #ch=<n> typed into the address turns to that chapter
+  window.addEventListener("hashchange", () => { const n = Number(hashParams().get("ch")); if (n) go(n); });
 }
 })();

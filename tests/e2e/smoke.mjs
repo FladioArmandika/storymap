@@ -32,7 +32,8 @@ function serve() {
       const body = await readFile(file);
       res.writeHead(200, { "Content-Type": TYPES[extname(file)] || "application/octet-stream" }).end(body);
     } catch {
-      res.writeHead(404).end("not found");
+      // like most static hosts: the site's own 404 page
+      res.writeHead(404, { "Content-Type": TYPES[".html"] }).end(await readFile(join(WEB, "404.html")).catch(() => "not found"));
     }
   });
   return new Promise((resolve) => server.listen(0, "127.0.0.1", () => resolve(server)));
@@ -81,11 +82,11 @@ for (const { slug, chapters: count } of books) {
 
   await test(`${slug}: every chapter shows nothing from later ones`, async () => {
     const page = await open();
-    await ready(page, `${ORIGIN}/#book=${slug}&ch=1`);
+    await ready(page, `${ORIGIN}/${slug}/1/`);
     assert.equal(await page.locator(".tick").count(), count);
     for (let n = 1; n <= count; n++) {
       if (n > 1) await page.keyboard.press("ArrowRight");
-      await page.waitForFunction((n) => location.hash.endsWith(`&ch=${n}`), n);
+      await page.waitForFunction((n) => location.pathname.endsWith(`/${n}/`), n);
       const ch = story.chapters[n - 1];
       // everyone met so far, under the names the reader knows them by now
       const known = new Map(reveals.filter((r) => r.chapter <= n).map((r) => [r.from, r.into]));
@@ -98,6 +99,8 @@ for (const { slug, chapters: count } of books) {
         future: document.querySelectorAll(".tick.future").length,
         reveal: document.getElementById("reveal").hidden ? "" : document.getElementById("reveal").textContent,
         valuetext: document.getElementById("track").getAttribute("aria-valuetext"),
+        recap: document.querySelectorAll("#soFar li").length,
+        cast: [...document.querySelectorAll("#whosWho .ww-name")].map((x) => x.textContent),
       }));
       for (const id of [...seen.nodes, ...seen.tokens]) {
         assert.ok(!known.has(id), `ch${n}: ${id} is still shown apart from ${known.get(id)}, though the text has revealed them`);
@@ -108,7 +111,14 @@ for (const { slug, chapters: count } of books) {
       for (const r of reveals) {
         assert.equal(seen.reveal.includes(r.text), r.chapter === n, `ch${n}: reveal "${r.text}" (chapter ${r.chapter})`);
       }
-      assert.match(seen.valuetext, new RegExp(`^Chapter ${n} of ${count}`));
+      assert.match(seen.valuetext, new RegExp(`^Chapter \\S+, ${n} of ${count}`));
+      assert.equal(seen.recap, n, `ch${n}: the recap covers chapters 1..${n}`);
+      if (n === 1 || n === count || n % 7 === 0) {
+        // the page as written by the build, read without JavaScript, says the same as the live viewer
+        const html = await (await fetch(`${ORIGIN}/${slug}/${n}/`)).text();
+        const names = [...html.matchAll(/<span class="ww-name">([^<]*)<\/span>/g)].map((m) => m[1].replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/&quot;/g, '"'));
+        assert.deepEqual(names, seen.cast, `ch${n}: who's who in the static page and the viewer`);
+      }
     }
     assert.deepEqual(page.problems, []);
     await page.close();
@@ -118,17 +128,17 @@ for (const { slug, chapters: count } of books) {
 await test("keyboard: track keys, focusable names, escape", async () => {
   const page = await open();
   const { slug, chapters: count } = books[0];
-  await ready(page, `${ORIGIN}/#book=${slug}&ch=3`);
+  await ready(page, `${ORIGIN}/${slug}/3/`);
   await page.focus("#track");
   await page.keyboard.press("End");
-  await page.waitForFunction((c) => location.hash.endsWith(`&ch=${c}`), count);
+  await page.waitForFunction((c) => location.pathname.endsWith(`/${c}/`), count);
   await page.keyboard.press("Home");
-  await page.waitForFunction(() => location.hash.endsWith("&ch=1"));
+  await page.waitForFunction(() => location.pathname.endsWith("/1/"));
   await page.keyboard.press("PageUp");
-  await page.waitForFunction(() => location.hash.endsWith("&ch=6"));
+  await page.waitForFunction(() => location.pathname.endsWith("/6/"));
   // modified arrows belong to the browser, not the viewer
   await page.keyboard.press("Control+ArrowLeft");
-  assert.ok((await page.evaluate(() => location.hash)).endsWith("&ch=6"));
+  assert.ok((await page.evaluate(() => location.pathname)).endsWith("/6/"));
 
   // a name in the graph takes focus and shows its card; escape closes it
   const node = page.locator("#graph g.node").first();
@@ -155,24 +165,65 @@ await test("keyboard: track keys, focusable names, escape", async () => {
   await page.close();
 });
 
-await test("links: a chapter in the address turns to it; the picker switches books", async () => {
+await test("links: chapter addresses, old links, the picker, and remembering your place", async () => {
   const page = await open();
   const [a, b] = books;
-  await ready(page, `${ORIGIN}/#book=${a.slug}&ch=2`);
-  await page.evaluate(() => { location.hash = location.hash.replace(/ch=\d+/, "ch=5"); });
-  await page.waitForFunction(() => document.querySelector(".tick.now") === document.querySelectorAll(".tick")[4]);
+  await ready(page, `${ORIGIN}/${a.slug}/2/`);
+  await page.evaluate(() => { location.hash = "ch=5"; });
+  await page.waitForFunction(() => location.pathname.endsWith("/5/") && document.querySelector(".tick.now") === document.querySelectorAll(".tick")[4]);
   // nonsense chapters land on a real one
-  await page.evaluate(() => { location.hash = location.hash.replace(/ch=\d+/, "ch=2.5"); });
-  await page.waitForFunction(() => document.querySelectorAll(".tick.now").length === 1 && /&ch=\d+$/.test(location.hash));
+  await page.evaluate(() => { location.hash = "ch=2.5"; });
+  await page.waitForFunction(() => document.querySelectorAll(".tick.now").length === 1 && /\/[0-9]+\/$/.test(location.pathname) && !location.pathname.endsWith("/5/"));
+  // links from before each chapter had its own page still arrive
+  await page.goto(`${ORIGIN}/#book=${a.slug}&ch=4`);
+  await page.waitForURL(`${ORIGIN}/${a.slug}/4/`);
+  await page.waitForSelector("#graph g.node");
+  // the book page and the library offer to continue where the reader left off
+  await page.goto(`${ORIGIN}/${a.slug}/`);
+  assert.match(await page.textContent(".continue"), /Continue at chapter/);
+  assert.equal(await page.getAttribute(".continue", "href"), "../" + a.slug + "/4/");
+  await page.goto(`${ORIGIN}/`);
+  assert.equal(await page.locator(`.shelf-book [data-continue="${a.slug}"]:not([hidden])`).count(), 1);
   if (b) {
+    await ready(page, `${ORIGIN}/${a.slug}/3/`);
     assert.equal(await page.isVisible("#bookPick"), true);
-    await Promise.all([page.waitForEvent("load"), page.selectOption("#bookPick", b.slug)]);
-    await page.waitForSelector("#status", { state: "hidden" });
-    assert.equal(await page.textContent("#bookTitle"), b.title);
-    assert.match(await page.evaluate(() => location.hash), new RegExp(`^#book=${b.slug}&ch=1$`));
+    await Promise.all([page.waitForURL(`${ORIGIN}/${b.slug}/`), page.selectOption("#bookPick", b.slug)]);
+    assert.match(await page.textContent("h1"), new RegExp(b.title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
   assert.deepEqual(page.problems, []);
   await page.close();
+});
+
+await test("site pages: library, books, about, not found", async () => {
+  const page = await open();
+  await page.goto(`${ORIGIN}/`);
+  assert.equal(await page.locator(".shelf-book").count(), books.length);
+  for (const { slug, chapters: count } of books) {
+    await page.goto(`${ORIGIN}/${slug}/`);
+    assert.equal(await page.locator(".chapter-grid a").count(), count, `${slug}: one link per chapter`);
+    await page.locator(".chapter-grid a").nth(count - 1).click();
+    await page.waitForURL(`${ORIGIN}/${slug}/${count}/`);
+    await page.waitForSelector("#graph g.node");
+  }
+  await page.goto(`${ORIGIN}/about/`);
+  assert.match(await page.textContent("h1"), /story so far/i);
+  assert.deepEqual(page.problems, []);
+  const missing = await page.goto(`${ORIGIN}/no-such-book/`); // the browser logs the 404 itself, so no error check after this
+  assert.equal(missing.status(), 404);
+  assert.match(await page.textContent("h1"), /no page here/i);
+  await page.close();
+});
+
+await test("without JavaScript, a chapter page still has the recap", async () => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  const { slug, chapters: count } = books[0];
+  const n = Math.min(5, count);
+  await page.goto(`${ORIGIN}/${slug}/${n}/`);
+  assert.equal(await page.locator("#soFar li").count(), n);
+  assert.ok((await page.locator("#whosWho .ww-name").count()) > 0);
+  assert.equal(await page.isVisible(".noscript"), true);
+  await context.close();
 });
 
 await test("story text can't inject markup", async () => {
@@ -187,16 +238,17 @@ await test("story text can't inject markup", async () => {
     await route.fulfill({ response: res, json: story });
   });
   page.on("request", (r) => { if (r.url().endsWith("/x")) page.problems.push("injected image was requested"); });
-  await ready(page, `${ORIGIN}/#book=${slug}&ch=1`);
+  await ready(page, `${ORIGIN}/${slug}/1/`);
   await page.locator("#graph g.node").first().focus();
   await page.waitForSelector("#card", { state: "visible" });
   assert.equal(await page.locator("#card img, #reveal img").count(), 0);
   assert.ok((await page.textContent("#card h4")).includes("<img"), "the name is shown as text");
   for (const r of (JSON.parse(await readFile(join(WEB, `stories/${slug}.json`), "utf8")).reveals || []).slice(0, 1)) {
-    await page.evaluate((n) => { location.hash = location.hash.replace(/ch=\d+/, `ch=${n}`); }, r.chapter);
+    await page.evaluate((n) => { location.hash = `ch=${n}`; }, r.chapter);
     await page.waitForSelector("#reveal", { state: "visible" });
     assert.equal(await page.locator("#reveal img").count(), 0);
   }
+  assert.equal(await page.locator("#whosWho img").count(), 0);
   assert.equal(await page.evaluate(() => window.__pwned), undefined);
   assert.deepEqual(page.problems, []);
   await page.close();
@@ -206,7 +258,7 @@ await test("a missing story shows an error, not a blank page", async () => {
   const page = await open();
   const { slug } = books[0];
   await page.route(`**/stories/${slug}.json`, (route) => route.fulfill({ status: 404, body: "not found" }));
-  await page.goto(`${ORIGIN}/#book=${slug}`);
+  await page.goto(`${ORIGIN}/${slug}/1/`);
   await page.waitForSelector("#status.error", { state: "visible" });
   assert.match(await page.textContent("#status"), /could not load this story/);
   await page.close();
@@ -215,8 +267,10 @@ await test("a missing story shows an error, not a blank page", async () => {
 await test("phone: no sideways scrolling and the scrubber fits", async () => {
   const page = await open({ width: 390, height: 844 });
   for (const { slug, chapters: count } of books) {
+    await page.goto(`${ORIGIN}/${slug}/`);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${slug} book page: sideways scroll`);
     for (const n of [1, count]) {
-      await ready(page, `${ORIGIN}/?${slug}-${n}#book=${slug}&ch=${n}`);
+      await ready(page, `${ORIGIN}/${slug}/${n}/`);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${slug} ch${n}: sideways scroll`);
       const track = await page.locator("#track").boundingBox();
       assert.ok(track.x >= 0 && track.x + track.width <= 390, `${slug}: track inside the screen`);

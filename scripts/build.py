@@ -10,6 +10,7 @@ import collections
 import json
 import sys
 
+import sitegen
 from common import BOOKS, MOVING_KINDS, PLACE_KINDS, REL_TYPES, STORIES, load_book
 
 # colours for an automatically picked cast, most prominent character first
@@ -166,6 +167,14 @@ def assemble(slug: str) -> tuple[dict | None, list]:
         return None, problems
 
     chapters.sort(key=lambda c: c["chapter"])
+    if slug in sitegen.RESERVED:
+        problems.append(f"the slug {slug!r} is taken by the site's own pages; rename the book's folder")
+    labels = book.get("chapterLabels")
+    if labels is not None:
+        if len(labels) != len(chapters):
+            problems.append(f"chapterLabels has {len(labels)} labels for {len(chapters)} chapters")
+        for ch, lab in zip(chapters, labels):
+            ch["label"] = lab
     normalize(chapters, book.get("aliases", {}))
     for ch in chapters:
         story_span(ch)
@@ -188,6 +197,8 @@ def assemble(slug: str) -> tuple[dict | None, list]:
         "title": book["title"],
         "author": book.get("author"),
         "year": book.get("year"),
+        "blurb": book.get("blurb"),
+        "checked": bool(book.get("checked")),
         "cast": pick_cast(chapters, book),
         "states": book["states"],
         "chapters": chapters,
@@ -230,6 +241,12 @@ def write_index() -> None:
     (STORIES / "index.json").write_text(json.dumps(index_entries(built_stories()), ensure_ascii=False, indent=2) + "\n")
 
 
+def write_site() -> None:
+    """The book picker's index and every HTML page, from whatever is in web/stories."""
+    write_index()
+    sitegen.write(built_stories())
+
+
 def check_built(slugs: list, every: bool = False) -> int:
     """Rebuild in memory and compare with what's committed in web/stories, so CI catches extracts that
     changed without a rebuild, and data problems that a plain build only prints as warnings. With every,
@@ -253,6 +270,7 @@ def check_built(slugs: list, every: bool = False) -> int:
     index = STORIES / "index.json"
     if not index.exists() or json.loads(index.read_text()) != index_entries(expected):
         stale.append("web/stories/index.json")
+    stale += [f"web/{f}" for f in sitegen.stale(expected)]
     for f in stale:
         print(f"stale: {f}")
     for p in problems:
@@ -280,7 +298,7 @@ def main() -> int:
         return check_built(slugs, every=not args.books)
     for slug in slugs:
         build(slug)
-    write_index()
+    write_site()
     return 0
 
 
