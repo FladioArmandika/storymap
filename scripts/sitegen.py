@@ -250,11 +250,17 @@ def book_page(site: dict, story: dict) -> str:
     root, slug = "../", story["slug"]
     n = len(story["chapters"])
     grid = "".join(f'<li><a href="{c["chapter"]}/" aria-label="Chapter {e(label(c))}">{e(label(c))}</a></li>' for c in story["chapters"])
+    first = label(story["chapters"][0])
+    shot = (f"""<figure class="book-shot"><a href="1/" aria-label="Open chapter {e(first)}">
+    <img src="preview.jpg" width="1440" height="900" alt="{e(story['title'])} on the map at chapter {e(first)}"></a>
+    <figcaption>Chapter {e(first)} on the map</figcaption></figure>""" if (WEB / slug / "preview.jpg").exists() else "")
     main = f"""<article class="book-page">
+  <div class="book-intro{' with-shot' if shot else ''}"><div>
   <h1 class="display">{e(story["title"])}</h1>
   <p class="byline">{e(byline(story))} · {n} chapters</p>
   {f'<p class="lede">{e(story["blurb"])}</p>' if story.get("blurb") else ""}
   <p class="trust{' checked' if story.get('checked') else ''}">{e(trust(story))}</p>
+  </div>{shot}</div>
   <section class="where" aria-labelledby="where">
     <h2 id="where">Where are you in the book?</h2>
     <p>Pick the last chapter you finished. The map, the cast and the recap stop there.</p>
@@ -354,12 +360,13 @@ def generated_on_disk() -> set:
     """Pages an earlier build wrote (they carry the generator tag), the sitemap and robots.txt, and books' preview cards."""
     found = {str(p.relative_to(WEB)) for p in WEB.rglob("*.html") if GENERATOR in p.read_text(errors="ignore")}
     found |= {str(p.relative_to(WEB)) for p in WEB.glob("*/social.png")}
+    found |= {str(p.relative_to(WEB)) for p in WEB.glob("*/preview.jpg")}
     return found | {f for f in ("sitemap.xml", "robots.txt") if (WEB / f).exists()}
 
 
 def leftovers(stories: dict, out: dict) -> set:
     """Generated files no build makes any more: a book that is gone, or a chapter that no longer exists."""
-    return generated_on_disk() - set(out) - {f"{slug}/social.png" for slug in stories}
+    return generated_on_disk() - set(out) - {f"{slug}/{f}" for slug in stories for f in ("social.png", "preview.jpg")}
 
 
 def write(stories: dict) -> None:

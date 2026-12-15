@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Photographs the viewer for the front page (and the README): web/preview/*.jpg.
-// The pictures show The Call of the Wild at chapter I, so they give away nothing past the first chapter.
+// Photographs the viewer: web/preview/*.jpg for the front page (and the README), The Call of the Wild at
+// chapter I, and web/<book>/preview.jpg for each book's page, at its first chapter. Every picture shows a
+// first chapter only, so none gives away anything a reader hasn't reached.
 //   node scripts/preview.mjs      (needs `npm ci` and `npx playwright install chromium-headless-shell`)
 // It rebuilds the site afterwards so the front page picks the pictures up.
 import { execFileSync } from "node:child_process";
@@ -12,10 +13,12 @@ import { chromium } from "playwright";
 
 const WEB = fileURLToPath(new URL("../web/", import.meta.url));
 const PAGE = "call-of-the-wild/1/";
+const books = JSON.parse(await readFile(join(WEB, "stories/index.json"), "utf8"));
 const SHOTS = [
-  { file: "viewer-1440.jpg", width: 1440, height: 900, scale: 1 },
-  { file: "viewer-2880.jpg", width: 1440, height: 900, scale: 2 },
-  { file: "viewer-phone.jpg", width: 390, height: 600, scale: 2 },
+  { page: PAGE, file: "preview/viewer-1440.jpg", width: 1440, height: 900, scale: 1 },
+  { page: PAGE, file: "preview/viewer-2880.jpg", width: 1440, height: 900, scale: 2 },
+  { page: PAGE, file: "preview/viewer-phone.jpg", width: 390, height: 600, scale: 2 },
+  ...books.map((b) => ({ page: `${b.slug}/1/`, file: `${b.slug}/preview.jpg`, width: 1440, height: 900, scale: 1 })),
 ];
 
 const server = createServer(async (req, res) => {
@@ -33,12 +36,12 @@ await mkdir(join(WEB, "preview"), { recursive: true });
 const browser = await chromium.launch();
 for (const s of SHOTS) {
   const page = await browser.newPage({ viewport: { width: s.width, height: s.height }, deviceScaleFactor: s.scale });
-  await page.goto(`http://127.0.0.1:${server.address().port}/${PAGE}`);
+  await page.goto(`http://127.0.0.1:${server.address().port}/${s.page}`);
   await page.waitForSelector("body.ready");
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1500); // let the graph settle and the map finish drawing
-  await page.screenshot({ path: join(WEB, "preview", s.file), type: "jpeg", quality: 82 });
-  console.log(`wrote web/preview/${s.file}`);
+  await page.screenshot({ path: join(WEB, s.file), type: "jpeg", quality: 82 });
+  console.log(`wrote web/${s.file}`);
   await page.close();
 }
 await browser.close();

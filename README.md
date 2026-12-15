@@ -50,7 +50,7 @@ The rest of this file is for working on Storymap.
 }
 ```
 
-`url` turns on canonical links, link-preview pictures and the sitemap. The pictures are `web/social.png` for the site and `web/<book>/social.png` for each book's pages; `node scripts/social-card.mjs` draws them all, from the title, author and year only, and rebuilds the pages to use them. Run it again after adding a book. `feedback` is where "Spotted a mistake in this chapter?" goes; `{title}`, `{body}`, `{book}` and `{chapter}` are filled in. Without it the link is hidden.
+`url` turns on canonical links, link-preview pictures and the sitemap. The pictures are `web/social.png` for the site and `web/<book>/social.png` for each book's pages; `node scripts/social-card.mjs` draws them all, from the title, author and year only, and rebuilds the pages to use them. Run it again after adding a book, along with `node scripts/preview.mjs`, which photographs the viewer: The Call of the Wild at chapter I for the front page, and each book at its first chapter for the book's page. `feedback` is where "Spotted a mistake in this chapter?" goes; `{title}`, `{body}`, `{book}` and `{chapter}` are filled in. Without it the link is hidden.
 
 ## Requirements
 

@@ -111,6 +111,18 @@ class Pages(unittest.TestCase):
         self.assertIn('og:image" content="https://example.org/social.png"', (root / "web" / "index.html").read_text())
         self.assertEqual(sitegen.stale(build.built_stories()), [])
 
+    def test_pictures_of_the_viewer_show_up_once_taken(self):
+        root, pages = self.built({"tiny": (BOOK, TINY)})
+        self.assertNotIn("book-shot", pages["tiny/index.html"])
+        self.assertNotIn('class="shot"', pages["index.html"])
+        (root / "web" / "tiny" / "preview.jpg").write_bytes(b"jpg")
+        (root / "web" / "preview").mkdir()
+        (root / "web" / "preview" / "viewer-1440.jpg").write_bytes(b"jpg")
+        build.write_site()
+        self.assertIn('<img src="preview.jpg"', (root / "web" / "tiny" / "index.html").read_text())
+        self.assertIn('src="preview/viewer-1440.jpg"', (root / "web" / "index.html").read_text())
+        self.assertEqual(sitegen.stale(build.built_stories()), [])
+
     def test_a_chapter_with_nobody_in_it(self):
         _, pages = self.built({"fog": ({"title": "Fog"}, [chapter(1, title="The period", summary="An age of extremes.")])})
         self.assertIn('<li class="ww-none">No one has come on stage yet.</li>', pages["fog/1/index.html"])
@@ -122,9 +134,11 @@ class Pages(unittest.TestCase):
     def test_a_removed_book_loses_its_pages(self):
         root, _ = self.built({"tiny": (BOOK, TINY)})
         (root / "web" / "tiny" / "social.png").write_bytes(b"png")
+        (root / "web" / "tiny" / "preview.jpg").write_bytes(b"jpg")
         (root / "web" / "stories" / "tiny.json").unlink()
         self.assertIn("tiny/1/index.html", sitegen.stale({}))
         self.assertIn("tiny/social.png", sitegen.stale({}))
+        self.assertIn("tiny/preview.jpg", sitegen.stale({}))
         build.write_site()
         self.assertFalse((root / "web" / "tiny").exists())
         self.assertEqual(sitegen.stale({}), [])

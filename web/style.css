@@ -276,6 +276,16 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 a:focus-visible, .button:focus-visible { outline: 1px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
 
 .display { margin: 0 0 22px; font-family: var(--display); font-weight: 500; font-size: clamp(44px, 7vw, 84px); line-height: 1; letter-spacing: -.01em; }
+.book-intro.with-shot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 48px; align-items: start; }
+.book-shot { margin: 18px 0 56px; }
+.book-shot a { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-2); transition: border-color .2s; }
+.book-shot a:hover { border-color: var(--land-edge); }
+.book-shot img { display: block; width: 100%; height: auto; }
+.book-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-3); }
+@media (max-width: 860px) {
+  .book-intro.with-shot { display: block; }
+  .book-shot { display: none; }
+}
 .byline { margin: -8px 0 26px; font-size: 18px; font-style: italic; color: var(--ink-3); }
 .lede { margin: 0 0 28px; max-width: 34em; font-size: 20px; line-height: 1.5; color: var(--ink-2); }
 
