@@ -1,8 +1,35 @@
-# Storymap (working name)
+# Storymap
 
-Maps, recaps and character guides for classic novels that stop exactly where you stopped reading. Pick a book and the last chapter you finished: Storymap shows where everyone is, who knows whom, what has happened, and every chapter so far in a sentence, and nothing past that point.
+**Spoiler-free maps of classic novels, chapter by chapter.** Tell it the last chapter you finished and it shows where everyone is, who knows whom and what has happened so far, and nothing after that.
 
-The books are public domain, from Project Gutenberg. *Dracula*'s data was checked against the text by hand and corrected where `compare.py` turned up spoilers; the others are extracted end to end by `scripts/extract.py` and marked "not yet checked" on the site. Every event carries the passage of the book it comes from.
+**[storymap-iota.vercel.app](https://storymap-iota.vercel.app/)** · 11 novels · 301 chapters
+
+[![Storymap at chapter I of The Call of the Wild: a map of Buck's journey north, a graph of who he has met, and the chapter's events](web/preview/viewer-1440.jpg)](https://storymap-iota.vercel.app/call-of-the-wild/1/)
+
+## Why it's interesting
+
+- **Spoiler safety is designed in.** Claude reads each book one chapter at a time and only ever sees what came before, so the data for chapter 12 holds what a first-time reader knows after chapter 12. Identity twists ("the stranger was the Count") fold in only from the chapter that reveals them. A short name appears only once the book has used it, and a twist villain is never coloured as the villain.
+- **It's checked, not trusted.** A browser test turns through every chapter of every book and fails if anything from a later chapter is on screen. That includes a character label the book hasn't used yet. A comparison tool measures the automatic extraction against *Dracula*, which was checked by hand.
+- **Every claim has a source.** Each event on the page opens the passage of the novel it comes from.
+- **Small and fast.** The site is plain static HTML, CSS and one D3 script. There's no framework, no bundler and no requests to other sites, and the recap pages read without JavaScript. The map projection adapts to each book: a regional conic for Dartmoor, the whole globe for *Around the World in Eighty Days*.
+
+## How it's built
+
+```
+Project Gutenberg text ─► fetch.py ─► chapters ─► extract.py (Claude, one chapter at a time)
+     ─► per-chapter JSON (people, places, movements, relationships, events, reveals)
+     ─► build.py (merge, validate, pick the cast) ─► sitegen.py ─► web/ (static site)
+```
+
+Python (standard library only) for the pipeline, D3 and TopoJSON for the viewer, Playwright for the browser tests, GitHub Actions for CI and Vercel for hosting. Extracting a whole novel costs a few dollars of Claude usage.
+
+Found a mistake in a book? Every chapter has a "Spotted a mistake?" link that opens an issue here.
+
+**Licences:** code MIT (`LICENSE`), story data CC BY 4.0, novels public domain; see `DATA-LICENSE.md`.
+
+---
+
+The rest of this file is for working on Storymap.
 
 ## The site
 
