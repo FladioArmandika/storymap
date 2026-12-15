@@ -1,0 +1,389 @@
+{
+  "chapter": 4,
+  "title": "Gatsby's story and his request",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Gatsby tells Nick a dubious life story and introduces Wolfshiem; Jordan reveals Gatsby's old love for Daisy and his request to meet her.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Mr. Carraway",
+        "Nick",
+        "old sport"
+      ],
+      "blurb": "Narrator; asked by Gatsby to bring Daisy to tea",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Major Jay Gatsby",
+        "Mr. Gatsby",
+        "Mr. Jay Gatsby",
+        "the lieutenant"
+      ],
+      "blurb": "Mysterious rich neighbour; loved Daisy in 1917, still yearns for her",
+      "onPage": true
+    },
+    {
+      "id": "meyer-wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "aliases": [
+        "Meyer",
+        "Mr. Wolfshiem"
+      ],
+      "blurb": "Gambler friend of Gatsby; fixed the 1919 World Series",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Mr. Buchanan",
+        "Tom"
+      ],
+      "blurb": "Daisy's rich, unfaithful husband from Chicago",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan",
+        "Miss Baker"
+      ],
+      "blurb": "Golf champion; Daisy's old friend and Gatsby's go-between",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy",
+        "Daisy Fay"
+      ],
+      "blurb": "Tom's wife; once loved officer Gatsby in Louisville",
+      "onPage": false
+    },
+    {
+      "id": "toms-woman",
+      "name": "Myrtle Wilson",
+      "aliases": [
+        "Mrs. Wilson"
+      ],
+      "blurb": "Tom's mistress; glimpsed working the garage pump",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "wilsons-garage",
+      "name": "Wilson's garage",
+      "lat": 40.7465,
+      "lon": -73.843,
+      "kind": "building"
+    },
+    {
+      "id": "queensboro-bridge",
+      "name": "Queensboro Bridge",
+      "lat": 40.7571,
+      "lon": -73.9545,
+      "kind": "landmark"
+    },
+    {
+      "id": "forty-second-street-cellar",
+      "name": "Forty-second Street restaurant",
+      "lat": 40.7555,
+      "lon": -73.984,
+      "kind": "building"
+    },
+    {
+      "id": "plaza-hotel",
+      "name": "Plaza Hotel",
+      "lat": 40.7646,
+      "lon": -73.9744,
+      "kind": "building"
+    },
+    {
+      "id": "central-park",
+      "name": "Central Park",
+      "lat": 40.7685,
+      "lon": -73.974,
+      "kind": "landmark"
+    },
+    {
+      "id": "louisville",
+      "name": "Louisville",
+      "lat": 38.2527,
+      "lon": -85.7585,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jay-gatsby",
+      "place": "nicks-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "toms-woman",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "queensboro-bridge",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "nick-carraway",
+      "place": "queensboro-bridge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "nick-carraway",
+      "place": "forty-second-street-cellar",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "forty-second-street-cellar",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "meyer-wolfshiem",
+      "place": "forty-second-street-cellar",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "forty-second-street-cellar",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jordan-baker",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "nick-carraway",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "nick-carraway",
+      "place": "central-park",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "jordan-baker",
+      "place": "central-park",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jay-gatsby",
+      "b": "daisy-buchanan",
+      "type": "suitor",
+      "note": "Loved her in 1917; still yearns for her",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "meyer-wolfshiem",
+      "type": "ally",
+      "note": "Gambler friend and business connection since the war",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "nick-carraway",
+      "type": "friend",
+      "note": "Gatsby confides in Nick and seeks his help",
+      "status": "changed"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "jordan-baker",
+      "type": "ally",
+      "note": "Jordan carries Gatsby's request to Nick",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "tom-buchanan",
+      "type": "rival",
+      "note": "Brief awkward meeting; Gatsby loves Tom's wife",
+      "status": "new"
+    },
+    {
+      "a": "daisy-buchanan",
+      "b": "tom-buchanan",
+      "type": "married",
+      "note": "Married in Louisville despite her doubts",
+      "status": "ongoing"
+    },
+    {
+      "a": "daisy-buchanan",
+      "b": "jordan-baker",
+      "type": "friend",
+      "note": "Girlhood friends in Louisville; Jordan was bridesmaid",
+      "status": "ongoing"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "suitor",
+      "note": "Nick embraces and kisses Jordan in the park",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway"
+      ],
+      "text": "Nick lists the many guests at Gatsby's parties that summer",
+      "weight": 1,
+      "quote": "All these people came to Gatsby’s house in the summer."
+    },
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Driving to town, Gatsby tells his life story and shows a war medal",
+      "weight": 2,
+      "quote": "Major Jay Gatsby,” I read, “For Valour Extraordinary."
+    },
+    {
+      "date": null,
+      "place": "queensboro-bridge",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Gatsby escapes a speeding stop by showing a policeman a card",
+      "weight": 1,
+      "quote": "Right you are,” agreed the policeman, tipping his cap. “Know you next time, Mr. Gatsby. Excuse me!"
+    },
+    {
+      "date": null,
+      "place": "forty-second-street-cellar",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway",
+        "meyer-wolfshiem"
+      ],
+      "text": "Lunch with Meyer Wolfshiem, the man who fixed the 1919 World Series",
+      "weight": 2,
+      "quote": "Meyer Wolfshiem? No, he’s a gambler.” Gatsby hesitated, then added, coolly: “He’s the man who fixed the World’s Series back in 1919."
+    },
+    {
+      "date": null,
+      "place": "forty-second-street-cellar",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby",
+        "tom-buchanan"
+      ],
+      "text": "Nick introduces Gatsby to Tom; Gatsby vanishes in embarrassment",
+      "weight": 2,
+      "quote": "I turned toward Mr. Gatsby, but he was no longer there."
+    },
+    {
+      "date": null,
+      "place": "louisville",
+      "characters": [
+        "jordan-baker",
+        "daisy-buchanan",
+        "jay-gatsby"
+      ],
+      "text": "Jordan recalls Daisy and officer Gatsby in love in 1917 Louisville",
+      "weight": 3,
+      "quote": "His name was Jay Gatsby, and I didn’t lay eyes on him again for over four years—even after I’d met him on Long Island I didn’t realize it was the same man."
+    },
+    {
+      "date": null,
+      "place": "louisville",
+      "characters": [
+        "daisy-buchanan",
+        "tom-buchanan",
+        "jordan-baker"
+      ],
+      "text": "Drunk Daisy nearly calls off her wedding, then marries Tom",
+      "weight": 2,
+      "quote": "Next day at five o’clock she married Tom Buchanan without so much as a shiver, and started off on a three months’ trip to the South Seas."
+    },
+    {
+      "date": null,
+      "place": "central-park",
+      "characters": [
+        "jordan-baker",
+        "nick-carraway",
+        "jay-gatsby",
+        "daisy-buchanan"
+      ],
+      "text": "Gatsby bought his house to be near Daisy; asks Nick to invite her",
+      "weight": 3,
+      "quote": "Gatsby bought that house so that Daisy would be just across the bay."
+    },
+    {
+      "date": null,
+      "place": "central-park",
+      "characters": [
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Nick embraces and kisses Jordan in the park",
+      "weight": 2,
+      "quote": "Her wan, scornful mouth smiled, and so I drew her up again closer, this time to my face."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

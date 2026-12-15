@@ -1,0 +1,318 @@
+{
+  "chapter": 3,
+  "title": "Gatsby's party",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Nick attends Gatsby's lavish party, meets his mysterious host, then spends the summer working in New York and growing close to Jordan.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Nick",
+        "old sport"
+      ],
+      "blurb": "Narrator; Gatsby's invited guest, drawn toward Jordan",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Mr. Gatsby",
+        "the host"
+      ],
+      "blurb": "Young, elegant, mysterious host of lavish parties; says 'old sport'",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan",
+        "Miss Baker"
+      ],
+      "blurb": "Golf champion; incurably dishonest; Nick's growing romantic interest",
+      "onPage": true
+    },
+    {
+      "id": "owl-eyes",
+      "name": "Owl Eyes",
+      "aliases": [
+        "the late patron of Gatsby's library",
+        "the man in the duster"
+      ],
+      "blurb": "Drunk, owl-spectacled guest amazed that Gatsby's books are real",
+      "onPage": true
+    },
+    {
+      "id": "girls-in-yellow",
+      "name": "The girls in yellow",
+      "aliases": [
+        "Lucille",
+        "stage twins"
+      ],
+      "blurb": "Twin-dressed party girls who gossip that Gatsby killed a man",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Tom's wife; Nick first heard Jordan's scandal at her house",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "probity-trust",
+      "name": "Probity Trust",
+      "lat": 40.7065,
+      "lon": -74.0105,
+      "kind": "building"
+    },
+    {
+      "id": "yale-club",
+      "name": "Yale Club",
+      "lat": 40.7543,
+      "lon": -73.9787,
+      "kind": "building"
+    },
+    {
+      "id": "pennsylvania-station",
+      "name": "Pennsylvania Station",
+      "lat": 40.7506,
+      "lon": -73.9935,
+      "kind": "building"
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "lat": 41.2565,
+      "lon": -74.3599,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jordan-baker",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "girls-in-yellow",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "owl-eyes",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "nick-carraway",
+      "place": "probity-trust",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "nick-carraway",
+      "place": "yale-club",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "nick-carraway",
+      "place": "pennsylvania-station",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "nick-carraway",
+      "place": "warwick",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "jordan-baker",
+      "place": "warwick",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "nick-carraway",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Gatsby invites Nick, offers hydroplane ride",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "suitor",
+      "note": "Nick feels tender curiosity, nearly love",
+      "status": "changed"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "jordan-baker",
+      "type": "ally",
+      "note": "Gatsby confides an amazing secret to Jordan",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Gatsby's chauffeur delivers a formal party invitation to Nick",
+      "weight": 2,
+      "quote": "A chauffeur in a uniform of robin’s-egg blue crossed my lawn early that Saturday morning with a surprisingly formal note from his employer"
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "girls-in-yellow",
+        "jordan-baker",
+        "nick-carraway"
+      ],
+      "text": "Guests gossip that Gatsby killed a man or was a German spy",
+      "weight": 2,
+      "quote": "Somebody told me they thought he killed a man once."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "owl-eyes",
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Owl Eyes marvels that Gatsby's library books are real",
+      "weight": 1,
+      "quote": "Absolutely real—have pages and everything. I thought they’d be a nice durable cardboard."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Nick chats with a stranger who reveals he is Gatsby",
+      "weight": 3,
+      "quote": "I’m Gatsby,” he said suddenly."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jordan-baker",
+        "nick-carraway"
+      ],
+      "text": "Jordan doubts Gatsby's claim to be an Oxford man",
+      "weight": 2,
+      "quote": "Well, he told me once he was an Oxford man."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "jordan-baker"
+      ],
+      "text": "Gatsby speaks privately with Jordan, telling her something amazing",
+      "weight": 3,
+      "quote": "I’ve just heard the most amazing thing,” she whispered."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "owl-eyes",
+        "nick-carraway"
+      ],
+      "text": "Owl Eyes' car loses a wheel crashing outside Gatsby's drive",
+      "weight": 1,
+      "quote": "In the ditch beside the road, right side up, but violently shorn of one wheel, rested a new coupé which had left Gatsby’s drive not two minutes before."
+    },
+    {
+      "date": null,
+      "place": "warwick",
+      "characters": [
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Nick realizes Jordan is dishonest, recalling her golf cheating scandal",
+      "weight": 2,
+      "quote": "She was incurably dishonest."
+    },
+    {
+      "date": null,
+      "place": "warwick",
+      "characters": [
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Jordan, a careless driver, tells Nick she likes him",
+      "weight": 2,
+      "quote": "I hope I never will,” she answered. “I hate careless people. That’s why I like you."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

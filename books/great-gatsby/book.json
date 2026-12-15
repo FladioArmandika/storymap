@@ -1,0 +1,41 @@
+{
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "year": 1925,
+  "gutenberg": 64317,
+  "blurb": "Summer, 1922. Nick Carraway rents a cottage on Long Island beside Gatsby’s mansion, and is drawn into the glittering world of his cousin Daisy and her husband, Tom Buchanan.",
+  "cast": {
+    "nick-carraway": {
+      "color": "#8fa8d8",
+      "short": "Nick"
+    },
+    "jay-gatsby": {
+      "color": "#d4a55a",
+      "short": "Gatsby"
+    },
+    "daisy-buchanan": {
+      "color": "#e7a1b0",
+      "short": "Daisy"
+    },
+    "tom-buchanan": {
+      "color": "#c8323c",
+      "short": "Tom"
+    },
+    "jordan-baker": {
+      "color": "#7fb8a4",
+      "short": "Jordan"
+    },
+    "toms-woman": {
+      "color": "#e0884a",
+      "short": "Myrtle"
+    },
+    "george-wilson": {
+      "color": "#a39684",
+      "short": "Wilson"
+    },
+    "meyer-wolfshiem": {
+      "color": "#a9c46c",
+      "short": "Wolfshiem"
+    }
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "chapter": 8,
+  "title": "Gatsby's last day",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Gatsby tells Nick about his past love for Daisy. Wilson, crazed with grief, tracks Gatsby down, shoots him in his pool, then kills himself.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Nick",
+        "old sport"
+      ],
+      "blurb": "Narrator; stays with Gatsby, then finds him dead",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Mr. Gatsby",
+        "old sport"
+      ],
+      "blurb": "Daisy's devoted former lover; shot dead in his pool by Wilson",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Gatsby's lost love; married Tom while Gatsby was overseas",
+      "onPage": false
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Daisy's husband; married her while Gatsby was at Oxford",
+      "onPage": false
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan"
+      ],
+      "blurb": "Golf champion; phones Nick and their talk ends coldly",
+      "onPage": true
+    },
+    {
+      "id": "george-wilson",
+      "name": "George B. Wilson",
+      "aliases": [
+        "George",
+        "Wilson"
+      ],
+      "blurb": "Grieving garage owner; shoots Gatsby, then himself",
+      "onPage": true
+    },
+    {
+      "id": "michaelis",
+      "name": "Mavro Michaelis",
+      "aliases": [
+        "Michaelis"
+      ],
+      "blurb": "Neighbour who sits up all night with Wilson",
+      "onPage": true
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "aliases": [
+        "the sister"
+      ],
+      "blurb": "Myrtle's sister; arrives drunk and faints at the news",
+      "onPage": true
+    },
+    {
+      "id": "toms-woman",
+      "name": "Myrtle Wilson",
+      "aliases": [
+        "Mrs. Wilson",
+        "Myrtle"
+      ],
+      "blurb": "Tom's mistress, killed the night before",
+      "onPage": false
+    },
+    {
+      "id": "dan-cody",
+      "name": "Dan Cody",
+      "aliases": [
+        "Cody"
+      ],
+      "blurb": "Gatsby's dead early patron",
+      "onPage": false
+    },
+    {
+      "id": "meyer-wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "aliases": [
+        "Wolfshiem"
+      ],
+      "blurb": "Gatsby's partner; his protégé is Gatsby's chauffeur",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "commuter-train",
+      "name": "Train to New York",
+      "lat": 40.76,
+      "lon": -73.83,
+      "kind": "vehicle"
+    },
+    {
+      "id": "probity-trust",
+      "name": "Probity Trust",
+      "lat": 40.7065,
+      "lon": -74.0105,
+      "kind": "building"
+    },
+    {
+      "id": "hempstead",
+      "name": "Hempstead",
+      "lat": 40.7062,
+      "lon": -73.6187,
+      "kind": "town"
+    },
+    {
+      "id": "wilsons-garage",
+      "name": "Wilson's garage",
+      "lat": 40.7465,
+      "lon": -73.843,
+      "kind": "building"
+    },
+    {
+      "id": "flushing",
+      "name": "Flushing",
+      "lat": 40.7675,
+      "lon": -73.833,
+      "kind": "town"
+    },
+    {
+      "id": "port-roosevelt",
+      "name": "Port Roosevelt",
+      "lat": 40.78,
+      "lon": -73.79,
+      "kind": "town"
+    },
+    {
+      "id": "gads-hill",
+      "name": "Gad's Hill",
+      "lat": 40.8,
+      "lon": -73.765,
+      "kind": "town"
+    },
+    {
+      "id": "west-egg",
+      "name": "West Egg",
+      "lat": 40.815,
+      "lon": -73.74,
+      "kind": "town"
+    },
+    {
+      "id": "louisville",
+      "name": "Louisville",
+      "lat": 38.2527,
+      "lon": -85.7585,
+      "kind": "city"
+    },
+    {
+      "id": "oxford",
+      "name": "Oxford",
+      "lat": 51.752,
+      "lon": -1.2577,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "george-wilson",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "michaelis",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "catherine",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "catherine",
+      "place": "flushing",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "nick-carraway",
+      "place": "commuter-train",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "nick-carraway",
+      "place": "probity-trust",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jordan-baker",
+      "place": "hempstead",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "george-wilson",
+      "place": "port-roosevelt",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "george-wilson",
+      "place": "gads-hill",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "george-wilson",
+      "place": "west-egg",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "george-wilson",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 15
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jay-gatsby",
+      "b": "daisy-buchanan",
+      "type": "suitor",
+      "note": "Courted her in Louisville; still waits for her",
+      "status": "ongoing"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Nick calls him worth the whole bunch",
+      "status": "changed"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "friend",
+      "note": "Cold phone call; Nick refuses to see her",
+      "status": "changed"
+    },
+    {
+      "a": "michaelis",
+      "b": "george-wilson",
+      "type": "friend",
+      "note": "Sits up all night comforting Wilson",
+      "status": "ongoing"
+    },
+    {
+      "a": "george-wilson",
+      "b": "jay-gatsby",
+      "type": "prey",
+      "note": "Wilson hunts down and shoots Gatsby",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Married while Gatsby was at Oxford",
+      "status": "ongoing"
+    },
+    {
+      "a": "catherine",
+      "b": "toms-woman",
+      "type": "family",
+      "note": "Sister follows Myrtle's body to Flushing",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Nick finds Gatsby back from his useless all-night watch at Daisy's",
+      "weight": 2,
+      "quote": "Nothing happened,” he said wanly."
+    },
+    {
+      "date": null,
+      "place": "louisville",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan"
+      ],
+      "text": "Gatsby tells of courting Daisy in Louisville as a young officer",
+      "weight": 2,
+      "quote": "He took what he could get, ravenously and unscrupulously—eventually he took Daisy one still October night, took her because he had no real right to touch her hand."
+    },
+    {
+      "date": null,
+      "place": "oxford",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan",
+        "tom-buchanan"
+      ],
+      "text": "While Gatsby is held at Oxford, Daisy chooses Tom",
+      "weight": 2,
+      "quote": "That force took shape in the middle of spring with the arrival of Tom Buchanan."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Nick tells Gatsby he is worth the whole rotten crowd",
+      "weight": 2,
+      "quote": "They’re a rotten crowd,” I shouted across the lawn. “You’re worth the whole damn bunch put together."
+    },
+    {
+      "date": null,
+      "place": "probity-trust",
+      "characters": [
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Nick and Jordan's phone call ends abruptly and coldly",
+      "weight": 1,
+      "quote": "I don’t know which of us hung up with a sharp click, but I know I didn’t care."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "george-wilson",
+        "michaelis"
+      ],
+      "text": "Wilson shows the dog-leash and insists the driver murdered Myrtle",
+      "weight": 3,
+      "quote": "Then he killed her,” said Wilson. His mouth dropped open suddenly."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "george-wilson",
+        "michaelis"
+      ],
+      "text": "Wilson stares at Eckleburg's eyes, saying God sees everything",
+      "weight": 2,
+      "quote": "God sees everything,” repeated Wilson."
+    },
+    {
+      "date": null,
+      "place": "west-egg",
+      "characters": [
+        "george-wilson"
+      ],
+      "text": "Wilson walks to West Egg and asks the way to Gatsby's",
+      "weight": 2,
+      "quote": "By half-past two he was in West Egg, where he asked someone the way to Gatsby’s house. So by that time he knew Gatsby’s name."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "george-wilson",
+        "nick-carraway"
+      ],
+      "text": "Gatsby is found shot in his pool; Wilson lies dead nearby",
+      "weight": 3,
+      "quote": "It was after we started with Gatsby toward the house that the gardener saw Wilson’s body a little way off in the grass, and the holocaust was complete."
+    }
+  ],
+  "states": [
+    {
+      "character": "jay-gatsby",
+      "state": "dead",
+      "note": "Shot by Wilson while floating in his pool"
+    },
+    {
+      "character": "george-wilson",
+      "state": "dead",
+      "note": "Shot himself in Gatsby's grounds"
+    }
+  ],
+  "reveals": []
+}

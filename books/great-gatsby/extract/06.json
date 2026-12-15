@@ -1,0 +1,437 @@
+{
+  "chapter": 6,
+  "title": "James Gatz and the party Daisy disliked",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Nick tells Gatsby's real origins as James Gatz. Tom visits, then brings Daisy to a party she dislikes. Gatsby insists he can repeat the past.",
+  "characters": [
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "James Gatz",
+        "Mr. Gatsby",
+        "old sport",
+        "young Gatz"
+      ],
+      "blurb": "Born James Gatz in North Dakota; sure he can repeat the past",
+      "onPage": true
+    },
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Nick"
+      ],
+      "blurb": "Narrator; Gatsby's neighbour and confidant",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Mr. Buchanan",
+        "Tom",
+        "the polo player"
+      ],
+      "blurb": "Daisy's husband, suspicious of Gatsby and his money",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy",
+        "Mrs. Buchanan"
+      ],
+      "blurb": "Tom's wife; finds Gatsby's party and West Egg appalling",
+      "onPage": true
+    },
+    {
+      "id": "dan-cody",
+      "name": "Dan Cody",
+      "aliases": [
+        "Cody"
+      ],
+      "blurb": "Dead copper millionaire who took young Gatz onto his yacht",
+      "onPage": false
+    },
+    {
+      "id": "ella-kaye",
+      "name": "Ella Kaye",
+      "aliases": [
+        "the newspaper woman"
+      ],
+      "blurb": "Journalist who manipulated Cody and took his fortune",
+      "onPage": false
+    },
+    {
+      "id": "mr-sloane",
+      "name": "Mr. Sloane",
+      "aliases": [
+        "Sloane"
+      ],
+      "blurb": "Haughty rider with Tom who snubs Gatsby",
+      "onPage": true
+    },
+    {
+      "id": "woman-in-riding-habit",
+      "name": "Woman in the brown riding-habit",
+      "aliases": [
+        "the lady"
+      ],
+      "blurb": "Sloane's companion who invites Gatsby to supper",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan"
+      ],
+      "blurb": "Golf champion Nick spends weeks with in New York",
+      "onPage": false
+    },
+    {
+      "id": "miss-baedeker",
+      "name": "Miss Baedeker",
+      "aliases": [],
+      "blurb": "Drunken party guest who screams after cocktails",
+      "onPage": true
+    },
+    {
+      "id": "doc-civet",
+      "name": "Doc Civet",
+      "aliases": [
+        "Doc",
+        "Doctor Civet"
+      ],
+      "blurb": "Party guest who stuck Miss Baedeker's head in the pool",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "kind": "city"
+    },
+    {
+      "id": "lake-superior",
+      "name": "Little Girl Bay, Lake Superior",
+      "lat": 46.7,
+      "lon": -88,
+      "kind": "region"
+    },
+    {
+      "id": "duluth",
+      "name": "Duluth",
+      "lat": 46.7867,
+      "lon": -92.1005,
+      "kind": "city"
+    },
+    {
+      "id": "st-olafs",
+      "name": "St. Olaf's College",
+      "lat": 44.4619,
+      "lon": -93.1834,
+      "kind": "building"
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "kind": "city"
+    },
+    {
+      "id": "louisville",
+      "name": "Louisville",
+      "lat": 38.2527,
+      "lon": -85.7585,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "nick-carraway",
+      "place": "new-york",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mr-sloane",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "woman-in-riding-habit",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "miss-baedeker",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doc-civet",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "nicks-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "nicks-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jay-gatsby",
+      "b": "dan-cody",
+      "type": "mentor",
+      "note": "Cody took Gatz on, trained him five years",
+      "status": "changed"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "dan-cody",
+      "type": "servant",
+      "note": "Steward, mate, skipper, secretary and jailor",
+      "status": "new"
+    },
+    {
+      "a": "ella-kaye",
+      "b": "dan-cody",
+      "type": "enemy",
+      "note": "Preyed on his weakness, took his millions",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "ella-kaye",
+      "type": "rival",
+      "note": "She got the legacy meant for Gatsby",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "jay-gatsby",
+      "type": "rival",
+      "note": "Tom suspicious of Gatsby's ties to Daisy",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "daisy-buchanan",
+      "type": "suitor",
+      "note": "Wants her to tell Tom she never loved him",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "mr-sloane",
+      "type": "friend",
+      "note": "Riding companions",
+      "status": "new"
+    },
+    {
+      "a": "mr-sloane",
+      "b": "woman-in-riding-habit",
+      "type": "friend",
+      "note": "Riding together; he steers her away from Gatsby",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "suitor",
+      "note": "Nick spends weeks with her in New York",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Tom escorts Daisy to Gatsby's party",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby"
+      ],
+      "text": "A reporter turns up at Gatsby's door looking for a statement",
+      "weight": 1,
+      "quote": "About this time an ambitious young reporter from New York arrived one morning at Gatsby’s door and asked him if he had anything to say."
+    },
+    {
+      "date": null,
+      "place": "lake-superior",
+      "characters": [
+        "jay-gatsby",
+        "dan-cody"
+      ],
+      "text": "Gatsby was born James Gatz; renamed himself on meeting Cody's yacht",
+      "weight": 3,
+      "quote": "James Gatz—that was really, or at least legally, his name."
+    },
+    {
+      "date": null,
+      "place": "duluth",
+      "characters": [
+        "jay-gatsby",
+        "dan-cody"
+      ],
+      "text": "Cody outfits Gatz in Duluth and takes him to sea",
+      "weight": 2,
+      "quote": "And when the Tuolomee left for the West Indies and the Barbary Coast, Gatsby left too."
+    },
+    {
+      "date": null,
+      "place": "boston",
+      "characters": [
+        "dan-cody",
+        "ella-kaye",
+        "jay-gatsby"
+      ],
+      "text": "Cody dies; Ella Kaye takes the millions, Gatsby gets nothing",
+      "weight": 2,
+      "quote": "He never understood the legal device that was used against him, but what remained of the millions went intact to Ella Kaye."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "tom-buchanan",
+        "mr-sloane",
+        "woman-in-riding-habit",
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Tom and riders visit Gatsby, then leave without him",
+      "weight": 2,
+      "quote": "Tom and I shook hands, the rest of us exchanged a cool nod, and they trotted quickly down the drive, disappearing under the August foliage just as Gatsby, with hat and light overcoat in hand, came out the front door."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "tom-buchanan",
+        "daisy-buchanan",
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Tom brings Daisy to Gatsby's party; the evening feels oppressive",
+      "weight": 2,
+      "quote": "Tom was evidently perturbed at Daisy’s running around alone, for on the following Saturday night he came with her to Gatsby’s party."
+    },
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "daisy-buchanan",
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Daisy and Gatsby sit alone on Nick's steps for half an hour",
+      "weight": 1,
+      "quote": "Then they sauntered over to my house and sat on the steps for half an hour, while at her request I remained watchfully in the garden."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "tom-buchanan",
+        "daisy-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Tom guesses Gatsby is a bootlegger and vows to find out",
+      "weight": 2,
+      "quote": "I’d like to know who he is and what he does,” insisted Tom. “And I think I’ll make a point of finding out."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "Gatsby insists he can repeat the past with Daisy",
+      "weight": 3,
+      "quote": "Can’t repeat the past?” he cried incredulously. “Why of course you can!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

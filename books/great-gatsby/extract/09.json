@@ -1,0 +1,475 @@
+{
+  "chapter": 9,
+  "title": "Gatsby's funeral and Nick's farewell",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Nick arranges Gatsby's funeral, which almost no one attends. He parts with Jordan, confronts Tom, and leaves the East.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Carraway",
+        "Mr. Carraway",
+        "Nick"
+      ],
+      "blurb": "Narrator; buries Gatsby alone, then returns West",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Jimmy",
+        "Mr. Gatsby",
+        "old sport"
+      ],
+      "blurb": "Dead dreamer; buried with almost no mourners",
+      "onPage": false
+    },
+    {
+      "id": "henry-c-gatz",
+      "name": "Henry C. Gatz",
+      "aliases": [
+        "Gatsby's father",
+        "Mr. Gatz",
+        "the old man"
+      ],
+      "blurb": "Gatsby's proud, grieving father from Minnesota",
+      "onPage": true
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "aliases": [
+        "the sister"
+      ],
+      "blurb": "Myrtle's sister; denies the affair at the inquest",
+      "onPage": true
+    },
+    {
+      "id": "michaelis",
+      "name": "Mavro Michaelis",
+      "aliases": [
+        "Michaelis"
+      ],
+      "blurb": "Testifies at inquest about Wilson's suspicions",
+      "onPage": false
+    },
+    {
+      "id": "george-wilson",
+      "name": "George B. Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "blurb": "Killer of Gatsby, officially deranged by grief",
+      "onPage": false
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Left with Tom; sent no message or flower",
+      "onPage": false
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Admits he told Wilson whose car it was",
+      "onPage": true
+    },
+    {
+      "id": "meyer-wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "aliases": [
+        "Mr. Wolfshiem",
+        "Wolfshiem"
+      ],
+      "blurb": "Gatsby's mentor in crime; refuses to attend funeral",
+      "onPage": true
+    },
+    {
+      "id": "stella",
+      "name": "Stella",
+      "aliases": [
+        "a lovely Jewess"
+      ],
+      "blurb": "Wolfshiem's office woman who tries to turn Nick away",
+      "onPage": true
+    },
+    {
+      "id": "slagle",
+      "name": "Slagle",
+      "aliases": [],
+      "blurb": "Chicago associate calling about bonds; hangs up",
+      "onPage": true
+    },
+    {
+      "id": "klipspringer",
+      "name": "Ewing Klipspringer",
+      "aliases": [
+        "Klipspringer"
+      ],
+      "blurb": "Boarder who skips funeral but wants his tennis shoes",
+      "onPage": true
+    },
+    {
+      "id": "owl-eyes",
+      "name": "Owl Eyes",
+      "aliases": [
+        "Owl-eyes",
+        "the owl-eyed man"
+      ],
+      "blurb": "Only party guest at Gatsby's funeral",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan"
+      ],
+      "blurb": "Says she is engaged; accuses Nick of dishonesty",
+      "onPage": true
+    },
+    {
+      "id": "toms-woman",
+      "name": "Myrtle Wilson",
+      "aliases": [
+        "Myrtle",
+        "her sister"
+      ],
+      "blurb": "Tom's dead mistress",
+      "onPage": false
+    },
+    {
+      "id": "dan-cody",
+      "name": "Dan Cody",
+      "aliases": [],
+      "blurb": "Gatsby's dead patron; picture hangs on his wall",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "swastika-holding-company",
+      "name": "Swastika Holding Company office",
+      "lat": 40.759,
+      "lon": -73.9855,
+      "kind": "building"
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "kind": "city"
+    },
+    {
+      "id": "greenwich",
+      "name": "Greenwich",
+      "lat": 41.0262,
+      "lon": -73.6282,
+      "kind": "town"
+    },
+    {
+      "id": "cemetery",
+      "name": "Cemetery",
+      "lat": 40.8,
+      "lon": -73.73,
+      "kind": "landmark"
+    },
+    {
+      "id": "fifth-avenue",
+      "name": "Fifth Avenue",
+      "lat": 40.7616,
+      "lon": -73.9746,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "slagle",
+      "place": "chicago",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "henry-c-gatz",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "klipspringer",
+      "place": "greenwich",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "nick-carraway",
+      "place": "swastika-holding-company",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "meyer-wolfshiem",
+      "place": "swastika-holding-company",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "stella",
+      "place": "swastika-holding-company",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "nick-carraway",
+      "place": "cemetery",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "henry-c-gatz",
+      "place": "cemetery",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "owl-eyes",
+      "place": "cemetery",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "nick-carraway",
+      "place": "fifth-avenue",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "fifth-avenue",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "nick-carraway",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Nick alone stands by Gatsby in death",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-c-gatz",
+      "b": "jay-gatsby",
+      "type": "family",
+      "note": "Father and son",
+      "status": "new"
+    },
+    {
+      "a": "meyer-wolfshiem",
+      "b": "jay-gatsby",
+      "type": "mentor",
+      "note": "Claims he made Gatsby; skips funeral",
+      "status": "changed"
+    },
+    {
+      "a": "slagle",
+      "b": "jay-gatsby",
+      "type": "colleague",
+      "note": "Associate in bond dealings",
+      "status": "new"
+    },
+    {
+      "a": "klipspringer",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Hanger-on abandons him at death",
+      "status": "changed"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "suitor",
+      "note": "They part; she claims engagement to another",
+      "status": "changed"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "tom-buchanan",
+      "type": "enemy",
+      "note": "Nick despises him, yet shakes hands",
+      "status": "changed"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Retreat together into money and carelessness",
+      "status": "ongoing"
+    },
+    {
+      "a": "catherine",
+      "b": "toms-woman",
+      "type": "family",
+      "note": "Protects her dead sister's name",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "catherine",
+        "michaelis",
+        "george-wilson"
+      ],
+      "text": "Catherine denies the affair at inquest; Wilson ruled deranged by grief",
+      "weight": 2,
+      "quote": "So Wilson was reduced to a man “deranged by grief” in order that the case might remain in its simplest form."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "daisy-buchanan",
+        "tom-buchanan"
+      ],
+      "text": "Nick learns Tom and Daisy left with no address",
+      "weight": 2,
+      "quote": "But she and Tom had gone away early that afternoon, and taken baggage with them."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "slagle"
+      ],
+      "text": "Slagle phones from Chicago about Parke's bond arrest",
+      "weight": 1,
+      "quote": "Young Parke’s in trouble,” he said rapidly. “They picked him up when he handed the bonds over the counter."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "henry-c-gatz",
+        "nick-carraway"
+      ],
+      "text": "Gatsby's father Henry Gatz arrives from Minnesota",
+      "weight": 2,
+      "quote": "It was Gatsby’s father, a solemn old man, very helpless and dismayed, bundled up in a long cheap ulster against the warm September day."
+    },
+    {
+      "date": null,
+      "place": "swastika-holding-company",
+      "characters": [
+        "nick-carraway",
+        "meyer-wolfshiem",
+        "stella"
+      ],
+      "text": "Wolfshiem says he made Gatsby but refuses to attend funeral",
+      "weight": 2,
+      "quote": "I can’t do it—I can’t get mixed up in it,” he said."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "henry-c-gatz",
+        "nick-carraway"
+      ],
+      "text": "Gatz shows young Jimmy's self-improvement schedule",
+      "weight": 1,
+      "quote": "On the last flyleaf was printed the word schedule, and the date September 12, 1906."
+    },
+    {
+      "date": null,
+      "place": "cemetery",
+      "characters": [
+        "nick-carraway",
+        "henry-c-gatz",
+        "owl-eyes",
+        "jay-gatsby"
+      ],
+      "text": "Gatsby buried in rain; only Owl Eyes comes",
+      "weight": 3,
+      "quote": "The poor son-of-a-bitch,” he said."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Nick and Jordan part bitterly",
+      "weight": 2,
+      "quote": "Angry, and half in love with her, and tremendously sorry, I turned away."
+    },
+    {
+      "date": "10-31",
+      "place": "fifth-avenue",
+      "characters": [
+        "nick-carraway",
+        "tom-buchanan"
+      ],
+      "text": "Tom admits telling Wilson that Gatsby owned the car",
+      "weight": 3,
+      "quote": "He was crazy enough to kill me if I hadn’t told him who owned the car."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway"
+      ],
+      "text": "Nick's last night on the beach, musing on the green light",
+      "weight": 2,
+      "quote": "So we beat on, boats against the current, borne back ceaselessly into the past."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

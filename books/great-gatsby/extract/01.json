@@ -1,0 +1,358 @@
+{
+  "chapter": 1,
+  "title": "Dinner at East Egg",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": "06-07",
+  "summary": "Nick moves to West Egg, dines with Tom and Daisy Buchanan, learns of Tom's affair, and glimpses Gatsby reaching toward a green light.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Mr. Carraway",
+        "Nick"
+      ],
+      "blurb": "Midwestern bond man and narrator, newly living in West Egg",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Gatsby",
+      "aliases": [
+        "Mr. Gatsby"
+      ],
+      "blurb": "Nick's mysterious, wealthy West Egg neighbour",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Daisy's rich, brutish husband; former Yale football star",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Nick's charming, unhappy second cousin, Tom's wife",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Jordan",
+        "Miss Baker"
+      ],
+      "blurb": "Cool, sceptical golf champion; Daisy's girlhood friend",
+      "onPage": true
+    },
+    {
+      "id": "nicks-father",
+      "name": "Nick's father",
+      "aliases": [
+        "father"
+      ],
+      "blurb": "Runs the family hardware business; advised Nick to reserve judgement",
+      "onPage": false
+    },
+    {
+      "id": "toms-woman",
+      "name": "Tom's woman in New York",
+      "aliases": [
+        "some woman in New York"
+      ],
+      "blurb": "Tom's mistress, who telephones during dinner",
+      "onPage": false
+    },
+    {
+      "id": "buchanan-daughter",
+      "name": "The Buchanans' daughter",
+      "aliases": [
+        "her little girl",
+        "the baby"
+      ],
+      "blurb": "Tom and Daisy's three-year-old daughter",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "kind": "city"
+    },
+    {
+      "id": "west-egg",
+      "name": "West Egg",
+      "lat": 40.815,
+      "lon": -73.74,
+      "kind": "town"
+    },
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "east-egg",
+      "name": "East Egg",
+      "lat": 40.84,
+      "lon": -73.7,
+      "kind": "town"
+    },
+    {
+      "id": "buchanan-house",
+      "name": "Buchanan house",
+      "lat": 40.835,
+      "lon": -73.705,
+      "kind": "building"
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "chicago",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "buchanan-house",
+      "date": "06-07",
+      "order": 4
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "buchanan-house",
+      "date": "06-07",
+      "order": 5
+    },
+    {
+      "character": "jordan-baker",
+      "place": "buchanan-house",
+      "date": "06-07",
+      "order": 6
+    },
+    {
+      "character": "nick-carraway",
+      "place": "buchanan-house",
+      "date": "06-07",
+      "order": 7
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": "06-07",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Unhappy marriage; Tom bruised Daisy's finger",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "daisy-buchanan",
+      "type": "family",
+      "note": "Second cousins once removed",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "tom-buchanan",
+      "type": "friend",
+      "note": "Knew each other at Yale, same senior society",
+      "status": "new"
+    },
+    {
+      "a": "daisy-buchanan",
+      "b": "jordan-baker",
+      "type": "friend",
+      "note": "Girlhood friends from Louisville",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "toms-woman",
+      "type": "suitor",
+      "note": "Tom's affair with a woman in New York",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "friend",
+      "note": "Newly met; Daisy plans to match them",
+      "status": "new"
+    },
+    {
+      "a": "daisy-buchanan",
+      "b": "buchanan-daughter",
+      "type": "family",
+      "note": "Mother and three-year-old daughter",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "buchanan-daughter",
+      "type": "family",
+      "note": "Father and daughter",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "nicks-father",
+      "type": "family",
+      "note": "Father who finances Nick's year East",
+      "status": "new"
+    },
+    {
+      "a": "jordan-baker",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Jordan says she knows Gatsby",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Nick rents a small house in West Egg beside Gatsby's mansion",
+      "weight": 2,
+      "quote": "It was Gatsby’s mansion. Or, rather, as I didn’t know Mr. Gatsby, it was a mansion inhabited by a gentleman of that name."
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "nick-carraway",
+        "tom-buchanan",
+        "daisy-buchanan",
+        "jordan-baker"
+      ],
+      "text": "Nick dines with Tom and Daisy and meets Jordan Baker",
+      "weight": 2,
+      "quote": "The younger of the two was a stranger to me."
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "jordan-baker",
+        "daisy-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Jordan mentions knowing Gatsby; Daisy asks which Gatsby",
+      "weight": 2,
+      "quote": "Gatsby?” demanded Daisy. “What Gatsby?"
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "tom-buchanan"
+      ],
+      "text": "Tom rants about a racist book on civilization's decline",
+      "weight": 1,
+      "quote": "Civilization’s going to pieces,” broke out Tom violently."
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "jordan-baker",
+        "nick-carraway",
+        "tom-buchanan",
+        "toms-woman"
+      ],
+      "text": "Jordan reveals Tom's mistress is telephoning during dinner",
+      "weight": 3,
+      "quote": "Why—” she said hesitantly. “Tom’s got some woman in New York."
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "daisy-buchanan",
+        "nick-carraway",
+        "buchanan-daughter"
+      ],
+      "text": "Daisy confides her cynicism and hope her daughter will be a fool",
+      "weight": 2,
+      "quote": "And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool."
+    },
+    {
+      "date": "06-07",
+      "place": "buchanan-house",
+      "characters": [
+        "nick-carraway",
+        "jordan-baker",
+        "daisy-buchanan"
+      ],
+      "text": "Nick recognises golfer Jordan Baker; Daisy plans to match them",
+      "weight": 1,
+      "quote": "Of course you will,” confirmed Daisy. “In fact I think I’ll arrange a marriage."
+    },
+    {
+      "date": "06-07",
+      "place": "gatsby-mansion",
+      "characters": [
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Nick sees Gatsby stretch his arms toward a distant green light",
+      "weight": 3,
+      "quote": "Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

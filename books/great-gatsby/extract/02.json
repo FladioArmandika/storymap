@@ -1,0 +1,411 @@
+{
+  "chapter": 2,
+  "title": "The valley of ashes and Myrtle's party",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom takes Nick to meet his mistress Myrtle Wilson; a drunken party at their New York apartment ends with Tom breaking her nose.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Nick"
+      ],
+      "blurb": "Narrator; reluctantly drawn into Tom's affair",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Daisy's brutish husband, keeping Myrtle Wilson as mistress",
+      "onPage": true
+    },
+    {
+      "id": "toms-woman",
+      "name": "Myrtle Wilson",
+      "aliases": [
+        "Mrs. Wilson",
+        "Myrtle",
+        "Tom's mistress",
+        "his girl"
+      ],
+      "blurb": "Tom's vital, social-climbing mistress; wife of garage owner Wilson",
+      "onPage": true
+    },
+    {
+      "id": "george-wilson",
+      "name": "George B. Wilson",
+      "aliases": [
+        "George Wilson",
+        "Wilson"
+      ],
+      "blurb": "Spiritless garage owner in the valley of ashes; Myrtle's husband",
+      "onPage": true
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "aliases": [
+        "the sister"
+      ],
+      "blurb": "Myrtle's worldly red-haired sister, full of gossip",
+      "onPage": true
+    },
+    {
+      "id": "chester-mckee",
+      "name": "Chester McKee",
+      "aliases": [
+        "Chester",
+        "Mr. McKee"
+      ],
+      "blurb": "Pale, feminine photographer living below Myrtle's apartment",
+      "onPage": true
+    },
+    {
+      "id": "lucille-mckee",
+      "name": "Lucille McKee",
+      "aliases": [
+        "Lucille",
+        "Mrs. McKee"
+      ],
+      "blurb": "McKee's shrill, handsome wife",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Tom's wife; her name provokes his violence",
+      "onPage": false
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Gatsby",
+      "aliases": [
+        "Mr. Gatsby"
+      ],
+      "blurb": "Nick's rich neighbour, rumoured kin of Kaiser Wilhelm",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "commuter-train",
+      "name": "Train to New York",
+      "lat": 40.76,
+      "lon": -73.83,
+      "kind": "vehicle"
+    },
+    {
+      "id": "valley-of-ashes",
+      "name": "Valley of ashes",
+      "lat": 40.745,
+      "lon": -73.845,
+      "kind": "region"
+    },
+    {
+      "id": "wilsons-garage",
+      "name": "Wilson's garage",
+      "lat": 40.7465,
+      "lon": -73.843,
+      "kind": "building"
+    },
+    {
+      "id": "pennsylvania-station",
+      "name": "Pennsylvania Station",
+      "lat": 40.7506,
+      "lon": -73.9935,
+      "kind": "building"
+    },
+    {
+      "id": "myrtle-apartment",
+      "name": "Apartment on 158th Street",
+      "lat": 40.834,
+      "lon": -73.944,
+      "kind": "building"
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "commuter-train",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "commuter-train",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "nick-carraway",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "george-wilson",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "toms-woman",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "toms-woman",
+      "place": "pennsylvania-station",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "pennsylvania-station",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "nick-carraway",
+      "place": "pennsylvania-station",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "toms-woman",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "nick-carraway",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "catherine",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "chester-mckee",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "lucille-mckee",
+      "place": "myrtle-apartment",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "nick-carraway",
+      "place": "pennsylvania-station",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-buchanan",
+      "b": "toms-woman",
+      "type": "suitor",
+      "note": "Lovers; Tom keeps her in a New York apartment",
+      "status": "changed"
+    },
+    {
+      "a": "george-wilson",
+      "b": "toms-woman",
+      "type": "married",
+      "note": "Unhappy marriage of eleven years over the garage",
+      "status": "new"
+    },
+    {
+      "a": "catherine",
+      "b": "toms-woman",
+      "type": "family",
+      "note": "Sisters",
+      "status": "new"
+    },
+    {
+      "a": "chester-mckee",
+      "b": "lucille-mckee",
+      "type": "married",
+      "note": "He has photographed her 127 times",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "george-wilson",
+      "type": "colleague",
+      "note": "Wilson hopes to buy Tom's car",
+      "status": "new"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Tom forbids Myrtle to speak Daisy's name",
+      "status": "ongoing"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "tom-buchanan",
+      "type": "friend",
+      "note": "Tom forces Nick to join his outing",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "valley-of-ashes",
+      "characters": [
+        "tom-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Tom forces Nick off the train to meet his mistress",
+      "weight": 2,
+      "quote": "We’re getting off,” he insisted. “I want you to meet my girl."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "tom-buchanan",
+        "toms-woman",
+        "george-wilson",
+        "nick-carraway"
+      ],
+      "text": "At Wilson's garage, Tom tells Myrtle to follow him to New York",
+      "weight": 3,
+      "quote": "I want to see you,” said Tom intently. “Get on the next train."
+    },
+    {
+      "date": null,
+      "place": "new-york",
+      "characters": [
+        "toms-woman",
+        "tom-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Myrtle buys a puppy on the way to the apartment",
+      "weight": 1,
+      "quote": "I want to get one of those dogs,” she said earnestly. “I want to get one for the apartment. They’re nice to have—a dog."
+    },
+    {
+      "date": null,
+      "place": "myrtle-apartment",
+      "characters": [
+        "nick-carraway",
+        "tom-buchanan",
+        "toms-woman",
+        "catherine",
+        "chester-mckee",
+        "lucille-mckee"
+      ],
+      "text": "Drunken party at the apartment with Catherine and the McKees",
+      "weight": 2,
+      "quote": "I have been drunk just twice in my life, and the second time was that afternoon; so everything that happened has a dim, hazy cast over it, although until after eight o’clock the apartment was full of cheerful sun."
+    },
+    {
+      "date": null,
+      "place": "myrtle-apartment",
+      "characters": [
+        "catherine",
+        "nick-carraway",
+        "jay-gatsby"
+      ],
+      "text": "Catherine repeats rumours that Gatsby is Kaiser Wilhelm's relative",
+      "weight": 2,
+      "quote": "Well, they say he’s a nephew or a cousin of Kaiser Wilhelm’s. That’s where all his money comes from."
+    },
+    {
+      "date": null,
+      "place": "myrtle-apartment",
+      "characters": [
+        "catherine",
+        "nick-carraway",
+        "daisy-buchanan"
+      ],
+      "text": "Catherine says Tom's Catholic wife blocks divorce; Nick knows it's a lie",
+      "weight": 2,
+      "quote": "It’s really his wife that’s keeping them apart. She’s a Catholic, and they don’t believe in divorce."
+    },
+    {
+      "date": null,
+      "place": "myrtle-apartment",
+      "characters": [
+        "toms-woman",
+        "nick-carraway",
+        "tom-buchanan"
+      ],
+      "text": "Myrtle tells Nick how she first met Tom on a train",
+      "weight": 1,
+      "quote": "Myrtle pulled her chair close to mine, and suddenly her warm breath poured over me the story of her first meeting with Tom."
+    },
+    {
+      "date": null,
+      "place": "myrtle-apartment",
+      "characters": [
+        "tom-buchanan",
+        "toms-woman"
+      ],
+      "text": "Tom breaks Myrtle's nose for repeating Daisy's name",
+      "weight": 3,
+      "quote": "Making a short deft movement, Tom Buchanan broke her nose with his open hand."
+    },
+    {
+      "date": null,
+      "place": "pennsylvania-station",
+      "characters": [
+        "nick-carraway",
+        "chester-mckee"
+      ],
+      "text": "Nick leaves with McKee, then waits at Penn Station for train",
+      "weight": 1,
+      "quote": "Then I was lying half asleep in the cold lower level of the Pennsylvania Station, staring at the morning Tribune, and waiting for the four o’clock train."
+    }
+  ],
+  "states": [
+    {
+      "character": "toms-woman",
+      "state": "injured",
+      "note": "Nose broken by Tom"
+    }
+  ],
+  "reveals": []
+}

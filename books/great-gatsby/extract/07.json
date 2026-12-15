@@ -1,0 +1,603 @@
+{
+  "chapter": 7,
+  "title": "The Plaza Hotel and the death car",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Gatsby and Tom clash over Daisy at the Plaza. Driving home in Gatsby's car, Daisy hits and kills Myrtle Wilson, and Gatsby protects her.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Carraway",
+        "Mr. Carraway",
+        "Nick"
+      ],
+      "blurb": "Narrator; turns thirty on the day of the Plaza quarrel",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Jay",
+        "Mr. Gatsby",
+        "Mr. Nobody from Nowhere",
+        "old sport"
+      ],
+      "blurb": "Bootlegger who loves Daisy; takes the blame for her driving",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Tom's wife; drove the car that killed Myrtle",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Mr. Thomas Buchanan, the athlete",
+        "Tom"
+      ],
+      "blurb": "Daisy's husband; exposes Gatsby, then mourns Myrtle",
+      "onPage": true
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Aunt Jordan",
+        "Jordan",
+        "Miss Baker"
+      ],
+      "blurb": "Golf champion; Nick's companion, comforts him on his birthday",
+      "onPage": true
+    },
+    {
+      "id": "buchanan-daughter",
+      "name": "Pammy Buchanan",
+      "aliases": [
+        "Pammy",
+        "the bles-sed pre-cious",
+        "the child"
+      ],
+      "blurb": "Tom and Daisy's little daughter, shown off to guests",
+      "onPage": true
+    },
+    {
+      "id": "george-wilson",
+      "name": "George B. Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "blurb": "Garage owner; discovered Myrtle's affair, now her grieving widower",
+      "onPage": true
+    },
+    {
+      "id": "toms-woman",
+      "name": "Myrtle Wilson",
+      "aliases": [
+        "Mrs. Wilson",
+        "Myrtle"
+      ],
+      "blurb": "Tom's mistress; killed by Gatsby's car",
+      "onPage": true
+    },
+    {
+      "id": "michaelis",
+      "name": "Mavro Michaelis",
+      "aliases": [
+        "Michaelis",
+        "the young Greek"
+      ],
+      "blurb": "Coffee-joint owner beside the garage; chief inquest witness",
+      "onPage": true
+    },
+    {
+      "id": "meyer-wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "aliases": [
+        "Wolfshiem"
+      ],
+      "blurb": "Gatsby's partner in bootlegging drugstores",
+      "onPage": false
+    },
+    {
+      "id": "walter-chase",
+      "name": "Walter Chase",
+      "aliases": [
+        "Walter"
+      ],
+      "blurb": "Tom's friend who went to jail over Gatsby's business",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "commuter-train",
+      "name": "Train to New York",
+      "lat": 40.76,
+      "lon": -73.83,
+      "kind": "vehicle"
+    },
+    {
+      "id": "buchanan-house",
+      "name": "Buchanan house",
+      "lat": 40.835,
+      "lon": -73.705,
+      "kind": "building"
+    },
+    {
+      "id": "wilsons-garage",
+      "name": "Wilson's garage",
+      "lat": 40.7465,
+      "lon": -73.843,
+      "kind": "building"
+    },
+    {
+      "id": "astoria",
+      "name": "Astoria",
+      "lat": 40.7644,
+      "lon": -73.9235,
+      "kind": "town"
+    },
+    {
+      "id": "plaza-hotel",
+      "name": "Plaza Hotel",
+      "lat": 40.7646,
+      "lon": -73.9744,
+      "kind": "building"
+    },
+    {
+      "id": "queensboro-bridge",
+      "name": "Queensboro Bridge",
+      "lat": 40.7571,
+      "lon": -73.9545,
+      "kind": "landmark"
+    },
+    {
+      "id": "west-egg",
+      "name": "West Egg",
+      "lat": 40.815,
+      "lon": -73.74,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "nick-carraway",
+      "place": "commuter-train",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "nick-carraway",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jordan-baker",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "buchanan-daughter",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "nick-carraway",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jordan-baker",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "george-wilson",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "toms-woman",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "astoria",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "nick-carraway",
+      "place": "astoria",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "jordan-baker",
+      "place": "astoria",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "nick-carraway",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "jordan-baker",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "plaza-hotel",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "michaelis",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "queensboro-bridge",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "nick-carraway",
+      "place": "queensboro-bridge",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "jordan-baker",
+      "place": "queensboro-bridge",
+      "date": null,
+      "order": 29
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 30
+    },
+    {
+      "character": "nick-carraway",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 31
+    },
+    {
+      "character": "jordan-baker",
+      "place": "wilsons-garage",
+      "date": null,
+      "order": 32
+    },
+    {
+      "character": "tom-buchanan",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 33
+    },
+    {
+      "character": "nick-carraway",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 34
+    },
+    {
+      "character": "jordan-baker",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 35
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "buchanan-house",
+      "date": null,
+      "order": 36
+    }
+  ],
+  "relationships": [
+    {
+      "a": "daisy-buchanan",
+      "b": "jay-gatsby",
+      "type": "suitor",
+      "note": "Declares love, then cannot deny loving Tom",
+      "status": "changed"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "jay-gatsby",
+      "type": "rival",
+      "note": "Open clash over Daisy at the Plaza",
+      "status": "changed"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "daisy-buchanan",
+      "type": "married",
+      "note": "Reconciled, seen conspiring at kitchen table",
+      "status": "changed"
+    },
+    {
+      "a": "tom-buchanan",
+      "b": "toms-woman",
+      "type": "suitor",
+      "note": "Tom weeps over his dead mistress",
+      "status": "changed"
+    },
+    {
+      "a": "george-wilson",
+      "b": "toms-woman",
+      "type": "married",
+      "note": "Locks her up after discovering her affair",
+      "status": "changed"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "meyer-wolfshiem",
+      "type": "colleague",
+      "note": "Partners in bootlegging drugstores",
+      "status": "ongoing"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "walter-chase",
+      "type": "colleague",
+      "note": "Chase joined Gatsby's business, then went to jail",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jordan-baker",
+      "type": "friend",
+      "note": "She comforts him, then he pulls away",
+      "status": "ongoing"
+    },
+    {
+      "a": "michaelis",
+      "b": "george-wilson",
+      "type": "friend",
+      "note": "Neighbours of four years",
+      "status": "new"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Nick now dislikes him, yet keeps his secret",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway",
+        "meyer-wolfshiem"
+      ],
+      "text": "Gatsby ends his parties and replaces his servants with Wolfshiem's people",
+      "weight": 1,
+      "quote": "I wanted somebody who wouldn’t gossip. Daisy comes over quite often—in the afternoons."
+    },
+    {
+      "date": null,
+      "place": "buchanan-house",
+      "characters": [
+        "daisy-buchanan",
+        "jay-gatsby",
+        "tom-buchanan"
+      ],
+      "text": "At lunch Tom sees that Daisy loves Gatsby",
+      "weight": 2,
+      "quote": "She had told him that she loved him, and Tom Buchanan saw. He was astounded."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "george-wilson",
+        "tom-buchanan",
+        "toms-woman",
+        "jordan-baker"
+      ],
+      "text": "Wilson plans to take Myrtle West; Myrtle watches Tom jealously",
+      "weight": 2,
+      "quote": "I’ve been here too long. I want to get away. My wife and I want to go West."
+    },
+    {
+      "date": null,
+      "place": "plaza-hotel",
+      "characters": [
+        "jay-gatsby",
+        "tom-buchanan",
+        "daisy-buchanan"
+      ],
+      "text": "Gatsby tells Tom that Daisy never loved him",
+      "weight": 3,
+      "quote": "Your wife doesn’t love you,” said Gatsby. “She’s never loved you. She loves me."
+    },
+    {
+      "date": null,
+      "place": "plaza-hotel",
+      "characters": [
+        "tom-buchanan",
+        "jay-gatsby",
+        "daisy-buchanan",
+        "meyer-wolfshiem"
+      ],
+      "text": "Tom exposes Gatsby's bootlegging; Daisy withdraws from Gatsby",
+      "weight": 3,
+      "quote": "He and this Wolfshiem bought up a lot of side-street drugstores here and in Chicago and sold grain alcohol over the counter."
+    },
+    {
+      "date": null,
+      "place": "plaza-hotel",
+      "characters": [
+        "nick-carraway"
+      ],
+      "text": "Nick realizes it is his thirtieth birthday",
+      "weight": 1,
+      "quote": "I was thirty. Before me stretched the portentous, menacing road of a new decade."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "toms-woman",
+        "michaelis"
+      ],
+      "text": "Myrtle runs into the road and is killed by the death car",
+      "weight": 3,
+      "quote": "The “death car” as the newspapers called it, didn’t stop; it came out of the gathering darkness, wavered tragically for a moment, and then disappeared around the next bend."
+    },
+    {
+      "date": null,
+      "place": "wilsons-garage",
+      "characters": [
+        "tom-buchanan",
+        "george-wilson",
+        "nick-carraway",
+        "jordan-baker"
+      ],
+      "text": "Tom finds Myrtle's body; Wilson says he knows the car",
+      "weight": 2,
+      "quote": "You don’t have to tell me what kind of car it was! I know what kind of car it was!"
+    },
+    {
+      "date": null,
+      "place": "buchanan-house",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway",
+        "daisy-buchanan"
+      ],
+      "text": "Gatsby admits Daisy was driving but will take the blame",
+      "weight": 3,
+      "quote": "Yes,” he said after a moment, “but of course I’ll say I was."
+    },
+    {
+      "date": null,
+      "place": "buchanan-house",
+      "characters": [
+        "nick-carraway",
+        "tom-buchanan",
+        "daisy-buchanan",
+        "jay-gatsby"
+      ],
+      "text": "Nick sees Tom and Daisy conspiring; Gatsby keeps vigil outside",
+      "weight": 2,
+      "quote": "There was an unmistakable air of natural intimacy about the picture, and anybody would have said that they were conspiring together."
+    }
+  ],
+  "states": [
+    {
+      "character": "toms-woman",
+      "state": "dead",
+      "note": "Hit and killed by Gatsby's car"
+    }
+  ],
+  "reveals": []
+}

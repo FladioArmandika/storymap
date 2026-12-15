@@ -1,0 +1,369 @@
+{
+  "chapter": 5,
+  "title": "Gatsby and Daisy reunited at tea",
+  "narrators": [
+    "nick-carraway"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Nick arranges tea where Gatsby and Daisy reunite after five years; Gatsby then shows her his mansion, shirts and the green light.",
+  "characters": [
+    {
+      "id": "nick-carraway",
+      "name": "Nick Carraway",
+      "aliases": [
+        "Nick",
+        "old sport"
+      ],
+      "blurb": "Narrator; hosts the tea that reunites Gatsby and Daisy",
+      "onPage": true
+    },
+    {
+      "id": "jay-gatsby",
+      "name": "Jay Gatsby",
+      "aliases": [
+        "Gatsby",
+        "Jay",
+        "Mr. Gatsby"
+      ],
+      "blurb": "Rich neighbour, reunited at last with his lost love Daisy",
+      "onPage": true
+    },
+    {
+      "id": "daisy-buchanan",
+      "name": "Daisy Buchanan",
+      "aliases": [
+        "Daisy"
+      ],
+      "blurb": "Tom's wife; reunites tearfully with Gatsby at Nick's tea",
+      "onPage": true
+    },
+    {
+      "id": "tom-buchanan",
+      "name": "Tom Buchanan",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Daisy's husband, deliberately kept away from the tea",
+      "onPage": false
+    },
+    {
+      "id": "jordan-baker",
+      "name": "Jordan Baker",
+      "aliases": [
+        "Miss Baker"
+      ],
+      "blurb": "Golf champion; passed on Gatsby's request to Nick",
+      "onPage": false
+    },
+    {
+      "id": "meyer-wolfshiem",
+      "name": "Meyer Wolfshiem",
+      "aliases": [
+        "Wolfshiem"
+      ],
+      "blurb": "Gambler tied to Gatsby's shady side business",
+      "onPage": false
+    },
+    {
+      "id": "klipspringer",
+      "name": "Ewing Klipspringer",
+      "aliases": [
+        "Ewing",
+        "Mr. Klipspringer",
+        "the boarder"
+      ],
+      "blurb": "Gatsby's hanger-on boarder who plays piano badly",
+      "onPage": true
+    },
+    {
+      "id": "dan-cody",
+      "name": "Dan Cody",
+      "aliases": [
+        "Mr. Dan Cody"
+      ],
+      "blurb": "Dead yachtsman, once Gatsby's best friend",
+      "onPage": false
+    },
+    {
+      "id": "owl-eyes",
+      "name": "Owl Eyes",
+      "aliases": [
+        "the owl-eyed man"
+      ],
+      "blurb": "Drunk party guest Nick imagines laughing in the library",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "nicks-house",
+      "name": "Nick's house",
+      "lat": 40.8205,
+      "lon": -73.7445,
+      "kind": "building"
+    },
+    {
+      "id": "gatsby-mansion",
+      "name": "Gatsby's mansion",
+      "lat": 40.821,
+      "lon": -73.743,
+      "kind": "building"
+    },
+    {
+      "id": "west-egg",
+      "name": "West Egg",
+      "lat": 40.815,
+      "lon": -73.74,
+      "kind": "town"
+    },
+    {
+      "id": "probity-trust",
+      "name": "Probity Trust",
+      "lat": 40.7065,
+      "lon": -74.0105,
+      "kind": "building"
+    },
+    {
+      "id": "buchanan-house",
+      "name": "Buchanan house",
+      "lat": 40.835,
+      "lon": -73.705,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "nick-carraway",
+      "place": "probity-trust",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "nick-carraway",
+      "place": "west-egg",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "nicks-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "nicks-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jay-gatsby",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "daisy-buchanan",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "nick-carraway",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "klipspringer",
+      "place": "gatsby-mansion",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "nick-carraway",
+      "place": "nicks-house",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jay-gatsby",
+      "b": "daisy-buchanan",
+      "type": "suitor",
+      "note": "Reunited after five years; love rekindled",
+      "status": "changed"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "jay-gatsby",
+      "type": "friend",
+      "note": "Nick arranges the reunion; declines Gatsby's business offer",
+      "status": "ongoing"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "klipspringer",
+      "type": "friend",
+      "note": "Klipspringer boards at Gatsby's house",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "dan-cody",
+      "type": "friend",
+      "note": "Cody was Gatsby's best friend years ago",
+      "status": "new"
+    },
+    {
+      "a": "jay-gatsby",
+      "b": "meyer-wolfshiem",
+      "type": "colleague",
+      "note": "Linked to Gatsby's confidential side business",
+      "status": "ongoing"
+    },
+    {
+      "a": "nick-carraway",
+      "b": "daisy-buchanan",
+      "type": "family",
+      "note": "Cousin invited alone to tea",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway"
+      ],
+      "text": "At 2 a.m. Gatsby offers Nick a confidential side business; Nick refuses",
+      "weight": 2,
+      "quote": "I thought you didn’t, if you’ll pardon my—you see, I carry on a little business on the side, a sort of side line, you understand."
+    },
+    {
+      "date": null,
+      "place": "probity-trust",
+      "characters": [
+        "nick-carraway",
+        "daisy-buchanan"
+      ],
+      "text": "Nick invites Daisy to tea and tells her not to bring Tom",
+      "weight": 2,
+      "quote": "Don’t bring Tom,” I warned her."
+    },
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Gatsby and Daisy meet awkwardly; Gatsby nearly knocks over the clock",
+      "weight": 3,
+      "quote": "We’ve met before,” muttered Gatsby."
+    },
+    {
+      "date": null,
+      "place": "nicks-house",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Left alone, they reconcile; Daisy tearful, Gatsby glowing",
+      "weight": 3,
+      "quote": "He literally glowed; without a word or a gesture of exultation a new well-being radiated from him and filled the little room."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan",
+        "nick-carraway",
+        "klipspringer"
+      ],
+      "text": "Gatsby tours Daisy through his mansion; they find Klipspringer exercising",
+      "weight": 2,
+      "quote": "It was Mr. Klipspringer, the “boarder."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "daisy-buchanan",
+        "jay-gatsby"
+      ],
+      "text": "Daisy weeps over Gatsby's heap of beautiful shirts",
+      "weight": 2,
+      "quote": "They’re such beautiful shirts,” she sobbed, her voice muffled in the thick folds."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "daisy-buchanan"
+      ],
+      "text": "Gatsby reveals the green light is on Daisy's dock",
+      "weight": 3,
+      "quote": "You always have a green light that burns all night at the end of your dock."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "jay-gatsby",
+        "nick-carraway",
+        "dan-cody"
+      ],
+      "text": "Nick sees a photo of Dan Cody, Gatsby's dead former best friend",
+      "weight": 2,
+      "quote": "He’s dead now. He used to be my best friend years ago."
+    },
+    {
+      "date": null,
+      "place": "gatsby-mansion",
+      "characters": [
+        "klipspringer",
+        "jay-gatsby",
+        "daisy-buchanan",
+        "nick-carraway"
+      ],
+      "text": "Klipspringer plays piano; Nick leaves the lovers together",
+      "weight": 2,
+      "quote": "Then I went out of the room and down the marble steps into the rain, leaving them there together."
+    }
+  ],
+  "states": [
+    {
+      "character": "dan-cody",
+      "state": "dead",
+      "note": "Gatsby says Cody is dead"
+    }
+  ],
+  "reveals": []
+}
