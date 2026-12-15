@@ -1,0 +1,264 @@
+{
+  "chapter": 2,
+  "title": "The falling star",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "A falling star lands on Horsell Common; Ogilvy finds a hollow cylinder unscrewing, alerts Henderson, and news reaches London and the narrator.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed writer living near Woking who hurries to the sand-pits",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "poor Ogilvy"
+      ],
+      "blurb": "Astronomer who discovers the fallen cylinder on Horsell Common",
+      "onPage": true
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "aliases": [
+        "the London journalist"
+      ],
+      "blurb": "London journalist in Woking, deaf in one ear, telegraphs news",
+      "onPage": true
+    },
+    {
+      "id": "albin",
+      "name": "Albin",
+      "aliases": [],
+      "blurb": "Observer who saw the falling star's greenish streak",
+      "onPage": false
+    },
+    {
+      "id": "denning",
+      "name": "Denning",
+      "aliases": [
+        "our greatest authority on meteorites"
+      ],
+      "blurb": "Leading meteorite authority who estimated the star's height",
+      "onPage": false
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "dead men from Mars",
+        "men in it"
+      ],
+      "blurb": "Unseen beings inside the cylinder, unscrewing its top",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "woking",
+      "name": "Woking",
+      "lat": 51.319,
+      "lon": -0.558,
+      "kind": "town"
+    },
+    {
+      "id": "horsell-bridge-pub",
+      "name": "Public-house by Horsell Bridge",
+      "lat": 51.323,
+      "lon": -0.563,
+      "kind": "building"
+    },
+    {
+      "id": "henderson-garden",
+      "name": "Henderson's garden",
+      "lat": 51.321,
+      "lon": -0.561,
+      "kind": "building"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "winchester",
+      "name": "Winchester",
+      "lat": 51.063,
+      "lon": -1.308,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-bridge-pub",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henderson",
+      "place": "henderson-garden",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "ogilvy",
+      "place": "henderson-garden",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "henderson",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "ogilvy",
+      "place": "woking",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "henderson",
+      "place": "woking-station",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrator",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ogilvy",
+      "b": "henderson",
+      "type": "ally",
+      "note": "Together inspect the cylinder and seek help",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "winchester",
+      "characters": [
+        "albin",
+        "denning"
+      ],
+      "text": "A falling star streaks over Winchester eastward at night",
+      "weight": 2,
+      "quote": "It was seen early in the morning, rushing over Winchester eastward, a line of flame high in the atmosphere."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "ogilvy"
+      ],
+      "text": "Ogilvy finds a huge buried cylinder near the sand-pits",
+      "weight": 3,
+      "quote": "Find it he did, soon after dawn, and not far from the sand-pits. An enormous hole had been made by the impact of the projectile"
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "ogilvy",
+        "martians"
+      ],
+      "text": "Ogilvy sees the cylinder's top unscrewing from within",
+      "weight": 3,
+      "quote": "The cylinder was artificial—hollow—with an end that screwed out! Something within the cylinder was unscrewing the top!"
+    },
+    {
+      "date": null,
+      "place": "horsell-bridge-pub",
+      "characters": [
+        "ogilvy"
+      ],
+      "text": "Ogilvy runs into Woking; a waggoner and potman dismiss him",
+      "weight": 1,
+      "quote": "The fellow thought he was a lunatic at large and made an unsuccessful attempt to shut him into the taproom."
+    },
+    {
+      "date": null,
+      "place": "henderson-garden",
+      "characters": [
+        "ogilvy",
+        "henderson"
+      ],
+      "text": "Ogilvy convinces journalist Henderson about the artificial cylinder",
+      "weight": 2,
+      "quote": "But it’s something more than a meteorite. It’s a cylinder—an artificial cylinder, man! And there’s something inside."
+    },
+    {
+      "date": null,
+      "place": "woking-station",
+      "characters": [
+        "henderson"
+      ],
+      "text": "Henderson telegraphs the news to London",
+      "weight": 2,
+      "quote": "Henderson went into the railway station at once, in order to telegraph the news to London."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator hears of the 'dead men from Mars' and goes to the pits",
+      "weight": 2,
+      "quote": "I was naturally startled, and lost no time in going out and across the Ottershaw bridge to the sand-pits."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,278 @@
+{
+  "chapter": 14,
+  "title": "In London",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator's brother, a London medical student, sees indifference turn to alarm and, at Monday dawn, panic as the Black Smoke advances.",
+  "characters": [
+    {
+      "id": "narrators-brother",
+      "name": "The narrator's brother",
+      "aliases": [
+        "my brother",
+        "my younger brother"
+      ],
+      "blurb": "Medical student in London caught in the great panic",
+      "onPage": true
+    },
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Scalded Maybury writer; his brother fears for him",
+      "onPage": false
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "armoured Martians",
+        "boilers on stilts",
+        "these monsters",
+        "vast spiderlike machines"
+      ],
+      "blurb": "Invaders who forced the Kingston and Richmond defences with Black Smoke",
+      "onPage": false
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "Cardigan Regiment",
+        "batteries",
+        "beast-tamers"
+      ],
+      "blurb": "Troops and guns sent to cover Kingston, smothered by Black Smoke",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "waterloo-station",
+      "name": "Waterloo station",
+      "lat": 51.5031,
+      "lon": -0.1132,
+      "kind": "building"
+    },
+    {
+      "id": "foundling-hospital",
+      "name": "Foundling Hospital",
+      "lat": 51.5245,
+      "lon": -0.1227,
+      "kind": "building"
+    },
+    {
+      "id": "wellington-street",
+      "name": "Wellington Street",
+      "lat": 51.5115,
+      "lon": -0.1199,
+      "kind": "landmark"
+    },
+    {
+      "id": "the-strand",
+      "name": "The Strand",
+      "lat": 51.5105,
+      "lon": -0.1225,
+      "kind": "landmark"
+    },
+    {
+      "id": "trafalgar-square",
+      "name": "Trafalgar Square",
+      "lat": 51.508,
+      "lon": -0.128,
+      "kind": "landmark"
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "lat": 51.4952,
+      "lon": -0.1441,
+      "kind": "region"
+    },
+    {
+      "id": "westminster",
+      "name": "Westminster",
+      "lat": 51.4995,
+      "lon": -0.1248,
+      "kind": "region"
+    },
+    {
+      "id": "brothers-apartments",
+      "name": "Brother's apartments near Regent's Park",
+      "lat": 51.528,
+      "lon": -0.145,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrators-brother",
+      "place": "london",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrators-brother",
+      "place": "waterloo-station",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrators-brother",
+      "place": "foundling-hospital",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrators-brother",
+      "place": "waterloo-station",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrators-brother",
+      "place": "wellington-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrators-brother",
+      "place": "the-strand",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrators-brother",
+      "place": "trafalgar-square",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "narrators-brother",
+      "place": "victoria",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "narrators-brother",
+      "place": "westminster",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrators-brother",
+      "place": "brothers-apartments",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrators-brother",
+      "b": "narrator",
+      "type": "family",
+      "note": "Younger brother, anxious for the narrator's safety",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Brother reads vague Saturday news and plans to visit the narrator",
+      "weight": 1,
+      "quote": "He made up his mind to run down that night to me, in order, as he says, to see the Things before they were killed."
+    },
+    {
+      "date": null,
+      "place": "waterloo-station",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "At Waterloo he learns no trains can reach Woking",
+      "weight": 2,
+      "quote": "On the platform from which the midnight train usually starts he learned, after some waiting, that an accident prevented trains from reaching Woking that night."
+    },
+    {
+      "date": null,
+      "place": "waterloo-station",
+      "characters": [
+        "narrators-brother",
+        "soldiers"
+      ],
+      "text": "Sunday: guns and troops pass through Waterloo to cover Kingston",
+      "weight": 2,
+      "quote": "These were the guns that were brought up from Woolwich and Chatham to cover Kingston."
+    },
+    {
+      "date": null,
+      "place": "wellington-street",
+      "characters": [
+        "narrators-brother",
+        "martians"
+      ],
+      "text": "A fresh paper reveals the Martians' giant fighting-machines and Heat-Ray",
+      "weight": 2,
+      "quote": "Then it was, and then only, that he realised something of the full power and terror of these monsters."
+    },
+    {
+      "date": null,
+      "place": "trafalgar-square",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Refugees from West Surrey begin arriving in London streets",
+      "weight": 2,
+      "quote": "Going on along the Strand to Trafalgar Square, the paper in his hand, my brother saw some of the fugitives from West Surrey."
+    },
+    {
+      "date": null,
+      "place": "brothers-apartments",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Police wake Marylebone before dawn crying the Martians are coming",
+      "weight": 3,
+      "quote": "They are coming!” bawled a policeman, hammering at the door; “the Martians are coming!” and hurried to the next door."
+    },
+    {
+      "date": null,
+      "place": "brothers-apartments",
+      "characters": [
+        "narrators-brother",
+        "martians",
+        "soldiers"
+      ],
+      "text": "Commander-in-Chief's dispatch: Black Smoke destroys defences; only flight saves",
+      "weight": 3,
+      "quote": "It is impossible to stop them. There is no safety from the Black Smoke but in instant flight."
+    },
+    {
+      "date": null,
+      "place": "brothers-apartments",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Brother pockets ten pounds and joins the fleeing streets",
+      "weight": 2,
+      "quote": "put all his available money—some ten pounds altogether—into his pockets, and went out again into the streets."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

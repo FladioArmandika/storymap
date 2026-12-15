@@ -1,0 +1,197 @@
+{
+  "chapter": 7,
+  "title": "How I reached home",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator flees to the canal bridge, collapses, then walks home, where he tells his frightened wife and talks himself into confidence.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed Maybury writer who escapes the common and reaches home",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my dear wife",
+        "my wife"
+      ],
+      "blurb": "Narrator's wife, frightened the Martians may come",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "the creatures from Mars",
+        "the invaders",
+        "the men from Mars"
+      ],
+      "blurb": "Invaders in the pit, thought too sluggish to leave it",
+      "onPage": false
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "Poor Ogilvy"
+      ],
+      "blurb": "Astronomer the narrator fears lies dead on the common",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "canal-bridge-gasworks",
+      "name": "Canal bridge by the gasworks",
+      "lat": 51.3215,
+      "lon": -0.547,
+      "kind": "landmark"
+    },
+    {
+      "id": "oriental-terrace",
+      "name": "Oriental Terrace",
+      "lat": 51.3205,
+      "lon": -0.543,
+      "kind": "building"
+    },
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "horsell-common",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrator",
+      "place": "canal-bridge-gasworks",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "oriental-terrace",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrators-wife",
+      "place": "narrators-house",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "He comforts his frightened wife over dinner",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "enemy",
+      "note": "He survived their heat-ray and denounces them",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "canal-bridge-gasworks",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Exhausted from his flight, the narrator collapses near the canal bridge",
+      "weight": 2,
+      "quote": "That was near the bridge that crosses the canal by the gasworks. I fell and lay still."
+    },
+    {
+      "date": null,
+      "place": "canal-bridge-gasworks",
+      "characters": [
+        "narrator"
+      ],
+      "text": "His terror suddenly lifts; the night's horrors seem like a dream",
+      "weight": 1,
+      "quote": "My terror had fallen from me like a garment."
+    },
+    {
+      "date": null,
+      "place": "oriental-terrace",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Locals at Oriental Terrace laugh at his news of the Martians",
+      "weight": 2,
+      "quote": "Quite enough,” said the woman over the gate. “Thenks;” and all three of them laughed."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "Haggard, he reaches home and tells his wife what he saw",
+      "weight": 2,
+      "quote": "I startled my wife at the doorway, so haggard was I."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "narrators-wife",
+        "martians"
+      ],
+      "text": "He reassures her that Earth's gravity keeps the Martians in the pit",
+      "weight": 2,
+      "quote": "They can scarcely move,” I said."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "He eats what proves his last civilised dinner for many days",
+      "weight": 3,
+      "quote": "I did not know it, but that was the last civilised dinner I was to eat for very many strange and terrible days."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

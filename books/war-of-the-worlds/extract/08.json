@@ -1,0 +1,286 @@
+{
+  "chapter": 8,
+  "title": "Friday night",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Ordinary life goes on while the Martians hammer in the pit; soldiers cordon the common, and a second cylinder falls at midnight.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed Maybury writer recounting the state of things Friday night",
+      "onPage": false
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "the new-comers"
+      ],
+      "blurb": "Invaders hammering all night at machines in the pit",
+      "onPage": true
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "aliases": [
+        "poor Henderson"
+      ],
+      "blurb": "Dead journalist whose telegram London dismissed as a hoax",
+      "onPage": false
+    },
+    {
+      "id": "stent",
+      "name": "Stent",
+      "aliases": [],
+      "blurb": "Astronomer Royal killed on the common",
+      "onPage": false
+    },
+    {
+      "id": "woking-crowd",
+      "name": "The Woking crowd",
+      "aliases": [
+        "a curious crowd"
+      ],
+      "blurb": "Onlookers lingering on the Chobham and Horsell bridges",
+      "onPage": true
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "a company of soldiers",
+        "the colonel of the regiment",
+        "the military authorities"
+      ],
+      "blurb": "Troops forming a cordon round Horsell Common",
+      "onPage": true
+    },
+    {
+      "id": "major-eden",
+      "name": "Major Eden",
+      "aliases": [],
+      "blurb": "Officer from Inkerman barracks reported missing on the common",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "horsell",
+      "name": "Horsell",
+      "lat": 51.328,
+      "lon": -0.567,
+      "kind": "town"
+    },
+    {
+      "id": "chobham",
+      "name": "Chobham",
+      "lat": 51.348,
+      "lon": -0.6,
+      "kind": "town"
+    },
+    {
+      "id": "chobham-bridge",
+      "name": "Chobham bridge",
+      "lat": 51.3225,
+      "lon": -0.558,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell-bridge",
+      "name": "Horsell bridge",
+      "lat": 51.3235,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "inkerman-barracks",
+      "name": "Inkerman barracks",
+      "lat": 51.313,
+      "lon": -0.598,
+      "kind": "building"
+    },
+    {
+      "id": "aldershot",
+      "name": "Aldershot",
+      "lat": 51.248,
+      "lon": -0.763,
+      "kind": "town"
+    },
+    {
+      "id": "chertsey-road",
+      "name": "Chertsey road, Woking",
+      "lat": 51.321,
+      "lon": -0.553,
+      "kind": "landmark"
+    },
+    {
+      "id": "second-cylinder-site",
+      "name": "Pine woods where the second cylinder fell",
+      "lat": 51.335,
+      "lon": -0.575,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "woking-crowd",
+      "place": "chobham-bridge",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "soldiers",
+      "place": "horsell",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "soldiers",
+      "place": "horsell-common",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "major-eden",
+      "place": "horsell-common",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "soldiers",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Troops cordon the common against the invaders",
+      "status": "new"
+    },
+    {
+      "a": "major-eden",
+      "b": "soldiers",
+      "type": "colleague",
+      "note": "Officer of the regiment, missing",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "henderson"
+      ],
+      "text": "London paper dismisses Henderson's telegram as a hoax; no special edition",
+      "weight": 1,
+      "quote": "In London that night poor Henderson’s telegram describing the gradual unscrewing of the shot was judged to be a canard"
+    },
+    {
+      "date": null,
+      "place": "woking-station",
+      "characters": [],
+      "text": "Life goes on normally at Woking junction despite news of Martians",
+      "weight": 1,
+      "quote": "Excited men came into the station about nine o’clock with incredible tidings, and caused no more disturbance than drunkards might have done."
+    },
+    {
+      "date": null,
+      "place": "horsell-common",
+      "characters": [
+        "martians"
+      ],
+      "text": "Adventurers crawl near the Martians and never return",
+      "weight": 2,
+      "quote": "One or two adventurous souls, it was afterwards found, went into the darkness and crawled quite near the Martians; but they never returned"
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians"
+      ],
+      "text": "Martians hammer all night, building machines in the pit",
+      "weight": 2,
+      "quote": "All night long the Martians were hammering and stirring, sleepless, indefatigable, at work upon the machines they were making ready"
+    },
+    {
+      "date": null,
+      "place": "horsell-common",
+      "characters": [
+        "soldiers",
+        "major-eden"
+      ],
+      "text": "Soldiers cordon the common; Major Eden reported missing",
+      "weight": 2,
+      "quote": "About eleven a company of soldiers came through Horsell, and deployed along the edge of the common to form a cordon."
+    },
+    {
+      "date": null,
+      "place": "aldershot",
+      "characters": [
+        "soldiers"
+      ],
+      "text": "Hussars, Maxims and Cardigan regiment set out from Aldershot",
+      "weight": 1,
+      "quote": "a squadron of hussars, two Maxims, and about four hundred men of the Cardigan regiment started from Aldershot."
+    },
+    {
+      "date": null,
+      "place": "second-cylinder-site",
+      "characters": [
+        "woking-crowd"
+      ],
+      "text": "Second cylinder falls into pine woods northwest of Woking at midnight",
+      "weight": 3,
+      "quote": "It had a greenish colour, and caused a silent brightness like summer lightning. This was the second cylinder."
+    }
+  ],
+  "states": [
+    {
+      "character": "major-eden",
+      "state": "missing",
+      "note": "Reported missing after visiting the common"
+    }
+  ],
+  "reveals": []
+}

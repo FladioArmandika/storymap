@@ -1,0 +1,415 @@
+{
+  "chapter": 9,
+  "title": "The fighting begins",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On a tense Saturday, troops prepare to fight. Then the Heat-Ray strikes Maybury Hill, and the narrator flees with his wife in a hired dog cart.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed Maybury writer fleeing with his wife towards Leatherhead",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife, being driven to her cousins at Leatherhead",
+      "onPage": true
+    },
+    {
+      "id": "neighbour",
+      "name": "The narrator's neighbour",
+      "aliases": [
+        "my neighbour"
+      ],
+      "blurb": "Generous gardener next door who has gone to London",
+      "onPage": true
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "Cardigan men",
+        "Snippy",
+        "hussars",
+        "sappers",
+        "the military authorities"
+      ],
+      "blurb": "Troops cordoning the common and fighting the Martians",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "Octopuses",
+        "the invaders"
+      ],
+      "blurb": "Invaders whose Heat-Ray now reaches Maybury Hill",
+      "onPage": true
+    },
+    {
+      "id": "marshall",
+      "name": "Marshall",
+      "aliases": [
+        "the tobacconist"
+      ],
+      "blurb": "Woking tobacconist whose son died on the common",
+      "onPage": true
+    },
+    {
+      "id": "spotted-dog-landlord",
+      "name": "Landlord of the Spotted Dog",
+      "aliases": [
+        "the landlord"
+      ],
+      "blurb": "Publican who hires his dog cart to the narrator",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "poor Ogilvy"
+      ],
+      "blurb": "Astronomer killed on the common",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "maybury-railway-bridge",
+      "name": "Railway bridge at Maybury",
+      "lat": 51.3205,
+      "lon": -0.546,
+      "kind": "landmark"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "woking",
+      "name": "Woking",
+      "lat": 51.319,
+      "lon": -0.558,
+      "kind": "town"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    },
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "second-cylinder-site",
+      "name": "Pine woods where the second cylinder fell",
+      "lat": 51.335,
+      "lon": -0.575,
+      "kind": "landmark"
+    },
+    {
+      "id": "oriental-college",
+      "name": "Oriental College",
+      "lat": 51.3207,
+      "lon": -0.5447,
+      "kind": "building"
+    },
+    {
+      "id": "spotted-dog",
+      "name": "The Spotted Dog",
+      "lat": 51.319,
+      "lon": -0.535,
+      "kind": "building"
+    },
+    {
+      "id": "maybury-inn",
+      "name": "Maybury Inn",
+      "lat": 51.314,
+      "lon": -0.537,
+      "kind": "building"
+    },
+    {
+      "id": "old-woking",
+      "name": "Old Woking",
+      "lat": 51.304,
+      "lon": -0.545,
+      "kind": "town"
+    },
+    {
+      "id": "send",
+      "name": "Send",
+      "lat": 51.283,
+      "lon": -0.53,
+      "kind": "town"
+    },
+    {
+      "id": "chobham",
+      "name": "Chobham",
+      "lat": 51.348,
+      "lon": -0.6,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrators-wife",
+      "place": "narrators-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "neighbour",
+      "place": "narrators-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "soldiers",
+      "place": "maybury-railway-bridge",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "maybury-railway-bridge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "woking-station",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "marshall",
+      "place": "woking",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "narrator",
+      "place": "woking",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "narrator",
+      "place": "spotted-dog",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "spotted-dog-landlord",
+      "place": "spotted-dog",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "neighbour",
+      "place": "london",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "narrator",
+      "place": "maybury-inn",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "narrators-wife",
+      "place": "maybury-inn",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "narrator",
+      "place": "old-woking",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "narrators-wife",
+      "place": "old-woking",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "narrator",
+      "place": "send",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "narrators-wife",
+      "place": "send",
+      "date": null,
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "He hurries her away from the burning hill",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "neighbour",
+      "type": "friend",
+      "note": "Friendly neighbours chatting over the fence",
+      "status": "new"
+    },
+    {
+      "a": "soldiers",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Open fighting begins on the common",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "neighbour"
+      ],
+      "text": "Neighbour reports the second cylinder fell in the burning Byfleet woods",
+      "weight": 1,
+      "quote": "They say,” said he, “that there’s another of those blessed things fallen there—number two."
+    },
+    {
+      "date": null,
+      "place": "maybury-railway-bridge",
+      "characters": [
+        "narrator",
+        "soldiers"
+      ],
+      "text": "Narrator describes the Martians to sappers, who debate how to fight",
+      "weight": 1,
+      "quote": "Under the railway bridge I found a group of soldiers—sappers, I think, men in small round caps, dirty red jackets unbuttoned, and showing their blue shirts, dark trousers, and boots coming to the calf."
+    },
+    {
+      "date": null,
+      "place": "woking",
+      "characters": [
+        "narrator",
+        "marshall"
+      ],
+      "text": "Marshall the tobacconist says his son died on the common",
+      "weight": 1,
+      "quote": "I heard for the first time from Marshall, the tobacconist, that his son was among the dead on the common."
+    },
+    {
+      "date": null,
+      "place": "second-cylinder-site",
+      "characters": [
+        "soldiers"
+      ],
+      "text": "Guns shell the second cylinder's wood before it can open",
+      "weight": 2,
+      "quote": "I learned that the smouldering pine wood into which the second cylinder had fallen was being shelled, in the hope of destroying that object before it opened."
+    },
+    {
+      "date": null,
+      "place": "oriental-college",
+      "characters": [
+        "martians",
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "The Heat-Ray wrecks the Oriental College and strikes Maybury Hill",
+      "weight": 3,
+      "quote": "I saw the tops of the trees about the Oriental College burst into smoky red flame, and the tower of the little church beside it slide down into ruin."
+    },
+    {
+      "date": null,
+      "place": "spotted-dog",
+      "characters": [
+        "narrator",
+        "spotted-dog-landlord"
+      ],
+      "text": "Narrator hires the landlord's dog cart for two pounds",
+      "weight": 2,
+      "quote": "I explained hastily that I had to leave my home, and so secured the dog cart."
+    },
+    {
+      "date": null,
+      "place": "old-woking",
+      "characters": [
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "Narrator and his wife flee by dog cart towards Leatherhead",
+      "weight": 3,
+      "quote": "In another moment we were clear of the smoke and noise, and spanking down the opposite slope of Maybury Hill towards Old Woking."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

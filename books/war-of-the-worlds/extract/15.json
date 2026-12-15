@@ -1,0 +1,338 @@
+{
+  "chapter": 15,
+  "title": "What had happened in Surrey",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On Sunday night the Martians form a crescent and smother the waiting batteries with Black Smoke, ending organised resistance as the narrator and curate watch.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Scalded Maybury writer hiding with the curate near Halliford",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [],
+      "blurb": "Weybridge curate fleeing with the narrator",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "fighting machines",
+        "glittering giant",
+        "the Martian",
+        "these three sentinels"
+      ],
+      "blurb": "Invaders using Black Smoke canisters to crush all artillery",
+      "onPage": true
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "batteries",
+        "gunners",
+        "limber gunners",
+        "the Ripley gunners",
+        "the St. George's Hill men"
+      ],
+      "blurb": "Artillery batteries wiped out by Heat-Ray and Black Smoke",
+      "onPage": true
+    },
+    {
+      "id": "street-cobham-survivor",
+      "name": "The man at Street Cobham",
+      "aliases": [
+        "the man who escaped"
+      ],
+      "blurb": "Survivor who escaped the Black Smoke on a church spire",
+      "onPage": true
+    },
+    {
+      "id": "narrators-brother",
+      "name": "The narrator's brother",
+      "aliases": [
+        "my brother"
+      ],
+      "blurb": "Medical student watching fugitives cross Westminster Bridge",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "st-georges-hill",
+      "name": "St. George's Hill",
+      "lat": 51.358,
+      "lon": -0.455,
+      "kind": "landmark"
+    },
+    {
+      "id": "ripley",
+      "name": "Ripley",
+      "lat": 51.299,
+      "lon": -0.49,
+      "kind": "town"
+    },
+    {
+      "id": "painshill-park",
+      "name": "Painshill Park",
+      "lat": 51.333,
+      "lon": -0.432,
+      "kind": "landmark"
+    },
+    {
+      "id": "send",
+      "name": "Send",
+      "lat": 51.283,
+      "lon": -0.53,
+      "kind": "town"
+    },
+    {
+      "id": "halliford-road-ditch",
+      "name": "Ditch by the road north of Halliford",
+      "lat": 51.4,
+      "lon": -0.433,
+      "kind": "landmark"
+    },
+    {
+      "id": "upper-halliford-house",
+      "name": "Deserted house at Upper Halliford",
+      "lat": 51.405,
+      "lon": -0.43,
+      "kind": "building"
+    },
+    {
+      "id": "sunbury",
+      "name": "Sunbury",
+      "lat": 51.405,
+      "lon": -0.415,
+      "kind": "town"
+    },
+    {
+      "id": "esher",
+      "name": "Esher",
+      "lat": 51.37,
+      "lon": -0.365,
+      "kind": "town"
+    },
+    {
+      "id": "street-cobham-church",
+      "name": "Church spire, Street Cobham",
+      "lat": 51.329,
+      "lon": -0.412,
+      "kind": "building"
+    },
+    {
+      "id": "bushey-park",
+      "name": "Bushey Park",
+      "lat": 51.41,
+      "lon": -0.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "lat": 51.461,
+      "lon": -0.303,
+      "kind": "town"
+    },
+    {
+      "id": "westminster",
+      "name": "Westminster",
+      "lat": 51.4995,
+      "lon": -0.1248,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrators-brother",
+      "place": "westminster",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "martians",
+      "place": "st-georges-hill",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "soldiers",
+      "place": "st-georges-hill",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "halliford-road-ditch",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "curate",
+      "place": "halliford-road-ditch",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "soldiers",
+      "place": "esher",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "street-cobham-survivor",
+      "place": "street-cobham-church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "narrator",
+      "place": "upper-halliford-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "curate",
+      "place": "upper-halliford-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "martians",
+      "place": "richmond",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "ally",
+      "note": "Hide together in ditch and deserted house",
+      "status": "ongoing"
+    },
+    {
+      "a": "martians",
+      "b": "soldiers",
+      "type": "enemy",
+      "note": "Martians annihilate the batteries with Black Smoke",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ripley",
+      "characters": [
+        "martians",
+        "soldiers"
+      ],
+      "text": "Ripley gunners flee; a Martian destroys the guns in Painshill Park",
+      "weight": 2,
+      "quote": "The Ripley gunners, unseasoned artillery volunteers who ought never to have been placed in such a position, fired one wild, premature, ineffectual volley, and bolted on horse and foot through the deserted village"
+    },
+    {
+      "date": null,
+      "place": "st-georges-hill",
+      "characters": [
+        "martians",
+        "soldiers"
+      ],
+      "text": "St. George's Hill battery downs a Martian, then is burned out",
+      "weight": 3,
+      "quote": "The shells flashed all round him, and he was seen to advance a few paces, stagger, and go down."
+    },
+    {
+      "date": null,
+      "place": "send",
+      "characters": [
+        "martians"
+      ],
+      "text": "Seven Martians with black tubes form a twelve-mile crescent",
+      "weight": 2,
+      "quote": "A similar tube was handed to each of the three, and the seven proceeded to distribute themselves at equal distances along a curved line between St. George’s Hill, Weybridge, and the village of Send, southwest of Ripley."
+    },
+    {
+      "date": null,
+      "place": "halliford-road-ditch",
+      "characters": [
+        "narrator",
+        "curate",
+        "martians"
+      ],
+      "text": "Narrator and curate hide in a ditch as two Martians appear",
+      "weight": 2,
+      "quote": "I turned aside and crawled through dewy nettles and brambles into the broad ditch by the side of the road."
+    },
+    {
+      "date": null,
+      "place": "esher",
+      "characters": [
+        "martians",
+        "soldiers"
+      ],
+      "text": "Martians fire Black Smoke canisters, killing the hidden batteries",
+      "weight": 3,
+      "quote": "And the touch of that vapour, the inhaling of its pungent wisps, was death to all that breathes."
+    },
+    {
+      "date": null,
+      "place": "street-cobham-church",
+      "characters": [
+        "street-cobham-survivor"
+      ],
+      "text": "A man survives the smoke atop Street Cobham church spire",
+      "weight": 1,
+      "quote": "he looked down from the church spire and saw the houses of the village rising like ghosts out of its inky nothingness."
+    },
+    {
+      "date": null,
+      "place": "bushey-park",
+      "characters": [
+        "martians"
+      ],
+      "text": "The fourth cylinder falls in Bushey Park",
+      "weight": 2,
+      "quote": "Then the fourth cylinder fell—a brilliant green meteor—as I learned afterwards, in Bushey Park."
+    },
+    {
+      "date": null,
+      "place": "richmond",
+      "characters": [
+        "martians",
+        "soldiers"
+      ],
+      "text": "Organised resistance collapses; Black Smoke pours into Richmond before dawn",
+      "weight": 3,
+      "quote": "Sunday night was the end of the organised opposition to their movements."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

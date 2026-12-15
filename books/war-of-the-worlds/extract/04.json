@@ -1,0 +1,187 @@
+{
+  "chapter": 4,
+  "title": "The cylinder opens",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At sunset the cylinder's lid falls off and hideous Martians emerge; a shopman falls into the pit and the crowd flees in terror.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed writer in Maybury who witnesses the first Martian emerge",
+      "onPage": true
+    },
+    {
+      "id": "stent",
+      "name": "Stent",
+      "aliases": [
+        "the Astronomer Royal"
+      ],
+      "blurb": "Astronomer Royal; holds back the crowd, then runs off",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "the well-known astronomer"
+      ],
+      "blurb": "Astronomer trying to keep the crowd back from the pit",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a living Martian",
+        "the Thing",
+        "the monster",
+        "these creatures"
+      ],
+      "blurb": "Bear-sized, tentacled, grey creatures emerging from the cylinder",
+      "onPage": true
+    },
+    {
+      "id": "shopman",
+      "name": "The shopman",
+      "aliases": [
+        "a shop assistant in Woking",
+        "a young man"
+      ],
+      "blurb": "Young Woking shop assistant pushed into the pit by the crowd",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "stent",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "shopman",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Overcome with disgust and dread at first sight",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "stent",
+        "ogilvy"
+      ],
+      "text": "Narrator returns at sunset to find a large crowd struggling around the pit",
+      "weight": 1,
+      "quote": "I say!” said Ogilvy; “help keep these idiots back. We don’t know what’s in the confounded thing, you know!"
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "shopman"
+      ],
+      "text": "The crowd pushes a young shop assistant onto the cylinder",
+      "weight": 2,
+      "quote": "I saw a young man, a shop assistant in Woking I believe he was, standing on the cylinder and trying to scramble out of the hole again. The crowd had pushed him in."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator"
+      ],
+      "text": "The cylinder's screw comes out and the lid falls onto the gravel",
+      "weight": 3,
+      "quote": "I turned, and as I did so the screw must have come out, for the lid of the cylinder fell upon the gravel with a ringing concussion."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians",
+        "narrator"
+      ],
+      "text": "A bear-sized, tentacled Martian rises from the cylinder, staring at the narrator",
+      "weight": 3,
+      "quote": "A big greyish rounded bulk, the size, perhaps, of a bear, was rising slowly and painfully out of the cylinder. As it bulged up and caught the light, it glistened like wet leather."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "stent",
+        "martians"
+      ],
+      "text": "The crowd flees in horror; narrator runs to nearby pine trees",
+      "weight": 2,
+      "quote": "I turned and, running madly, made for the first group of trees, perhaps a hundred yards away; but I ran slantingly and stumbling, for I could not avert my face from these things."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "shopman",
+        "narrator"
+      ],
+      "text": "The shopman struggles at the pit's edge, then vanishes with a faint shriek",
+      "weight": 2,
+      "quote": "Suddenly he vanished, and I could have fancied a faint shriek had reached me."
+    }
+  ],
+  "states": [
+    {
+      "character": "shopman",
+      "state": "missing",
+      "note": "Vanished into the pit with the Martians"
+    }
+  ],
+  "reveals": []
+}

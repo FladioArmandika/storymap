@@ -1,0 +1,203 @@
+{
+  "chapter": 6,
+  "title": "The heat-ray in the Chobham Road",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The heat-ray sweeps over a crowd from Woking on the Chobham Road, firing trees and houses; the panicked crowd stampedes, trampling three.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed Maybury writer recounting the heat-ray massacre",
+      "onPage": false
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "these strange creatures"
+      ],
+      "blurb": "Invaders whose invisible heat-ray burns everything it touches",
+      "onPage": true
+    },
+    {
+      "id": "woking-crowd",
+      "name": "The Woking crowd",
+      "aliases": [
+        "shop people",
+        "that crowd of people",
+        "the panic-stricken crowd"
+      ],
+      "blurb": "Hundreds of Woking sightseers who escape the heat-ray narrowly",
+      "onPage": true
+    },
+    {
+      "id": "stent",
+      "name": "Stent",
+      "aliases": [],
+      "blurb": "Astronomer Royal killed by heat-ray in the deputation",
+      "onPage": false
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [],
+      "blurb": "Astronomer killed by heat-ray while in the deputation",
+      "onPage": false
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "aliases": [
+        "poor Henderson"
+      ],
+      "blurb": "Dead journalist who had wired news to an evening paper",
+      "onPage": false
+    },
+    {
+      "id": "deputation",
+      "name": "The Deputation",
+      "aliases": [],
+      "blurb": "Group with white flag destroyed at half past eight",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    },
+    {
+      "id": "chobham-road",
+      "name": "Chobham Road",
+      "lat": 51.327,
+      "lon": -0.558,
+      "kind": "landmark"
+    },
+    {
+      "id": "woking",
+      "name": "Woking",
+      "lat": 51.319,
+      "lon": -0.558,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "woking-crowd",
+      "place": "chobham-road",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "woking-crowd",
+      "place": "woking",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "martians",
+      "b": "woking-crowd",
+      "type": "enemy",
+      "note": "Heat-ray nearly wipes out the sightseers",
+      "status": "new"
+    },
+    {
+      "a": "stent",
+      "b": "ogilvy",
+      "type": "colleague",
+      "note": "Together telegraphed barracks for soldiers",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians"
+      ],
+      "text": "Heat-ray explained as invisible beam from a parabolic mirror",
+      "weight": 1,
+      "quote": "However it is done, it is certain that a beam of heat is the essence of the matter. Heat, and invisible, instead of visible, light."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians"
+      ],
+      "text": "Nearly forty lie dead about the pit; common ablaze all night",
+      "weight": 2,
+      "quote": "That night nearly forty people lay under the starlight about the pit, charred and distorted beyond recognition, and all night long the common from Horsell to Maybury was deserted and brightly ablaze."
+    },
+    {
+      "date": null,
+      "place": "chobham-road",
+      "characters": [
+        "woking-crowd"
+      ],
+      "text": "Woking shop people stroll over Horsell Bridge to see the cylinder",
+      "weight": 1,
+      "quote": "a number of people, shop people and so forth, attracted by the stories they had heard, were walking over the Horsell Bridge and along the road between the hedges that runs out at last upon the common."
+    },
+    {
+      "date": null,
+      "place": "horsell-common",
+      "characters": [
+        "stent",
+        "ogilvy"
+      ],
+      "text": "Stent and Ogilvy had telegraphed barracks for soldiers",
+      "weight": 2,
+      "quote": "Stent and Ogilvy, anticipating some possibilities of a collision, had telegraphed from Horsell to the barracks as soon as the Martians emerged, for the help of a company of soldiers to protect these strange creatures from violence."
+    },
+    {
+      "date": null,
+      "place": "chobham-road",
+      "characters": [
+        "martians",
+        "woking-crowd"
+      ],
+      "text": "Heat-ray sweeps just over the crowd, firing trees and a house",
+      "weight": 3,
+      "quote": "Only the fact that a hummock of heathery sand intercepted the lower part of the Heat-Ray saved them. Had the elevation of the parabolic mirror been a few yards higher, none could have lived to tell the tale."
+    },
+    {
+      "date": null,
+      "place": "chobham-road",
+      "characters": [
+        "woking-crowd"
+      ],
+      "text": "Panicked crowd stampedes toward Woking; two women and boy trampled",
+      "weight": 3,
+      "quote": "All that crowd did not escape; three persons at least, two women and a little boy, were crushed and trampled there, and left to die amid the terror and the darkness."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

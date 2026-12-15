@@ -1,0 +1,536 @@
+{
+  "chapter": 16,
+  "title": "The exodus from London",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "London flees in panic; the narrator's brother escapes north, rescues the Elphinstone women from robbers, and crosses the refugee torrent at Barnet.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Scalded Maybury writer relating his brother's escape",
+      "onPage": false
+    },
+    {
+      "id": "narrators-brother",
+      "name": "The narrator's brother",
+      "aliases": [
+        "my brother"
+      ],
+      "blurb": "Medical student and boxer fleeing London with two women",
+      "onPage": true
+    },
+    {
+      "id": "miss-elphinstone",
+      "name": "Miss Elphinstone",
+      "aliases": [
+        "a dark, slender figure",
+        "her sister-in-law",
+        "the slender lady",
+        "the slender woman",
+        "this girl"
+      ],
+      "blurb": "Brave, steady young woman, surgeon's sister, armed with a revolver",
+      "onPage": true
+    },
+    {
+      "id": "mrs-elphinstone",
+      "name": "Mrs. Elphinstone",
+      "aliases": [
+        "a short woman dressed in white",
+        "the lady in white",
+        "the woman in white"
+      ],
+      "blurb": "Surgeon's frightened wife, keeps calling for George",
+      "onPage": true
+    },
+    {
+      "id": "george-elphinstone",
+      "name": "George",
+      "aliases": [
+        "a surgeon living at Stanmore",
+        "the missing man"
+      ],
+      "blurb": "Stanmore surgeon who stayed to warn neighbours, now missing",
+      "onPage": true
+    },
+    {
+      "id": "lane-robbers",
+      "name": "The robbers",
+      "aliases": [
+        "a burly rough",
+        "a couple of men",
+        "the robbers"
+      ],
+      "blurb": "Three men who tried to seize the women's pony-chaise",
+      "onPage": true
+    },
+    {
+      "id": "lord-garrick",
+      "name": "Lord Garrick",
+      "aliases": [
+        "the Chief Justice",
+        "the dying man"
+      ],
+      "blurb": "Chief Justice dying of thirst by the Barnet road",
+      "onPage": true
+    },
+    {
+      "id": "man-with-gold",
+      "name": "The man with the gold",
+      "aliases": [
+        "a bearded, eagle-faced man",
+        "the poor wretch"
+      ],
+      "blurb": "Refugee crushed under wheels grabbing his spilled sovereigns",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a Martian",
+        "the Martians"
+      ],
+      "blurb": "Invaders advancing on London behind the Black Smoke",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "liverpool-street-station",
+      "name": "Liverpool Street station",
+      "lat": 51.518,
+      "lon": -0.081,
+      "kind": "building"
+    },
+    {
+      "id": "barnes",
+      "name": "Barnes",
+      "lat": 51.472,
+      "lon": -0.245,
+      "kind": "town"
+    },
+    {
+      "id": "lambeth",
+      "name": "Lambeth",
+      "lat": 51.495,
+      "lon": -0.115,
+      "kind": "region"
+    },
+    {
+      "id": "chalk-farm",
+      "name": "Chalk Farm",
+      "lat": 51.544,
+      "lon": -0.153,
+      "kind": "region"
+    },
+    {
+      "id": "belsize-road",
+      "name": "Belsize Road",
+      "lat": 51.541,
+      "lon": -0.183,
+      "kind": "landmark"
+    },
+    {
+      "id": "edgware",
+      "name": "Edgware",
+      "lat": 51.613,
+      "lon": -0.275,
+      "kind": "town"
+    },
+    {
+      "id": "lane-towards-high-barnet",
+      "name": "Grass lane towards High Barnet",
+      "lat": 51.638,
+      "lon": -0.225,
+      "kind": "landmark"
+    },
+    {
+      "id": "new-barnet",
+      "name": "New Barnet",
+      "lat": 51.648,
+      "lon": -0.173,
+      "kind": "town"
+    },
+    {
+      "id": "barnet-crossroads",
+      "name": "Crossroads south of Barnet",
+      "lat": 51.644,
+      "lon": -0.196,
+      "kind": "landmark"
+    },
+    {
+      "id": "chipping-barnet",
+      "name": "Chipping Barnet",
+      "lat": 51.656,
+      "lon": -0.2,
+      "kind": "town"
+    },
+    {
+      "id": "hadley",
+      "name": "Hadley",
+      "lat": 51.66,
+      "lon": -0.187,
+      "kind": "town"
+    },
+    {
+      "id": "east-barnet",
+      "name": "East Barnet",
+      "lat": 51.643,
+      "lon": -0.163,
+      "kind": "town"
+    },
+    {
+      "id": "stanmore",
+      "name": "Stanmore",
+      "lat": 51.618,
+      "lon": -0.314,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "martians",
+      "place": "barnes",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrators-brother",
+      "place": "chalk-farm",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrators-brother",
+      "place": "belsize-road",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrators-brother",
+      "place": "edgware",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "george-elphinstone",
+      "place": "stanmore",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrators-brother",
+      "place": "lane-towards-high-barnet",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "lane-towards-high-barnet",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "lane-towards-high-barnet",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "lane-robbers",
+      "place": "lane-towards-high-barnet",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrators-brother",
+      "place": "new-barnet",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "new-barnet",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "new-barnet",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "narrators-brother",
+      "place": "barnet-crossroads",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "barnet-crossroads",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "barnet-crossroads",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "lord-garrick",
+      "place": "barnet-crossroads",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "man-with-gold",
+      "place": "barnet-crossroads",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "narrators-brother",
+      "place": "chipping-barnet",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "chipping-barnet",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "chipping-barnet",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "narrators-brother",
+      "place": "hadley",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "hadley",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "hadley",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "narrators-brother",
+      "place": "east-barnet",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "miss-elphinstone",
+      "place": "east-barnet",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "mrs-elphinstone",
+      "place": "east-barnet",
+      "date": null,
+      "order": 26
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrators-brother",
+      "b": "miss-elphinstone",
+      "type": "ally",
+      "note": "Rescued her; now fleeing together toward Harwich",
+      "status": "new"
+    },
+    {
+      "a": "narrators-brother",
+      "b": "mrs-elphinstone",
+      "type": "ally",
+      "note": "Rescued her from robbers; travelling companion",
+      "status": "new"
+    },
+    {
+      "a": "mrs-elphinstone",
+      "b": "george-elphinstone",
+      "type": "married",
+      "note": "Wife of the missing Stanmore surgeon",
+      "status": "new"
+    },
+    {
+      "a": "miss-elphinstone",
+      "b": "george-elphinstone",
+      "type": "family",
+      "note": "Younger sister of the surgeon",
+      "status": "new"
+    },
+    {
+      "a": "miss-elphinstone",
+      "b": "mrs-elphinstone",
+      "type": "family",
+      "note": "Sisters-in-law",
+      "status": "new"
+    },
+    {
+      "a": "narrators-brother",
+      "b": "lane-robbers",
+      "type": "enemy",
+      "note": "Fought them off in the lane",
+      "status": "new"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-brother",
+      "type": "family",
+      "note": "Narrator relates his brother's flight",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london",
+      "characters": [],
+      "text": "Panic sweeps London at dawn; railway stations overwhelmed by fighting crowds",
+      "weight": 2,
+      "quote": "All the railway lines north of the Thames and the South-Eastern people at Cannon Street had been warned by midnight on Sunday, and trains were being filled."
+    },
+    {
+      "date": null,
+      "place": "barnes",
+      "characters": [
+        "martians"
+      ],
+      "text": "Martian seen at Barnes; Black Smoke cuts off the Thames bridges",
+      "weight": 2,
+      "quote": "By midday a Martian had been seen at Barnes, and a cloud of slowly sinking black vapour drove along the Thames and across the flats of Lambeth, cutting off all escape over the bridges in its sluggish advance."
+    },
+    {
+      "date": null,
+      "place": "chalk-farm",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Brother seizes a bicycle from a looted cycle shop and escapes",
+      "weight": 1,
+      "quote": "The front tire of the machine he got was punctured in dragging it through the window, but he got up and off, notwithstanding, with no further injury than a cut wrist."
+    },
+    {
+      "date": null,
+      "place": "edgware",
+      "characters": [
+        "narrators-brother"
+      ],
+      "text": "Brother reaches Edgware ahead of the crowd; his bicycle breaks",
+      "weight": 1,
+      "quote": "So he got out of the fury of the panic, and, skirting the Edgware Road, reached Edgware about seven, fasting and wearied, but well ahead of the crowd."
+    },
+    {
+      "date": null,
+      "place": "lane-towards-high-barnet",
+      "characters": [
+        "narrators-brother",
+        "miss-elphinstone",
+        "mrs-elphinstone",
+        "lane-robbers"
+      ],
+      "text": "Brother saves two women from robbers; Miss Elphinstone fires a revolver",
+      "weight": 3,
+      "quote": "She fired at six yards’ distance, narrowly missing my brother. The less courageous of the robbers made off, and his companion followed him, cursing his cowardice."
+    },
+    {
+      "date": null,
+      "place": "new-barnet",
+      "characters": [
+        "narrators-brother",
+        "miss-elphinstone",
+        "mrs-elphinstone"
+      ],
+      "text": "They agree to cross Essex toward Harwich and leave the country",
+      "weight": 2,
+      "quote": "My brother thought that was hopeless, seeing the fury of the Londoners to crowd upon the trains, and broached his own idea of striking across Essex towards Harwich and thence escaping from the country altogether."
+    },
+    {
+      "date": null,
+      "place": "barnet-crossroads",
+      "characters": [
+        "narrators-brother",
+        "lord-garrick"
+      ],
+      "text": "At the crowded high road, dying Lord Garrick is laid by the hedge",
+      "weight": 2,
+      "quote": "Where is there any water?” he said. “He is dying fast, and very thirsty. It is Lord Garrick."
+    },
+    {
+      "date": null,
+      "place": "barnet-crossroads",
+      "characters": [
+        "narrators-brother",
+        "man-with-gold"
+      ],
+      "text": "Man grabbing spilled gold is crushed under wheels despite brother's help",
+      "weight": 2,
+      "quote": "The man was writhing in the dust among his scattered money, unable to rise, for the wheel had broken his back, and his lower limbs lay limp and dead."
+    },
+    {
+      "date": null,
+      "place": "chipping-barnet",
+      "characters": [
+        "narrators-brother",
+        "miss-elphinstone",
+        "mrs-elphinstone"
+      ],
+      "text": "They force into the torrent, sweep through Barnet, halt near East Barnet",
+      "weight": 2,
+      "quote": "They swept through Chipping Barnet with the torrent; they were nearly a mile beyond the centre of the town before they had fought across to the opposite side of the way."
+    }
+  ],
+  "states": [
+    {
+      "character": "narrators-brother",
+      "state": "injured",
+      "note": "Cut lip, bruised jaw, whip marks"
+    },
+    {
+      "character": "george-elphinstone",
+      "state": "missing",
+      "note": "Never rejoined his wife and sister"
+    },
+    {
+      "character": "lord-garrick",
+      "state": "injured",
+      "note": "Dying of thirst by the roadside"
+    },
+    {
+      "character": "man-with-gold",
+      "state": "dead",
+      "note": "Crushed under rolling wheels"
+    }
+  ],
+  "reveals": []
+}

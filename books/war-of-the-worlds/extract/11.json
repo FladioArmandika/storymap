@@ -1,0 +1,264 @@
+{
+  "chapter": 11,
+  "title": "At the window",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "From his study window the narrator watches the burning country and the tripods; a fleeing artilleryman shelters with him and tells of the slaughter.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Maybury writer, sheltering at home with a fleeing artilleryman",
+      "onPage": true
+    },
+    {
+      "id": "artilleryman",
+      "name": "The artilleryman",
+      "aliases": [
+        "a driver in the artillery",
+        "a soldier",
+        "the soldier"
+      ],
+      "blurb": "Artillery driver, sole survivor of his gun, hiding at narrator's house",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "Martian giants",
+        "glittering Titan",
+        "huge black shapes",
+        "mechanical colossi",
+        "metallic giants",
+        "the Thing",
+        "the monster"
+      ],
+      "blurb": "Invaders in tripods who have burned Woking and the common",
+      "onPage": true
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "Cardigan men",
+        "hussars",
+        "limber gunners"
+      ],
+      "blurb": "Troops largely wiped out by the Heat-Ray on the common",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell",
+      "name": "Horsell",
+      "lat": 51.328,
+      "lon": -0.567,
+      "kind": "town"
+    },
+    {
+      "id": "woking",
+      "name": "Woking",
+      "lat": 51.319,
+      "lon": -0.558,
+      "kind": "town"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "maybury-railway-bridge",
+      "name": "Railway bridge at Maybury",
+      "lat": 51.3205,
+      "lon": -0.546,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    },
+    {
+      "id": "second-cylinder-site",
+      "name": "Pine woods where the second cylinder fell",
+      "lat": 51.335,
+      "lon": -0.575,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "artilleryman",
+      "place": "horsell",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "artilleryman",
+      "place": "woking",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "artilleryman",
+      "place": "maybury-railway-bridge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "artilleryman",
+      "place": "narrators-house",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "artilleryman",
+      "type": "ally",
+      "note": "Narrator shelters and feeds the fleeing soldier",
+      "status": "new"
+    },
+    {
+      "a": "artilleryman",
+      "b": "soldiers",
+      "type": "colleague",
+      "note": "His battery and comrades wiped out",
+      "status": "new"
+    },
+    {
+      "a": "artilleryman",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Fought them; escaped their Heat-Ray",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "From his study window, narrator sees the country burning and tripods at the pit",
+      "weight": 2,
+      "quote": "Across the light huge black shapes, grotesque and strange, moved busily to and fro."
+    },
+    {
+      "date": null,
+      "place": "maybury-railway-bridge",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator makes out a wrecked, burning train near the railway arch",
+      "weight": 1,
+      "quote": "Then I perceived this was a wrecked train, the fore part smashed and on fire, the hinder carriages still upon the rails."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "A fleeing soldier climbs into the garden; narrator lets him in",
+      "weight": 2,
+      "quote": "I went down, unfastened the door, and let him in, and locked the door again."
+    },
+    {
+      "date": null,
+      "place": "horsell",
+      "characters": [
+        "artilleryman",
+        "martians",
+        "soldiers"
+      ],
+      "text": "Artilleryman's gun is destroyed; he survives under dead men and horses",
+      "weight": 2,
+      "quote": "At the same moment the gun exploded behind him, the ammunition blew up, there was fire all about him, and he found himself lying under a heap of charred dead men and dead horses."
+    },
+    {
+      "date": null,
+      "place": "woking",
+      "characters": [
+        "martians"
+      ],
+      "text": "A fighting-machine turns the Heat-Ray on Woking, leaving it in ruins",
+      "weight": 3,
+      "quote": "The giant saved Woking station and its cluster of houses until the last; then in a moment the Heat-Ray was brought to bear, and the town became a heap of fiery ruins."
+    },
+    {
+      "date": null,
+      "place": "woking",
+      "characters": [
+        "artilleryman",
+        "martians"
+      ],
+      "text": "Artilleryman sees a Martian giant seize a man and kill him",
+      "weight": 2,
+      "quote": "He saw this one pursue a man, catch him up in one of its steely tentacles, and knock his head against the trunk of a pine tree."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "artilleryman",
+        "martians"
+      ],
+      "text": "At dawn three metallic giants stand surveying the devastated valley",
+      "weight": 2,
+      "quote": "And shining with the growing light of the east, three of the metallic giants stood about the pit, their cowls rotating as though they were surveying the desolation they had made."
+    }
+  ],
+  "states": [
+    {
+      "character": "artilleryman",
+      "state": "injured",
+      "note": "Hurt across the back by falling horse"
+    }
+  ],
+  "reveals": []
+}

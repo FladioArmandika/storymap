@@ -1,0 +1,171 @@
+{
+  "chapter": 19,
+  "title": "What we saw from the ruined house",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Trapped in the ruined house, the narrator spies on the fifth cylinder's pit, watching a handling-machine and studying the Martians' strange bodies.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Trapped writer watching the Martians closely through a slit",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [
+        "my companion"
+      ],
+      "blurb": "Sullen curate competing with the narrator for the peephole",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a directing Martian",
+        "the real Martians",
+        "these offensive creatures"
+      ],
+      "blurb": "Brain-like invaders who feed by injecting living human blood",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "ruined-house-sheen",
+      "name": "White house near Mortlake road, struck by fifth cylinder",
+      "lat": 51.465,
+      "lon": -0.262,
+      "kind": "building"
+    },
+    {
+      "id": "fifth-cylinder-pit",
+      "name": "Pit of the fifth cylinder",
+      "lat": 51.4652,
+      "lon": -0.2615,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "curate",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "martians",
+      "place": "fifth-cylinder-pit",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "ally",
+      "note": "Fellow captives, tension growing over the peephole",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Hidden observer studying the invaders",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Narrator wakes alone and finds the curate watching through the hole",
+      "weight": 1,
+      "quote": "It was still daylight, and I perceived him across the room, lying against the triangular hole that looked out upon the Martians."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator sees the fifth cylinder deep in a huge new pit",
+      "weight": 2,
+      "quote": "The fifth cylinder must have fallen right into the midst of the house we had first visited. The building had vanished, completely smashed, pulverised, and dispersed by the blow."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "A spider-like handling-machine unpacks the cylinder",
+      "weight": 2,
+      "quote": "As it dawned upon me first, it presented a sort of metallic spider with five jointed, agile legs, and with an extraordinary number of jointed levers, bars, and reaching and clutching tentacles about its body."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Narrator describes Martians as mere heads that inject human blood",
+      "weight": 3,
+      "quote": "They did not eat, much less digest. Instead, they took the fresh, living blood of other creatures, and injected it into their own veins."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "martians"
+      ],
+      "text": "Red weed spreads up the pit's sides around their window",
+      "weight": 1,
+      "quote": "It spread up the sides of the pit by the third or fourth day of our imprisonment, and its cactus-like branches formed a carmine fringe to the edges of our triangular window."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "curate",
+        "narrator"
+      ],
+      "text": "The curate angrily demands his turn at the slit",
+      "weight": 1,
+      "quote": "I turned to a scowling face, and silent, eloquent lips. He wanted the slit, which permitted only one of us to peep through"
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "martians"
+      ],
+      "text": "A digging machine excavates the pit, causing the beating noise",
+      "weight": 1,
+      "quote": "This it was which had caused the regular beating noise, and the rhythmic shocks that had kept our ruinous refuge quivering."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

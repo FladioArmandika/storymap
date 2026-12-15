@@ -1,0 +1,227 @@
+{
+  "chapter": 1,
+  "title": "The eve of the war",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator describes Martians plotting against Earth, watches gas jets on Mars with astronomer Ogilvy, and notes missiles heading earthward.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed writer who studies moral ideas and learns cycling",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "the well-known astronomer"
+      ],
+      "blurb": "Well-known astronomer at Ottershaw who doubts life on Mars",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife, walks with him under the stars",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "inhabitants of Mars",
+        "minds upon Mars"
+      ],
+      "blurb": "Superior intelligences on dying Mars planning war on Earth",
+      "onPage": false
+    },
+    {
+      "id": "lavelle",
+      "name": "Lavelle of Java",
+      "aliases": [
+        "Lavelle"
+      ],
+      "blurb": "Astronomer who first reported the gas outbreak on Mars",
+      "onPage": false
+    },
+    {
+      "id": "markham",
+      "name": "Markham",
+      "aliases": [],
+      "blurb": "Editor of an illustrated paper, photographed Mars",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "ottershaw",
+      "name": "Ottershaw",
+      "lat": 51.365,
+      "lon": -0.528,
+      "kind": "town"
+    },
+    {
+      "id": "ogilvy-observatory",
+      "name": "Ogilvy's observatory",
+      "lat": 51.367,
+      "lon": -0.524,
+      "kind": "building"
+    },
+    {
+      "id": "ogilvy-house",
+      "name": "Ogilvy's house",
+      "lat": 51.366,
+      "lon": -0.526,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "ottershaw",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "ogilvy",
+      "place": "ottershaw",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "ogilvy-observatory",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ogilvy",
+      "place": "ogilvy-observatory",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "ogilvy-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ogilvy",
+      "place": "ogilvy-house",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "Narrator and his wife",
+      "status": "new"
+    },
+    {
+      "a": "narrator",
+      "b": "ogilvy",
+      "type": "friend",
+      "note": "Acquaintances who watch Mars together",
+      "status": "new"
+    },
+    {
+      "a": "martians",
+      "b": "narrator",
+      "type": "enemy",
+      "note": "Martians plot war against mankind",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "martians"
+      ],
+      "text": "Martians on dying Mars plan war against Earth",
+      "weight": 3,
+      "quote": "intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "lavelle"
+      ],
+      "text": "Lavelle reports huge outbreak of flaming gas moving toward Earth",
+      "weight": 2,
+      "quote": "It had occurred towards midnight of the twelfth; and the spectroscope, to which he had at once resorted, indicated a mass of flaming gas, chiefly hydrogen, moving with an enormous velocity towards this earth."
+    },
+    {
+      "date": null,
+      "place": "ottershaw",
+      "characters": [
+        "narrator",
+        "ogilvy"
+      ],
+      "text": "Narrator meets Ogilvy, who invites him to watch Mars",
+      "weight": 2,
+      "quote": "I might not have heard of the eruption at all had I not met Ogilvy, the well-known astronomer, at Ottershaw."
+    },
+    {
+      "date": null,
+      "place": "ogilvy-observatory",
+      "characters": [
+        "narrator",
+        "ogilvy"
+      ],
+      "text": "Narrator sees a second jet of gas leave Mars at midnight",
+      "weight": 3,
+      "quote": "A reddish flash at the edge, the slightest projection of the outline just as the chronometer struck midnight; and at that I told Ogilvy and he took my place."
+    },
+    {
+      "date": null,
+      "place": "ogilvy-house",
+      "characters": [
+        "ogilvy",
+        "narrator"
+      ],
+      "text": "Ogilvy scoffs at the idea of life on Mars",
+      "weight": 2,
+      "quote": "The chances against anything manlike on Mars are a million to one,” he said."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "martians"
+      ],
+      "text": "Flames seen for ten nights; missiles hurtle toward Earth",
+      "weight": 3,
+      "quote": "Hundreds of observers saw the flame that night and the night after about midnight, and again the night after; and so for ten nights, a flame each night."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "Narrator walks with his wife and points out Mars",
+      "weight": 1,
+      "quote": "It was starlight and I explained the Signs of the Zodiac to her, and pointed out Mars, a bright dot of light creeping zenithward, towards which so many telescopes were pointed."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

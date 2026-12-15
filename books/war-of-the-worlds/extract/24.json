@@ -1,0 +1,228 @@
+{
+  "chapter": 24,
+  "title": "The man on Putney Hill",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator meets the artilleryman again on Wimbledon Common, hears his underground plan, digs and plays cards, then resolves to leave him.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I",
+        "the man from Woking"
+      ],
+      "blurb": "Grey-haired survivor, a philosophical writer, seeking his wife",
+      "onPage": true
+    },
+    {
+      "id": "artilleryman",
+      "name": "The artilleryman",
+      "aliases": [
+        "a common soldier",
+        "the artilleryman",
+        "this strange undisciplined dreamer of great things"
+      ],
+      "blurb": "Surviving soldier dreaming of an underground human resistance",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "our masters",
+        "these monsters"
+      ],
+      "blurb": "Invaders camped beyond London, possibly learning to fly",
+      "onPage": false
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [],
+      "blurb": "Dead curate whose killing the narrator judges himself for",
+      "onPage": false
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Wife last left at Leatherhead, fate unknown",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "putney-hill-inn",
+      "name": "Inn at the top of Putney Hill",
+      "lat": 51.4545,
+      "lon": -0.2185,
+      "kind": "building"
+    },
+    {
+      "id": "wimbledon-common",
+      "name": "Wimbledon Common",
+      "lat": 51.437,
+      "lon": -0.233,
+      "kind": "landmark"
+    },
+    {
+      "id": "artilleryman-house",
+      "name": "Artilleryman's house on Putney Hill",
+      "lat": 51.4555,
+      "lon": -0.2175,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "putney-hill-inn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrator",
+      "place": "wimbledon-common",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "artilleryman",
+      "place": "wimbledon-common",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "artilleryman-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "artilleryman",
+      "place": "artilleryman-house",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "artilleryman",
+      "type": "ally",
+      "note": "Reunited; work together, then narrator grows disillusioned",
+      "status": "changed"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "He prays for her and resolves to find her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "putney-hill-inn",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator sleeps in the inn and finds a little food",
+      "weight": 1,
+      "quote": "I spent that night in the inn that stands at the top of Putney Hill, sleeping in a made bed for the first time since my flight to Leatherhead."
+    },
+    {
+      "date": null,
+      "place": "putney-hill-inn",
+      "characters": [
+        "narrator",
+        "curate",
+        "narrators-wife"
+      ],
+      "text": "Narrator judges himself over the curate and prays for his wife",
+      "weight": 2,
+      "quote": "I found myself praying that the Heat-Ray might have suddenly and painlessly struck her out of being."
+    },
+    {
+      "date": null,
+      "place": "wimbledon-common",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "Narrator meets and recognises the artilleryman on Wimbledon Common",
+      "weight": 3,
+      "quote": "It is you,” said he; “the man from Woking. And you weren’t killed at Weybridge?"
+    },
+    {
+      "date": null,
+      "place": "wimbledon-common",
+      "characters": [
+        "artilleryman",
+        "martians"
+      ],
+      "text": "Artilleryman says humanity is beaten; Martians may be learning to fly",
+      "weight": 2,
+      "quote": "I believe they’ve built a flying-machine, and are learning to fly."
+    },
+    {
+      "date": null,
+      "place": "wimbledon-common",
+      "characters": [
+        "artilleryman",
+        "narrator"
+      ],
+      "text": "Artilleryman outlines plan to live underground in London's drains",
+      "weight": 3,
+      "quote": "You see, how I mean to live is underground."
+    },
+    {
+      "date": null,
+      "place": "artilleryman-house",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "They dig his tiny burrow; narrator sees his dreams outstrip his powers",
+      "weight": 2,
+      "quote": "Such a hole I could have dug in a day."
+    },
+    {
+      "date": null,
+      "place": "artilleryman-house",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "They feast, drink champagne and play cards all afternoon",
+      "weight": 1,
+      "quote": "He taught me euchre, and after dividing London between us, I taking the northern side and he the southern, we played for parish points."
+    },
+    {
+      "date": null,
+      "place": "artilleryman-house",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "On the roof the narrator resolves to leave him and enter London",
+      "weight": 3,
+      "quote": "I resolved to leave this strange undisciplined dreamer of great things to his drink and gluttony, and to go on into London."
+    }
+  ],
+  "states": [
+    {
+      "character": "artilleryman",
+      "state": "alive",
+      "note": "Survived Weybridge by crawling up a drain"
+    }
+  ],
+  "reveals": []
+}

@@ -12,5 +12,12 @@
     "author": "Bram Stoker",
     "year": 1897,
     "chapters": 27
+  },
+  {
+    "slug": "war-of-the-worlds",
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "year": 1898,
+    "chapters": 27
   }
 ]

@@ -1,0 +1,273 @@
+{
+  "chapter": 13,
+  "title": "How I fell in with the curate",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The Martians regroup at Horsell; the scalded narrator drifts downriver by boat, lands near Walton, and meets a distraught curate from Weybridge.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Scalded Maybury writer fleeing toward London by river",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [
+        "God's ministers"
+      ],
+      "blurb": "Weybridge curate, fugitive, driven near madness by the destruction",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "the Martians",
+        "these creatures",
+        "these giants"
+      ],
+      "blurb": "Invaders regrouping in their Horsell pit after losing one machine",
+      "onPage": true
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "scouts with the heliographs",
+        "the gunners",
+        "the military and naval authorities"
+      ],
+      "blurb": "Troops placing guns around Kingston and Richmond",
+      "onPage": false
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife at Leatherhead, whom he longs to reach",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "wey-thames-confluence",
+      "name": "Wey and Thames junction near Shepperton Lock",
+      "lat": 51.386,
+      "lon": -0.452,
+      "kind": "landmark"
+    },
+    {
+      "id": "abandoned-boat",
+      "name": "Abandoned boat on the Thames",
+      "lat": 51.391,
+      "lon": -0.443,
+      "kind": "ship"
+    },
+    {
+      "id": "halliford",
+      "name": "Halliford",
+      "lat": 51.393,
+      "lon": -0.437,
+      "kind": "town"
+    },
+    {
+      "id": "middlesex-bank-walton",
+      "name": "Middlesex bank near Walton bridge",
+      "lat": 51.396,
+      "lon": -0.425,
+      "kind": "landmark"
+    },
+    {
+      "id": "hedge-near-walton",
+      "name": "Hedge half a mile from the river",
+      "lat": 51.402,
+      "lon": -0.423,
+      "kind": "landmark"
+    },
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "kingston",
+      "name": "Kingston",
+      "lat": 51.41,
+      "lon": -0.3,
+      "kind": "town"
+    },
+    {
+      "id": "leatherhead-cousins-house",
+      "name": "Cousins' house, Leatherhead",
+      "lat": 51.297,
+      "lon": -0.33,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrator",
+      "place": "wey-thames-confluence",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "abandoned-boat",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "halliford",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "middlesex-bank-walton",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "hedge-near-walton",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "curate",
+      "place": "hedge-near-walton",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "ally",
+      "note": "Fellow fugitives meeting by a hedge near Walton",
+      "status": "new"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "He feels oddly angry, longs to reach her",
+      "status": "ongoing"
+    },
+    {
+      "a": "martians",
+      "b": "soldiers",
+      "type": "enemy",
+      "note": "Army masses guns against the Martians",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians"
+      ],
+      "text": "Martians retreat to Horsell pit and work there into the night",
+      "weight": 2,
+      "quote": "They were hard at work there far into the night, and the towering pillar of dense green smoke that rose therefrom could be seen from the hills about Merrow, and even, it is said, from Banstead and Epsom Downs."
+    },
+    {
+      "date": null,
+      "place": "kingston",
+      "characters": [
+        "soldiers"
+      ],
+      "text": "Guns placed on the hills about Kingston and Richmond",
+      "weight": 2,
+      "quote": "Every minute a fresh gun came into position until, before twilight, every copse, every row of suburban villas on the hilly slopes about Kingston and Richmond, masked an expectant black muzzle."
+    },
+    {
+      "date": null,
+      "place": "abandoned-boat",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator escapes Weybridge in an abandoned drifting boat",
+      "weight": 2,
+      "quote": "I saw an abandoned boat, very small and remote, drifting down-stream; and throwing off the most of my sodden clothes, I went after it, gained it, and so escaped out of that destruction."
+    },
+    {
+      "date": null,
+      "place": "halliford",
+      "characters": [
+        "narrator"
+      ],
+      "text": "He drifts past deserted, burning Halliford",
+      "weight": 1,
+      "quote": "Halliford, it seemed, was deserted, and several of the houses facing the river were on fire."
+    },
+    {
+      "date": null,
+      "place": "middlesex-bank-walton",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Feverish, he lands near Walton bridge and collapses",
+      "weight": 2,
+      "quote": "At last, as the bridge at Walton was coming into sight round the bend, my fever and faintness overcame my fears, and I landed on the Middlesex bank and lay down, deadly sick, amid the long grass."
+    },
+    {
+      "date": null,
+      "place": "hedge-near-walton",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Narrator wakes to find a distraught curate beside him",
+      "weight": 3,
+      "quote": "I do not clearly remember the arrival of the curate, so that probably I dozed."
+    },
+    {
+      "date": null,
+      "place": "hedge-near-walton",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Narrator rebukes the curate's despairing talk of doom",
+      "weight": 2,
+      "quote": "Did you think God had exempted Weybridge? He is not an insurance agent."
+    },
+    {
+      "date": null,
+      "place": "hedge-near-walton",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Hearing distant guns, they decide to head north",
+      "weight": 1,
+      "quote": "We had better follow this path,” I said, “northward."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

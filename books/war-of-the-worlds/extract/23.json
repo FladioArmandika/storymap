@@ -1,0 +1,207 @@
+{
+  "chapter": 23,
+  "title": "The work of fifteen days",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Out of the ruined house, the narrator scavenges food through red-weed-choked, flooded country to Putney, believing himself the last man alive.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Starving survivor wandering the desolate Thames valley alone",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "the Martians"
+      ],
+      "blurb": "Invaders who seem to have left the district",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "ruined-house-sheen",
+      "name": "White house near Mortlake road, struck by fifth cylinder",
+      "lat": 51.465,
+      "lon": -0.262,
+      "kind": "building"
+    },
+    {
+      "id": "flooded-meadows-kew",
+      "name": "Flooded meadows towards Kew",
+      "lat": 51.47,
+      "lon": -0.278,
+      "kind": "region"
+    },
+    {
+      "id": "mortlake",
+      "name": "Mortlake",
+      "lat": 51.468,
+      "lon": -0.267,
+      "kind": "town"
+    },
+    {
+      "id": "roehampton",
+      "name": "Roehampton",
+      "lat": 51.451,
+      "lon": -0.243,
+      "kind": "town"
+    },
+    {
+      "id": "putney-common",
+      "name": "Putney Common",
+      "lat": 51.466,
+      "lon": -0.228,
+      "kind": "landmark"
+    },
+    {
+      "id": "roehampton-garden",
+      "name": "Garden beyond Roehampton overlooking Putney",
+      "lat": 51.456,
+      "lon": -0.226,
+      "kind": "landmark"
+    },
+    {
+      "id": "putney-hill",
+      "name": "Putney Hill",
+      "lat": 51.455,
+      "lon": -0.219,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrator",
+      "place": "flooded-meadows-kew",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "mortlake",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "roehampton",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "putney-common",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "roehampton-garden",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrator",
+      "place": "putney-hill",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Feels dethroned, an animal under the Martian heel",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator surveys an alien red landscape and feels dethroned",
+      "weight": 2,
+      "quote": "I had expected to see Sheen in ruins—I found about me the landscape, weird and lurid, of another planet."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator"
+      ],
+      "text": "He raids a garden for onions, bulbs and carrots",
+      "weight": 1,
+      "quote": "Here I found some young onions, a couple of gladiolus bulbs, and a quantity of immature carrots, all of which I secured"
+    },
+    {
+      "date": null,
+      "place": "flooded-meadows-kew",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Red weed has flooded the meadows and choked the rivers",
+      "weight": 2,
+      "quote": "Its seeds were simply poured down into the water of the Wey and Thames, and its swiftly growing and Titanic water fronds speedily choked both those rivers."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [],
+      "text": "Red weed later dies of bacterial disease and washes to sea",
+      "weight": 2,
+      "quote": "In the end the red weed succumbed almost as quickly as it had spread. A cankering disease, due, it is believed, to the action of certain bacteria, presently seized upon it."
+    },
+    {
+      "date": null,
+      "place": "roehampton",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Finds picked-clean human skeletons near Roehampton",
+      "weight": 2,
+      "quote": "Near Roehampton I had seen two human skeletons—not bodies, but skeletons, picked clean—and in the wood by me I found the crushed and scattered bones of several cats and rabbits and the skull of a sheep."
+    },
+    {
+      "date": null,
+      "place": "roehampton-garden",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Finds potatoes and looks down on desolate Putney",
+      "weight": 1,
+      "quote": "And in the garden beyond Roehampton I got a quantity of immature potatoes, sufficient to stay my hunger."
+    },
+    {
+      "date": null,
+      "place": "putney-hill",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Narrator believes himself the last man alive",
+      "weight": 3,
+      "quote": "For a time I believed that mankind had been swept out of existence, and that I stood there alone, the last man left alive."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

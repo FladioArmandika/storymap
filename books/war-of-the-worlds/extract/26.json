@@ -1,0 +1,357 @@
+{
+  "chapter": 26,
+  "title": "Wreckage",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "After days of madness and recovery in St. John's Wood, the narrator returns to his Woking home and finds his wife alive.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Survivor who returns home and finds his wife alive",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Wife thought dead, found alive at the Woking house",
+      "onPage": true
+    },
+    {
+      "id": "narrators-cousins",
+      "name": "The narrator's cousins",
+      "aliases": [
+        "my cousin"
+      ],
+      "blurb": "Cousin who comes to the Woking house with the wife",
+      "onPage": true
+    },
+    {
+      "id": "st-johns-wood-family",
+      "name": "The kindly people of St. John's Wood",
+      "aliases": [
+        "a house of kindly people",
+        "these four-day friends"
+      ],
+      "blurb": "Unnamed family who sheltered the raving narrator",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a Martian"
+      ],
+      "blurb": "Dead invaders whose machines are now being studied",
+      "onPage": false
+    },
+    {
+      "id": "artilleryman",
+      "name": "The artilleryman",
+      "aliases": [],
+      "blurb": "Soldier who once sheltered in the narrator's house",
+      "onPage": false
+    },
+    {
+      "id": "spotted-dog-landlord",
+      "name": "Landlord of the Spotted Dog",
+      "aliases": [
+        "the landlord of the Spotted Dog"
+      ],
+      "blurb": "Dead publican, now buried",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "primrose-hill",
+      "name": "Primrose Hill",
+      "lat": 51.539,
+      "lon": -0.16,
+      "kind": "landmark"
+    },
+    {
+      "id": "st-johns-wood-house",
+      "name": "House of kindly people, St. John's Wood",
+      "lat": 51.534,
+      "lon": -0.174,
+      "kind": "building"
+    },
+    {
+      "id": "leatherhead",
+      "name": "Leatherhead",
+      "lat": 51.296,
+      "lon": -0.329,
+      "kind": "town"
+    },
+    {
+      "id": "wellington-street",
+      "name": "Wellington Street",
+      "lat": 51.5115,
+      "lon": -0.1199,
+      "kind": "landmark"
+    },
+    {
+      "id": "waterloo-bridge",
+      "name": "Waterloo Bridge",
+      "lat": 51.5085,
+      "lon": -0.117,
+      "kind": "landmark"
+    },
+    {
+      "id": "waterloo-station",
+      "name": "Waterloo station",
+      "lat": 51.5031,
+      "lon": -0.1132,
+      "kind": "building"
+    },
+    {
+      "id": "clapham-junction",
+      "name": "Clapham Junction",
+      "lat": 51.464,
+      "lon": -0.17,
+      "kind": "building"
+    },
+    {
+      "id": "sixth-cylinder-site",
+      "name": "Nursery grounds of the sixth cylinder",
+      "lat": 51.41,
+      "lon": -0.225,
+      "kind": "landmark"
+    },
+    {
+      "id": "byfleet-station",
+      "name": "Byfleet station",
+      "lat": 51.35,
+      "lon": -0.481,
+      "kind": "building"
+    },
+    {
+      "id": "dog-cart-crash-site",
+      "name": "Foot of Maybury Hill, crash site",
+      "lat": 51.317,
+      "lon": -0.528,
+      "kind": "landmark"
+    },
+    {
+      "id": "college-arms",
+      "name": "College Arms",
+      "lat": 51.3185,
+      "lon": -0.541,
+      "kind": "building"
+    },
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "primrose-hill",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrator",
+      "place": "st-johns-wood-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "st-johns-wood-family",
+      "place": "st-johns-wood-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "wellington-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "waterloo-bridge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "waterloo-station",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrator",
+      "place": "clapham-junction",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "narrator",
+      "place": "byfleet-station",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "narrator",
+      "place": "dog-cart-crash-site",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrator",
+      "place": "college-arms",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "narrators-wife",
+      "place": "narrators-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "narrators-cousins",
+      "place": "narrators-house",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "Reunited at their Woking home",
+      "status": "changed"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-cousins",
+      "type": "family",
+      "note": "Cousin brings the wife home",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "st-johns-wood-family",
+      "type": "friend",
+      "note": "They sheltered and nursed him",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "primrose-hill",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator loses three days to madness as news of deliverance spreads worldwide",
+      "weight": 2,
+      "quote": "Of the next three days I know nothing."
+    },
+    {
+      "date": null,
+      "place": "st-johns-wood-house",
+      "characters": [
+        "narrator",
+        "st-johns-wood-family"
+      ],
+      "text": "Kindly family finds him raving in St. John's Wood and shelters him",
+      "weight": 2,
+      "quote": "I found myself in a house of kindly people, who had found me on the third day wandering, weeping, and raving through the streets of St. John’s Wood."
+    },
+    {
+      "date": null,
+      "place": "leatherhead",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "He learns a Martian destroyed Leatherhead with every soul in it",
+      "weight": 3,
+      "quote": "Two days after I was imprisoned it had been destroyed, with every soul in it, by a Martian."
+    },
+    {
+      "date": null,
+      "place": "waterloo-bridge",
+      "characters": [
+        "narrator"
+      ],
+      "text": "He buys the first resumed newspaper, the Daily Mail",
+      "weight": 1,
+      "quote": "It was the placard of the first newspaper to resume publication—the Daily Mail"
+    },
+    {
+      "date": null,
+      "place": "sixth-cylinder-site",
+      "characters": [
+        "narrator"
+      ],
+      "text": "From the train he sees the sixth cylinder's pit beyond Wimbledon",
+      "weight": 1,
+      "quote": "Beyond Wimbledon, within sight of the line, in certain nursery grounds, were the heaped masses of earth about the sixth cylinder."
+    },
+    {
+      "date": null,
+      "place": "dog-cart-crash-site",
+      "characters": [
+        "narrator"
+      ],
+      "text": "He finds the wrecked dog cart and the horse's bones",
+      "weight": 1,
+      "quote": "Here, moved by curiosity, I turned aside to find, among a tangle of red fronds, the warped and broken dog cart with the whitened bones of the horse scattered and gnawed."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator"
+      ],
+      "text": "At home he finds his unfinished paper on moral ideas",
+      "weight": 1,
+      "quote": "In about two hundred years,” I had written, “we may expect——” The sentence ended abruptly."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "narrators-wife",
+        "narrators-cousins"
+      ],
+      "text": "His wife and cousin appear; he catches his fainting wife",
+      "weight": 3,
+      "quote": "And there, amazed and afraid, even as I stood amazed and afraid, were my cousin and my wife—my wife white and tearless."
+    }
+  ],
+  "states": [
+    {
+      "character": "narrators-wife",
+      "state": "alive",
+      "note": "Survived; found at the Woking house"
+    }
+  ],
+  "reveals": []
+}

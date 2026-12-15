@@ -1,0 +1,284 @@
+{
+  "chapter": 3,
+  "title": "On Horsell Common",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Crowds gather at the cylinder; Stent, Ogilvy and Henderson dig it out, and the narrator is sent to find Lord Hilton.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed writer in Maybury, sent to fetch Lord Hilton",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [],
+      "blurb": "Astronomer digging out the cylinder, wired the Astronomical Exchange",
+      "onPage": true
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "aliases": [],
+      "blurb": "London journalist helping at the excavation",
+      "onPage": true
+    },
+    {
+      "id": "stent",
+      "name": "Stent",
+      "aliases": [
+        "the Astronomer Royal"
+      ],
+      "blurb": "Tall, fair-haired Astronomer Royal directing the excavation",
+      "onPage": true
+    },
+    {
+      "id": "lord-hilton",
+      "name": "Lord Hilton",
+      "aliases": [
+        "the lord of the manor"
+      ],
+      "blurb": "Lord of the manor, expected by train from London",
+      "onPage": false
+    },
+    {
+      "id": "gregg",
+      "name": "Gregg",
+      "aliases": [
+        "Gregg the butcher"
+      ],
+      "blurb": "Local butcher watching the cylinder with his little boy",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [],
+      "blurb": "Unseen occupants; faint stirring heard inside the cylinder",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "lord-hilton-house",
+      "name": "Lord Hilton's house",
+      "lat": 51.33,
+      "lon": -0.57,
+      "kind": "building"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "henderson-house",
+      "name": "Henderson's house",
+      "lat": 51.321,
+      "lon": -0.561,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "ogilvy",
+      "place": "henderson-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "henderson",
+      "place": "henderson-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "gregg",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "henderson",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "stent",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrator",
+      "place": "lord-hilton-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "narrator",
+      "place": "woking-station",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stent",
+      "b": "ogilvy",
+      "type": "colleague",
+      "note": "Astronomers excavating the cylinder together",
+      "status": "new"
+    },
+    {
+      "a": "ogilvy",
+      "b": "henderson",
+      "type": "ally",
+      "note": "Breakfast together, then dig out the cylinder",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "ogilvy",
+      "type": "friend",
+      "note": "Ogilvy asks narrator to fetch Lord Hilton",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "gregg"
+      ],
+      "text": "Narrator finds a small crowd staring at the inert cylinder",
+      "weight": 2,
+      "quote": "I found a little crowd of perhaps twenty people surrounding the huge hole in which the cylinder lay."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Narrator hears faint movement inside; the top has stopped rotating",
+      "weight": 2,
+      "quote": "I clambered into the pit and fancied I heard a faint movement under my feet. The top had certainly ceased to rotate."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator returns home to Maybury, unable to work",
+      "weight": 1,
+      "quote": "About eleven, as nothing seemed happening, I walked back, full of such thought, to my home in Maybury."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "ogilvy"
+      ],
+      "text": "Evening papers trumpet a message from Mars; observatories roused",
+      "weight": 2,
+      "quote": "In addition, Ogilvy’s wire to the Astronomical Exchange had roused every observatory in the three kingdoms."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "stent",
+        "ogilvy",
+        "henderson"
+      ],
+      "text": "Stent, the Astronomer Royal, directs workmen excavating the cylinder",
+      "weight": 3,
+      "quote": "Henderson, Ogilvy, and a tall, fair-haired man that I afterwards learned was Stent, the Astronomer Royal, with several workmen wielding spades and pickaxes."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "ogilvy",
+        "narrator",
+        "lord-hilton"
+      ],
+      "text": "Ogilvy asks narrator to fetch Lord Hilton to control crowds",
+      "weight": 2,
+      "quote": "As soon as Ogilvy saw me among the staring crowd on the edge of the pit he called to me to come down, and asked me if I would mind going over to see Lord Hilton, the lord of the manor."
+    },
+    {
+      "date": null,
+      "place": "woking-station",
+      "characters": [
+        "narrator",
+        "lord-hilton"
+      ],
+      "text": "Missing Hilton at home, narrator goes to meet his train",
+      "weight": 1,
+      "quote": "I went home, had some tea, and walked up to the station to waylay him."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

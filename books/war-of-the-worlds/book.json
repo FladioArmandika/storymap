@@ -1,0 +1,70 @@
+{
+  "title": "The War of the Worlds",
+  "author": "H. G. Wells",
+  "year": 1898,
+  "gutenberg": 36,
+  "blurb": "No one believed that minds on Mars were watching the Earth. Then a falling star lands on Horsell Common, near Woking: a huge metal cylinder, still hot.",
+  "chapterLabels": [
+    "I.1",
+    "I.2",
+    "I.3",
+    "I.4",
+    "I.5",
+    "I.6",
+    "I.7",
+    "I.8",
+    "I.9",
+    "I.10",
+    "I.11",
+    "I.12",
+    "I.13",
+    "I.14",
+    "I.15",
+    "I.16",
+    "I.17",
+    "II.1",
+    "II.2",
+    "II.3",
+    "II.4",
+    "II.5",
+    "II.6",
+    "II.7",
+    "II.8",
+    "II.9",
+    "II.10"
+  ],
+  "cast": {
+    "narrator": {
+      "color": "#d4a55a",
+      "short": "Narrator"
+    },
+    "martians": {
+      "color": "#c8323c",
+      "short": "Martians"
+    },
+    "narrators-wife": {
+      "color": "#e7a1b0",
+      "short": "His wife"
+    },
+    "ogilvy": {
+      "color": "#8fa8d8",
+      "short": "Ogilvy"
+    },
+    "curate": {
+      "color": "#a39684",
+      "short": "Curate"
+    },
+    "artilleryman": {
+      "color": "#a9c46c",
+      "short": "Artilleryman"
+    },
+    "narrators-brother": {
+      "color": "#7fb8a4",
+      "short": "His brother"
+    },
+    "miss-elphinstone": {
+      "color": "#b48ad6",
+      "short": "Miss Elphinstone"
+    }
+  }
+}

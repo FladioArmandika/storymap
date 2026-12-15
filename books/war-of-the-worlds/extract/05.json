@@ -1,0 +1,267 @@
+{
+  "chapter": 5,
+  "title": "The heat-ray",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "A deputation with a white flag approaches the pit; the Martians' heat-ray kills them and fires the common, and the narrator flees in panic.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Unnamed Maybury writer who sees the heat-ray and flees",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "intelligent creatures",
+        "new-comers to our earth",
+        "ugly brutes"
+      ],
+      "blurb": "Tentacled invaders who kill with an invisible heat-ray",
+      "onPage": true
+    },
+    {
+      "id": "deputation",
+      "name": "The Deputation",
+      "aliases": [
+        "little black knot of men",
+        "little group of black specks with the flag of white"
+      ],
+      "blurb": "Group sent with white flag to signal the Martians",
+      "onPage": true
+    },
+    {
+      "id": "ogilvy",
+      "name": "Ogilvy",
+      "aliases": [
+        "poor Ogilvy"
+      ],
+      "blurb": "Astronomer killed by heat-ray while in the deputation",
+      "onPage": true
+    },
+    {
+      "id": "stent",
+      "name": "Stent",
+      "aliases": [
+        "the Astronomer Royal"
+      ],
+      "blurb": "Astronomer Royal killed by heat-ray in the deputation",
+      "onPage": true
+    },
+    {
+      "id": "henderson",
+      "name": "Henderson",
+      "aliases": [
+        "the London journalist"
+      ],
+      "blurb": "London journalist killed by heat-ray in the deputation",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "horsell-common-sandpits",
+      "name": "Sand-pits on Horsell Common",
+      "lat": 51.334,
+      "lon": -0.563,
+      "kind": "landmark"
+    },
+    {
+      "id": "knaphill",
+      "name": "Knaphill",
+      "lat": 51.317,
+      "lon": -0.612,
+      "kind": "town"
+    },
+    {
+      "id": "woking-station",
+      "name": "Woking railway station",
+      "lat": 51.3185,
+      "lon": -0.557,
+      "kind": "building"
+    },
+    {
+      "id": "horsell-common",
+      "name": "Horsell Common",
+      "lat": 51.33,
+      "lon": -0.56,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "martians",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "deputation",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ogilvy",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "stent",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "henderson",
+      "place": "horsell-common-sandpits",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrator",
+      "place": "horsell-common",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "martians",
+      "b": "deputation",
+      "type": "enemy",
+      "note": "Martians destroy the peace deputation",
+      "status": "new"
+    },
+    {
+      "a": "ogilvy",
+      "b": "stent",
+      "type": "colleague",
+      "note": "Fellow astronomers in the deputation",
+      "status": "ongoing"
+    },
+    {
+      "a": "ogilvy",
+      "b": "henderson",
+      "type": "ally",
+      "note": "Joined the deputation together",
+      "status": "ongoing"
+    },
+    {
+      "a": "martians",
+      "b": "narrator",
+      "type": "enemy",
+      "note": "Heat-ray nearly kills him",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Narrator circles the pit, watching tentacles and a spinning mirror rise",
+      "weight": 1,
+      "quote": "Once a leash of thin black whips, like the arms of an octopus, flashed across the sunset and was immediately withdrawn, and afterwards a thin rod rose up, joint by joint, bearing at its apex a circular disk that spun with a wobbling motion."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "deputation",
+        "ogilvy",
+        "stent",
+        "henderson"
+      ],
+      "text": "Deputation with white flag approaches the pit to signal intelligence",
+      "weight": 2,
+      "quote": "This was the Deputation. There had been a hasty consultation, and since the Martians were evidently, in spite of their repulsive forms, intelligent creatures, it had been resolved to show them, by approaching them with signals, that we too were intelligent."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "martians",
+        "deputation",
+        "ogilvy",
+        "stent",
+        "henderson"
+      ],
+      "text": "Heat-ray from a humped shape burns the deputation to death",
+      "weight": 3,
+      "quote": "It was as if some invisible jet impinged upon them and flashed into white flame. It was as if each man were suddenly and momentarily turned to fire."
+    },
+    {
+      "date": null,
+      "place": "knaphill",
+      "characters": [
+        "martians"
+      ],
+      "text": "Heat-ray sweeps the common, firing trees and buildings toward Knaphill and Woking",
+      "weight": 2,
+      "quote": "And far away towards Knaphill I saw the flashes of trees and hedges and wooden buildings suddenly set alight."
+    },
+    {
+      "date": null,
+      "place": "horsell-common-sandpits",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Heat-ray passes just short of the narrator, sparing him",
+      "weight": 2,
+      "quote": "Had that death swept through a full circle, it must inevitably have slain me in my surprise. But it passed and spared me, and left the night about me suddenly dark and unfamiliar."
+    },
+    {
+      "date": null,
+      "place": "horsell-common",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Panic-stricken, the narrator runs weeping across the dark common",
+      "weight": 2,
+      "quote": "Such an extraordinary effect in unmanning me it had that I ran weeping silently as a child might do. Once I had turned, I did not dare to look back."
+    }
+  ],
+  "states": [
+    {
+      "character": "ogilvy",
+      "state": "dead",
+      "note": "Killed by heat-ray with the deputation"
+    },
+    {
+      "character": "stent",
+      "state": "dead",
+      "note": "Killed by heat-ray with the deputation"
+    },
+    {
+      "character": "henderson",
+      "state": "dead",
+      "note": "Killed by heat-ray with the deputation"
+    },
+    {
+      "character": "deputation",
+      "state": "dead",
+      "note": "Swept out of existence by heat-ray"
+    }
+  ],
+  "reveals": []
+}

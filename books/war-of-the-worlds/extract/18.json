@@ -1,0 +1,383 @@
+{
+  "chapter": 18,
+  "title": "Under foot",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator and curate leave Halliford, see a Martian collecting people near Kew, and are buried when the fifth cylinder hits their house.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Scalded Maybury writer, now trapped under a ruined house",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [
+        "my companion"
+      ],
+      "blurb": "Despairing Weybridge curate trapped with the narrator",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a Martian",
+        "fighting-machine",
+        "the Martian",
+        "they"
+      ],
+      "blurb": "Invaders now collecting live humans in carriers",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife at Leatherhead, whom he longs to reach",
+      "onPage": false
+    },
+    {
+      "id": "narrators-cousins",
+      "name": "The narrator's cousins",
+      "aliases": [
+        "my cousin"
+      ],
+      "blurb": "Brave but slow Leatherhead cousin sheltering the wife",
+      "onPage": false
+    },
+    {
+      "id": "artilleryman",
+      "name": "The artilleryman",
+      "aliases": [],
+      "blurb": "Soldier whose practical lessons the narrator now follows",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "upper-halliford-house",
+      "name": "Deserted house at Upper Halliford",
+      "lat": 51.405,
+      "lon": -0.43,
+      "kind": "building"
+    },
+    {
+      "id": "sunbury",
+      "name": "Sunbury",
+      "lat": 51.405,
+      "lon": -0.415,
+      "kind": "town"
+    },
+    {
+      "id": "hampton-court",
+      "name": "Hampton Court",
+      "lat": 51.403,
+      "lon": -0.338,
+      "kind": "landmark"
+    },
+    {
+      "id": "bushey-park",
+      "name": "Bushey Park",
+      "lat": 51.41,
+      "lon": -0.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "twickenham",
+      "name": "Twickenham",
+      "lat": 51.447,
+      "lon": -0.33,
+      "kind": "town"
+    },
+    {
+      "id": "richmond-bridge",
+      "name": "Richmond Bridge",
+      "lat": 51.4575,
+      "lon": -0.3075,
+      "kind": "landmark"
+    },
+    {
+      "id": "kew-garden-shed",
+      "name": "Garden shed near Kew",
+      "lat": 51.47,
+      "lon": -0.29,
+      "kind": "building"
+    },
+    {
+      "id": "sheen",
+      "name": "Sheen",
+      "lat": 51.462,
+      "lon": -0.267,
+      "kind": "town"
+    },
+    {
+      "id": "ruined-house-sheen",
+      "name": "White house near Mortlake road, struck by fifth cylinder",
+      "lat": 51.465,
+      "lon": -0.262,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "upper-halliford-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "curate",
+      "place": "upper-halliford-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "sunbury",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "curate",
+      "place": "sunbury",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "hampton-court",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "curate",
+      "place": "hampton-court",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrator",
+      "place": "bushey-park",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "curate",
+      "place": "bushey-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "narrator",
+      "place": "twickenham",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "curate",
+      "place": "twickenham",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "narrator",
+      "place": "richmond-bridge",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "curate",
+      "place": "richmond-bridge",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "narrator",
+      "place": "kew-garden-shed",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "curate",
+      "place": "kew-garden-shed",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "martians",
+      "place": "kew-garden-shed",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "narrator",
+      "place": "sheen",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "curate",
+      "place": "sheen",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "narrator",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "curate",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "martians",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "ally",
+      "note": "Forced companions; narrator weary of curate's despair",
+      "status": "changed"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "He frets over her safety at Leatherhead",
+      "status": "ongoing"
+    },
+    {
+      "a": "martians",
+      "b": "narrator",
+      "type": "enemy",
+      "note": "Martians all around; fifth cylinder buries him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "upper-halliford-house",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Hemmed in by Black Smoke, narrator locks himself away from the curate",
+      "weight": 1,
+      "quote": "When he followed me thither, I went to a box room at the top of the house and, in order to be alone with my aching miseries, locked myself in."
+    },
+    {
+      "date": null,
+      "place": "upper-halliford-house",
+      "characters": [
+        "martians",
+        "curate"
+      ],
+      "text": "Martian clears the smoke with steam, scalding the curate's hand",
+      "weight": 2,
+      "quote": "A Martian came across the fields about midday, laying the stuff with a jet of superheated steam that hissed against the walls, smashed all the windows it touched, and scalded the curate’s hand as he fled out of the front room."
+    },
+    {
+      "date": null,
+      "place": "sunbury",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "They set out past dead bodies towards Sunbury and Twickenham",
+      "weight": 2,
+      "quote": "And all being quiet throughout the afternoon, we started about five o’clock, as I should judge, along the blackened road to Sunbury."
+    },
+    {
+      "date": null,
+      "place": "richmond-bridge",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Crossing Richmond Bridge, they see strange red masses floating downstream",
+      "weight": 1,
+      "quote": "We crossed Richmond Bridge about half past eight."
+    },
+    {
+      "date": null,
+      "place": "kew-garden-shed",
+      "characters": [
+        "martians",
+        "narrator",
+        "curate"
+      ],
+      "text": "A Martian near Kew picks up fleeing people and tosses them in a carrier",
+      "weight": 3,
+      "quote": "He used no Heat-Ray to destroy them, but picked them up one by one."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "They find a store of food in a house near Mortlake road",
+      "weight": 2,
+      "quote": "Here there stood a white house within a walled garden, and in the pantry of this domicile we found a store of food—two loaves of bread in a pan, an uncooked steak, and the half of a ham."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate",
+        "martians"
+      ],
+      "text": "The fifth cylinder strikes the house, stunning the narrator and burying them",
+      "weight": 3,
+      "quote": "The fifth cylinder,” I whispered, “the fifth shot from Mars, has struck this house and buried us under the ruins!"
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate",
+        "martians"
+      ],
+      "text": "Hiding in the scullery, they hear Martians hammering and working outside",
+      "weight": 2,
+      "quote": "Outside there began a metallic hammering, then a violent hooting, and then again, after a quiet interval, a hissing like the hissing of an engine."
+    }
+  ],
+  "states": [
+    {
+      "character": "curate",
+      "state": "captive",
+      "note": "Scalded hand, cut forehead; buried in ruined house"
+    },
+    {
+      "character": "narrator",
+      "state": "captive",
+      "note": "Stunned and bruised; trapped under ruins by cylinder"
+    }
+  ],
+  "reveals": []
+}

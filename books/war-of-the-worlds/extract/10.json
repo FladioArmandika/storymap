@@ -1,0 +1,319 @@
+{
+  "chapter": 10,
+  "title": "In the storm",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator leaves his wife at Leatherhead. Driving back in a storm, he sees the third cylinder fall and fighting-machines striding, crashes, and finds the landlord dead.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Maybury writer, back home alone, shaken after meeting the tripods",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife, left with his cousins at Leatherhead",
+      "onPage": true
+    },
+    {
+      "id": "narrators-cousins",
+      "name": "The narrator's cousins",
+      "aliases": [
+        "my cousins"
+      ],
+      "blurb": "Leatherhead relatives sheltering the narrator's wife",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "colossal mechanism",
+        "monstrous beings of metal",
+        "the Thing",
+        "the monster",
+        "tripod",
+        "walking engine of glittering metal"
+      ],
+      "blurb": "Invaders now striding about in giant metal tripods",
+      "onPage": true
+    },
+    {
+      "id": "spotted-dog-landlord",
+      "name": "Landlord of the Spotted Dog",
+      "aliases": [
+        "the landlord"
+      ],
+      "blurb": "Publican found dead with a broken neck",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "leatherhead-cousins-house",
+      "name": "Cousins' house, Leatherhead",
+      "lat": 51.297,
+      "lon": -0.33,
+      "kind": "building"
+    },
+    {
+      "id": "ockham",
+      "name": "Ockham",
+      "lat": 51.296,
+      "lon": -0.452,
+      "kind": "town"
+    },
+    {
+      "id": "ripley",
+      "name": "Ripley",
+      "lat": 51.299,
+      "lon": -0.49,
+      "kind": "town"
+    },
+    {
+      "id": "pyrford-church",
+      "name": "Pyrford Church",
+      "lat": 51.3135,
+      "lon": -0.505,
+      "kind": "building"
+    },
+    {
+      "id": "third-cylinder-site",
+      "name": "Field where the third cylinder fell",
+      "lat": 51.318,
+      "lon": -0.522,
+      "kind": "landmark"
+    },
+    {
+      "id": "dog-cart-crash-site",
+      "name": "Foot of Maybury Hill, crash site",
+      "lat": 51.317,
+      "lon": -0.528,
+      "kind": "landmark"
+    },
+    {
+      "id": "college-arms",
+      "name": "College Arms",
+      "lat": 51.3185,
+      "lon": -0.541,
+      "kind": "building"
+    },
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "leatherhead-cousins-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "narrators-wife",
+      "place": "leatherhead-cousins-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrators-cousins",
+      "place": "leatherhead-cousins-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "narrator",
+      "place": "ockham",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "narrator",
+      "place": "ripley",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "pyrford-church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "narrator",
+      "place": "dog-cart-crash-site",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "martians",
+      "place": "third-cylinder-site",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "spotted-dog-landlord",
+      "place": "college-arms",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrator",
+      "place": "college-arms",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "Parts from her fearful wife at Leatherhead",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-cousins",
+      "type": "family",
+      "note": "Cousins take in his wife",
+      "status": "new"
+    },
+    {
+      "a": "narrators-wife",
+      "b": "narrators-cousins",
+      "type": "family",
+      "note": "Sheltering with them at Leatherhead",
+      "status": "new"
+    },
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Nearly run down by fighting-machines",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "leatherhead-cousins-house",
+      "characters": [
+        "narrator",
+        "narrators-wife",
+        "narrators-cousins"
+      ],
+      "text": "Narrator reaches Leatherhead and leaves his wife with his cousins",
+      "weight": 2,
+      "quote": "We got to Leatherhead without misadventure about nine o’clock, and the horse had an hour’s rest while I took supper with my cousins and commended my wife to their care."
+    },
+    {
+      "date": null,
+      "place": "leatherhead-cousins-house",
+      "characters": [
+        "narrator",
+        "narrators-wife"
+      ],
+      "text": "Pale, silent wife watches him drive away near eleven",
+      "weight": 2,
+      "quote": "My wife stood in the light of the doorway, and watched me until I jumped up into the dog cart."
+    },
+    {
+      "date": null,
+      "place": "third-cylinder-site",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Near Maybury Hill at midnight, the third cylinder falls",
+      "weight": 3,
+      "quote": "I saw that the driving clouds had been pierced as it were by a thread of green fire, suddenly lighting their confusion and falling into the field to my left. It was the third falling star!"
+    },
+    {
+      "date": null,
+      "place": "dog-cart-crash-site",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "Narrator sees a giant Martian tripod striding through the storm",
+      "weight": 3,
+      "quote": "A monstrous tripod, higher than many houses, striding over the young pine trees, and smashing them aside in its career; a walking engine of glittering metal, striding now across the heather"
+    },
+    {
+      "date": null,
+      "place": "dog-cart-crash-site",
+      "characters": [
+        "narrator",
+        "martians"
+      ],
+      "text": "A second tripod charges; the dog cart overturns and the horse dies",
+      "weight": 3,
+      "quote": "I wrenched the horse’s head hard round to the right and in another moment the dog cart had heeled over upon the horse; the shafts smashed noisily, and I was flung sideways and fell heavily into a shallow pool of water."
+    },
+    {
+      "date": null,
+      "place": "third-cylinder-site",
+      "characters": [
+        "martians"
+      ],
+      "text": "Tripods howl and gather over the third cylinder",
+      "weight": 2,
+      "quote": "As it passed it set up an exultant deafening howl that drowned the thunder—“Aloo! Aloo!”—and in another minute it was with its companion, half a mile away, stooping over something in the field."
+    },
+    {
+      "date": null,
+      "place": "college-arms",
+      "characters": [
+        "narrator",
+        "spotted-dog-landlord"
+      ],
+      "text": "Narrator finds the Spotted Dog landlord dead against a fence",
+      "weight": 3,
+      "quote": "The lightning flashed for a third time, and his face leaped upon me. I sprang to my feet. It was the landlord of the Spotted Dog, whose conveyance I had taken."
+    },
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator gets home, bolts himself in, and sits shivering",
+      "weight": 2,
+      "quote": "I let myself in with my latchkey, closed, locked and bolted the door, staggered to the foot of the staircase, and sat down."
+    }
+  ],
+  "states": [
+    {
+      "character": "spotted-dog-landlord",
+      "state": "dead",
+      "note": "Neck broken, flung against a fence"
+    },
+    {
+      "character": "narrator",
+      "state": "injured",
+      "note": "Bruised and soaked after dog cart crash"
+    }
+  ],
+  "reveals": []
+}

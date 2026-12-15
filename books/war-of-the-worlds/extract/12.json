@@ -1,0 +1,379 @@
+{
+  "chapter": 12,
+  "title": "What I saw of the destruction of Weybridge and Shepperton",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator and artilleryman flee to Weybridge. At Shepperton guns bring down a Martian, then the Heat-Ray burns Weybridge and scalds the narrator.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Maybury writer, scalded but alive after the Shepperton attack",
+      "onPage": true
+    },
+    {
+      "id": "artilleryman",
+      "name": "The artilleryman",
+      "aliases": [
+        "my companion",
+        "the artillery-man"
+      ],
+      "blurb": "Horse Artillery driver trying to rejoin his battery",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "Giants in armour",
+        "Martian monsters",
+        "armoured Martians",
+        "the Thing",
+        "the decapitated colossus",
+        "the monster"
+      ],
+      "blurb": "Invaders in tripods; one destroyed by guns at Shepperton",
+      "onPage": true
+    },
+    {
+      "id": "hussar-lieutenant",
+      "name": "Lieutenant of the 8th Hussars",
+      "aliases": [
+        "the lieutenant"
+      ],
+      "blurb": "Cavalry officer clearing houses, rides off to see the Martians",
+      "onPage": true
+    },
+    {
+      "id": "brigadier-general-marvin",
+      "name": "Brigadier-General Marvin",
+      "aliases": [],
+      "blurb": "Commander said to be at Weybridge",
+      "onPage": false
+    },
+    {
+      "id": "soldiers",
+      "name": "The soldiers",
+      "aliases": [
+        "batteries",
+        "grenadiers in white",
+        "gunners",
+        "hussars",
+        "the Shepperton guns"
+      ],
+      "blurb": "Troops and batteries defending Weybridge and Shepperton",
+      "onPage": true
+    },
+    {
+      "id": "narrators-wife",
+      "name": "The narrator's wife",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Narrator's wife at Leatherhead; he plans to take her abroad",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "narrators-house",
+      "name": "The narrator's house",
+      "lat": 51.322,
+      "lon": -0.54,
+      "kind": "building"
+    },
+    {
+      "id": "byfleet-station",
+      "name": "Byfleet station",
+      "lat": 51.35,
+      "lon": -0.481,
+      "kind": "building"
+    },
+    {
+      "id": "byfleet",
+      "name": "Byfleet",
+      "lat": 51.338,
+      "lon": -0.476,
+      "kind": "town"
+    },
+    {
+      "id": "weybridge",
+      "name": "Weybridge",
+      "lat": 51.372,
+      "lon": -0.457,
+      "kind": "town"
+    },
+    {
+      "id": "wey-thames-confluence",
+      "name": "Wey and Thames junction near Shepperton Lock",
+      "lat": 51.386,
+      "lon": -0.452,
+      "kind": "landmark"
+    },
+    {
+      "id": "shepperton-church",
+      "name": "Shepperton Church",
+      "lat": 51.3905,
+      "lon": -0.4475,
+      "kind": "building"
+    },
+    {
+      "id": "chertsey",
+      "name": "Chertsey",
+      "lat": 51.389,
+      "lon": -0.509,
+      "kind": "town"
+    },
+    {
+      "id": "maybury-woods",
+      "name": "Woods below Maybury Hill",
+      "lat": 51.325,
+      "lon": -0.53,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "narrators-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "artilleryman",
+      "place": "narrators-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "narrator",
+      "place": "maybury-woods",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "artilleryman",
+      "place": "maybury-woods",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "hussar-lieutenant",
+      "place": "maybury-woods",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "narrator",
+      "place": "byfleet-station",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "artilleryman",
+      "place": "byfleet-station",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "narrator",
+      "place": "byfleet",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "artilleryman",
+      "place": "byfleet",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "narrator",
+      "place": "weybridge",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "artilleryman",
+      "place": "weybridge",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "narrator",
+      "place": "wey-thames-confluence",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "artilleryman",
+      "place": "wey-thames-confluence",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "martians",
+      "place": "chertsey",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "martians",
+      "place": "wey-thames-confluence",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "soldiers",
+      "place": "wey-thames-confluence",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "artilleryman",
+      "type": "ally",
+      "note": "Travel together toward Weybridge",
+      "status": "ongoing"
+    },
+    {
+      "a": "narrator",
+      "b": "narrators-wife",
+      "type": "married",
+      "note": "Plans to take her abroad via Newhaven",
+      "status": "ongoing"
+    },
+    {
+      "a": "soldiers",
+      "b": "martians",
+      "type": "enemy",
+      "note": "Shepperton guns destroy one Martian",
+      "status": "ongoing"
+    },
+    {
+      "a": "martians",
+      "b": "narrator",
+      "type": "enemy",
+      "note": "Heat-Ray nearly kills him in the river",
+      "status": "ongoing"
+    },
+    {
+      "a": "artilleryman",
+      "b": "hussar-lieutenant",
+      "type": "colleague",
+      "note": "Reports Martians; told to see Marvin",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "narrators-house",
+      "characters": [
+        "narrator",
+        "artilleryman"
+      ],
+      "text": "Narrator and artilleryman stock provisions and leave the house",
+      "weight": 2,
+      "quote": "Then we crept out of the house, and ran as quickly as we could down the ill-made road by which I had come overnight."
+    },
+    {
+      "date": null,
+      "place": "maybury-woods",
+      "characters": [
+        "narrator",
+        "artilleryman",
+        "hussar-lieutenant"
+      ],
+      "text": "Hussar lieutenant doubts them, sends artilleryman to General Marvin at Weybridge",
+      "weight": 1,
+      "quote": "You’d better go along and report yourself to Brigadier-General Marvin, and tell him all you know. He’s at Weybridge."
+    },
+    {
+      "date": null,
+      "place": "byfleet",
+      "characters": [
+        "narrator"
+      ],
+      "text": "In Byfleet's tumult the narrator warns an old man of death",
+      "weight": 1,
+      "quote": "Death!” I shouted. “Death is coming! Death!"
+    },
+    {
+      "date": null,
+      "place": "wey-thames-confluence",
+      "characters": [
+        "martians",
+        "soldiers",
+        "narrator"
+      ],
+      "text": "Guns open fire and five Martians stride from Chertsey",
+      "weight": 3,
+      "quote": "Quickly, one after the other, one, two, three, four of the armoured Martians appeared, far away over the little trees, across the flat meadows that stretched towards Chertsey, and striding hurriedly towards the river."
+    },
+    {
+      "date": null,
+      "place": "wey-thames-confluence",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator plunges into the river to escape the Heat-Ray",
+      "weight": 2,
+      "quote": "Get under water!” I shouted, unheeded."
+    },
+    {
+      "date": null,
+      "place": "shepperton-church",
+      "characters": [
+        "martians",
+        "soldiers"
+      ],
+      "text": "Shepperton guns behead a Martian; it smashes the church tower",
+      "weight": 3,
+      "quote": "The shell burst clean in the face of the Thing. The hood bulged, flashed, was whirled off in a dozen tattered fragments of red flesh and glittering metal."
+    },
+    {
+      "date": null,
+      "place": "weybridge",
+      "characters": [
+        "martians",
+        "narrator"
+      ],
+      "text": "Heat-Ray burns Weybridge; boiling wave scalds the narrator",
+      "weight": 3,
+      "quote": "I screamed aloud, and scalded, half blinded, agonised, I staggered through the leaping, hissing water towards the shore."
+    },
+    {
+      "date": null,
+      "place": "wey-thames-confluence",
+      "characters": [
+        "martians",
+        "narrator"
+      ],
+      "text": "Martians carry off their fallen comrade; narrator survives by miracle",
+      "weight": 2,
+      "quote": "And then, very slowly, I realised that by a miracle I had escaped."
+    }
+  ],
+  "states": [
+    {
+      "character": "narrator",
+      "state": "injured",
+      "note": "Scalded and half blinded by boiling water"
+    },
+    {
+      "character": "artilleryman",
+      "state": "missing",
+      "note": "Lost from view in the Shepperton attack"
+    }
+  ],
+  "reveals": []
+}

@@ -1,0 +1,230 @@
+{
+  "chapter": 20,
+  "title": "The days of imprisonment",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Trapped with the quarrelling curate, the narrator watches Martians make aluminium and feed on captured men, fails to dig out, and hears distant guns.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Trapped writer watching the Martians, now striking the curate",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [
+        "my companion",
+        "this spoiled child of life"
+      ],
+      "blurb": "Weeping, greedy curate sinking to the level of an animal",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a Martian",
+        "the new-comers",
+        "their masters"
+      ],
+      "blurb": "Invaders making aluminium and feeding on captured humans",
+      "onPage": true
+    },
+    {
+      "id": "stout-captive-man",
+      "name": "The stout captive man",
+      "aliases": [
+        "a man",
+        "a stout, ruddy, middle-aged man"
+      ],
+      "blurb": "Well-dressed captive taken from a Martian cage to be fed on",
+      "onPage": true
+    },
+    {
+      "id": "the-lad",
+      "name": "The lad",
+      "aliases": [],
+      "blurb": "Youth the narrator saw the Martians kill and feed on",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "ruined-house-sheen",
+      "name": "White house near Mortlake road, struck by fifth cylinder",
+      "lat": 51.465,
+      "lon": -0.262,
+      "kind": "building"
+    },
+    {
+      "id": "fifth-cylinder-pit",
+      "name": "Pit of the fifth cylinder",
+      "lat": 51.4652,
+      "lon": -0.2615,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "curate",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "martians",
+      "place": "fifth-cylinder-pit",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "stout-captive-man",
+      "place": "fifth-cylinder-pit",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-lad",
+      "place": "fifth-cylinder-pit",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "enemy",
+      "note": "Hatred grows; fights over peephole, threats and blows",
+      "status": "changed"
+    },
+    {
+      "a": "martians",
+      "b": "stout-captive-man",
+      "type": "prey",
+      "note": "Taken from cage to be fed upon",
+      "status": "new"
+    },
+    {
+      "a": "martians",
+      "b": "the-lad",
+      "type": "prey",
+      "note": "Killed and fed upon",
+      "status": "new"
+    },
+    {
+      "a": "martians",
+      "b": "narrator",
+      "type": "prey",
+      "note": "Hides in fear of being seen",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate",
+        "martians"
+      ],
+      "text": "Second fighting-machine arrives; the two men fight over the peephole",
+      "weight": 2,
+      "quote": "The arrival of a second fighting-machine drove us from our peephole into the scullery, for we feared that from his elevation the Martian might see down upon us behind our barrier."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Narrator resorts to threats and blows to control the curate",
+      "weight": 2,
+      "quote": "As the days wore on, his utter carelessness of any consideration so intensified our distress and danger that I had, much as I loathed doing it, to resort to threats, and at last to blows."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "martians"
+      ],
+      "text": "Handling-machine turns clay into bars of aluminium",
+      "weight": 1,
+      "quote": "In another second it had lifted a bar of white aluminium into sight, untarnished as yet, and shining dazzlingly, and deposited it in a growing stack of bars that stood at the side of the pit."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "martians",
+        "stout-captive-man",
+        "narrator",
+        "curate"
+      ],
+      "text": "A Martian lifts a captured man from its cage to feed",
+      "weight": 3,
+      "quote": "Then something—something struggling violently—was lifted high against the sky, a black, vague enigma against the starlight; and as this black object came down again, I saw by the green brightness that it was a man."
+    },
+    {
+      "date": null,
+      "place": "fifth-cylinder-pit",
+      "characters": [
+        "martians",
+        "the-lad",
+        "narrator"
+      ],
+      "text": "On the third day the narrator sees the Martians kill a lad",
+      "weight": 2,
+      "quote": "It was on the third day, if my memory serves me right, that I saw the lad killed. It was the only occasion on which I actually saw the Martians feed."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator"
+      ],
+      "text": "Narrator tries digging out with a hatchet; earth collapses",
+      "weight": 2,
+      "quote": "but when I had made a hole about a couple of feet deep the loose earth collapsed noisily, and I did not dare continue."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator"
+      ],
+      "text": "On the fourth or fifth night, the narrator hears distant heavy guns",
+      "weight": 2,
+      "quote": "Then I heard quite distinctly a booming exactly like the sound of great guns. Six distinct reports I counted, and after a long interval six again."
+    }
+  ],
+  "states": [
+    {
+      "character": "stout-captive-man",
+      "state": "dead",
+      "note": "Fed upon by the Martians"
+    },
+    {
+      "character": "the-lad",
+      "state": "dead",
+      "note": "Killed and fed upon by the Martians"
+    }
+  ],
+  "reveals": []
+}

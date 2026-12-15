@@ -1,0 +1,170 @@
+{
+  "chapter": 21,
+  "title": "The death of the curate",
+  "narrators": [
+    "narrator"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The narrator rations the food against the maddened curate, then knocks him down; a Martian tentacle drags the curate away and searches the house.",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "The narrator",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Trapped writer hiding in a coal cellar from a Martian",
+      "onPage": true
+    },
+    {
+      "id": "curate",
+      "name": "The curate",
+      "aliases": [
+        "my sole companion"
+      ],
+      "blurb": "Insane curate, struck down and dragged off by a Martian",
+      "onPage": true
+    },
+    {
+      "id": "martians",
+      "name": "The Martians",
+      "aliases": [
+        "a Martian",
+        "handling-machine",
+        "the Martian",
+        "the thing"
+      ],
+      "blurb": "Invaders whose tentacle searches the ruined house",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "ruined-house-sheen",
+      "name": "White house near Mortlake road, struck by fifth cylinder",
+      "lat": 51.465,
+      "lon": -0.262,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "narrator",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "curate",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "martians",
+      "place": "ruined-house-sheen",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "narrator",
+      "b": "curate",
+      "type": "enemy",
+      "note": "Open conflict over food ends in a blow",
+      "status": "changed"
+    },
+    {
+      "a": "narrator",
+      "b": "martians",
+      "type": "prey",
+      "note": "Martian tentacle searches for him in the cellar",
+      "status": "ongoing"
+    },
+    {
+      "a": "curate",
+      "b": "martians",
+      "type": "prey",
+      "note": "Martian drags the curate's body away",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "Narrator catches the curate drinking and rations the food for ten days",
+      "weight": 2,
+      "quote": "In the end I planted myself between him and the food, and told him of my determination to begin a discipline. I divided the food in the pantry, into rations to last us ten days."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "The curate goes insane, raving loudly about God's judgment",
+      "weight": 2,
+      "quote": "Slowly I began to realise the complete overthrow of his intelligence, to perceive that my sole companion in this close and sickly darkness was a man insane."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator",
+        "curate"
+      ],
+      "text": "As the curate rushes out shouting, the narrator strikes him with a chopper butt",
+      "weight": 3,
+      "quote": "With one last touch of humanity I turned the blade back and struck him with the butt. He went headlong forward and lay stretched on the ground."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "martians",
+        "curate",
+        "narrator"
+      ],
+      "text": "A Martian handling-machine's tentacle drags the curate's body away",
+      "weight": 3,
+      "quote": "Then a heavy body—I knew too well what—was dragged across the floor of the kitchen towards the opening."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "martians",
+        "narrator"
+      ],
+      "text": "The tentacle opens the coal cellar and touches the hidden narrator's boot",
+      "weight": 3,
+      "quote": "Once, even, it touched the heel of my boot. I was on the verge of screaming; I bit my hand."
+    },
+    {
+      "date": null,
+      "place": "ruined-house-sheen",
+      "characters": [
+        "narrator"
+      ],
+      "text": "The narrator stays buried in the cellar until the eleventh day",
+      "weight": 1,
+      "quote": "It was the eleventh day before I ventured so far from my security."
+    }
+  ],
+  "states": [
+    {
+      "character": "curate",
+      "state": "dead",
+      "note": "Struck down, then taken by a Martian"
+    }
+  ],
+  "reveals": []
+}
