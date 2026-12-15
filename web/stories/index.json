@@ -14,6 +14,13 @@
     "chapters": 27
   },
   {
+    "slug": "jekyll-hyde",
+    "title": "Strange Case of Dr Jekyll and Mr Hyde",
+    "author": "Robert Louis Stevenson",
+    "year": 1886,
+    "chapters": 10
+  },
+  {
     "slug": "war-of-the-worlds",
     "title": "The War of the Worlds",
     "author": "H. G. Wells",

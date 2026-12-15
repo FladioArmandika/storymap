@@ -1,0 +1,37 @@
+{
+  "title": "Strange Case of Dr Jekyll and Mr Hyde",
+  "author": "Robert Louis Stevenson",
+  "year": 1886,
+  "gutenberg": 43,
+  "blurb": "Utterson, a London lawyer, hears of a man who calmly trampled a child in the street. That man is Edward Hyde, and Dr Jekyll’s will leaves him everything.",
+  "cast": {
+    "utterson": {
+      "color": "#d4a55a",
+      "short": "Utterson"
+    },
+    "jekyll": {
+      "color": "#7fb8a4",
+      "short": "Jekyll"
+    },
+    "hyde": {
+      "color": "#c8323c",
+      "short": "Hyde"
+    },
+    "poole": {
+      "color": "#a39684",
+      "short": "Poole"
+    },
+    "lanyon": {
+      "color": "#8fa8d8",
+      "short": "Lanyon"
+    },
+    "enfield": {
+      "color": "#b48ad6",
+      "short": "Enfield"
+    },
+    "carew": {
+      "color": "#e0884a",
+      "short": "Carew"
+    }
+  }
+}

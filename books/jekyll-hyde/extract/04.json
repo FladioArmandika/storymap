@@ -1,0 +1,276 @@
+{
+  "chapter": 4,
+  "title": "The Carew murder case",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "A maid sees Hyde club Sir Danvers Carew to death; Utterson identifies the body and leads the police to Hyde's empty Soho rooms.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "London lawyer; identifies Carew and leads police to Hyde",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Hyde",
+        "Mr. Hyde",
+        "the fugitive",
+        "the murderer"
+      ],
+      "blurb": "Jekyll's heir; murdered Sir Danvers Carew, now a fugitive",
+      "onPage": true
+    },
+    {
+      "id": "carew",
+      "name": "Sir Danvers Carew",
+      "aliases": [
+        "the old gentleman",
+        "the victim"
+      ],
+      "blurb": "Aged, kindly gentleman of high position, beaten to death",
+      "onPage": true
+    },
+    {
+      "id": "maid-witness",
+      "name": "The maid servant",
+      "aliases": [
+        "the girl",
+        "the maid"
+      ],
+      "blurb": "Maid who witnessed the murder from her window",
+      "onPage": true
+    },
+    {
+      "id": "newcomen",
+      "name": "Inspector Newcomen",
+      "aliases": [
+        "the inspector",
+        "the officer"
+      ],
+      "blurb": "Scotland Yard inspector hunting Hyde",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Henry Jekyll"
+      ],
+      "blurb": "Eminent doctor; the murder weapon was his cane",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "murder-lane",
+      "name": "Lane near the river",
+      "lat": 51.495,
+      "lon": -0.128,
+      "kind": "landmark"
+    },
+    {
+      "id": "police-station",
+      "name": "Police station",
+      "lat": 51.5025,
+      "lon": -0.1265,
+      "kind": "building"
+    },
+    {
+      "id": "hyde-soho-house",
+      "name": "Hyde's house in Soho",
+      "lat": 51.5136,
+      "lon": -0.134,
+      "kind": "building"
+    },
+    {
+      "id": "utterson-house",
+      "name": "Utterson's house (Gaunt Street)",
+      "lat": 51.513,
+      "lon": -0.136,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "maid-witness",
+      "place": "murder-lane",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "carew",
+      "place": "murder-lane",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "hyde",
+      "place": "murder-lane",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "hyde",
+      "place": "hyde-soho-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "utterson",
+      "place": "police-station",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "newcomen",
+      "place": "police-station",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "utterson",
+      "place": "hyde-soho-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "newcomen",
+      "place": "hyde-soho-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "hyde",
+      "b": "carew",
+      "type": "enemy",
+      "note": "Hyde murdered Carew unprovoked",
+      "status": "new"
+    },
+    {
+      "a": "newcomen",
+      "b": "hyde",
+      "type": "prey",
+      "note": "Inspector hunts Hyde for murder",
+      "status": "new"
+    },
+    {
+      "a": "utterson",
+      "b": "newcomen",
+      "type": "ally",
+      "note": "Utterson guides the inspector to Hyde's house",
+      "status": "new"
+    },
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Utterson once gave Jekyll the murder cane",
+      "status": "ongoing"
+    },
+    {
+      "a": "jekyll",
+      "b": "hyde",
+      "type": "ally",
+      "note": "Jekyll's cane and gifts found with Hyde",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "murder-lane",
+      "characters": [
+        "hyde",
+        "carew",
+        "maid-witness"
+      ],
+      "text": "Maid watches Hyde club and trample an old gentleman to death",
+      "weight": 3,
+      "quote": "The old gentleman took a step back, with the air of one very much surprised and a trifle hurt; and at that Mr. Hyde broke out of all bounds and clubbed him to the earth."
+    },
+    {
+      "date": null,
+      "place": "murder-lane",
+      "characters": [
+        "carew"
+      ],
+      "text": "Broken stick and letter addressed to Utterson found on body",
+      "weight": 2,
+      "quote": "A purse and gold watch were found upon the victim: but no cards or papers, except a sealed and stamped envelope, which he had been probably carrying to the post, and which bore the name and address of Mr. Utterson."
+    },
+    {
+      "date": null,
+      "place": "police-station",
+      "characters": [
+        "utterson",
+        "newcomen",
+        "carew"
+      ],
+      "text": "Utterson identifies the victim as Sir Danvers Carew",
+      "weight": 3,
+      "quote": "Yes,” said he, “I recognise him. I am sorry to say that this is Sir Danvers Carew."
+    },
+    {
+      "date": null,
+      "place": "police-station",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "Utterson recognises the broken stick as his gift to Jekyll",
+      "weight": 2,
+      "quote": "broken and battered as it was, he recognised it for one that he had himself presented many years before to Henry Jekyll."
+    },
+    {
+      "date": null,
+      "place": "hyde-soho-house",
+      "characters": [
+        "utterson",
+        "newcomen"
+      ],
+      "text": "They find Hyde's Soho rooms ransacked, papers burned, other half of stick",
+      "weight": 2,
+      "quote": "From these embers the inspector disinterred the butt end of a green cheque book, which had resisted the action of the fire; the other half of the stick was found behind the door"
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "hyde",
+        "newcomen"
+      ],
+      "text": "Hyde vanishes; no photograph or family, descriptions differ",
+      "weight": 2,
+      "quote": "his family could nowhere be traced; he had never been photographed; and the few who could describe him differed widely, as common observers will."
+    }
+  ],
+  "states": [
+    {
+      "character": "carew",
+      "state": "dead",
+      "note": "Beaten to death by Hyde with a cane"
+    },
+    {
+      "character": "hyde",
+      "state": "missing",
+      "note": "Fled after the murder; police searching"
+    }
+  ],
+  "reveals": []
+}

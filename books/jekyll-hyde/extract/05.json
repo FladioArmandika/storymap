@@ -1,0 +1,248 @@
+{
+  "chapter": 5,
+  "title": "Incident of the letter",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jekyll gives Utterson a letter signed by Hyde; Guest, Utterson's clerk, sees that Hyde's handwriting closely resembles Jekyll's.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "the lawyer",
+        "the master"
+      ],
+      "blurb": "London lawyer; fears Jekyll forged a letter for Hyde",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "Henry Jekyll",
+        "Jekyll",
+        "the doctor"
+      ],
+      "blurb": "Eminent doctor, deathly sick, swears he is done with Hyde",
+      "onPage": true
+    },
+    {
+      "id": "poole",
+      "name": "Poole",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Jekyll's butler; says no letter came by hand",
+      "onPage": true
+    },
+    {
+      "id": "guest",
+      "name": "Mr. Guest",
+      "aliases": [
+        "Guest",
+        "head clerk",
+        "the clerk"
+      ],
+      "blurb": "Utterson's head clerk and handwriting expert",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Edward Hyde",
+        "Hyde",
+        "the murderer"
+      ],
+      "blurb": "Carew's murderer; a letter signed by him reaches Jekyll",
+      "onPage": false
+    },
+    {
+      "id": "carew",
+      "name": "Sir Danvers Carew",
+      "aliases": [
+        "Sir Danvers",
+        "an M.P."
+      ],
+      "blurb": "Murdered M.P., Utterson's client",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-laboratory",
+      "name": "Jekyll's laboratory and cabinet",
+      "lat": 51.5164,
+      "lon": -0.1448,
+      "kind": "building"
+    },
+    {
+      "id": "utterson-house",
+      "name": "Utterson's house (Gaunt Street)",
+      "lat": 51.513,
+      "lon": -0.136,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jekyll",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "guest",
+      "place": "utterson-house",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Friend and lawyer; now suspects Jekyll of forgery",
+      "status": "changed"
+    },
+    {
+      "a": "jekyll",
+      "b": "hyde",
+      "type": "ally",
+      "note": "Jekyll swears he is done with Hyde",
+      "status": "changed"
+    },
+    {
+      "a": "guest",
+      "b": "utterson",
+      "type": "servant",
+      "note": "Trusted head clerk and confidant",
+      "status": "new"
+    },
+    {
+      "a": "poole",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Butler admits Utterson to laboratory",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "utterson",
+        "jekyll",
+        "poole"
+      ],
+      "text": "Utterson is led to Jekyll's cabinet, finding him deathly sick",
+      "weight": 2,
+      "quote": "there, close up to the warmth, sat Dr. Jekyll, looking deathly sick. He did not rise to meet his visitor, but held out a cold hand and bade him welcome in a changed voice."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "jekyll",
+        "utterson",
+        "hyde"
+      ],
+      "text": "Jekyll swears he is done with Hyde forever",
+      "weight": 2,
+      "quote": "I bind my honour to you that I am done with him in this world. It is all at an end."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "jekyll",
+        "utterson",
+        "hyde"
+      ],
+      "text": "Jekyll hands Utterson a letter signed Edward Hyde",
+      "weight": 3,
+      "quote": "The letter was written in an odd, upright hand and signed “Edward Hyde"
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "jekyll",
+        "utterson"
+      ],
+      "text": "Jekyll admits Hyde dictated the disappearance terms in his will",
+      "weight": 2,
+      "quote": "The doctor seemed seized with a qualm of faintness; he shut his mouth tight and nodded."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "poole"
+      ],
+      "text": "Poole says no letter was handed in that day",
+      "weight": 2,
+      "quote": "But Poole was positive nothing had come except by post; “and only circulars by that,” he added."
+    },
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "guest",
+        "utterson"
+      ],
+      "text": "Guest finds Hyde's and Jekyll's handwriting nearly identical",
+      "weight": 3,
+      "quote": "there’s a rather singular resemblance; the two hands are in many points identical: only differently sloped."
+    },
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "Utterson locks the note away, fearing Jekyll forged for a murderer",
+      "weight": 2,
+      "quote": "What!” he thought. “Henry Jekyll forge for a murderer!” And his blood ran cold in his veins."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

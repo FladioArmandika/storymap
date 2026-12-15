@@ -1,0 +1,159 @@
+{
+  "chapter": 3,
+  "title": "Dr. Jekyll was quite at ease",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "After a dinner party, Utterson presses Jekyll about Hyde; Jekyll refuses to explain and makes Utterson promise to protect Hyde's rights.",
+  "characters": [
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "Jekyll",
+        "the doctor"
+      ],
+      "blurb": "Eminent doctor, fifty; insists he can be rid of Hyde",
+      "onPage": true
+    },
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "London lawyer; promises Jekyll to see justice done for Hyde",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Hyde",
+        "Mr. Hyde",
+        "poor Hyde",
+        "young Hyde"
+      ],
+      "blurb": "Jekyll's mysterious heir, in whom Jekyll takes great interest",
+      "onPage": false
+    },
+    {
+      "id": "lanyon",
+      "name": "Dr. Lanyon",
+      "aliases": [
+        "Lanyon"
+      ],
+      "blurb": "Old friend Jekyll calls a hide-bound pedant",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jekyll",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Warm affection; Utterson is also his lawyer",
+      "status": "ongoing"
+    },
+    {
+      "a": "jekyll",
+      "b": "lanyon",
+      "type": "rival",
+      "note": "Jekyll scorns Lanyon over his scientific heresies",
+      "status": "ongoing"
+    },
+    {
+      "a": "jekyll",
+      "b": "hyde",
+      "type": "ally",
+      "note": "Jekyll takes a very great interest in Hyde",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "Utterson stays behind after Jekyll's dinner party",
+      "weight": 1,
+      "quote": "A fortnight later, by excellent good fortune, the doctor gave one of his pleasant dinners to some five or six old cronies, all intelligent, reputable men and all judges of good wine; and Mr. Utterson so contrived that he remained behind after the others had departed."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "jekyll",
+        "lanyon"
+      ],
+      "text": "Jekyll calls Lanyon a hide-bound, ignorant pedant",
+      "weight": 1,
+      "quote": "O, I know he’s a good fellow—you needn’t frown—an excellent fellow, and I always mean to see more of him; but a hide-bound pedant for all that; an ignorant, blatant pedant."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "jekyll",
+        "hyde"
+      ],
+      "text": "At Hyde's name, Jekyll turns pale and refuses to discuss him",
+      "weight": 2,
+      "quote": "The large handsome face of Dr. Jekyll grew pale to the very lips, and there came a blackness about his eyes. “I do not care to hear more,” said he."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "jekyll",
+        "hyde"
+      ],
+      "text": "Jekyll claims he can be rid of Hyde whenever he chooses",
+      "weight": 2,
+      "quote": "I will tell you one thing: the moment I choose, I can be rid of Mr. Hyde."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "jekyll",
+        "hyde"
+      ],
+      "text": "Utterson promises to secure Hyde's rights if Jekyll is gone",
+      "weight": 3,
+      "quote": "Utterson heaved an irrepressible sigh. “Well,” said he, “I promise."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

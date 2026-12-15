@@ -1,0 +1,309 @@
+{
+  "chapter": 8,
+  "title": "The last night",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Poole brings Utterson to Jekyll's cabinet; they break in to find Hyde dead by suicide, Jekyll gone, and documents for Utterson.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Gabriel John Utterson",
+      "aliases": [
+        "Gabriel John Utterson",
+        "Mr. Utterson",
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "London lawyer; breaks into Jekyll's cabinet, now Jekyll's heir",
+      "onPage": true
+    },
+    {
+      "id": "poole",
+      "name": "Poole",
+      "aliases": [
+        "the butler",
+        "the man",
+        "the servant"
+      ],
+      "blurb": "Jekyll's butler of twenty years; fears his master murdered",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Edward Hyde",
+        "Hyde",
+        "Mr. Hyde",
+        "the dead malefactor",
+        "the masked figure",
+        "the self-destroyer"
+      ],
+      "blurb": "Found dead by poison in Jekyll's cabinet, in Jekyll's clothes",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. J.",
+        "Dr. Jekyll",
+        "Henry Jekyll",
+        "Jekyll",
+        "poor Harry",
+        "the doctor",
+        "the master"
+      ],
+      "blurb": "Vanished doctor; left a will and letter for Utterson",
+      "onPage": false
+    },
+    {
+      "id": "bradshaw",
+      "name": "Bradshaw",
+      "aliases": [
+        "the footman"
+      ],
+      "blurb": "Jekyll's footman; guards the laboratory's back door",
+      "onPage": true
+    },
+    {
+      "id": "lanyon",
+      "name": "Dr. Lanyon",
+      "aliases": [
+        "Lanyon"
+      ],
+      "blurb": "Jekyll's late friend; left Utterson a narrative",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "utterson-house",
+      "name": "Utterson's house (Gaunt Street)",
+      "lat": 51.513,
+      "lon": -0.136,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-laboratory",
+      "name": "Jekyll's laboratory and cabinet",
+      "lat": 51.5164,
+      "lon": -0.1448,
+      "kind": "building"
+    },
+    {
+      "id": "the-door",
+      "name": "The door (Black Mail House)",
+      "lat": 51.5165,
+      "lon": -0.1445,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "poole",
+      "place": "utterson-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "bradshaw",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "hyde",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "bradshaw",
+      "place": "the-door",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "poole",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Butler of twenty years, fears master murdered",
+      "status": "ongoing"
+    },
+    {
+      "a": "utterson",
+      "b": "poole",
+      "type": "ally",
+      "note": "Together break into the cabinet",
+      "status": "new"
+    },
+    {
+      "a": "bradshaw",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Jekyll's footman",
+      "status": "new"
+    },
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Jekyll names Utterson heir in new will",
+      "status": "changed"
+    },
+    {
+      "a": "utterson",
+      "b": "hyde",
+      "type": "enemy",
+      "note": "Believes Hyde murdered Jekyll",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "poole",
+        "utterson"
+      ],
+      "text": "Terrified Poole visits Utterson, suspecting foul play at Jekyll's house",
+      "weight": 2,
+      "quote": "I think there’s been foul play,” said Poole, hoarsely."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "poole",
+        "utterson"
+      ],
+      "text": "Poole describes frantic drug orders and a masked dwarfish figure in the cabinet",
+      "weight": 2,
+      "quote": "Sir,” said the butler, turning to a sort of mottled pallor, “that thing was not my master, and there’s the truth."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "poole",
+        "utterson",
+        "hyde"
+      ],
+      "text": "Utterson hears Hyde's voice and Poole axes down the cabinet door",
+      "weight": 3,
+      "quote": "Ah, that’s not Jekyll’s voice—it’s Hyde’s!” cried Utterson. “Down with the door, Poole!"
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "hyde",
+        "utterson",
+        "poole"
+      ],
+      "text": "They find Hyde dead of poison, wearing Jekyll's oversized clothes",
+      "weight": 3,
+      "quote": "They drew near on tiptoe, turned it on his back and beheld the face of Edward Hyde. He was dressed in clothes far too large for him, clothes of the doctor’s bigness"
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "utterson",
+        "poole",
+        "jekyll"
+      ],
+      "text": "Search finds no trace of Jekyll, dead or alive",
+      "weight": 2,
+      "quote": "Nowhere was there any trace of Henry Jekyll, dead or alive."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "New will names Utterson instead of Hyde; Jekyll's note urges reading confessions",
+      "weight": 3,
+      "quote": "but in place of the name of Edward Hyde, the lawyer, with indescribable amazement read the name of Gabriel John Utterson."
+    },
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "utterson"
+      ],
+      "text": "Utterson takes sealed packet home to read the two narratives",
+      "weight": 2,
+      "quote": "trudged back to his office to read the two narratives in which this mystery was now to be explained."
+    }
+  ],
+  "states": [
+    {
+      "character": "hyde",
+      "state": "dead",
+      "note": "Suicide by poison in Jekyll's cabinet"
+    },
+    {
+      "character": "jekyll",
+      "state": "missing",
+      "note": "Vanished; no trace found in laboratory"
+    }
+  ],
+  "reveals": []
+}

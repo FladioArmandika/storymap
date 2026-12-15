@@ -1,0 +1,176 @@
+{
+  "chapter": 7,
+  "title": "Incident at the window",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On a Sunday walk, Utterson and Enfield speak with a gloomy Jekyll at his window, then see sudden terror seize him.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "London lawyer, uneasy about his friend Jekyll",
+      "onPage": true
+    },
+    {
+      "id": "enfield",
+      "name": "Mr. Richard Enfield",
+      "aliases": [
+        "Enfield",
+        "Mr. Enfield"
+      ],
+      "blurb": "Utterson's cousin and Sunday walking companion",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "Jekyll",
+        "poor Jekyll",
+        "the doctor"
+      ],
+      "blurb": "Reclusive doctor, very low, struck by sudden terror",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Mr. Hyde"
+      ],
+      "blurb": "Carew's murderer; thought gone for good",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "the-door",
+      "name": "The door (Black Mail House)",
+      "lat": 51.5165,
+      "lon": -0.1445,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-laboratory",
+      "name": "Jekyll's laboratory and cabinet",
+      "lat": 51.5164,
+      "lon": -0.1448,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "the-door",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "enfield",
+      "place": "the-door",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jekyll",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "enfield",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "enfield",
+      "type": "family",
+      "note": "Cousins sharing Sunday walks",
+      "status": "ongoing"
+    },
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Utterson worried, tries to cheer Jekyll",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "utterson",
+        "enfield"
+      ],
+      "text": "Utterson and Enfield stop at the door; Enfield knows it's Jekyll's back way",
+      "weight": 1,
+      "quote": "And by the way, what an ass you must have thought me, not to know that this was a back way to Dr. Jekyll’s!"
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "utterson",
+        "enfield",
+        "jekyll"
+      ],
+      "text": "They find Jekyll sitting sadly at a half-open window",
+      "weight": 2,
+      "quote": "sitting close beside it, taking the air with an infinite sadness of mien, like some disconsolate prisoner, Utterson saw Dr. Jekyll."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "Jekyll says he is very low and dares not go out",
+      "weight": 2,
+      "quote": "I should like to very much; but no, no, no, it is quite impossible; I dare not."
+    },
+    {
+      "date": null,
+      "place": "jekyll-laboratory",
+      "characters": [
+        "jekyll",
+        "utterson",
+        "enfield"
+      ],
+      "text": "Abject terror seizes Jekyll's face; the window is slammed shut",
+      "weight": 3,
+      "quote": "the smile was struck out of his face and succeeded by an expression of such abject terror and despair, as froze the very blood of the two gentlemen below."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "utterson",
+        "enfield"
+      ],
+      "text": "The two leave in silent horror",
+      "weight": 2,
+      "quote": "God forgive us, God forgive us,” said Mr. Utterson."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

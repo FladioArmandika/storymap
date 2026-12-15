@@ -1,0 +1,232 @@
+{
+  "chapter": 1,
+  "title": "Story of the door",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On a Sunday walk, Enfield tells Utterson how a man named Hyde trampled a child, then paid with a respectable man's cheque.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "Austere, tolerant London lawyer; secretly knows who signed the cheque",
+      "onPage": true
+    },
+    {
+      "id": "enfield",
+      "name": "Mr. Richard Enfield",
+      "aliases": [
+        "Enfield",
+        "Richard"
+      ],
+      "blurb": "Man about town; Utterson's distant kinsman and walking companion",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Hyde",
+      "aliases": [
+        "Hyde",
+        "my gentleman",
+        "my prisoner"
+      ],
+      "blurb": "Repellent little man who trampled a child; has key to the door",
+      "onPage": true
+    },
+    {
+      "id": "cheque-drawer",
+      "name": "The drawer of the cheque",
+      "aliases": [
+        "the person that drew the cheque"
+      ],
+      "blurb": "Unnamed celebrated, respectable man whose cheque paid Hyde's debt",
+      "onPage": false
+    },
+    {
+      "id": "trampled-girl",
+      "name": "The trampled girl",
+      "aliases": [
+        "the child"
+      ],
+      "blurb": "Girl of eight or ten trampled by Hyde at night",
+      "onPage": false
+    },
+    {
+      "id": "sawbones",
+      "name": "The Sawbones",
+      "aliases": [
+        "the doctor"
+      ],
+      "blurb": "Edinburgh-accented apothecary who loathed Hyde on sight",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "the-door",
+      "name": "The door (Black Mail House)",
+      "lat": 51.5165,
+      "lon": -0.1445,
+      "kind": "building"
+    },
+    {
+      "id": "enfield-chambers",
+      "name": "Enfield's chambers",
+      "lat": 51.5095,
+      "lon": -0.14,
+      "kind": "building"
+    },
+    {
+      "id": "coutts-bank",
+      "name": "Coutts's bank",
+      "lat": 51.5094,
+      "lon": -0.1236,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "the-door",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "enfield",
+      "place": "the-door",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "hyde",
+      "place": "the-door",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "enfield",
+      "type": "family",
+      "note": "Distant kinsmen; inseparable Sunday walking companions",
+      "status": "new"
+    },
+    {
+      "a": "enfield",
+      "b": "hyde",
+      "type": "enemy",
+      "note": "Enfield collared Hyde and loathes him",
+      "status": "new"
+    },
+    {
+      "a": "hyde",
+      "b": "trampled-girl",
+      "type": "prey",
+      "note": "Hyde trampled her in the street",
+      "status": "new"
+    },
+    {
+      "a": "hyde",
+      "b": "cheque-drawer",
+      "type": "prey",
+      "note": "Enfield suspects Hyde blackmails him",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "enfield",
+        "utterson"
+      ],
+      "text": "On a Sunday walk, Enfield points out a sinister, neglected door",
+      "weight": 2,
+      "quote": "Did you ever remark that door?” he asked; and when his companion had replied in the affirmative, “It is connected in my mind,” added he, “with a very odd story."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "hyde",
+        "trampled-girl",
+        "enfield"
+      ],
+      "text": "In Enfield's story, a man tramples a girl at night",
+      "weight": 3,
+      "quote": "for the man trampled calmly over the child’s body and left her screaming on the ground. It sounds nothing to hear, but it was hellish to see."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "enfield",
+        "sawbones",
+        "hyde"
+      ],
+      "text": "Enfield and the doctor force the man to pay a hundred pounds",
+      "weight": 2,
+      "quote": "Well, we screwed him up to a hundred pounds for the child’s family; he would have clearly liked to stick out; but there was something about the lot of us that meant mischief, and at last he struck."
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "hyde",
+        "cheque-drawer"
+      ],
+      "text": "The man uses a key, returns with another man's cheque",
+      "weight": 3,
+      "quote": "where do you think he carried us but to that place with the door?—whipped out a key, went in, and presently came back with the matter of ten pounds in gold and a cheque for the balance on Coutts’s"
+    },
+    {
+      "date": null,
+      "place": "coutts-bank",
+      "characters": [
+        "enfield",
+        "hyde"
+      ],
+      "text": "At the bank next morning, the cheque proves genuine",
+      "weight": 2,
+      "quote": "I gave in the cheque myself, and said I had every reason to believe it was a forgery. Not a bit of it. The cheque was genuine."
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "enfield",
+        "utterson",
+        "hyde"
+      ],
+      "text": "Enfield names the man as Hyde, who still has the key",
+      "weight": 3,
+      "quote": "It was a man of the name of Hyde."
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "utterson",
+        "enfield"
+      ],
+      "text": "Utterson admits he knows the cheque signer; they agree to silence",
+      "weight": 2,
+      "quote": "The fact is, if I do not ask you the name of the other party, it is because I know it already."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

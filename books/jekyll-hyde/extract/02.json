@@ -1,0 +1,285 @@
+{
+  "chapter": 2,
+  "title": "Search for Mr. Hyde",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Troubled by Jekyll's will favouring Hyde, Utterson questions Lanyon, watches the door until he meets Hyde, then calls at Jekyll's house.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "Mr. Seek",
+        "Utterson",
+        "the lawyer"
+      ],
+      "blurb": "London lawyer holding Jekyll's will; now hunting Hyde",
+      "onPage": true
+    },
+    {
+      "id": "lanyon",
+      "name": "Dr. Lanyon",
+      "aliases": [
+        "Lanyon"
+      ],
+      "blurb": "Hearty Cavendish Square doctor; old friend, estranged from Jekyll",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "Harry Jekyll",
+        "Henry Jekyll",
+        "Jekyll",
+        "the doctor"
+      ],
+      "blurb": "Eminent doctor whose will leaves everything to Edward Hyde",
+      "onPage": false
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Edward Hyde",
+        "Hyde",
+        "Master Hyde",
+        "Mr. Hyde"
+      ],
+      "blurb": "Dwarfish, loathsome man; Jekyll's heir, has key to laboratory",
+      "onPage": true
+    },
+    {
+      "id": "poole",
+      "name": "Poole",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Jekyll's elderly butler; servants ordered to obey Hyde",
+      "onPage": true
+    },
+    {
+      "id": "enfield",
+      "name": "Mr. Richard Enfield",
+      "aliases": [
+        "Enfield"
+      ],
+      "blurb": "Utterson's kinsman whose tale of Hyde haunts the lawyer",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "utterson-house",
+      "name": "Utterson's house (Gaunt Street)",
+      "lat": 51.513,
+      "lon": -0.136,
+      "kind": "building"
+    },
+    {
+      "id": "lanyon-house",
+      "name": "Dr. Lanyon's house, Cavendish Square",
+      "lat": 51.5168,
+      "lon": -0.1446,
+      "kind": "building"
+    },
+    {
+      "id": "the-door",
+      "name": "The door (Black Mail House)",
+      "lat": 51.5165,
+      "lon": -0.1445,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "utterson",
+      "place": "lanyon-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "lanyon",
+      "place": "lanyon-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "utterson",
+      "place": "the-door",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "hyde",
+      "place": "the-door",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Old friend and lawyer holding his will",
+      "status": "new"
+    },
+    {
+      "a": "utterson",
+      "b": "lanyon",
+      "type": "friend",
+      "note": "Old school and college friends",
+      "status": "new"
+    },
+    {
+      "a": "lanyon",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Estranged over Jekyll's unscientific fancies",
+      "status": "changed"
+    },
+    {
+      "a": "jekyll",
+      "b": "hyde",
+      "type": "ally",
+      "note": "Will names Hyde heir and 'benefactor'",
+      "status": "new"
+    },
+    {
+      "a": "poole",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Jekyll's butler",
+      "status": "new"
+    },
+    {
+      "a": "utterson",
+      "b": "hyde",
+      "type": "prey",
+      "note": "Utterson stalks the door to find Hyde",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "utterson",
+        "jekyll",
+        "hyde"
+      ],
+      "text": "Utterson rereads Jekyll's will leaving everything to Edward Hyde",
+      "weight": 3,
+      "quote": "I thought it was madness,” he said, as he replaced the obnoxious paper in the safe, “and now I begin to fear it is disgrace."
+    },
+    {
+      "date": null,
+      "place": "lanyon-house",
+      "characters": [
+        "utterson",
+        "lanyon"
+      ],
+      "text": "Lanyon says he is estranged from Jekyll and never heard of Hyde",
+      "weight": 2,
+      "quote": "Hyde?” repeated Lanyon. “No. Never heard of him. Since my time."
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "utterson"
+      ],
+      "text": "Utterson haunts the door at all hours, waiting for Hyde",
+      "weight": 1,
+      "quote": "If he be Mr. Hyde,” he had thought, “I shall be Mr. Seek."
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "utterson",
+        "hyde"
+      ],
+      "text": "Utterson confronts Hyde, sees his face and gets a Soho address",
+      "weight": 3,
+      "quote": "Mr. Utterson stepped out and touched him on the shoulder as he passed. “Mr. Hyde, I think?"
+    },
+    {
+      "date": null,
+      "place": "the-door",
+      "characters": [
+        "hyde",
+        "utterson"
+      ],
+      "text": "Hyde accuses Utterson of lying and vanishes inside, laughing savagely",
+      "weight": 2,
+      "quote": "The other snarled aloud into a savage laugh; and the next moment, with extraordinary quickness, he had unlocked the door and disappeared into the house."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "poole"
+      ],
+      "text": "Poole says Hyde has a key and servants must obey him",
+      "weight": 2,
+      "quote": "Yes, sir, he does indeed,” said Poole. “We have all orders to obey him."
+    },
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "utterson",
+        "jekyll",
+        "hyde"
+      ],
+      "text": "Utterson fears Hyde is blackmailing Jekyll and may kill to inherit",
+      "weight": 2,
+      "quote": "And the danger of it; for if this Hyde suspects the existence of the will, he may grow impatient to inherit."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

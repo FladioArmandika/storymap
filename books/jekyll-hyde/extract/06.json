@@ -1,0 +1,318 @@
+{
+  "chapter": 6,
+  "title": "Incident of Dr. Lanyon",
+  "narrators": [],
+  "dateStart": "01-08",
+  "dateEnd": null,
+  "summary": "With Hyde gone, Jekyll thrives, then suddenly withdraws; Lanyon, terrified, breaks with him and dies, leaving Utterson a sealed packet.",
+  "characters": [
+    {
+      "id": "utterson",
+      "name": "Mr. Utterson",
+      "aliases": [
+        "G. J. Utterson",
+        "Utterson",
+        "the lawyer",
+        "the trustee"
+      ],
+      "blurb": "London lawyer; holds Lanyon's sealed packet about Jekyll",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "Henry Jekyll",
+        "Jekyll",
+        "the doctor"
+      ],
+      "blurb": "Doctor who suddenly shuts himself away in his cabinet",
+      "onPage": true
+    },
+    {
+      "id": "lanyon",
+      "name": "Dr. Lanyon",
+      "aliases": [
+        "Lanyon",
+        "the doctor"
+      ],
+      "blurb": "Jekyll's old friend; dies after a terrible shock",
+      "onPage": true
+    },
+    {
+      "id": "poole",
+      "name": "Poole",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Jekyll's butler; turns Utterson away at the door",
+      "onPage": true
+    },
+    {
+      "id": "guest",
+      "name": "Mr. Guest",
+      "aliases": [
+        "Guest"
+      ],
+      "blurb": "Utterson's head clerk; dines with him",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Hyde",
+        "Mr. Hyde",
+        "the man Hyde"
+      ],
+      "blurb": "Carew's murderer; vanished without trace",
+      "onPage": false
+    },
+    {
+      "id": "carew",
+      "name": "Sir Danvers Carew",
+      "aliases": [
+        "Sir Danvers"
+      ],
+      "blurb": "Murdered M.P.; large reward offered",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-laboratory",
+      "name": "Jekyll's laboratory and cabinet",
+      "lat": 51.5164,
+      "lon": -0.1448,
+      "kind": "building"
+    },
+    {
+      "id": "utterson-house",
+      "name": "Utterson's house (Gaunt Street)",
+      "lat": 51.513,
+      "lon": -0.136,
+      "kind": "building"
+    },
+    {
+      "id": "lanyon-house",
+      "name": "Dr. Lanyon's house, Cavendish Square",
+      "lat": 51.5168,
+      "lon": -0.1446,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": "01-08",
+      "order": 1
+    },
+    {
+      "character": "lanyon",
+      "place": "jekyll-house",
+      "date": "01-08",
+      "order": 2
+    },
+    {
+      "character": "jekyll",
+      "place": "jekyll-house",
+      "date": "01-08",
+      "order": 3
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": "01-12",
+      "order": 4
+    },
+    {
+      "character": "guest",
+      "place": "utterson-house",
+      "date": "01-16",
+      "order": 5
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": "01-16",
+      "order": 6
+    },
+    {
+      "character": "lanyon",
+      "place": "lanyon-house",
+      "date": "01-17",
+      "order": 7
+    },
+    {
+      "character": "utterson",
+      "place": "lanyon-house",
+      "date": "01-17",
+      "order": 8
+    },
+    {
+      "character": "utterson",
+      "place": "utterson-house",
+      "date": "01-17",
+      "order": 9
+    },
+    {
+      "character": "utterson",
+      "place": "jekyll-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jekyll",
+      "place": "jekyll-laboratory",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "utterson",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Jekyll shuts Utterson out, asks him to respect silence",
+      "status": "changed"
+    },
+    {
+      "a": "lanyon",
+      "b": "jekyll",
+      "type": "enemy",
+      "note": "Lanyon regards Jekyll as dead; quarrel incurable",
+      "status": "changed"
+    },
+    {
+      "a": "utterson",
+      "b": "lanyon",
+      "type": "friend",
+      "note": "Old friends; Lanyon entrusts him a sealed packet",
+      "status": "ongoing"
+    },
+    {
+      "a": "poole",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Butler reporting master's seclusion",
+      "status": "ongoing"
+    },
+    {
+      "a": "guest",
+      "b": "utterson",
+      "type": "servant",
+      "note": "Clerk dines with Utterson",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "hyde",
+        "jekyll"
+      ],
+      "text": "Hyde vanishes; Jekyll returns to society, charity and religion",
+      "weight": 2,
+      "quote": "From the time he had left the house in Soho on the morning of the murder, he was simply blotted out"
+    },
+    {
+      "date": "01-08",
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "lanyon",
+        "jekyll"
+      ],
+      "text": "Jekyll hosts a dinner with Utterson and Lanyon, like old days",
+      "weight": 1,
+      "quote": "On the 8th of January Utterson had dined at the doctor’s with a small party; Lanyon had been there"
+    },
+    {
+      "date": "01-12",
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "poole",
+        "jekyll"
+      ],
+      "text": "Jekyll's door is repeatedly shut against Utterson",
+      "weight": 2,
+      "quote": "The doctor was confined to the house,” Poole said, “and saw no one."
+    },
+    {
+      "date": "01-17",
+      "place": "lanyon-house",
+      "characters": [
+        "utterson",
+        "lanyon"
+      ],
+      "text": "Lanyon, ravaged by shock, declares himself doomed and disowns Jekyll",
+      "weight": 3,
+      "quote": "I am quite done with that person; and I beg that you will spare me any allusion to one whom I regard as dead."
+    },
+    {
+      "date": "01-18",
+      "place": "utterson-house",
+      "characters": [
+        "utterson",
+        "jekyll"
+      ],
+      "text": "Jekyll writes he will live in seclusion under a nameless punishment",
+      "weight": 2,
+      "quote": "I have brought on myself a punishment and a danger that I cannot name. If I am the chief of sinners, I am the chief of sufferers also."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "lanyon"
+      ],
+      "text": "Lanyon takes to his bed and dies within a fortnight",
+      "weight": 3,
+      "quote": "A week afterwards Dr. Lanyon took to his bed, and in something less than a fortnight he was dead."
+    },
+    {
+      "date": null,
+      "place": "utterson-house",
+      "characters": [
+        "utterson",
+        "lanyon",
+        "jekyll"
+      ],
+      "text": "Utterson finds Lanyon's enclosure for Jekyll's death or disappearance; locks it away",
+      "weight": 3,
+      "quote": "Within there was another enclosure, likewise sealed, and marked upon the cover as “not to be opened till the death or disappearance of Dr. Henry Jekyll."
+    },
+    {
+      "date": null,
+      "place": "jekyll-house",
+      "characters": [
+        "utterson",
+        "poole",
+        "jekyll"
+      ],
+      "text": "Poole reports Jekyll confines himself to the cabinet, silent",
+      "weight": 1,
+      "quote": "The doctor, it appeared, now more than ever confined himself to the cabinet over the laboratory, where he would sometimes even sleep"
+    }
+  ],
+  "states": [
+    {
+      "character": "lanyon",
+      "state": "dead",
+      "note": "Died after a shock, within weeks"
+    }
+  ],
+  "reveals": []
+}

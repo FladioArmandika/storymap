@@ -1,0 +1,255 @@
+{
+  "chapter": 9,
+  "title": "Dr. Lanyon's narrative",
+  "narrators": [
+    "lanyon"
+  ],
+  "dateStart": "01-09",
+  "dateEnd": "01-10",
+  "summary": "Lanyon fetches a drawer from Jekyll's cabinet; at midnight Hyde arrives, drinks a draught, and turns into Jekyll before his eyes.",
+  "characters": [
+    {
+      "id": "lanyon",
+      "name": "Dr. Hastie Lanyon",
+      "aliases": [
+        "Dr. Lanyon",
+        "Hastie Lanyon",
+        "Lanyon",
+        "my dear Lanyon"
+      ],
+      "blurb": "Jekyll's old friend; saw Hyde become Jekyll, shattered by it",
+      "onPage": true
+    },
+    {
+      "id": "jekyll",
+      "name": "Dr. Henry Jekyll",
+      "aliases": [
+        "Dr. Jekyll",
+        "H.J.",
+        "Henry Jekyll",
+        "Jekyll",
+        "my colleague"
+      ],
+      "blurb": "Doctor whose potion turns him into Hyde and back",
+      "onPage": true
+    },
+    {
+      "id": "hyde",
+      "name": "Mr. Edward Hyde",
+      "aliases": [
+        "Hyde",
+        "a small man",
+        "my visitor",
+        "the creature",
+        "this person"
+      ],
+      "blurb": "Jekyll's transformed self; murderer of Carew",
+      "onPage": true
+    },
+    {
+      "id": "poole",
+      "name": "Poole",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Jekyll's butler; let Lanyon into the cabinet",
+      "onPage": true
+    },
+    {
+      "id": "utterson",
+      "name": "Mr. Gabriel John Utterson",
+      "aliases": [
+        "Utterson"
+      ],
+      "blurb": "London lawyer; the reader Lanyon writes his narrative for",
+      "onPage": false
+    },
+    {
+      "id": "carew",
+      "name": "Sir Danvers Carew",
+      "aliases": [
+        "Carew"
+      ],
+      "blurb": "Murdered M.P.; Hyde hunted as his killer",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "lanyon-house",
+      "name": "Dr. Lanyon's house, Cavendish Square",
+      "lat": 51.5168,
+      "lon": -0.1446,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-house",
+      "name": "Dr. Jekyll's house",
+      "lat": 51.5162,
+      "lon": -0.1452,
+      "kind": "building"
+    },
+    {
+      "id": "jekyll-laboratory",
+      "name": "Jekyll's laboratory and cabinet",
+      "lat": 51.5164,
+      "lon": -0.1448,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lanyon",
+      "place": "lanyon-house",
+      "date": "01-09",
+      "order": 1
+    },
+    {
+      "character": "poole",
+      "place": "jekyll-house",
+      "date": "01-09",
+      "order": 2
+    },
+    {
+      "character": "lanyon",
+      "place": "jekyll-house",
+      "date": "01-09",
+      "order": 3
+    },
+    {
+      "character": "lanyon",
+      "place": "jekyll-laboratory",
+      "date": "01-09",
+      "order": 4
+    },
+    {
+      "character": "lanyon",
+      "place": "lanyon-house",
+      "date": "01-09",
+      "order": 5
+    },
+    {
+      "character": "hyde",
+      "place": "lanyon-house",
+      "date": "01-10",
+      "order": 6
+    },
+    {
+      "character": "jekyll",
+      "place": "lanyon-house",
+      "date": "01-10",
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lanyon",
+      "b": "jekyll",
+      "type": "friend",
+      "note": "Oldest friends; Jekyll begs Lanyon's help",
+      "status": "ongoing"
+    },
+    {
+      "a": "poole",
+      "b": "jekyll",
+      "type": "servant",
+      "note": "Butler follows Jekyll's letter of instructions",
+      "status": "ongoing"
+    },
+    {
+      "a": "lanyon",
+      "b": "utterson",
+      "type": "friend",
+      "note": "Lanyon addresses his narrative to Utterson",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "01-09",
+      "place": "lanyon-house",
+      "characters": [
+        "lanyon",
+        "jekyll"
+      ],
+      "text": "Lanyon receives Jekyll's urgent registered letter begging a secret service",
+      "weight": 2,
+      "quote": "On the ninth of January, now four days ago, I received by the evening delivery a registered envelope, addressed in the hand of my colleague and old school companion, Henry Jekyll."
+    },
+    {
+      "date": "01-09",
+      "place": "jekyll-laboratory",
+      "characters": [
+        "lanyon",
+        "poole"
+      ],
+      "text": "With Poole and a locksmith, Lanyon opens the cabinet and takes the drawer",
+      "weight": 2,
+      "quote": "The press marked E was unlocked; and I took out the drawer, had it filled up with straw and tied in a sheet, and returned with it to Cavendish Square."
+    },
+    {
+      "date": "01-09",
+      "place": "lanyon-house",
+      "characters": [
+        "lanyon"
+      ],
+      "text": "Lanyon examines powders, phial and notebook, then loads a revolver",
+      "weight": 1,
+      "quote": "though I dismissed my servants to bed, I loaded an old revolver, that I might be found in some posture of self-defence."
+    },
+    {
+      "date": "01-10",
+      "place": "lanyon-house",
+      "characters": [
+        "lanyon",
+        "hyde"
+      ],
+      "text": "At midnight a small, repellent man in oversized clothes arrives",
+      "weight": 2,
+      "quote": "I went myself at the summons, and found a small man crouching against the pillars of the portico."
+    },
+    {
+      "date": "01-10",
+      "place": "lanyon-house",
+      "characters": [
+        "hyde",
+        "lanyon"
+      ],
+      "text": "The visitor mixes the draught and offers Lanyon a choice",
+      "weight": 2,
+      "quote": "He thanked me with a smiling nod, measured out a few minims of the red tincture and added one of the powders."
+    },
+    {
+      "date": "01-10",
+      "place": "lanyon-house",
+      "characters": [
+        "hyde",
+        "jekyll",
+        "lanyon"
+      ],
+      "text": "The visitor drinks the potion and transforms into Henry Jekyll",
+      "weight": 3,
+      "quote": "for there before my eyes—pale and shaken, and half fainting, and groping before him with his hands, like a man restored from death—there stood Henry Jekyll!"
+    },
+    {
+      "date": "01-10",
+      "place": "lanyon-house",
+      "characters": [
+        "jekyll",
+        "lanyon",
+        "carew"
+      ],
+      "text": "Jekyll confesses he was Hyde, Carew's murderer; Lanyon is broken",
+      "weight": 3,
+      "quote": "The creature who crept into my house that night was, on Jekyll’s own confession, known by the name of Hyde and hunted for in every corner of the land as the murderer of Carew."
+    }
+  ],
+  "states": [],
+  "reveals": [
+    {
+      "from": "hyde",
+      "into": "jekyll",
+      "text": "Hyde is Jekyll himself, transformed by a potion."
+    }
+  ]
+}
