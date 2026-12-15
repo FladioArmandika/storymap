@@ -59,8 +59,9 @@ async function open(viewport = { width: 1280, height: 800 }) {
 
 async function ready(page, url) {
   await page.goto(url);
+  // the viewer marks the page ready once it has drawn; a chapter can have nobody in it (Tale of Two Cities, I.1)
+  await page.waitForSelector("body.ready");
   await page.waitForSelector("#status", { state: "hidden" });
-  await page.waitForSelector("#graph g.node");
 }
 
 async function test(name, fn) {

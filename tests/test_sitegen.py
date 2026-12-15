@@ -111,6 +111,10 @@ class Pages(unittest.TestCase):
         self.assertIn('og:image" content="https://example.org/social.png"', (root / "web" / "index.html").read_text())
         self.assertEqual(sitegen.stale(build.built_stories()), [])
 
+    def test_a_chapter_with_nobody_in_it(self):
+        _, pages = self.built({"fog": ({"title": "Fog"}, [chapter(1, title="The period", summary="An age of extremes.")])})
+        self.assertIn('<li class="ww-none">No one has come on stage yet.</li>', pages["fog/1/index.html"])
+
     def test_no_feedback_address_hides_the_link(self):
         _, pages = self.built({"tiny": (BOOK, TINY)})
         self.assertIn('<p class="report" id="report" hidden>', pages["tiny/1/index.html"])

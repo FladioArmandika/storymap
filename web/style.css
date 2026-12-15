@@ -89,6 +89,9 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
   font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: .14em; text-transform: uppercase;
 }
 .chapter-panel .panel-label { position: static; margin-bottom: 8px; }
+.graph-empty { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 24px; color: var(--ink-3); font-style: italic; pointer-events: none; }
+.graph-empty[hidden] { display: none; }
+.ww-none { color: var(--ink-3); font-style: italic; }
 .legend {
   position: absolute; left: 18px; bottom: 10px; display: flex; flex-wrap: wrap; gap: 4px 14px;
   font-family: var(--mono); font-size: 11px; color: var(--ink-3);

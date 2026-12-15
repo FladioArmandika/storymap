@@ -440,6 +440,7 @@ async function main() {
       n.r = isMajor(id) ? 7 + Math.sqrt(degree.get(id) || 0) * 1.6 : 3.5 + Math.sqrt(degree.get(id) || 0);
       return n;
     });
+    $("graphEmpty").hidden = nodes.length > 0;
 
     linkG.selectAll("line.link").data(links, (d) => d.key).join(
       (enter) => enter.append("line").attr("class", "link").style("opacity", 0).call((s) => s.transition().duration(dur(600)).style("opacity", 1)),
@@ -596,6 +597,7 @@ async function main() {
     }
   }
 
+  const NOBODY = '<li class="ww-none">No one has come on stage yet.</li>';
   // ---------- recap: every chapter so far in a sentence, and everyone met (mirrors scripts/sitegen.py) ----------
   function renderRecap() {
     const n = current;
@@ -612,7 +614,7 @@ async function main() {
       `<li><span class="ww-dot" style="--c:${esc(colorOf(k.id))}"></span><span class="ww-text">` +
       `<span class="ww-name">${esc(k.name)}</span>` +
       (k.state !== "alive" ? ` <span class="ww-state" data-style="${esc(styleOf(k.state))}">${esc(k.state)}</span>` : "") +
-      (k.blurb ? ` <span class="ww-blurb">${esc(k.blurb)}</span>` : "") + "</span></li>").join("");
+      (k.blurb ? ` <span class="ww-blurb">${esc(k.blurb)}</span>` : "") + "</span></li>").join("") || NOBODY;
   }
 
   // ---------- scrubber ----------

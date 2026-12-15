@@ -220,7 +220,7 @@ def chapter_page(site: dict, story: dict, n: int) -> str:
             f'<span class="ww-name">{e(k["name"])}</span>'
             + (f' <span class="ww-state" data-style="{e(styles.get(k["state"], "normal"))}">{e(k["state"])}</span>' if k["state"] != "alive" else "")
             + (f' <span class="ww-blurb">{e(k["blurb"])}</span>' if k["blurb"] else "") + "</span></li>")
-    whos = "".join(rows)
+    whos = "".join(rows) or '<li class="ww-none">No one has come on stage yet.</li>'
     page_url = (site.get("url") or "") + path
     report = feedback_href(site, story, ch, page_url)
     desc = f"{ch.get('summary') or ''} A spoiler-free map, recap and cast list of {story['title']} up to chapter {label(ch)}.".strip()
