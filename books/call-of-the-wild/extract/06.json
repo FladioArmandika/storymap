@@ -1,0 +1,540 @@
+{
+  "chapter": 6,
+  "title": "For the love of a man",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Buck heals and comes to adore Thornton. He mauls Black Burton, saves Thornton in the rapids, and wins a thousand-pound sled wager in Dawson.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "the beast",
+        "the dog"
+      ],
+      "blurb": "Devoted to Thornton; famous across Alaska for his feats",
+      "onPage": true
+    },
+    {
+      "id": "john-thornton",
+      "name": "John Thornton",
+      "aliases": [
+        "John",
+        "Thornton"
+      ],
+      "blurb": "Buck's beloved, ideal master; partner of Hans and Pete",
+      "onPage": true
+    },
+    {
+      "id": "skeet",
+      "name": "Skeet",
+      "aliases": [],
+      "blurb": "Little Irish setter of Thornton's who nurses Buck's wounds",
+      "onPage": true
+    },
+    {
+      "id": "nig",
+      "name": "Nig",
+      "aliases": [],
+      "blurb": "Huge black half-bloodhound, half-deerhound; good-natured friend of Buck",
+      "onPage": true
+    },
+    {
+      "id": "hans",
+      "name": "Hans",
+      "aliases": [],
+      "blurb": "Thornton's partner, arrives on the raft",
+      "onPage": true
+    },
+    {
+      "id": "pete",
+      "name": "Pete",
+      "aliases": [],
+      "blurb": "Thornton's partner, arrives on the raft; wary of Buck",
+      "onPage": true
+    },
+    {
+      "id": "black-burton",
+      "name": "Black Burton",
+      "aliases": [
+        "\"Black\" Burton"
+      ],
+      "blurb": "Malicious man at Circle City whose throat Buck tears",
+      "onPage": true
+    },
+    {
+      "id": "matthewson",
+      "name": "Matthewson",
+      "aliases": [
+        "a Bonanza King"
+      ],
+      "blurb": "Bonanza King who bets Buck cannot pull a thousand pounds",
+      "onPage": true
+    },
+    {
+      "id": "jim-obrien",
+      "name": "Jim O'Brien",
+      "aliases": [
+        "O'Brien",
+        "a Mastodon King"
+      ],
+      "blurb": "Mastodon King, Thornton's old comrade, lends him a thousand",
+      "onPage": true
+    },
+    {
+      "id": "skookum-bench-king",
+      "name": "The Skookum Bench king",
+      "aliases": [
+        "a king of the Skookum Benches"
+      ],
+      "blurb": "Rich miner who offers to buy Buck; refused",
+      "onPage": true
+    },
+    {
+      "id": "judge-miller",
+      "name": "Judge Miller",
+      "aliases": [
+        "the Judge"
+      ],
+      "blurb": "Buck's former master in the Santa Clara Valley",
+      "onPage": false
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [],
+      "blurb": "Former courier, gone from Buck's life",
+      "onPage": false
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [],
+      "blurb": "Former driver, gone from Buck's life",
+      "onPage": false
+    },
+    {
+      "id": "scotch-half-breed",
+      "name": "The Scotch half-breed",
+      "aliases": [],
+      "blurb": "Former mail driver, gone from Buck's life",
+      "onPage": false
+    },
+    {
+      "id": "spitz",
+      "name": "Spitz",
+      "aliases": [],
+      "blurb": "Former lead dog, killed by Buck",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "white-river-camp",
+      "name": "John Thornton's camp, mouth of White River",
+      "lat": 63.18,
+      "lon": -139.52,
+      "kind": "landmark"
+    },
+    {
+      "id": "dawson",
+      "name": "Dawson",
+      "lat": 64.06,
+      "lon": -139.43,
+      "kind": "city"
+    },
+    {
+      "id": "tanana-cliff",
+      "name": "Cliff near head-waters of the Tanana",
+      "lat": 62.6,
+      "lon": -142.5,
+      "kind": "landmark"
+    },
+    {
+      "id": "circle-city",
+      "name": "Circle City",
+      "lat": 65.826,
+      "lon": -144.06,
+      "kind": "town"
+    },
+    {
+      "id": "forty-mile-rapids",
+      "name": "Rapids on Forty-Mile Creek",
+      "lat": 64.2,
+      "lon": -141.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "eldorado-saloon",
+      "name": "Eldorado Saloon, Dawson",
+      "lat": 64.062,
+      "lon": -139.432,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "john-thornton",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "skeet",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "nig",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "hans",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "pete",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "buck",
+      "place": "dawson",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "john-thornton",
+      "place": "dawson",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "hans",
+      "place": "dawson",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "pete",
+      "place": "dawson",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "buck",
+      "place": "tanana-cliff",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "john-thornton",
+      "place": "tanana-cliff",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "hans",
+      "place": "tanana-cliff",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "pete",
+      "place": "tanana-cliff",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "buck",
+      "place": "circle-city",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "john-thornton",
+      "place": "circle-city",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "black-burton",
+      "place": "circle-city",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "buck",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "john-thornton",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "hans",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "pete",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "skeet",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "nig",
+      "place": "forty-mile-rapids",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "john-thornton",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "buck",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "hans",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "pete",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "matthewson",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "jim-obrien",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 29
+    },
+    {
+      "character": "skookum-bench-king",
+      "place": "eldorado-saloon",
+      "date": null,
+      "order": 30
+    }
+  ],
+  "relationships": [
+    {
+      "a": "buck",
+      "b": "john-thornton",
+      "type": "friend",
+      "note": "Passionate love and devotion; Thornton is ideal master",
+      "status": "changed"
+    },
+    {
+      "a": "skeet",
+      "b": "buck",
+      "type": "friend",
+      "note": "Skeet nurses Buck's wounds; playmates",
+      "status": "new"
+    },
+    {
+      "a": "nig",
+      "b": "buck",
+      "type": "friend",
+      "note": "Friendly playmate, no jealousy",
+      "status": "new"
+    },
+    {
+      "a": "john-thornton",
+      "b": "hans",
+      "type": "colleague",
+      "note": "Mining partners",
+      "status": "new"
+    },
+    {
+      "a": "john-thornton",
+      "b": "pete",
+      "type": "colleague",
+      "note": "Mining partners",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "black-burton",
+      "type": "enemy",
+      "note": "Buck tears his throat for striking Thornton",
+      "status": "new"
+    },
+    {
+      "a": "john-thornton",
+      "b": "matthewson",
+      "type": "rival",
+      "note": "Opponents in the sled wager",
+      "status": "new"
+    },
+    {
+      "a": "john-thornton",
+      "b": "jim-obrien",
+      "type": "friend",
+      "note": "Old comrade who backs his bet",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "skeet",
+        "buck"
+      ],
+      "text": "Skeet nurses Buck as he recovers at Thornton's camp",
+      "weight": 2,
+      "quote": "She had the doctor trait which some dogs possess; and as a mother cat washes her kittens, so she washed and cleansed Buck’s wounds."
+    },
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "buck",
+        "john-thornton"
+      ],
+      "text": "Buck comes to love Thornton with passionate adoration",
+      "weight": 3,
+      "quote": "But love that was feverish and burning, that was adoration, that was madness, it had taken John Thornton to arouse."
+    },
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "hans",
+        "pete",
+        "buck",
+        "john-thornton"
+      ],
+      "text": "Partners Hans and Pete arrive on raft; all float to Dawson",
+      "weight": 2,
+      "quote": "When Thornton’s partners, Hans and Pete, arrived on the long-expected raft, Buck refused to notice them till he learned they were close to Thornton"
+    },
+    {
+      "date": null,
+      "place": "tanana-cliff",
+      "characters": [
+        "john-thornton",
+        "buck",
+        "hans",
+        "pete"
+      ],
+      "text": "Buck obeys Thornton's whim to leap off a cliff; dragged back",
+      "weight": 2,
+      "quote": "Jump, Buck!” he commanded, sweeping his arm out and over the chasm."
+    },
+    {
+      "date": null,
+      "place": "circle-city",
+      "characters": [
+        "buck",
+        "black-burton",
+        "john-thornton"
+      ],
+      "text": "Buck tears Black Burton's throat after Burton strikes Thornton",
+      "weight": 3,
+      "quote": "This time the man succeeded only in partly blocking, and his throat was torn open."
+    },
+    {
+      "date": null,
+      "place": "forty-mile-rapids",
+      "characters": [
+        "buck",
+        "john-thornton",
+        "hans",
+        "pete"
+      ],
+      "text": "Buck, roped, rescues Thornton from rapids, breaking three ribs",
+      "weight": 3,
+      "quote": "Thornton saw him coming, and, as Buck struck him like a battering ram, with the whole force of the current behind him, he reached up and closed with both arms around the shaggy neck."
+    },
+    {
+      "date": null,
+      "place": "eldorado-saloon",
+      "characters": [
+        "john-thornton",
+        "matthewson",
+        "jim-obrien"
+      ],
+      "text": "Matthewson bets a thousand that Buck can't start half a ton",
+      "weight": 2,
+      "quote": "Well,” Matthewson said, slowly and deliberately, so that all could hear, “I’ve got a thousand dollars that says he can’t. And there it is."
+    },
+    {
+      "date": null,
+      "place": "dawson",
+      "characters": [
+        "buck",
+        "john-thornton",
+        "matthewson"
+      ],
+      "text": "Buck breaks out the thousand-pound sled and wins the wager",
+      "weight": 3,
+      "quote": "The distance had been measured off, and as he neared the pile of firewood which marked the end of the hundred yards, a cheer began to grow and grow, which burst into a roar as he passed the firewood and halted at command."
+    },
+    {
+      "date": null,
+      "place": "dawson",
+      "characters": [
+        "john-thornton",
+        "skookum-bench-king",
+        "buck"
+      ],
+      "text": "Thornton tearfully refuses to sell Buck",
+      "weight": 2,
+      "quote": "Sir,” he said to the Skookum Bench king, “no, sir. You can go to hell, sir. It’s the best I can do for you, sir."
+    }
+  ],
+  "states": [
+    {
+      "character": "buck",
+      "state": "alive",
+      "note": "Healed; later ribs broken and mended"
+    },
+    {
+      "character": "black-burton",
+      "state": "injured",
+      "note": "Throat torn open by Buck"
+    }
+  ],
+  "reveals": []
+}

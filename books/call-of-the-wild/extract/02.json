@@ -1,0 +1,482 @@
+{
+  "chapter": 2,
+  "title": "The law of club and fang",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At Dyea, Curly is killed by huskies. Buck learns to pull a sled, crosses the Chilcoot to Lake Bennett, and grows wild.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "red-eyed devil"
+      ],
+      "blurb": "Stolen Southland dog, now a sled dog learning the wild",
+      "onPage": true
+    },
+    {
+      "id": "curly",
+      "name": "Curly",
+      "aliases": [],
+      "blurb": "Friendly Newfoundland killed by huskies on Dyea beach",
+      "onPage": true
+    },
+    {
+      "id": "spitz",
+      "name": "Spitz",
+      "aliases": [
+        "big, snow-white fellow"
+      ],
+      "blurb": "White lead dog of the team; Buck's hated enemy",
+      "onPage": true
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [
+        "swart half-breed",
+        "the dog-driver",
+        "the half-breed"
+      ],
+      "blurb": "Stern French-Canadian half-breed dog driver",
+      "onPage": true
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [],
+      "blurb": "Canadian Government courier hurrying with despatches",
+      "onPage": true
+    },
+    {
+      "id": "dave",
+      "name": "Dave",
+      "aliases": [],
+      "blurb": "Experienced wheeler dog, transformed by harness, teaches Buck",
+      "onPage": true
+    },
+    {
+      "id": "billee",
+      "name": "Billee",
+      "aliases": [],
+      "blurb": "Excessively good-natured husky, Joe's brother",
+      "onPage": true
+    },
+    {
+      "id": "joe",
+      "name": "Joe",
+      "aliases": [],
+      "blurb": "Sour, snarling husky, Billee's brother",
+      "onPage": true
+    },
+    {
+      "id": "sol-leks",
+      "name": "Sol-leks",
+      "aliases": [
+        "the Angry One"
+      ],
+      "blurb": "Old one-eyed husky who hates approach on his blind side",
+      "onPage": true
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [],
+      "blurb": "New team dog, clever malingerer and thief",
+      "onPage": true
+    },
+    {
+      "id": "dub",
+      "name": "Dub",
+      "aliases": [],
+      "blurb": "Awkward blundering team dog, always caught",
+      "onPage": true
+    },
+    {
+      "id": "manuel",
+      "name": "Manuel",
+      "aliases": [],
+      "blurb": "Gardener's helper who sold Buck to pay debts",
+      "onPage": false
+    },
+    {
+      "id": "man-in-red-sweater",
+      "name": "The man in the red sweater",
+      "aliases": [],
+      "blurb": "Seattle dog-breaker whose club taught Buck primitive law",
+      "onPage": false
+    },
+    {
+      "id": "judge-miller",
+      "name": "Judge Miller",
+      "aliases": [
+        "the Judge"
+      ],
+      "blurb": "Buck's former master in the Southland",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "dyea-beach",
+      "name": "Dyea beach",
+      "lat": 59.505,
+      "lon": -135.355,
+      "kind": "landmark"
+    },
+    {
+      "id": "dyea-canyon",
+      "name": "Dyea Cañon",
+      "lat": 59.58,
+      "lon": -135.32,
+      "kind": "landmark"
+    },
+    {
+      "id": "sheep-camp",
+      "name": "Sheep Camp",
+      "lat": 59.635,
+      "lon": -135.27,
+      "kind": "town"
+    },
+    {
+      "id": "the-scales",
+      "name": "The Scales",
+      "lat": 59.685,
+      "lon": -135.245,
+      "kind": "landmark"
+    },
+    {
+      "id": "chilkoot-pass",
+      "name": "Chilcoot Divide",
+      "lat": 59.696,
+      "lon": -135.232,
+      "kind": "landmark"
+    },
+    {
+      "id": "lake-bennett",
+      "name": "Camp at head of Lake Bennett",
+      "lat": 59.85,
+      "lon": -135,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "curly",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "spitz",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "francois",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "perrault",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "dave",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "billee",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "joe",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "sol-leks",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "pike",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "dub",
+      "place": "dyea-beach",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "buck",
+      "place": "dyea-canyon",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "buck",
+      "place": "sheep-camp",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "buck",
+      "place": "the-scales",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "buck",
+      "place": "chilkoot-pass",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "buck",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "spitz",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "francois",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "perrault",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "dave",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "billee",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "joe",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "sol-leks",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "pike",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "dub",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 25
+    }
+  ],
+  "relationships": [
+    {
+      "a": "buck",
+      "b": "spitz",
+      "type": "enemy",
+      "note": "Buck hates Spitz for laughing at Curly's death",
+      "status": "new"
+    },
+    {
+      "a": "dave",
+      "b": "buck",
+      "type": "mentor",
+      "note": "Wheeler teaches Buck the traces with his teeth",
+      "status": "new"
+    },
+    {
+      "a": "sol-leks",
+      "b": "buck",
+      "type": "mentor",
+      "note": "Helps train Buck in harness",
+      "status": "new"
+    },
+    {
+      "a": "billee",
+      "b": "joe",
+      "type": "family",
+      "note": "Brothers, sons of one mother",
+      "status": "new"
+    },
+    {
+      "a": "spitz",
+      "b": "billee",
+      "type": "enemy",
+      "note": "Spitz thrashes and drives off Billee",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "francois",
+      "type": "servant",
+      "note": "Buck works in harness under François's whip",
+      "status": "new"
+    },
+    {
+      "a": "perrault",
+      "b": "francois",
+      "type": "colleague",
+      "note": "Courier and driver run the team together",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "dyea-beach",
+      "characters": [
+        "curly",
+        "spitz",
+        "francois",
+        "buck"
+      ],
+      "text": "Curly is torn to pieces by huskies; Spitz laughs",
+      "weight": 3,
+      "quote": "But she lay there limp and lifeless in the bloody, trampled snow, almost literally torn to pieces, the swart half-breed standing over her and cursing horribly."
+    },
+    {
+      "date": null,
+      "place": "dyea-beach",
+      "characters": [
+        "buck",
+        "spitz"
+      ],
+      "text": "Buck begins a deathless hatred of Spitz",
+      "weight": 3,
+      "quote": "Spitz ran out his tongue and laughed again, and from that moment Buck hated him with a bitter and deathless hatred."
+    },
+    {
+      "date": null,
+      "place": "dyea-beach",
+      "characters": [
+        "buck",
+        "francois",
+        "dave",
+        "spitz"
+      ],
+      "text": "Buck is harnessed and learns to haul a sled",
+      "weight": 2,
+      "quote": "It was a harness, such as he had seen the grooms put on the horses at home. And as he had seen horses work, so he was set to work"
+    },
+    {
+      "date": null,
+      "place": "dyea-beach",
+      "characters": [
+        "perrault",
+        "billee",
+        "joe",
+        "sol-leks",
+        "buck"
+      ],
+      "text": "Perrault adds Billee, Joe and Sol-leks; Sol-leks slashes Buck",
+      "weight": 2,
+      "quote": "the first knowledge he had of his indiscretion was when Sol-leks whirled upon him and slashed his shoulder to the bone for three inches up and down."
+    },
+    {
+      "date": null,
+      "place": "dyea-beach",
+      "characters": [
+        "buck",
+        "billee"
+      ],
+      "text": "Finding Billee under snow, Buck learns to sleep in a hole",
+      "weight": 2,
+      "quote": "Buck confidently selected a spot, and with much fuss and waste effort proceeded to dig a hole for himself."
+    },
+    {
+      "date": null,
+      "place": "lake-bennett",
+      "characters": [
+        "buck",
+        "francois",
+        "perrault",
+        "dave",
+        "sol-leks",
+        "spitz"
+      ],
+      "text": "The team crosses the Chilcoot Divide to Lake Bennett",
+      "weight": 2,
+      "quote": "They made good time down the chain of lakes which fills the craters of extinct volcanoes, and late that night pulled into the huge camp at the head of Lake Bennett"
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "buck",
+        "pike",
+        "dub",
+        "perrault"
+      ],
+      "text": "Buck steals bacon; Dub is punished for it",
+      "weight": 2,
+      "quote": "A great uproar was raised, but he was unsuspected; while Dub, an awkward blunderer who was always getting caught, was punished for Buck’s misdeed."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "buck"
+      ],
+      "text": "Ancestral instincts revive; Buck howls wolflike at the stars",
+      "weight": 2,
+      "quote": "And when, on the still cold nights, he pointed his nose at a star and howled long and wolflike, it was his ancestors, dead and dust, pointing nose at star and howling down through the centuries and through him."
+    }
+  ],
+  "states": [
+    {
+      "character": "curly",
+      "state": "dead",
+      "note": "Killed by huskies on Dyea beach"
+    },
+    {
+      "character": "buck",
+      "state": "injured",
+      "note": "Shoulder slashed to the bone by Sol-leks"
+    }
+  ],
+  "reveals": []
+}

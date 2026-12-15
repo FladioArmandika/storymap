@@ -1,0 +1,691 @@
+{
+  "chapter": 4,
+  "title": "Who has won to mastership",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Buck forces his way to lead dog, drives a record run to Skaguay, then hauls mail to Dawson; the dying Dave is shot.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "Chook",
+        "two devils"
+      ],
+      "blurb": "Southland dog, now masterful lead dog of the mail team",
+      "onPage": true
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [
+        "the dog-driver"
+      ],
+      "blurb": "Dog driver who prizes Buck, then leaves him for good",
+      "onPage": true
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [
+        "the courier"
+      ],
+      "blurb": "Courier who makes a record run, then leaves Buck's life",
+      "onPage": true
+    },
+    {
+      "id": "sol-leks",
+      "name": "Sol-leks",
+      "aliases": [],
+      "blurb": "Old husky, briefly set in Buck's and Dave's places",
+      "onPage": true
+    },
+    {
+      "id": "dave",
+      "name": "Dave",
+      "aliases": [],
+      "blurb": "Proud wheel-dog who sickens, insists on working, is shot",
+      "onPage": true
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [],
+      "blurb": "Loafer whom Buck shakes into pulling hard",
+      "onPage": true
+    },
+    {
+      "id": "joe",
+      "name": "Joe",
+      "aliases": [
+        "the sour one"
+      ],
+      "blurb": "Sour husky punished into order by Buck",
+      "onPage": true
+    },
+    {
+      "id": "billee",
+      "name": "Billee",
+      "aliases": [
+        "the good-natured"
+      ],
+      "blurb": "Good-natured husky who whimpers in his sleep",
+      "onPage": true
+    },
+    {
+      "id": "teek",
+      "name": "Teek",
+      "aliases": [],
+      "blurb": "Native husky added at the Rink Rapids",
+      "onPage": true
+    },
+    {
+      "id": "koona",
+      "name": "Koona",
+      "aliases": [],
+      "blurb": "Native husky added at the Rink Rapids",
+      "onPage": true
+    },
+    {
+      "id": "scotch-half-breed",
+      "name": "The Scotch half-breed",
+      "aliases": [
+        "the driver",
+        "the half-breed"
+      ],
+      "blurb": "Mail-train driver who takes Buck's team; shoots dying Dave",
+      "onPage": true
+    },
+    {
+      "id": "spitz",
+      "name": "Spitz",
+      "aliases": [],
+      "blurb": "Former lead dog, killed by Buck",
+      "onPage": false
+    },
+    {
+      "id": "man-in-red-sweater",
+      "name": "The man in the red sweater",
+      "aliases": [],
+      "blurb": "Seattle dog-breaker whose club Buck remembers",
+      "onPage": false
+    },
+    {
+      "id": "judge-miller",
+      "name": "Judge Miller",
+      "aliases": [],
+      "blurb": "Buck's former master in the Santa Clara Valley",
+      "onPage": false
+    },
+    {
+      "id": "curly",
+      "name": "Curly",
+      "aliases": [],
+      "blurb": "Newfoundland whose death Buck remembers",
+      "onPage": false
+    },
+    {
+      "id": "hairy-man",
+      "name": "The hairy man",
+      "aliases": [
+        "another and different man"
+      ],
+      "blurb": "Primitive man Buck sees in ancestral dreams by the fire",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "tahkeena-mouth",
+      "name": "Mouth of the Tahkeena",
+      "lat": 60.85,
+      "lon": -135.2,
+      "kind": "landmark"
+    },
+    {
+      "id": "rink-rapids",
+      "name": "Rink Rapids",
+      "lat": 62.36,
+      "lon": -136.37,
+      "kind": "landmark"
+    },
+    {
+      "id": "thirty-mile-river",
+      "name": "Thirty Mile River",
+      "lat": 61.5,
+      "lon": -134.95,
+      "kind": "landmark"
+    },
+    {
+      "id": "lake-le-barge",
+      "name": "Lake Le Barge",
+      "lat": 61.35,
+      "lon": -135.2,
+      "kind": "landmark"
+    },
+    {
+      "id": "white-horse-rapids",
+      "name": "White Horse Rapids",
+      "lat": 60.69,
+      "lon": -135.03,
+      "kind": "landmark"
+    },
+    {
+      "id": "marsh-lake",
+      "name": "Marsh Lake",
+      "lat": 60.5,
+      "lon": -134.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "tagish-lake",
+      "name": "Tagish Lake",
+      "lat": 60.3,
+      "lon": -134.25,
+      "kind": "landmark"
+    },
+    {
+      "id": "lake-bennett",
+      "name": "Camp at head of Lake Bennett",
+      "lat": 59.85,
+      "lon": -135,
+      "kind": "town"
+    },
+    {
+      "id": "white-pass",
+      "name": "White Pass",
+      "lat": 59.62,
+      "lon": -135.14,
+      "kind": "landmark"
+    },
+    {
+      "id": "skaguay",
+      "name": "Skaguay",
+      "lat": 59.458,
+      "lon": -135.31,
+      "kind": "town"
+    },
+    {
+      "id": "dawson",
+      "name": "Dawson",
+      "lat": 64.06,
+      "lon": -139.43,
+      "kind": "city"
+    },
+    {
+      "id": "cassiar-bar",
+      "name": "Cassiar Bar",
+      "lat": 61.55,
+      "lon": -134.98,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "francois",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "perrault",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "buck",
+      "place": "rink-rapids",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "teek",
+      "place": "rink-rapids",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "koona",
+      "place": "rink-rapids",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "buck",
+      "place": "thirty-mile-river",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "buck",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "buck",
+      "place": "white-horse-rapids",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "buck",
+      "place": "marsh-lake",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "buck",
+      "place": "tagish-lake",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "buck",
+      "place": "lake-bennett",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "buck",
+      "place": "white-pass",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "buck",
+      "place": "skaguay",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "francois",
+      "place": "skaguay",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "perrault",
+      "place": "skaguay",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "sol-leks",
+      "place": "skaguay",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "dave",
+      "place": "skaguay",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "pike",
+      "place": "skaguay",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "joe",
+      "place": "skaguay",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "billee",
+      "place": "skaguay",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "teek",
+      "place": "skaguay",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "koona",
+      "place": "skaguay",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "scotch-half-breed",
+      "place": "skaguay",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "buck",
+      "place": "dawson",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "scotch-half-breed",
+      "place": "dawson",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "sol-leks",
+      "place": "dawson",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "dave",
+      "place": "dawson",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "pike",
+      "place": "dawson",
+      "date": null,
+      "order": 29
+    },
+    {
+      "character": "joe",
+      "place": "dawson",
+      "date": null,
+      "order": 30
+    },
+    {
+      "character": "billee",
+      "place": "dawson",
+      "date": null,
+      "order": 31
+    },
+    {
+      "character": "teek",
+      "place": "dawson",
+      "date": null,
+      "order": 32
+    },
+    {
+      "character": "koona",
+      "place": "dawson",
+      "date": null,
+      "order": 33
+    },
+    {
+      "character": "buck",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 34
+    },
+    {
+      "character": "dave",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 35
+    },
+    {
+      "character": "sol-leks",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 36
+    },
+    {
+      "character": "scotch-half-breed",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 37
+    },
+    {
+      "character": "pike",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 38
+    },
+    {
+      "character": "joe",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 39
+    },
+    {
+      "character": "billee",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 40
+    },
+    {
+      "character": "teek",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 41
+    },
+    {
+      "character": "koona",
+      "place": "cassiar-bar",
+      "date": null,
+      "order": 42
+    }
+  ],
+  "relationships": [
+    {
+      "a": "buck",
+      "b": "sol-leks",
+      "type": "rival",
+      "note": "Buck drives Sol-leks from the lead position",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "francois",
+      "type": "servant",
+      "note": "Defies François, then leads; François weeps at parting",
+      "status": "changed"
+    },
+    {
+      "a": "buck",
+      "b": "perrault",
+      "type": "servant",
+      "note": "Leads Perrault's record run, then parted",
+      "status": "changed"
+    },
+    {
+      "a": "francois",
+      "b": "perrault",
+      "type": "colleague",
+      "note": "Partners on the record run; leave together",
+      "status": "ongoing"
+    },
+    {
+      "a": "buck",
+      "b": "pike",
+      "type": "mentor",
+      "note": "Buck shakes Pike out of loafing",
+      "status": "changed"
+    },
+    {
+      "a": "buck",
+      "b": "joe",
+      "type": "mentor",
+      "note": "Buck punishes Joe into order",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "teek",
+      "type": "mentor",
+      "note": "Buck swiftly breaks in new husky",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "koona",
+      "type": "mentor",
+      "note": "Buck swiftly breaks in new husky",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "scotch-half-breed",
+      "type": "servant",
+      "note": "New driver of Buck's mail team",
+      "status": "new"
+    },
+    {
+      "a": "dave",
+      "b": "scotch-half-breed",
+      "type": "servant",
+      "note": "Driver lets dying Dave pull, then shoots him",
+      "status": "new"
+    },
+    {
+      "a": "dave",
+      "b": "sol-leks",
+      "type": "rival",
+      "note": "Dying Dave fights Sol-leks for his wheel place",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "tahkeena-mouth",
+      "characters": [
+        "buck",
+        "sol-leks",
+        "francois"
+      ],
+      "text": "Buck drives Sol-leks from the lead and dodges François's club",
+      "weight": 2,
+      "quote": "Buck sprang upon Sol-leks in a fury, driving him back and standing in his place."
+    },
+    {
+      "date": null,
+      "place": "tahkeena-mouth",
+      "characters": [
+        "buck",
+        "francois",
+        "perrault"
+      ],
+      "text": "The men give in; Buck takes the lead of the team",
+      "weight": 3,
+      "quote": "François complied, whereupon Buck trotted in, laughing triumphantly, and swung around into position at the head of the team."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "buck",
+        "pike",
+        "joe"
+      ],
+      "text": "Buck disciplines Pike and Joe, restoring team solidarity",
+      "weight": 2,
+      "quote": "The first night in camp, Joe, the sour one, was punished roundly—a thing that Spitz had never succeeded in doing."
+    },
+    {
+      "date": null,
+      "place": "rink-rapids",
+      "characters": [
+        "buck",
+        "teek",
+        "koona",
+        "francois"
+      ],
+      "text": "Teek and Koona join; Buck breaks them in quickly",
+      "weight": 1,
+      "quote": "At the Rink Rapids two native huskies, Teek and Koona, were added; and the celerity with which Buck broke them in took away François’s breath."
+    },
+    {
+      "date": null,
+      "place": "skaguay",
+      "characters": [
+        "buck",
+        "francois",
+        "perrault"
+      ],
+      "text": "Record fourteen-day run ends at Skaguay",
+      "weight": 2,
+      "quote": "It was a record run. Each day for fourteen days they had averaged forty miles."
+    },
+    {
+      "date": null,
+      "place": "skaguay",
+      "characters": [
+        "buck",
+        "francois",
+        "perrault",
+        "scotch-half-breed"
+      ],
+      "text": "François and Perrault leave; Scotch half-breed takes the team",
+      "weight": 3,
+      "quote": "And that was the last of François and Perrault. Like other men, they passed out of Buck’s life for good."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "buck",
+        "hairy-man"
+      ],
+      "text": "By the fire Buck dreams of a primitive hairy man",
+      "weight": 2,
+      "quote": "This other man was shorter of leg and longer of arm, with muscles that were stringy and knotty rather than rounded and swelling."
+    },
+    {
+      "date": null,
+      "place": "cassiar-bar",
+      "characters": [
+        "dave",
+        "sol-leks",
+        "scotch-half-breed"
+      ],
+      "text": "Sick Dave bites through Sol-leks's traces to reclaim his place",
+      "weight": 2,
+      "quote": "Dave had bitten through both of Sol-leks’s traces, and was standing directly in front of the sled in his proper place."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "dave",
+        "scotch-half-breed",
+        "buck"
+      ],
+      "text": "Dave collapses and the driver shoots him",
+      "weight": 3,
+      "quote": "The Scotch half-breed slowly retraced his steps to the camp they had left. The men ceased talking. A revolver-shot rang out."
+    }
+  ],
+  "states": [
+    {
+      "character": "buck",
+      "state": "alive",
+      "note": "Recovered from Spitz fight wounds"
+    },
+    {
+      "character": "dave",
+      "state": "dead",
+      "note": "Shot by the driver after collapsing"
+    },
+    {
+      "character": "joe",
+      "state": "alive",
+      "note": "Working in the team again"
+    },
+    {
+      "character": "billee",
+      "state": "alive",
+      "note": "Working in the team again"
+    }
+  ],
+  "reveals": []
+}

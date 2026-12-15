@@ -1,0 +1,40 @@
+{
+  "title": "The Call of the Wild",
+  "author": "Jack London",
+  "year": 1903,
+  "gutenberg": 215,
+  "blurb": "Buck, a big, pampered dog on a California estate, is stolen and sold north to the Klondike gold rush, where he must learn the law of club and fang.",
+  "cast": {
+    "buck": {
+      "color": "#d4a55a",
+      "short": "Buck"
+    },
+    "spitz": {
+      "color": "#c8323c"
+    },
+    "francois": {
+      "color": "#8fa8d8",
+      "short": "François"
+    },
+    "perrault": {
+      "color": "#7fb8a4",
+      "short": "Perrault"
+    },
+    "john-thornton": {
+      "color": "#e7a1b0",
+      "short": "Thornton"
+    },
+    "hal": {
+      "color": "#e0884a",
+      "short": "Hal"
+    },
+    "dave": {
+      "color": "#a39684",
+      "short": "Dave"
+    },
+    "sol-leks": {
+      "color": "#a9c46c",
+      "short": "Sol-leks"
+    }
+  }
+}

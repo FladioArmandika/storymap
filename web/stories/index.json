@@ -14,11 +14,25 @@
     "chapters": 37
   },
   {
+    "slug": "call-of-the-wild",
+    "title": "The Call of the Wild",
+    "author": "Jack London",
+    "year": 1903,
+    "chapters": 7
+  },
+  {
     "slug": "dracula",
     "title": "Dracula",
     "author": "Bram Stoker",
     "year": 1897,
     "chapters": 27
+  },
+  {
+    "slug": "great-gatsby",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "year": 1925,
+    "chapters": 9
   },
   {
     "slug": "jekyll-hyde",

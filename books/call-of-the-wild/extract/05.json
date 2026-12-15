@@ -1,0 +1,596 @@
+{
+  "chapter": 5,
+  "title": "The toil of trace and trail",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Worn-out, Buck's team is sold to inept Hal, Charles and Mercedes; John Thornton saves Buck before the others crash through Yukon ice.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "the dominant primordial beast"
+      ],
+      "blurb": "Starved lead dog, saved from death by John Thornton",
+      "onPage": true
+    },
+    {
+      "id": "hal",
+      "name": "Hal",
+      "aliases": [
+        "her brother"
+      ],
+      "blurb": "Callow young American who buys and brutalizes Buck's team",
+      "onPage": true
+    },
+    {
+      "id": "charles",
+      "name": "Charles",
+      "aliases": [
+        "brother-in-law",
+        "her husband"
+      ],
+      "blurb": "Weak-eyed middle-aged American, Mercedes's husband",
+      "onPage": true
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "aliases": [
+        "the woman"
+      ],
+      "blurb": "Charles's wife and Hal's sister; pampered, rides the sled",
+      "onPage": true
+    },
+    {
+      "id": "john-thornton",
+      "name": "John Thornton",
+      "aliases": [
+        "Thornton"
+      ],
+      "blurb": "Camper at White River mouth who rescues Buck from Hal",
+      "onPage": true
+    },
+    {
+      "id": "scotch-half-breed",
+      "name": "The Scotch half-breed",
+      "aliases": [
+        "the driver"
+      ],
+      "blurb": "Mail driver who sells off the worn-out team at Skaguay",
+      "onPage": true
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [
+        "the malingerer"
+      ],
+      "blurb": "Now truly lame; leads the team onto the rotten ice",
+      "onPage": true
+    },
+    {
+      "id": "sol-leks",
+      "name": "Sol-leks",
+      "aliases": [
+        "the one-eyed"
+      ],
+      "blurb": "Faithful old husky, lost through the ice",
+      "onPage": true
+    },
+    {
+      "id": "joe",
+      "name": "Joe",
+      "aliases": [],
+      "blurb": "Husky too far gone to be malignant; lost through the ice",
+      "onPage": true
+    },
+    {
+      "id": "teek",
+      "name": "Teek",
+      "aliases": [],
+      "blurb": "Fresher husky beaten most; lost through the ice",
+      "onPage": true
+    },
+    {
+      "id": "dub",
+      "name": "Dub",
+      "aliases": [
+        "poor blundering thief"
+      ],
+      "blurb": "Faithful blunderer, shot by Hal for his bad shoulder",
+      "onPage": true
+    },
+    {
+      "id": "billee",
+      "name": "Billee",
+      "aliases": [
+        "the good-natured"
+      ],
+      "blurb": "Good-natured husky killed by Hal with an axe",
+      "onPage": true
+    },
+    {
+      "id": "koona",
+      "name": "Koona",
+      "aliases": [],
+      "blurb": "Rink Rapids husky who dies on the trail",
+      "onPage": true
+    },
+    {
+      "id": "outside-dogs",
+      "name": "The Outside dogs",
+      "aliases": [
+        "newcomers",
+        "the Outsides"
+      ],
+      "blurb": "Six southern dogs added at Skaguay; all starve",
+      "onPage": true
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [],
+      "blurb": "Former courier, gone from Buck's life",
+      "onPage": false
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [],
+      "blurb": "Former driver, gone from Buck's life",
+      "onPage": false
+    },
+    {
+      "id": "man-in-red-sweater",
+      "name": "The man in the red sweater",
+      "aliases": [],
+      "blurb": "Seattle dog-breaker who proved Buck's heart unbreakable",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "skaguay",
+      "name": "Skaguay",
+      "lat": 59.458,
+      "lon": -135.31,
+      "kind": "town"
+    },
+    {
+      "id": "five-fingers",
+      "name": "Five Fingers",
+      "lat": 62.27,
+      "lon": -136.35,
+      "kind": "landmark"
+    },
+    {
+      "id": "white-river-camp",
+      "name": "John Thornton's camp, mouth of White River",
+      "lat": 63.18,
+      "lon": -139.52,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "skaguay",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "scotch-half-breed",
+      "place": "skaguay",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "pike",
+      "place": "skaguay",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "sol-leks",
+      "place": "skaguay",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "dub",
+      "place": "skaguay",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "joe",
+      "place": "skaguay",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "billee",
+      "place": "skaguay",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "koona",
+      "place": "skaguay",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "teek",
+      "place": "skaguay",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "hal",
+      "place": "skaguay",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "charles",
+      "place": "skaguay",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "mercedes",
+      "place": "skaguay",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "outside-dogs",
+      "place": "skaguay",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "buck",
+      "place": "five-fingers",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "hal",
+      "place": "five-fingers",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "charles",
+      "place": "five-fingers",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "mercedes",
+      "place": "five-fingers",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "billee",
+      "place": "five-fingers",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "koona",
+      "place": "five-fingers",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "pike",
+      "place": "five-fingers",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "sol-leks",
+      "place": "five-fingers",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "joe",
+      "place": "five-fingers",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "teek",
+      "place": "five-fingers",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "john-thornton",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "buck",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "hal",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "charles",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "mercedes",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "pike",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 29
+    },
+    {
+      "character": "sol-leks",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 30
+    },
+    {
+      "character": "joe",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 31
+    },
+    {
+      "character": "teek",
+      "place": "white-river-camp",
+      "date": null,
+      "order": 32
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles",
+      "b": "mercedes",
+      "type": "married",
+      "note": "Husband and wife, constantly quarrelling",
+      "status": "new"
+    },
+    {
+      "a": "hal",
+      "b": "mercedes",
+      "type": "family",
+      "note": "Brother and sister",
+      "status": "new"
+    },
+    {
+      "a": "hal",
+      "b": "charles",
+      "type": "family",
+      "note": "Brothers-in-law who wrangle endlessly",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "hal",
+      "type": "servant",
+      "note": "Hal buys and cruelly drives Buck",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "scotch-half-breed",
+      "type": "servant",
+      "note": "Mail driver sells Buck off",
+      "status": "changed"
+    },
+    {
+      "a": "john-thornton",
+      "b": "hal",
+      "type": "enemy",
+      "note": "Thornton beats Hal off Buck",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "john-thornton",
+      "type": "friend",
+      "note": "Thornton saves Buck; Buck licks his hand",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "skaguay",
+      "characters": [
+        "buck",
+        "scotch-half-breed"
+      ],
+      "text": "Exhausted mail team reaches Skaguay after thirty days",
+      "weight": 2,
+      "quote": "Thirty days from the time it left Dawson, the Salt Water Mail, with Buck and his mates at the fore, arrived at Skaguay."
+    },
+    {
+      "date": null,
+      "place": "skaguay",
+      "characters": [
+        "hal",
+        "charles",
+        "buck"
+      ],
+      "text": "Hal and Charles buy the worn-out team cheaply",
+      "weight": 3,
+      "quote": "Then, on the morning of the fourth day, two men from the States came along and bought them, harness and all, for a song."
+    },
+    {
+      "date": null,
+      "place": "skaguay",
+      "characters": [
+        "hal",
+        "buck",
+        "mercedes",
+        "charles"
+      ],
+      "text": "Overloaded sled capsizes; team bolts through Skaguay",
+      "weight": 2,
+      "quote": "As they swung on the turn the sled went over, spilling half its load through the loose lashings."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "hal",
+        "dub",
+        "outside-dogs"
+      ],
+      "text": "Dub shot by Hal; the Outside dogs starve to death",
+      "weight": 2,
+      "quote": "His wrenched shoulder-blade, untreated and unrested, went from bad to worse, till finally Hal shot him with the big Colt’s revolver."
+    },
+    {
+      "date": null,
+      "place": "five-fingers",
+      "characters": [
+        "hal"
+      ],
+      "text": "Dog-food runs out; Hal trades revolver for frozen horse-hide",
+      "weight": 1,
+      "quote": "At the Five Fingers the dog-food gave out, and a toothless old squaw offered to trade them a few pounds of frozen horse-hide for the Colt’s revolver that kept the big hunting-knife company at Hal’s hip."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "hal",
+        "billee",
+        "koona"
+      ],
+      "text": "Hal kills fallen Billee with an axe; Koona dies next",
+      "weight": 2,
+      "quote": "Hal had traded off his revolver, so he took the axe and knocked Billee on the head as he lay in the traces, then cut the carcass out of the harness and dragged it to one side."
+    },
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "john-thornton",
+        "hal",
+        "buck",
+        "mercedes"
+      ],
+      "text": "Thornton stops Hal clubbing Buck and cuts Buck's traces",
+      "weight": 3,
+      "quote": "If you strike that dog again, I’ll kill you,” he at last managed to say in a choking voice."
+    },
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "hal",
+        "charles",
+        "mercedes",
+        "pike",
+        "sol-leks",
+        "joe",
+        "teek"
+      ],
+      "text": "Sled breaks through rotten ice; people and dogs vanish",
+      "weight": 3,
+      "quote": "They saw Charles turn and make one step to run back, and then a whole section of ice give way and dogs and humans disappear."
+    },
+    {
+      "date": null,
+      "place": "white-river-camp",
+      "characters": [
+        "john-thornton",
+        "buck"
+      ],
+      "text": "Thornton pities Buck, who licks his hand",
+      "weight": 2,
+      "quote": "You poor devil,” said John Thornton, and Buck licked his hand."
+    }
+  ],
+  "states": [
+    {
+      "character": "dub",
+      "state": "dead",
+      "note": "Shot by Hal for untreated shoulder"
+    },
+    {
+      "character": "outside-dogs",
+      "state": "dead",
+      "note": "All six starved on the trail"
+    },
+    {
+      "character": "billee",
+      "state": "dead",
+      "note": "Killed by Hal with an axe"
+    },
+    {
+      "character": "koona",
+      "state": "dead",
+      "note": "Died on the trail"
+    },
+    {
+      "character": "buck",
+      "state": "injured",
+      "note": "Beaten and starving, rescued by Thornton"
+    },
+    {
+      "character": "hal",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "charles",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "mercedes",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "pike",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "sol-leks",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "joe",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    },
+    {
+      "character": "teek",
+      "state": "dead",
+      "note": "Fell through Yukon ice"
+    }
+  ],
+  "reveals": []
+}

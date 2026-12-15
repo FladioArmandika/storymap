@@ -1,0 +1,655 @@
+{
+  "chapter": 3,
+  "title": "The dominant primordial beast",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On the trail to Dawson and back, Buck's rivalry with Spitz grows into open revolt, ending when Buck kills Spitz after a rabbit chase.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "strange Southland dog",
+        "the dominant primordial beast"
+      ],
+      "blurb": "Southland sled dog who rebels against Spitz and kills him",
+      "onPage": true
+    },
+    {
+      "id": "spitz",
+      "name": "Spitz",
+      "aliases": [
+        "big white dog",
+        "lead-dog"
+      ],
+      "blurb": "Lead dog and practised fighter, killed by Buck",
+      "onPage": true
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [
+        "the dog-driver"
+      ],
+      "blurb": "Dog driver who cares for Buck's feet and kills mad Dolly",
+      "onPage": true
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [
+        "the courier"
+      ],
+      "blurb": "Fearless government courier racing to and from Dawson",
+      "onPage": true
+    },
+    {
+      "id": "dave",
+      "name": "Dave",
+      "aliases": [],
+      "blurb": "Proud wheel-dog, unaffected by the team's revolt",
+      "onPage": true
+    },
+    {
+      "id": "sol-leks",
+      "name": "Sol-leks",
+      "aliases": [],
+      "blurb": "Old husky who stays loyal to his work",
+      "onPage": true
+    },
+    {
+      "id": "billee",
+      "name": "Billee",
+      "aliases": [],
+      "blurb": "Good-natured husky, ear torn in the raid",
+      "onPage": true
+    },
+    {
+      "id": "joe",
+      "name": "Joe",
+      "aliases": [],
+      "blurb": "Fierce husky who lost an eye in the raid",
+      "onPage": true
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [
+        "the malingerer"
+      ],
+      "blurb": "Shirking team dog protected by Buck against Spitz",
+      "onPage": true
+    },
+    {
+      "id": "dub",
+      "name": "Dub",
+      "aliases": [],
+      "blurb": "Blundering team dog, injured hind leg; starts the rabbit chase",
+      "onPage": true
+    },
+    {
+      "id": "dolly",
+      "name": "Dolly",
+      "aliases": [
+        "mad Dolly"
+      ],
+      "blurb": "Husky added at Dyea; went mad and was killed",
+      "onPage": true
+    },
+    {
+      "id": "starving-huskies",
+      "name": "The starving huskies",
+      "aliases": [
+        "famished brutes",
+        "marauders"
+      ],
+      "blurb": "Pack of famished huskies that raid the Lake Le Barge camp",
+      "onPage": true
+    },
+    {
+      "id": "man-in-red-sweater",
+      "name": "The man in the red sweater",
+      "aliases": [],
+      "blurb": "Seattle dog-breaker whose club taught Buck patience",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "lake-le-barge",
+      "name": "Lake Le Barge",
+      "lat": 61.35,
+      "lon": -135.2,
+      "kind": "landmark"
+    },
+    {
+      "id": "thirty-mile-river",
+      "name": "Thirty Mile River",
+      "lat": 61.5,
+      "lon": -134.95,
+      "kind": "landmark"
+    },
+    {
+      "id": "hootalinqua",
+      "name": "Hootalinqua",
+      "lat": 61.58,
+      "lon": -134.9,
+      "kind": "town"
+    },
+    {
+      "id": "big-salmon",
+      "name": "Big Salmon",
+      "lat": 61.87,
+      "lon": -134.9,
+      "kind": "town"
+    },
+    {
+      "id": "little-salmon",
+      "name": "Little Salmon",
+      "lat": 62.2,
+      "lon": -134.65,
+      "kind": "town"
+    },
+    {
+      "id": "five-fingers",
+      "name": "Five Fingers",
+      "lat": 62.27,
+      "lon": -136.35,
+      "kind": "landmark"
+    },
+    {
+      "id": "pelly",
+      "name": "The Pelly",
+      "lat": 62.8,
+      "lon": -137.38,
+      "kind": "landmark"
+    },
+    {
+      "id": "dawson",
+      "name": "Dawson",
+      "lat": 64.06,
+      "lon": -139.43,
+      "kind": "city"
+    },
+    {
+      "id": "sixty-mile",
+      "name": "Sixty Mile",
+      "lat": 63.55,
+      "lon": -139.65,
+      "kind": "town"
+    },
+    {
+      "id": "tahkeena-mouth",
+      "name": "Mouth of the Tahkeena",
+      "lat": 60.85,
+      "lon": -135.2,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "spitz",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "francois",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "perrault",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "dave",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "sol-leks",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "billee",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "joe",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "pike",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "dub",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "dolly",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "starving-huskies",
+      "place": "lake-le-barge",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "buck",
+      "place": "thirty-mile-river",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "perrault",
+      "place": "thirty-mile-river",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "francois",
+      "place": "thirty-mile-river",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "spitz",
+      "place": "thirty-mile-river",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "buck",
+      "place": "hootalinqua",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "buck",
+      "place": "big-salmon",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "buck",
+      "place": "little-salmon",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "buck",
+      "place": "five-fingers",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "buck",
+      "place": "pelly",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "dolly",
+      "place": "pelly",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "francois",
+      "place": "pelly",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "spitz",
+      "place": "pelly",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "perrault",
+      "place": "pelly",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "buck",
+      "place": "dawson",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "spitz",
+      "place": "dawson",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "francois",
+      "place": "dawson",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "perrault",
+      "place": "dawson",
+      "date": null,
+      "order": 29
+    },
+    {
+      "character": "dave",
+      "place": "dawson",
+      "date": null,
+      "order": 30
+    },
+    {
+      "character": "sol-leks",
+      "place": "dawson",
+      "date": null,
+      "order": 31
+    },
+    {
+      "character": "billee",
+      "place": "dawson",
+      "date": null,
+      "order": 32
+    },
+    {
+      "character": "joe",
+      "place": "dawson",
+      "date": null,
+      "order": 33
+    },
+    {
+      "character": "pike",
+      "place": "dawson",
+      "date": null,
+      "order": 34
+    },
+    {
+      "character": "dub",
+      "place": "dawson",
+      "date": null,
+      "order": 35
+    },
+    {
+      "character": "buck",
+      "place": "sixty-mile",
+      "date": null,
+      "order": 36
+    },
+    {
+      "character": "buck",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 37
+    },
+    {
+      "character": "spitz",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 38
+    },
+    {
+      "character": "francois",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 39
+    },
+    {
+      "character": "perrault",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 40
+    },
+    {
+      "character": "dave",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 41
+    },
+    {
+      "character": "sol-leks",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 42
+    },
+    {
+      "character": "billee",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 43
+    },
+    {
+      "character": "joe",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 44
+    },
+    {
+      "character": "pike",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 45
+    },
+    {
+      "character": "dub",
+      "place": "tahkeena-mouth",
+      "date": null,
+      "order": 46
+    }
+  ],
+  "relationships": [
+    {
+      "a": "buck",
+      "b": "spitz",
+      "type": "rival",
+      "note": "Open war for leadership; Buck kills Spitz",
+      "status": "changed"
+    },
+    {
+      "a": "buck",
+      "b": "francois",
+      "type": "ally",
+      "note": "François makes Buck moccasins, saves him from Dolly",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "pike",
+      "type": "ally",
+      "note": "Buck shields Pike from Spitz's punishment",
+      "status": "new"
+    },
+    {
+      "a": "perrault",
+      "b": "francois",
+      "type": "colleague",
+      "note": "Courier and driver on the Dawson run",
+      "status": "ongoing"
+    },
+    {
+      "a": "spitz",
+      "b": "francois",
+      "type": "ally",
+      "note": "François backs Spitz's discipline with the whip",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lake-le-barge",
+      "characters": [
+        "buck",
+        "spitz",
+        "francois"
+      ],
+      "text": "Buck attacks Spitz for stealing his sleeping nest",
+      "weight": 2,
+      "quote": "Till now Buck had avoided trouble with his enemy, but this was too much. The beast in him roared."
+    },
+    {
+      "date": null,
+      "place": "lake-le-barge",
+      "characters": [
+        "starving-huskies",
+        "buck",
+        "spitz",
+        "perrault",
+        "francois",
+        "dave",
+        "sol-leks",
+        "joe",
+        "pike",
+        "billee",
+        "dub",
+        "dolly"
+      ],
+      "text": "Starving huskies raid camp, wound the team and eat half the grub",
+      "weight": 3,
+      "quote": "The camp was suddenly discovered to be alive with skulking furry forms,—starving huskies, four or five score of them, who had scented the camp from some Indian village."
+    },
+    {
+      "date": null,
+      "place": "thirty-mile-river",
+      "characters": [
+        "perrault",
+        "francois",
+        "buck",
+        "dave",
+        "spitz"
+      ],
+      "text": "Perilous six-day crossing of the open Thirty Mile River",
+      "weight": 2,
+      "quote": "Six days of exhausting toil were required to cover those thirty terrible miles."
+    },
+    {
+      "date": null,
+      "place": "five-fingers",
+      "characters": [
+        "francois",
+        "buck"
+      ],
+      "text": "François makes moccasins for Buck's sore feet",
+      "weight": 1,
+      "quote": "Also, the dog-driver rubbed Buck’s feet for half an hour each night after supper, and sacrificed the tops of his own moccasins to make four moccasins for Buck."
+    },
+    {
+      "date": null,
+      "place": "pelly",
+      "characters": [
+        "dolly",
+        "buck",
+        "francois",
+        "spitz"
+      ],
+      "text": "Dolly goes mad and chases Buck; François kills her with an axe",
+      "weight": 2,
+      "quote": "The dog-driver held the axe poised in his hand, and as Buck shot past him the axe crashed down upon mad Dolly’s head."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "buck",
+        "spitz",
+        "pike",
+        "francois"
+      ],
+      "text": "Buck openly defies Spitz by shielding Pike from punishment",
+      "weight": 2,
+      "quote": "But when he was at last unearthed, and Spitz flew at him to punish him, Buck flew, with equal rage, in between."
+    },
+    {
+      "date": null,
+      "place": "dawson",
+      "characters": [
+        "buck",
+        "spitz",
+        "perrault",
+        "francois"
+      ],
+      "text": "Team reaches Dawson, rests a week, then heads back toward Dyea",
+      "weight": 2,
+      "quote": "But the opportunity did not present itself, and they pulled into Dawson one dreary afternoon with the great fight still to come."
+    },
+    {
+      "date": null,
+      "place": "tahkeena-mouth",
+      "characters": [
+        "buck",
+        "spitz",
+        "dub"
+      ],
+      "text": "During a rabbit chase, Spitz cuts across and kills the rabbit",
+      "weight": 2,
+      "quote": "It was Spitz. The rabbit could not turn, and as the white teeth broke its back in mid air it shrieked as loudly as a stricken man may shriek."
+    },
+    {
+      "date": null,
+      "place": "tahkeena-mouth",
+      "characters": [
+        "buck",
+        "spitz"
+      ],
+      "text": "Buck breaks Spitz's forelegs; the waiting pack finishes Spitz",
+      "weight": 3,
+      "quote": "The dark circle became a dot on the moon-flooded snow as Spitz disappeared from view."
+    }
+  ],
+  "states": [
+    {
+      "character": "dolly",
+      "state": "dead",
+      "note": "Went mad; killed by François's axe"
+    },
+    {
+      "character": "spitz",
+      "state": "dead",
+      "note": "Beaten by Buck, finished by the circling pack"
+    },
+    {
+      "character": "joe",
+      "state": "injured",
+      "note": "Lost an eye in the husky raid"
+    },
+    {
+      "character": "dub",
+      "state": "injured",
+      "note": "Hind leg badly injured in raid"
+    },
+    {
+      "character": "billee",
+      "state": "injured",
+      "note": "Ear chewed to ribbons in raid"
+    }
+  ],
+  "reveals": []
+}

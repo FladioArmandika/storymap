@@ -1,0 +1,501 @@
+{
+  "chapter": 1,
+  "title": "Into the primitive",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Buck is stolen from Judge Miller's California estate, broken by a club in Seattle, sold to Perrault, and shipped north to snow.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "red-eyed devil"
+      ],
+      "blurb": "Big St. Bernard–shepherd dog, stolen from California and sold north",
+      "onPage": true
+    },
+    {
+      "id": "judge-miller",
+      "name": "Judge Miller",
+      "aliases": [
+        "the Judge"
+      ],
+      "blurb": "Wealthy Santa Clara Valley owner of Buck's home",
+      "onPage": false
+    },
+    {
+      "id": "manuel",
+      "name": "Manuel",
+      "aliases": [],
+      "blurb": "Gardener's helper with gambling debts who sells Buck",
+      "onPage": true
+    },
+    {
+      "id": "kidnapper",
+      "name": "The stranger",
+      "aliases": [
+        "the kidnapper",
+        "the man"
+      ],
+      "blurb": "Man who buys Buck from Manuel and takes him to San Francisco",
+      "onPage": true
+    },
+    {
+      "id": "saloon-keeper",
+      "name": "The saloon-keeper",
+      "aliases": [],
+      "blurb": "San Francisco waterfront saloon-keeper who ships Buck north",
+      "onPage": true
+    },
+    {
+      "id": "man-in-red-sweater",
+      "name": "The man in the red sweater",
+      "aliases": [],
+      "blurb": "Seattle dog-breaker who beats Buck into submission with a club",
+      "onPage": true
+    },
+    {
+      "id": "perrault",
+      "name": "Perrault",
+      "aliases": [
+        "little weazened man"
+      ],
+      "blurb": "French-Canadian courier buying dogs for the Canadian Government",
+      "onPage": true
+    },
+    {
+      "id": "francois",
+      "name": "François",
+      "aliases": [
+        "black-faced giant",
+        "the half-breed"
+      ],
+      "blurb": "French-Canadian half-breed dog driver working with Perrault",
+      "onPage": true
+    },
+    {
+      "id": "curly",
+      "name": "Curly",
+      "aliases": [],
+      "blurb": "Good-natured Newfoundland bought along with Buck",
+      "onPage": true
+    },
+    {
+      "id": "spitz",
+      "name": "Snow-white dog from Spitzbergen",
+      "aliases": [
+        "big, snow-white fellow"
+      ],
+      "blurb": "Treacherously friendly white dog who steals Buck's food",
+      "onPage": true
+    },
+    {
+      "id": "dave",
+      "name": "Dave",
+      "aliases": [],
+      "blurb": "Gloomy, morose dog who wants to be left alone",
+      "onPage": true
+    },
+    {
+      "id": "elmo",
+      "name": "Elmo",
+      "aliases": [],
+      "blurb": "Buck's father, a huge St. Bernard, the Judge's companion",
+      "onPage": false
+    },
+    {
+      "id": "shep",
+      "name": "Shep",
+      "aliases": [],
+      "blurb": "Buck's mother, a Scotch shepherd dog",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "judge-millers-place",
+      "name": "Judge Miller's place",
+      "lat": 37.35,
+      "lon": -121.95,
+      "kind": "building"
+    },
+    {
+      "id": "college-park",
+      "name": "College Park flag station",
+      "lat": 37.343,
+      "lon": -121.918,
+      "kind": "building"
+    },
+    {
+      "id": "baggage-car",
+      "name": "Baggage car",
+      "lat": 37.6,
+      "lon": -122.2,
+      "kind": "vehicle"
+    },
+    {
+      "id": "sf-saloon",
+      "name": "Saloon shed, San Francisco waterfront",
+      "lat": 37.795,
+      "lon": -122.393,
+      "kind": "building"
+    },
+    {
+      "id": "express-car",
+      "name": "Express car",
+      "lat": 42.5,
+      "lon": -122.8,
+      "kind": "vehicle"
+    },
+    {
+      "id": "seattle-yard",
+      "name": "Red sweater man's yard, Seattle",
+      "lat": 47.603,
+      "lon": -122.335,
+      "kind": "building"
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal",
+      "lat": 54,
+      "lon": -131,
+      "kind": "ship"
+    },
+    {
+      "id": "queen-charlotte-sound",
+      "name": "Queen Charlotte Sound",
+      "lat": 51.4,
+      "lon": -128.5,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "judge-millers-place",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "manuel",
+      "place": "judge-millers-place",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "buck",
+      "place": "college-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "manuel",
+      "place": "college-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kidnapper",
+      "place": "college-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "buck",
+      "place": "baggage-car",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "kidnapper",
+      "place": "baggage-car",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "buck",
+      "place": "sf-saloon",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "kidnapper",
+      "place": "sf-saloon",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "saloon-keeper",
+      "place": "sf-saloon",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "buck",
+      "place": "express-car",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "buck",
+      "place": "seattle-yard",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "man-in-red-sweater",
+      "place": "seattle-yard",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "curly",
+      "place": "seattle-yard",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "perrault",
+      "place": "seattle-yard",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "buck",
+      "place": "narwhal",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "curly",
+      "place": "narwhal",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "perrault",
+      "place": "narwhal",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "francois",
+      "place": "narwhal",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "spitz",
+      "place": "narwhal",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "dave",
+      "place": "narwhal",
+      "date": null,
+      "order": 21
+    }
+  ],
+  "relationships": [
+    {
+      "a": "judge-miller",
+      "b": "buck",
+      "type": "friend",
+      "note": "Buck's beloved master and home",
+      "status": "new"
+    },
+    {
+      "a": "manuel",
+      "b": "judge-miller",
+      "type": "servant",
+      "note": "Gardener's helper on the Judge's estate",
+      "status": "new"
+    },
+    {
+      "a": "manuel",
+      "b": "buck",
+      "type": "enemy",
+      "note": "Betrays and sells Buck for gambling money",
+      "status": "new"
+    },
+    {
+      "a": "kidnapper",
+      "b": "buck",
+      "type": "enemy",
+      "note": "Chokes Buck; Buck mangles his hand",
+      "status": "new"
+    },
+    {
+      "a": "man-in-red-sweater",
+      "b": "buck",
+      "type": "enemy",
+      "note": "Clubs Buck into submission; teaches law of club",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "perrault",
+      "type": "servant",
+      "note": "Perrault buys Buck for government despatches",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "francois",
+      "type": "servant",
+      "note": "Buck comes to respect François's fairness",
+      "status": "new"
+    },
+    {
+      "a": "perrault",
+      "b": "francois",
+      "type": "colleague",
+      "note": "Partners handling dogs for the despatches",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "curly",
+      "type": "ally",
+      "note": "Sold and shipped north together",
+      "status": "new"
+    },
+    {
+      "a": "spitz",
+      "b": "buck",
+      "type": "rival",
+      "note": "Steals Buck's food at first meal",
+      "status": "new"
+    },
+    {
+      "a": "elmo",
+      "b": "buck",
+      "type": "family",
+      "note": "Buck's father",
+      "status": "new"
+    },
+    {
+      "a": "shep",
+      "b": "buck",
+      "type": "family",
+      "note": "Buck's mother",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "college-park",
+      "characters": [
+        "manuel",
+        "kidnapper",
+        "buck"
+      ],
+      "text": "Manuel secretly sells Buck to a stranger at College Park",
+      "weight": 3,
+      "quote": "This man talked with Manuel, and money chinked between them."
+    },
+    {
+      "date": null,
+      "place": "college-park",
+      "characters": [
+        "kidnapper",
+        "buck",
+        "manuel"
+      ],
+      "text": "Stranger chokes Buck senseless with a rope and loads him on train",
+      "weight": 2,
+      "quote": "But his strength ebbed, his eyes glazed, and he knew nothing when the train was flagged and the two men threw him into the baggage car."
+    },
+    {
+      "date": null,
+      "place": "baggage-car",
+      "characters": [
+        "buck",
+        "kidnapper"
+      ],
+      "text": "Buck wakes and mangles the kidnapper's hand",
+      "weight": 2,
+      "quote": "His jaws closed on the hand, nor did they relax till his senses were choked out of him once more."
+    },
+    {
+      "date": null,
+      "place": "sf-saloon",
+      "characters": [
+        "buck",
+        "kidnapper",
+        "saloon-keeper"
+      ],
+      "text": "Collar filed off; Buck caged in a crate at the saloon",
+      "weight": 2,
+      "quote": "Then the rope was removed, and he was flung into a cagelike crate."
+    },
+    {
+      "date": null,
+      "place": "express-car",
+      "characters": [
+        "buck"
+      ],
+      "text": "Buck rides two days north without food or water, raging",
+      "weight": 1,
+      "quote": "For two days and nights this express car was dragged along at the tail of shrieking locomotives; and for two days and nights Buck neither ate nor drank."
+    },
+    {
+      "date": null,
+      "place": "seattle-yard",
+      "characters": [
+        "buck",
+        "man-in-red-sweater"
+      ],
+      "text": "Man in red sweater clubs Buck senseless; Buck learns law of club",
+      "weight": 3,
+      "quote": "The man struck the shrewd blow he had purposely withheld for so long, and Buck crumpled up and went down, knocked utterly senseless."
+    },
+    {
+      "date": null,
+      "place": "seattle-yard",
+      "characters": [
+        "perrault",
+        "man-in-red-sweater",
+        "buck",
+        "curly"
+      ],
+      "text": "Perrault buys Buck and Curly for government despatch work",
+      "weight": 3,
+      "quote": "Three hundred, and a present at that,” was the prompt reply of the man in the red sweater."
+    },
+    {
+      "date": null,
+      "place": "narwhal",
+      "characters": [
+        "spitz",
+        "buck",
+        "francois"
+      ],
+      "text": "White dog steals Buck's food; François whips the thief",
+      "weight": 2,
+      "quote": "As Buck sprang to punish him, the lash of François’s whip sang through the air, reaching the culprit first; and nothing remained to Buck but to recover the bone."
+    },
+    {
+      "date": null,
+      "place": "narwhal",
+      "characters": [
+        "buck",
+        "francois"
+      ],
+      "text": "Ship lands in the North; Buck meets his first snow",
+      "weight": 2,
+      "quote": "The onlookers laughed uproariously, and he felt ashamed, he knew not why, for it was his first snow."
+    }
+  ],
+  "states": [
+    {
+      "character": "kidnapper",
+      "state": "injured",
+      "note": "Hand mangled by Buck's bite"
+    }
+  ],
+  "reveals": []
+}

@@ -1,0 +1,543 @@
+{
+  "chapter": 7,
+  "title": "The sounding of the call",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Thornton's party finds gold in the East. Buck runs with a wolf, and Yeehats kill Thornton. Buck takes revenge, then joins the wolf pack.",
+  "characters": [
+    {
+      "id": "buck",
+      "name": "Buck",
+      "aliases": [
+        "Ghost Dog",
+        "a great, gloriously coated wolf",
+        "the Evil Spirit",
+        "the Fiend incarnate"
+      ],
+      "blurb": "Avenges Thornton, joins the wolves; feared by Yeehats as Ghost Dog",
+      "onPage": true
+    },
+    {
+      "id": "john-thornton",
+      "name": "John Thornton",
+      "aliases": [
+        "Thornton",
+        "his master"
+      ],
+      "blurb": "Buck's beloved master, killed by Yeehats at the gold camp",
+      "onPage": true
+    },
+    {
+      "id": "pete",
+      "name": "Pete",
+      "aliases": [],
+      "blurb": "Thornton's partner, killed in his blankets by Yeehats",
+      "onPage": true
+    },
+    {
+      "id": "hans",
+      "name": "Hans",
+      "aliases": [],
+      "blurb": "Thornton's partner, killed by Yeehat arrows",
+      "onPage": true
+    },
+    {
+      "id": "nig",
+      "name": "Nig",
+      "aliases": [],
+      "blurb": "Thornton's big dog, killed by an arrow",
+      "onPage": true
+    },
+    {
+      "id": "skeet",
+      "name": "Skeet",
+      "aliases": [],
+      "blurb": "Thornton's setter, dies faithful at the pool's edge",
+      "onPage": true
+    },
+    {
+      "id": "hairy-man",
+      "name": "The hairy man",
+      "aliases": [
+        "short-legged hairy man"
+      ],
+      "blurb": "Fearful primitive man of Buck's ancestral visions",
+      "onPage": false
+    },
+    {
+      "id": "wild-brother",
+      "name": "The wild brother",
+      "aliases": [
+        "the wolf",
+        "timber wolf",
+        "wood brother"
+      ],
+      "blurb": "Lean timber wolf who befriends Buck and runs with him",
+      "onPage": true
+    },
+    {
+      "id": "bull-moose",
+      "name": "The great bull moose",
+      "aliases": [
+        "the old bull",
+        "the wounded bull"
+      ],
+      "blurb": "Arrow-wounded bull moose Buck hunts down over four days",
+      "onPage": true
+    },
+    {
+      "id": "yeehats",
+      "name": "The Yeehats",
+      "aliases": [
+        "the Indians"
+      ],
+      "blurb": "Indian tribe who raid the camp; Buck slaughters many",
+      "onPage": true
+    },
+    {
+      "id": "wolf-pack",
+      "name": "The wolf pack",
+      "aliases": [
+        "old wolf",
+        "the wolves"
+      ],
+      "blurb": "Timber wolves who accept Buck into the pack",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "dawson",
+      "name": "Dawson",
+      "lat": 64.06,
+      "lon": -139.43,
+      "kind": "city"
+    },
+    {
+      "id": "stewart-river",
+      "name": "Stewart River",
+      "lat": 63.32,
+      "lon": -139.43,
+      "kind": "landmark"
+    },
+    {
+      "id": "mayo",
+      "name": "The Mayo",
+      "lat": 63.59,
+      "lon": -135.9,
+      "kind": "landmark"
+    },
+    {
+      "id": "mcquestion",
+      "name": "The McQuestion",
+      "lat": 63.6,
+      "lon": -137.2,
+      "kind": "landmark"
+    },
+    {
+      "id": "placer-camp",
+      "name": "Gold camp in the broad valley",
+      "lat": 63.9,
+      "lon": -131.5,
+      "kind": "landmark"
+    },
+    {
+      "id": "land-of-streams",
+      "name": "Land of timber and streams",
+      "lat": 64.1,
+      "lon": -131.1,
+      "kind": "region"
+    },
+    {
+      "id": "creek-divide",
+      "name": "Divide at the head of the creek",
+      "lat": 64,
+      "lon": -131.3,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "buck",
+      "place": "dawson",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "john-thornton",
+      "place": "dawson",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "pete",
+      "place": "dawson",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "hans",
+      "place": "dawson",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "buck",
+      "place": "stewart-river",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "john-thornton",
+      "place": "stewart-river",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "buck",
+      "place": "mayo",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "buck",
+      "place": "mcquestion",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "buck",
+      "place": "placer-camp",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "john-thornton",
+      "place": "placer-camp",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "pete",
+      "place": "placer-camp",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "hans",
+      "place": "placer-camp",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "nig",
+      "place": "placer-camp",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "skeet",
+      "place": "placer-camp",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "wild-brother",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "buck",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "buck",
+      "place": "placer-camp",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "buck",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "buck",
+      "place": "placer-camp",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "bull-moose",
+      "place": "creek-divide",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "buck",
+      "place": "creek-divide",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "yeehats",
+      "place": "placer-camp",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "buck",
+      "place": "placer-camp",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "wolf-pack",
+      "place": "placer-camp",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "wild-brother",
+      "place": "placer-camp",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "buck",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "wild-brother",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "wolf-pack",
+      "place": "land-of-streams",
+      "date": null,
+      "order": 28
+    }
+  ],
+  "relationships": [
+    {
+      "a": "buck",
+      "b": "john-thornton",
+      "type": "friend",
+      "note": "Buck's love endures; he avenges Thornton's death",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-thornton",
+      "b": "pete",
+      "type": "colleague",
+      "note": "Partners seeking the Lost Cabin mine",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-thornton",
+      "b": "hans",
+      "type": "colleague",
+      "note": "Partners seeking the Lost Cabin mine",
+      "status": "ongoing"
+    },
+    {
+      "a": "buck",
+      "b": "wild-brother",
+      "type": "friend",
+      "note": "Wolf brother who leads Buck toward the call",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "bull-moose",
+      "type": "prey",
+      "note": "Buck stalks and kills the great bull",
+      "status": "new"
+    },
+    {
+      "a": "yeehats",
+      "b": "john-thornton",
+      "type": "enemy",
+      "note": "Yeehats raid and kill Thornton's camp",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "yeehats",
+      "type": "enemy",
+      "note": "Buck slaughters them; they fear the Ghost Dog",
+      "status": "new"
+    },
+    {
+      "a": "buck",
+      "b": "wolf-pack",
+      "type": "ally",
+      "note": "Buck joins and later leads the pack",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "stewart-river",
+      "characters": [
+        "john-thornton",
+        "pete",
+        "hans",
+        "buck"
+      ],
+      "text": "Thornton's party heads east seeking the fabled Lost Cabin mine",
+      "weight": 2,
+      "quote": "wherefore John Thornton and Pete and Hans, with Buck and half a dozen other dogs, faced into the East on an unknown trail to achieve where men and dogs as good as themselves had failed."
+    },
+    {
+      "date": null,
+      "place": "placer-camp",
+      "characters": [
+        "john-thornton",
+        "pete",
+        "hans"
+      ],
+      "text": "They find a rich placer and pile up gold",
+      "weight": 2,
+      "quote": "Spring came on once more, and at the end of all their wandering they found, not the Lost Cabin, but a shallow placer in a broad valley where the gold showed like yellow butter across the bottom of the washing-pan."
+    },
+    {
+      "date": null,
+      "place": "land-of-streams",
+      "characters": [
+        "buck",
+        "wild-brother"
+      ],
+      "text": "Buck befriends a timber wolf and runs with him",
+      "weight": 3,
+      "quote": "He knew he was at last answering the call, running by the side of his wood brother toward the place from where the call surely came."
+    },
+    {
+      "date": null,
+      "place": "land-of-streams",
+      "characters": [
+        "buck",
+        "wild-brother",
+        "john-thornton"
+      ],
+      "text": "Remembering Thornton, Buck turns back to camp",
+      "weight": 2,
+      "quote": "They stopped by a running stream to drink, and, stopping, Buck remembered John Thornton. He sat down."
+    },
+    {
+      "date": null,
+      "place": "land-of-streams",
+      "characters": [
+        "buck"
+      ],
+      "text": "Buck kills a black bear and scatters wolverines",
+      "weight": 1,
+      "quote": "by this stream he killed a large black bear, blinded by the mosquitoes while likewise fishing, and raging through the forest helpless and terrible."
+    },
+    {
+      "date": null,
+      "place": "creek-divide",
+      "characters": [
+        "buck",
+        "bull-moose"
+      ],
+      "text": "Buck cuts out and kills a great bull moose",
+      "weight": 2,
+      "quote": "At last, at the end of the fourth day, he pulled the great moose down."
+    },
+    {
+      "date": null,
+      "place": "placer-camp",
+      "characters": [
+        "buck",
+        "john-thornton",
+        "pete",
+        "hans",
+        "nig",
+        "skeet",
+        "yeehats"
+      ],
+      "text": "Buck finds the camp raided and Thornton, partners, dogs dead",
+      "weight": 3,
+      "quote": "The pool itself, muddy and discolored from the sluice boxes, effectually hid what it contained, and it contained John Thornton; for Buck followed his trace into the water, from which no trace led away."
+    },
+    {
+      "date": null,
+      "place": "placer-camp",
+      "characters": [
+        "buck",
+        "yeehats"
+      ],
+      "text": "Enraged, Buck kills Yeehats and drives them off",
+      "weight": 3,
+      "quote": "It was Buck, a live hurricane of fury, hurling himself upon them in a frenzy to destroy."
+    },
+    {
+      "date": null,
+      "place": "placer-camp",
+      "characters": [
+        "buck",
+        "wolf-pack",
+        "wild-brother"
+      ],
+      "text": "Buck fights off the wolf pack, then joins it",
+      "weight": 3,
+      "quote": "And Buck ran with them, side by side with the wild brother, yelping as he ran."
+    },
+    {
+      "date": null,
+      "place": "land-of-streams",
+      "characters": [
+        "buck",
+        "yeehats",
+        "wolf-pack"
+      ],
+      "text": "Yeehats fear a Ghost Dog leading the wolf pack",
+      "weight": 2,
+      "quote": "But more remarkable than this, the Yeehats tell of a Ghost Dog that runs at the head of the pack."
+    }
+  ],
+  "states": [
+    {
+      "character": "john-thornton",
+      "state": "dead",
+      "note": "Killed by Yeehats; body in the pool"
+    },
+    {
+      "character": "pete",
+      "state": "dead",
+      "note": "Killed in his blankets by Yeehats"
+    },
+    {
+      "character": "hans",
+      "state": "dead",
+      "note": "Killed by Yeehat arrows"
+    },
+    {
+      "character": "nig",
+      "state": "dead",
+      "note": "Killed by an arrow"
+    },
+    {
+      "character": "skeet",
+      "state": "dead",
+      "note": "Died at the pool's edge"
+    },
+    {
+      "character": "bull-moose",
+      "state": "dead",
+      "note": "Pulled down by Buck"
+    }
+  ],
+  "reveals": []
+}
