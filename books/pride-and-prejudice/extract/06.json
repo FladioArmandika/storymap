@@ -1,0 +1,371 @@
+{
+  "chapter": 6,
+  "title": "Darcy is caught by Elizabeth's fine eyes",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane falls for Bingley; Charlotte urges her to show it. At Lucas Lodge, Darcy grows attracted to Elizabeth, who refuses to dance with him.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Miss Eliza",
+        "Miss Elizabeth Bennet"
+      ],
+      "blurb": "Witty second daughter, unaware Darcy now admires her",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, quietly falling in love with Bingley",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Miss Lucas"
+      ],
+      "blurb": "Elizabeth's practical friend; thinks happiness in marriage is chance",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [],
+      "blurb": "Bingley's married sister, warming to Jane",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Miss Bingley",
+      "aliases": [],
+      "blurb": "Bingley's sister, sneers at local society, teases Darcy",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rich newcomer who plainly admires Jane",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud friend of Bingley, now drawn to Elizabeth's eyes",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Civil host of Lucas Lodge, tries to pair Darcy with Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [
+        "her sister Mary"
+      ],
+      "blurb": "Plain, pedantic Bennet daughter eager to display at the instrument",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Younger Bennet sister dancing at Lucas Lodge",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest Bennet sister dancing at Lucas Lodge",
+      "onPage": true
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Officer Elizabeth teases to give a ball at Meryton",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "the mother"
+      ],
+      "blurb": "Matchmaking mother, found intolerable by Bingley's sisters",
+      "onPage": false
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Sir William's wife; London air might not suit her",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "miss-bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-lucas",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "darcy",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "colonel-forster",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mary-bennet",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "bingley",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "miss-bingley",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley plainly admires Jane; she is falling in love",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Darcy secretly attracted; she still dislikes him",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Close friends debating love and marriage",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "jane-bennet",
+      "type": "friend",
+      "note": "Bingley sisters wish to know Jane better",
+      "status": "new"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Miss Bingley mocks Darcy's admiration of Elizabeth",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Close friends at Lucas Lodge party",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet",
+        "mrs-hurst",
+        "miss-bingley"
+      ],
+      "text": "Longbourn and Netherfield ladies exchange visits; Bingley's sisters favour Jane",
+      "weight": 2,
+      "quote": "The ladies of Longbourn soon waited on those of Netherfield. The visit was returned in due form."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Charlotte argues Jane should show Bingley more affection",
+      "weight": 2,
+      "quote": "Happiness in marriage is entirely a matter of chance."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy begins to admire Elizabeth's intelligent dark eyes",
+      "weight": 3,
+      "quote": "he began to find it was rendered uncommonly intelligent by the beautiful expression of her dark eyes."
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "miss-lucas",
+        "colonel-forster"
+      ],
+      "text": "Elizabeth challenges Darcy for eavesdropping, then sings",
+      "weight": 2,
+      "quote": "Did not you think, Mr. Darcy, that I expressed myself uncommonly well just now, when I was teasing Colonel Forster to give us a ball at Meryton?"
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "mary-bennet",
+        "kitty-bennet",
+        "lydia-bennet"
+      ],
+      "text": "Mary plays a long concerto; younger sisters dance with officers",
+      "weight": 1,
+      "quote": "Mary had neither genius nor taste; and though vanity had given her application, it had given her likewise a pedantic air and conceited manner"
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "sir-william-lucas",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Sir William offers Elizabeth to Darcy; she refuses to dance",
+      "weight": 3,
+      "quote": "Mr. Darcy, with grave propriety, requested to be allowed the honour of her hand, but in vain."
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "darcy",
+        "miss-bingley",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy tells Miss Bingley he admires Elizabeth's fine eyes",
+      "weight": 3,
+      "quote": "I have been meditating on the very great pleasure which a pair of fine eyes in the face of a pretty woman can bestow."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

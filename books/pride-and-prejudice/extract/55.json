@@ -1,0 +1,318 @@
+{
+  "chapter": 55,
+  "title": "Bingley proposes to Jane",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "While Darcy is in London, Bingley calls at Longbourn often, shoots with Mr. Bennet, and proposes to Jane, to the family's joy.",
+  "characters": [
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley",
+        "their brother",
+        "their visitor"
+      ],
+      "blurb": "Engaged to Jane, now a daily visitor at Longbourn",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "My dear Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, joyfully engaged to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "Miss Lizzy"
+      ],
+      "blurb": "Second daughter, delighted by Jane's engagement",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his wife",
+        "mamma"
+      ],
+      "blurb": "Mother whose matchmaking schemes finally succeed",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "her husband",
+        "my father"
+      ],
+      "blurb": "Father who shoots with Bingley and blesses the match",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Sister who begs for balls at Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Middle sister who asks to use Netherfield's library",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "His friend",
+        "Mr. Darcy",
+        "his friend"
+      ],
+      "blurb": "Gone to London for ten days",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley",
+        "his sisters"
+      ],
+      "blurb": "Bingley's sister, blamed for keeping him from Jane",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [],
+      "blurb": "Aunt who spreads news of the engagement in Meryton",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "darcy",
+      "place": "london",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "engaged",
+      "note": "Bingley proposes and Jane accepts",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Sisters share joy and confidences",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "He claims her affection as a future sister",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "mr-bennet",
+      "type": "friend",
+      "note": "Shoot together; Mr. Bennet finds him agreeable",
+      "status": "new"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "miss-bingley",
+      "type": "enemy",
+      "note": "Jane sees Caroline worked against her",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "mrs-bennet"
+      ],
+      "text": "Bingley calls alone while Darcy is in London; invited to dine",
+      "weight": 2,
+      "quote": "A few days after this visit, Mr. Bingley called again, and alone. His friend had left him that morning for London, but was to return home in ten days’ time."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "kitty-bennet",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Mrs. Bennet winks and schemes to leave Jane alone with Bingley",
+      "weight": 1,
+      "quote": "What is the matter, mamma? What do you keep winking at me for? What am I to do?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "mr-bennet"
+      ],
+      "text": "Bingley spends a morning shooting with Mr. Bennet",
+      "weight": 1,
+      "quote": "Bingley was punctual to his appointment; and he and Mr. Bennet spent the morning together, as had been agreed on."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Bingley proposes; Jane tells Elizabeth she is happiest creature alive",
+      "weight": 3,
+      "quote": "Jane could have no reserves from Elizabeth, where confidence would give pleasure; and, instantly embracing her, acknowledged, with the liveliest emotion, that she was the happiest creature in the world."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "mr-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mr. Bennet consents; Bingley claims Elizabeth's affection as a sister",
+      "weight": 2,
+      "quote": "He then shut the door, and, coming up to her, claimed the good wishes and affection of a sister."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "jane-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet congratulates Jane; Mrs. Bennet rejoices over his income",
+      "weight": 2,
+      "quote": "Jane, I congratulate you. You will be a very happy woman."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet",
+        "bingley"
+      ],
+      "text": "Jane learns Bingley never knew she was in London",
+      "weight": 2,
+      "quote": "He has made me so happy,” said she, one evening, “by telling me that he was totally ignorant of my being in town last spring!"
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "mrs-bennet",
+        "mrs-philips"
+      ],
+      "text": "News spreads; Bennets called the luckiest family in the world",
+      "weight": 1,
+      "quote": "The Bennets were speedily pronounced to be the luckiest family in the world; though only a few weeks before, when Lydia had first run away, they had been generally proved to be marked out for misfortune."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

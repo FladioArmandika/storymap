@@ -1,0 +1,343 @@
+{
+  "chapter": 17,
+  "title": "The Netherfield ball invitation",
+  "narrators": [],
+  "dateStart": "11-21",
+  "dateEnd": "11-25",
+  "summary": "Jane refuses to blame Darcy or Wickham. Bingley invites the Bennets to a ball, and Collins claims Elizabeth's first two dances, hinting at marriage.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "Miss Elizabeth",
+        "my dear Jane's sister"
+      ],
+      "blurb": "Second daughter, believes Wickham; realizes Collins means to court her",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "my cousin Jane"
+      ],
+      "blurb": "Eldest daughter, unwilling to think ill of Darcy or Wickham",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "their brother"
+      ],
+      "blurb": "Amiable host inviting the Bennets to his Netherfield ball",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "his sisters"
+      ],
+      "blurb": "Bingley's sister, warm to Jane, cold to the rest",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "his sisters"
+      ],
+      "blurb": "Bingley's married sister, eager to escape Mrs. Bennet",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother delighted by the ball and a Collins match",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Pompous rector who books Elizabeth's first two dances",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Sister who grants that recreation has its place",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Younger sister kept from Meryton by rain",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister longing for the ball and officers",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "Mr. Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Charming officer Elizabeth hopes to dance with",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [],
+      "blurb": "Gentleman Wickham accuses; Jane cannot believe him unworthy",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [],
+      "blurb": "Collins's patroness",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 3
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 4
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 5
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 6
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 7
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 8
+    },
+    {
+      "character": "miss-bingley",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 9
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "longbourn",
+      "date": "11-21",
+      "order": 10
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": "11-21",
+      "order": 11
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": "11-21",
+      "order": 12
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": "11-21",
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Singles her out as future mistress of Hunsford",
+      "status": "new"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "bingley",
+      "type": "suitor",
+      "note": "Jane anticipates his attentions at the ball",
+      "status": "ongoing"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "miss-bingley",
+      "type": "friend",
+      "note": "Bingley sisters greet Jane as dear friend",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Elizabeth believes him and hopes to dance",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Elizabeth convinced of Darcy's guilt",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Sisters debate Wickham's story",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-21",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth tells Jane Wickham's story; Jane thinks both men deceived",
+      "weight": 2,
+      "quote": "They have both,” said she, “been deceived, I dare say, in some way or other, of which we can form no idea."
+    },
+    {
+      "date": "11-21",
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "miss-bingley",
+        "mrs-hurst",
+        "jane-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Bingley and sisters personally invite the Bennets to the Netherfield ball",
+      "weight": 3,
+      "quote": "Mr. Bingley and his sisters came to give their personal invitation for the long expected ball at Netherfield, which was fixed for the following Tuesday."
+    },
+    {
+      "date": "11-21",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins claims Elizabeth for the first two dances",
+      "weight": 2,
+      "quote": "I take this opportunity of soliciting yours, Miss Elizabeth, for the two first dances especially; a preference which I trust my cousin Jane will attribute to the right cause, and not to any disrespect for her."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-collins"
+      ],
+      "text": "Elizabeth realizes Collins intends her as his wife",
+      "weight": 3,
+      "quote": "It now first struck her, that she was selected from among her sisters as worthy of being the mistress of Hunsford Parsonage, and of assisting to form a quadrille table at Rosings, in the absence of more eligible visitors."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet hints she favours a Collins match",
+      "weight": 2,
+      "quote": "it was not long before her mother gave her to understand that the probability of their marriage was exceedingly agreeable to her"
+    },
+    {
+      "date": "11-25",
+      "place": "longbourn",
+      "characters": [
+        "kitty-bennet",
+        "lydia-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Four days of rain keep the sisters from Meryton",
+      "weight": 1,
+      "quote": "for, from the day of the invitation to the day of the ball, there was such a succession of rain as prevented their walking to Meryton once."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

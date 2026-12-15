@@ -1,0 +1,410 @@
+{
+  "chapter": 39,
+  "title": "Lydia's news at the inn",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Kitty and Lydia meet the travellers at an inn. Lydia chatters of officers, Mary King and Brighton, and Elizabeth comes home dreading Wickham.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Second daughter, home again and dreading meeting Wickham",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister, home from London in undiminished beauty",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, home with news of Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister, Lydia's partner in fun",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Loud youngest sister, longing to go to Brighton",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "papa"
+      ],
+      "blurb": "Father, glad Lizzy is back, resisting the Brighton scheme",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "Mamma",
+        "her mother"
+      ],
+      "blurb": "Mother, pressing her husband to go to Brighton",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [
+        "my dear sister"
+      ],
+      "blurb": "Grave sister who would rather have a book",
+      "onPage": true
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Asks Maria after Charlotte's welfare and poultry",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "dear Wickham"
+      ],
+      "blurb": "Officer Elizabeth now dreads seeing again",
+      "onPage": false
+    },
+    {
+      "id": "miss-king",
+      "name": "Mary King",
+      "aliases": [
+        "Miss King"
+      ],
+      "blurb": "Heiress gone to her uncle at Liverpool",
+      "onPage": true
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [],
+      "blurb": "Colonel Forster's wife, Lydia's great friend",
+      "onPage": false
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel whose house hosted Lydia's prank",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my aunt Philips"
+      ],
+      "blurb": "Aunt eager for her nieces to marry",
+      "onPage": false
+    },
+    {
+      "id": "chamberlayne",
+      "name": "Chamberlayne",
+      "aliases": [],
+      "blurb": "Officer dressed as a woman for Lydia's joke",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "george-inn",
+      "name": "The George inn",
+      "lat": 51.9,
+      "lon": -0.2,
+      "kind": "building"
+    },
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "liverpool",
+      "name": "Liverpool",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "maria-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "george-inn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "george-inn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "george-inn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "george-inn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "maria-lucas",
+      "place": "george-inn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "miss-king",
+      "place": "liverpool",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "maria-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "lady-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lydia-bennet",
+      "b": "mrs-forster",
+      "type": "friend",
+      "note": "Lydia boasts they are such friends",
+      "status": "new"
+    },
+    {
+      "a": "wickham",
+      "b": "miss-king",
+      "type": "suitor",
+      "note": "Courtship ended; she has gone to Liverpool",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Elizabeth now dreads seeing him",
+      "status": "changed"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Father glad to have Lizzy back",
+      "status": "ongoing"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "kitty-bennet",
+      "type": "family",
+      "note": "Sisters sharing jokes and schemes",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "george-inn",
+      "characters": [
+        "kitty-bennet",
+        "lydia-bennet",
+        "elizabeth-bennet",
+        "jane-bennet",
+        "maria-lucas"
+      ],
+      "text": "Kitty and Lydia greet the travellers at the inn with a cold luncheon",
+      "weight": 1,
+      "quote": "After welcoming their sisters, they triumphantly displayed a table set out with such cold meat as an inn larder usually affords, exclaiming"
+    },
+    {
+      "date": null,
+      "place": "george-inn",
+      "characters": [
+        "lydia-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Lydia says the regiment leaves for a camp near Brighton",
+      "weight": 2,
+      "quote": "They are going to be encamped near Brighton; and I do so want papa to take us all there for the summer!"
+    },
+    {
+      "date": null,
+      "place": "george-inn",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "miss-king",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Lydia reports Mary King has gone to Liverpool; Wickham is free",
+      "weight": 2,
+      "quote": "There is no danger of Wickham’s marrying Mary King—there’s for you! She is gone down to her uncle at Liverpool; gone to stay."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "lydia-bennet",
+        "kitty-bennet",
+        "mrs-forster",
+        "chamberlayne"
+      ],
+      "text": "Lydia tells of dressing Chamberlayne as a woman at the Forsters'",
+      "weight": 1,
+      "quote": "We dressed up Chamberlayne in woman’s clothes, on purpose to pass for a lady,—only think what fun!"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet",
+        "mrs-bennet",
+        "jane-bennet",
+        "lady-lucas",
+        "maria-lucas",
+        "mary-bennet"
+      ],
+      "text": "Warm welcome home; Mr. Bennet is glad Elizabeth is back",
+      "weight": 1,
+      "quote": "I am glad you are come back, Lizzy."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth blocks a walk to Meryton, dreading seeing Wickham",
+      "weight": 2,
+      "quote": "She dreaded seeing Wickham again, and was resolved to avoid it as long as possible."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Parents debate the Brighton scheme; Mr. Bennet will not yield",
+      "weight": 2,
+      "quote": "Elizabeth saw directly that her father had not the smallest intention of yielding; but his answers were at the same time so vague and equivocal, that her mother, though often disheartened, had never yet despaired of succeeding at last."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

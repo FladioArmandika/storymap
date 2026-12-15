@@ -1,0 +1,345 @@
+{
+  "chapter": 60,
+  "title": "Elizabeth asks how Darcy fell in love",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth and Darcy talk over their courtship and send letters with the news. The Collinses escape Lady Catherine's anger, and Darcy calmly bears Elizabeth's relations.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "her friend"
+      ],
+      "blurb": "Engaged to Darcy, the happiest creature in the world",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her nephew",
+        "the nephew"
+      ],
+      "blurb": "Elizabeth's fiancé, patiently bearing her relations",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "My aunt"
+      ],
+      "blurb": "Darcy's aunt, furious at his engagement letter",
+      "onPage": false
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "an aunt",
+        "my dear aunt"
+      ],
+      "blurb": "Aunt who receives Elizabeth's joyful letter",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "her uncle"
+      ],
+      "blurb": "Uncle invited with his wife to Pemberley at Christmas",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [],
+      "blurb": "Father who writes Collins a teasing note",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "her husband",
+        "the Collinses"
+      ],
+      "blurb": "Cousin, obsequiously civil to Darcy at Lucas Lodge",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "her friend",
+        "his wife"
+      ],
+      "blurb": "Mrs. Collins, glad of the match, avoiding Lady Catherine",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Neighbour who compliments Darcy on his brightest jewel",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [],
+      "blurb": "Aunt whose vulgarity tries Darcy's patience",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her sister"
+      ],
+      "blurb": "Mother, in awe of Darcy",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, insincerely congratulating him and Jane",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Dearest Jane",
+        "Jane"
+      ],
+      "blurb": "Engaged to Bingley, kindly answers Caroline's letter",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "her brother"
+      ],
+      "blurb": "Jane's good-humoured fiancé",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy"
+      ],
+      "blurb": "Darcy's sister, sincerely delighted by the engagement",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mr-collins",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "miss-lucas",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "engaged",
+      "note": "Playfully recount how their love began",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "lady-catherine",
+      "type": "family",
+      "note": "Aunt enraged by his engagement letter",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Charlotte rejoices in the match",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mrs-gardiner",
+      "type": "family",
+      "note": "Elizabeth writes her the happy news",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-darcy",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Georgiana longs to be loved by her new sister",
+      "status": "changed"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "miss-bingley",
+      "type": "rival",
+      "note": "Jane undeceived but kindly answers her letter",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth asks Darcy how he fell in love with her",
+      "weight": 2,
+      "quote": "I cannot fix on the hour, or the spot, or the look, or the words, which laid the foundation. It is too long ago. I was in the middle before I knew that I had begun."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "lady-catherine"
+      ],
+      "text": "Darcy says Lady Catherine's interference removed his doubts",
+      "weight": 2,
+      "quote": "Lady Catherine’s unjustifiable endeavours to separate us were the means of removing all my doubts."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Elizabeth writes joyfully to Mrs. Gardiner, inviting them to Pemberley",
+      "weight": 2,
+      "quote": "I am the happiest creature in the world. Perhaps other people have said so before, but no one with such justice."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins"
+      ],
+      "text": "Mr. Bennet writes Collins to stand by Darcy",
+      "weight": 1,
+      "quote": "But, if I were you, I would stand by the nephew. He has more to give."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "miss-bingley",
+        "jane-bennet",
+        "miss-darcy"
+      ],
+      "text": "Miss Bingley sends insincere congratulations; Georgiana is sincerely delighted",
+      "weight": 1,
+      "quote": "Miss Bingley’s congratulations to her brother on his approaching marriage were all that was affectionate and insincere."
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "mr-collins",
+        "miss-lucas",
+        "lady-catherine"
+      ],
+      "text": "Collinses come to Lucas Lodge to escape Lady Catherine's anger",
+      "weight": 2,
+      "quote": "Lady Catherine had been rendered so exceedingly angry by the contents of her nephew’s letter, that Charlotte, really rejoicing in the match, was anxious to get away till the storm was blown over."
+    },
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "darcy",
+        "mr-collins",
+        "sir-william-lucas",
+        "mrs-philips",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy calmly bears Collins, Sir William and Mrs. Philips",
+      "weight": 1,
+      "quote": "He bore it, however, with admirable calmness."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,306 @@
+{
+  "chapter": 12,
+  "title": "The sisters return to Longbourn",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane and Elizabeth leave Netherfield on Sunday; Darcy avoids Elizabeth, and their father welcomes them home while their mother does not.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Witty second daughter, eager to leave Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, recovered and firm about going home",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "their mother"
+      ],
+      "blurb": "Mother who wanted her daughters kept at Netherfield longer",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "the master of the house"
+      ],
+      "blurb": "Host sorry to see Jane leave so soon",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, jealous of Elizabeth, warmer once she leaves",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [],
+      "blurb": "Proud guest resolved to hide his attraction to Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "their father"
+      ],
+      "blurb": "Laconic father, truly glad his daughters are home",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Studious sister absorbed in thorough bass and morality",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Younger Bennet sister full of regiment gossip",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest Bennet sister full of regiment gossip",
+      "onPage": true
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel rumoured to be marrying",
+      "onPage": false
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "their uncle"
+      ],
+      "blurb": "Meryton uncle who has dined officers lately",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Attracted but determined to show no admiration",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Jealous dislike of Elizabeth",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Sorry she leaves, urges her to stay",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Father glad to have her home",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mrs. Bennet refuses to send the carriage before Tuesday",
+      "weight": 1,
+      "quote": "Mrs. Bennet sent them word that they could not possibly have the carriage before Tuesday; and in her postscript it was added, that if Mr. Bingley and his sister pressed them to stay longer, she could spare them very well."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Bingley tries to persuade Jane to stay, but she is firm",
+      "weight": 2,
+      "quote": "The master of the house heard with real sorrow that they were to go so soon, and repeatedly tried to persuade Miss Bennet that it would not be safe for her—that she was not enough recovered; but Jane was firm where she felt herself to be right."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy resolves to hide his admiration and ignores Elizabeth",
+      "weight": 2,
+      "quote": "Steady to his purpose, he scarcely spoke ten words to her through the whole of Saturday: and though they were at one time left by themselves for half an hour, he adhered most conscientiously to his book, and would not even look at her."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Sisters leave Netherfield after Sunday service; Miss Bingley suddenly civil",
+      "weight": 2,
+      "quote": "On Sunday, after morning service, the separation, so agreeable to almost all, took place."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "mr-bennet",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mother receives them coolly; father is glad to see them",
+      "weight": 1,
+      "quote": "But their father, though very laconic in his expressions of pleasure, was really glad to see them; he had felt their importance in the family circle."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "kitty-bennet",
+        "lydia-bennet",
+        "colonel-forster"
+      ],
+      "text": "Kitty and Lydia report regiment gossip, including Forster's rumoured marriage",
+      "weight": 1,
+      "quote": "several of the officers had dined lately with their uncle; a private had been flogged; and it had actually been hinted that Colonel Forster was going to be married."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

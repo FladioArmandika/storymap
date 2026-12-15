@@ -1,0 +1,250 @@
+{
+  "chapter": 11,
+  "title": "Darcy's defect and Elizabeth's",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane joins the Netherfield party. Miss Bingley tries to catch Darcy's notice, and Elizabeth and Darcy spar over pride and faults.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Miss Eliza Bennet"
+      ],
+      "blurb": "Witty second daughter, teases Darcy about his pride",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, well enough to join the drawing room",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley",
+        "Charles"
+      ],
+      "blurb": "Attentive host, devoted to Jane, has settled on a ball",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud guest, admits a resentful temper, wary of liking Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, tries hard and fails to win Darcy's notice",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Indolent brother-in-law, sleeps on the sofa when denied cards",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, toys with her bracelets",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mr-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Sits by her and talks to scarcely anyone else",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Tries in vain to win his attention",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Drawn to her, fears paying her too much attention",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Uses Elizabeth as a lure for Darcy's notice",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "miss-bingley",
+      "type": "family",
+      "note": "Brother and sister disagree over the ball",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-hurst",
+      "b": "mrs-hurst",
+      "type": "married",
+      "note": "Husband and wife",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "jane-bennet",
+        "bingley",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane joins the drawing room; Bingley devotes himself to her",
+      "weight": 2,
+      "quote": "He then sat down by her, and talked scarcely to anyone else."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "darcy"
+      ],
+      "text": "Miss Bingley pretends to read but cannot draw Darcy into talk",
+      "weight": 1,
+      "quote": "She could not win him, however, to any conversation; he merely answered her question and read on."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "bingley",
+        "miss-bingley"
+      ],
+      "text": "Bingley says the Netherfield ball is settled",
+      "weight": 2,
+      "quote": "but as for the ball, it is quite a settled thing, and as soon as Nicholls has made white soup enough I shall send round my cards."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Miss Bingley walks the room with Elizabeth to catch Darcy's eye",
+      "weight": 1,
+      "quote": "Miss Bingley succeeded no less in the real object of her civility: Mr. Darcy looked up."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "miss-bingley"
+      ],
+      "text": "Elizabeth and Darcy debate pride, vanity and his resentful temper",
+      "weight": 3,
+      "quote": "My temper would perhaps be called resentful. My good opinion once lost is lost for ever."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy feels the danger of paying Elizabeth too much attention",
+      "weight": 2,
+      "quote": "He began to feel the danger of paying Elizabeth too much attention."
+    }
+  ],
+  "states": [
+    {
+      "character": "jane-bennet",
+      "state": "alive",
+      "note": "Recovered enough to join the drawing room"
+    }
+  ],
+  "reveals": []
+}

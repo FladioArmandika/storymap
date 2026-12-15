@@ -1,0 +1,333 @@
+{
+  "chapter": 56,
+  "title": "Lady Catherine's visit to Longbourn",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lady Catherine arrives at Longbourn and demands that Elizabeth promise never to marry Darcy. Elizabeth refuses, and her Ladyship leaves furious.",
+  "characters": [
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "a Lady Catherine",
+        "her Ladyship",
+        "her noble guest",
+        "my Lady"
+      ],
+      "blurb": "Darcy's aunt, who demands Elizabeth give him up",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "Miss Bennet",
+        "Miss Elizabeth Bennet",
+        "Obstinate, headstrong girl",
+        "her daughter"
+      ],
+      "blurb": "Second daughter, who refuses to give in to Lady Catherine",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "your mother"
+      ],
+      "blurb": "Mother, flattered by Lady Catherine's visit",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "my youngest girl but one",
+        "one of your sisters"
+      ],
+      "blurb": "Younger sister present at the visit",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "a young man"
+      ],
+      "blurb": "Jane's fiancé, slips out to the shrubbery with her",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Miss Bennet",
+        "my eldest"
+      ],
+      "blurb": "Eldest sister, engaged to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her nephew",
+        "my nephew",
+        "your nephew"
+      ],
+      "blurb": "Rumoured to be marrying Elizabeth; his aunt objects",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Anne de Bourgh",
+      "aliases": [
+        "Miss de Bourgh",
+        "his cousin",
+        "my daughter"
+      ],
+      "blurb": "Lady Catherine's daughter, meant for Darcy since infancy",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "the Collinses"
+      ],
+      "blurb": "Cousin whom Lady Catherine saw two nights ago",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Mrs. Collins"
+      ],
+      "blurb": "Mrs. Collins, reported well by Lady Catherine",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "My youngest of all",
+        "your youngest sister"
+      ],
+      "blurb": "Youngest sister, whose elopement Lady Catherine scorns",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "her husband",
+        "the young man"
+      ],
+      "blurb": "Lydia's husband, son of the Pemberley steward",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lady-catherine",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lady-catherine",
+      "b": "elizabeth-bennet",
+      "type": "enemy",
+      "note": "Lady Catherine insults her and demands she give up Darcy",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Rumoured match; Elizabeth won't promise to refuse him",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-de-bourgh",
+      "type": "family",
+      "note": "Cousins; Lady Catherine claims they are tacitly engaged",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Aunt who opposes his marrying Elizabeth",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "engaged",
+      "note": "Engaged about a week",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet",
+        "mrs-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Lady Catherine arrives at Longbourn without warning",
+      "weight": 2,
+      "quote": "till the door was thrown open, and their visitor entered. It was Lady Catherine de Bourgh."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "Bingley and Jane slip away to the shrubbery",
+      "weight": 1,
+      "quote": "Bingley instantly prevailed on Miss Bennet to avoid the confinement of such an intrusion, and walk away with him into the shrubbery."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "In the copse, Lady Catherine demands the rumour of the match be contradicted",
+      "weight": 3,
+      "quote": "A report of a most alarming nature reached me two days ago."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet",
+        "darcy",
+        "miss-de-bourgh"
+      ],
+      "text": "Lady Catherine claims Darcy is destined for her daughter",
+      "weight": 2,
+      "quote": "Mr. Darcy is engaged to my daughter. Now, what have you to say?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "lady-catherine"
+      ],
+      "text": "Elizabeth declares herself Darcy's equal as a gentleman's daughter",
+      "weight": 2,
+      "quote": "He is a gentleman; I am a gentleman’s daughter; so far we are equal."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "lady-catherine"
+      ],
+      "text": "Elizabeth admits she is not engaged but refuses to promise anything",
+      "weight": 3,
+      "quote": "I will make no promise of the kind."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Lady Catherine scorns Lydia's elopement and Wickham's birth",
+      "weight": 2,
+      "quote": "Is her husband, who is the son of his late father’s steward, to be his brother? Heaven and earth!—of what are you thinking? Are the shades of Pemberley to be thus polluted?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet"
+      ],
+      "text": "Lady Catherine leaves, furious and vowing to carry her point",
+      "weight": 2,
+      "quote": "I take no leave of you, Miss Bennet. I send no compliments to your mother. You deserve no such attention. I am most seriously displeased."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Elizabeth hides the conversation from her mother",
+      "weight": 1,
+      "quote": "Elizabeth was forced to give in to a little falsehood here; for to acknowledge the substance of their conversation was impossible."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

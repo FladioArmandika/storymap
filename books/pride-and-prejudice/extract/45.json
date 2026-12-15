@@ -1,0 +1,288 @@
+{
+  "chapter": 45,
+  "title": "Miss Bingley's attack at Pemberley",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth and Mrs. Gardiner call on Georgiana at Pemberley. Miss Bingley jibes about the militia and later mocks Elizabeth, but Darcy calls her handsome.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza Bennet",
+        "Miss Eliza",
+        "her niece"
+      ],
+      "blurb": "Second daughter, calmly fending off Miss Bingley's jealous attacks",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Elizabeth's aunt, curious but silent about Darcy",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana",
+        "Miss Darcy",
+        "his sister"
+      ],
+      "blurb": "Darcy's shy sister, who finds Elizabeth lovely and amiable",
+      "onPage": true
+    },
+    {
+      "id": "mrs-annesley",
+      "name": "Mrs. Annesley",
+      "aliases": [
+        "the lady with whom she lived in London"
+      ],
+      "blurb": "Georgiana's genteel, well-bred London companion",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's jealous sister, rebuffed by Darcy after mocking Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, cool towards the visitors",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her brother",
+        "the master of the house"
+      ],
+      "blurb": "Pemberley's owner, who now calls Elizabeth among the handsomest women",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [],
+      "blurb": "Elizabeth's uncle, fishing by the river at Pemberley",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Officer whose memory Miss Bingley's jibe stirs",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "lambton",
+      "name": "Lambton",
+      "lat": 53.25,
+      "lon": -1.6,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "miss-darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-annesley",
+      "place": "pemberley",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-bingley",
+      "place": "pemberley",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "pemberley",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "lambton",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Jealously watches and mocks Elizabeth over Darcy",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Still courts Darcy's attention",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Openly declares her one of the handsomest women",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-annesley",
+      "b": "miss-darcy",
+      "type": "servant",
+      "note": "Companion with whom Georgiana lives in London",
+      "status": "new"
+    },
+    {
+      "a": "miss-darcy",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Georgiana thinks Elizabeth lovely on her brother's word",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Brother eager for her to know Elizabeth",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner",
+        "miss-darcy",
+        "mrs-annesley",
+        "miss-bingley",
+        "mrs-hurst"
+      ],
+      "text": "Elizabeth and Mrs. Gardiner visit Georgiana; Bingley's sisters receive them coldly",
+      "weight": 2,
+      "quote": "By Mrs. Hurst and Miss Bingley they were noticed only by a courtesy; and on their being seated, a pause, awkward as such pauses must always be, succeeded for a few moments."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "miss-darcy"
+      ],
+      "text": "Darcy joins the ladies, eager for his sister and Elizabeth to become acquainted",
+      "weight": 2,
+      "quote": "Miss Darcy, on her brother’s entrance, exerted herself much more to talk; and Elizabeth saw that he was anxious for his sister and herself to get acquainted"
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet",
+        "darcy",
+        "miss-darcy"
+      ],
+      "text": "Miss Bingley sneers about the militia, unknowingly distressing Georgiana",
+      "weight": 3,
+      "quote": "Pray, Miss Eliza, are not the ——shire militia removed from Meryton? They must be a great loss to your family."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "miss-bingley",
+        "darcy"
+      ],
+      "text": "Miss Bingley criticises Elizabeth's looks to Darcy after the guests leave",
+      "weight": 2,
+      "quote": "She is grown so brown and coarse! Louisa and I were agreeing that we should not have known her again."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "darcy",
+        "miss-bingley"
+      ],
+      "text": "Darcy declares Elizabeth one of the handsomest women he knows",
+      "weight": 3,
+      "quote": "for it is many months since I have considered her as one of the handsomest women of my acquaintance."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Returning, aunt and niece discuss everything except Darcy himself",
+      "weight": 1,
+      "quote": "They talked of his sister, his friends, his house, his fruit, of everything but himself"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,342 @@
+{
+  "chapter": 49,
+  "title": "Mr. Gardiner's express",
+  "narrators": [],
+  "dateStart": "08-02",
+  "dateEnd": "08-02",
+  "summary": "Mr. Gardiner's express says Lydia and Wickham are found and will marry on modest terms. The family suspects the uncle paid heavily, and Mrs. Bennet rejoices.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "her sister"
+      ],
+      "blurb": "Second daughter, relieved but grim about Lydia's marriage",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Her eldest daughter",
+        "Miss Bennet",
+        "My dear Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, hopeful Wickham truly cares for Lydia",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "master",
+        "my dear father",
+        "my master",
+        "papa",
+        "their father"
+      ],
+      "blurb": "Father, suspecting Gardiner paid Wickham a large sum",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "their mother"
+      ],
+      "blurb": "Mother, overjoyed that Lydia will be married",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Middle sister, hears the news with her mother",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Sister sent to order the carriage",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hill",
+      "name": "Mrs. Hill",
+      "aliases": [
+        "Hill",
+        "My dear Hill",
+        "the housekeeper"
+      ],
+      "blurb": "Longbourn housekeeper who tells of the express",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "EDW. GARDINER",
+        "Mr. Gardiner",
+        "My good, kind brother",
+        "my uncle",
+        "our kind uncle"
+      ],
+      "blurb": "Uncle who found the couple and arranged their marriage",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "my aunt",
+        "my sister Gardiner"
+      ],
+      "blurb": "Aunt taking Lydia into her London home",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Miss Lydia",
+        "Mrs. Wickham",
+        "My dear, dear Lydia",
+        "Poor Lydia",
+        "my niece"
+      ],
+      "blurb": "Youngest sister, found unmarried, now to marry Wickham",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham",
+        "dear Wickham"
+      ],
+      "blurb": "Found in London, agreeing to marry Lydia for money",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my sister Philips"
+      ],
+      "blurb": "Aunt Mrs. Bennet hurries to tell the news",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 2
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 3
+    },
+    {
+      "character": "mrs-hill",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 5
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 6
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "08-02",
+      "order": 7
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gracechurch-street",
+      "date": "08-02",
+      "order": 8
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "gracechurch-street",
+      "date": "08-02",
+      "order": 9
+    },
+    {
+      "character": "wickham",
+      "place": "london",
+      "date": "08-02",
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lydia-bennet",
+      "b": "wickham",
+      "type": "engaged",
+      "note": "To marry under terms Gardiner arranged",
+      "status": "changed"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Uncle who finds her and houses her",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "mr-bennet",
+      "type": "family",
+      "note": "Brother-in-law acting in his name",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-hill",
+      "b": "mr-bennet",
+      "type": "servant",
+      "note": "Longbourn housekeeper",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "08-02",
+      "place": "longbourn",
+      "characters": [
+        "mrs-hill",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Hill tells the sisters an express has come from Mr. Gardiner",
+      "weight": 1,
+      "quote": "Dear madam,” cried Mrs. Hill, in great astonishment, “don’t you know there is an express come for master from Mr. Gardiner? He has been here this half hour, and master has had a letter."
+    },
+    {
+      "date": "08-02",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "mr-bennet",
+        "mr-gardiner",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Gardiner's letter: the couple found, unmarried, but will marry on terms",
+      "weight": 3,
+      "quote": "I have seen them both. They are not married, nor can I find there was any intention of being so; but if you are willing to perform the engagements which I have ventured to make on your side, I hope it will not be long before they are."
+    },
+    {
+      "date": "08-02",
+      "place": "gracechurch-street",
+      "characters": [
+        "lydia-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Lydia moves to the Gardiners' house, to be married from there",
+      "weight": 2,
+      "quote": "We have judged it best that my niece should be married from this house, of which I hope you will approve. She comes to us to-day."
+    },
+    {
+      "date": "08-02",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet",
+        "jane-bennet",
+        "mr-gardiner"
+      ],
+      "text": "Mr. Bennet suspects Gardiner paid Wickham a large sum",
+      "weight": 2,
+      "quote": "No,” said her father. “Wickham’s a fool if he takes her with a farthing less than ten thousand pounds: I should be sorry to think so ill of him, in the very beginning of our relationship."
+    },
+    {
+      "date": "08-02",
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "jane-bennet",
+        "elizabeth-bennet",
+        "mary-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Mrs. Bennet rejoices and plans wedding clothes, with no shame",
+      "weight": 2,
+      "quote": "My dear, dear Lydia!” she cried: “this is delightful indeed! She will be married! I shall see her again! She will be married at sixteen!"
+    },
+    {
+      "date": "08-02",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth retreats to her room, thankful it is no worse",
+      "weight": 1,
+      "quote": "Poor Lydia’s situation must, at best, be bad enough; but that it was no worse, she had need to be thankful."
+    }
+  ],
+  "states": [
+    {
+      "character": "lydia-bennet",
+      "state": "alive",
+      "note": "Found in London; now with the Gardiners"
+    },
+    {
+      "character": "wickham",
+      "state": "alive",
+      "note": "Found in London by Mr. Gardiner"
+    }
+  ],
+  "reveals": []
+}

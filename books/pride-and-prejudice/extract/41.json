@@ -1,0 +1,323 @@
+{
+  "chapter": 41,
+  "title": "Lydia is invited to Brighton",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lydia is invited to Brighton by Mrs. Forster. Mr. Bennet ignores Elizabeth's warnings, and Elizabeth coolly parts from an alarmed Wickham.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "Poor little Lizzy",
+        "my love"
+      ],
+      "blurb": "Second daughter who warns her father against Lydia's Brighton trip",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "the elder Miss Bennets"
+      ],
+      "blurb": "Eldest sister, tries to make Kitty resigned",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "their affectionate mother"
+      ],
+      "blurb": "Mother delighted by Lydia's Brighton invitation",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "my dear father",
+        "papa"
+      ],
+      "blurb": "Father who lets Lydia go to Brighton for peace",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "her sister"
+      ],
+      "blurb": "Youngest sister, off to Brighton with Mrs. Forster",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "the luckless Kitty"
+      ],
+      "blurb": "Envious sister left behind, weeping from vexation",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Grave sister, counted among the silly ones",
+      "onPage": false
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [
+        "the wife of the colonel of the regiment"
+      ],
+      "blurb": "Young colonel's wife who invites Lydia to Brighton",
+      "onPage": true
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel, thought sensible by Mr. Bennet",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham"
+      ],
+      "blurb": "Officer alarmed that Elizabeth now understands Darcy",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy"
+      ],
+      "blurb": "Refused suitor whom Elizabeth now says improves on acquaintance",
+      "onPage": false
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [],
+      "blurb": "Darcy's cousin, whom Wickham knew formerly",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my aunt Philips"
+      ],
+      "blurb": "Aunt who thinks sea-bathing would help Kitty",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "lat": 50.8225,
+      "lon": -0.1372,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "wickham",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-forster",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "meryton",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-forster",
+      "place": "meryton",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lydia-bennet",
+      "b": "mrs-forster",
+      "type": "friend",
+      "note": "Intimate friends; Mrs. Forster takes Lydia to Brighton",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mr-bennet",
+      "type": "family",
+      "note": "She warns him; he dismisses her fears",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Elizabeth now disgusted by him; they part coolly",
+      "status": "changed"
+    },
+    {
+      "a": "kitty-bennet",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Kitty envious of Lydia's invitation",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Wickham still slanders Darcy to Elizabeth",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "kitty-bennet",
+        "lydia-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Kitty, Lydia and their mother mourn the regiment's departure from Meryton",
+      "weight": 1,
+      "quote": "Good Heaven! What is to become of us? What are we to do?” would they often exclaim in the bitterness of woe. “How can you be smiling so, Lizzy?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "mrs-forster"
+      ],
+      "text": "Mrs. Forster invites Lydia to accompany her to Brighton",
+      "weight": 3,
+      "quote": "But the gloom of Lydia’s prospect was shortly cleared away; for she received an invitation from Mrs. Forster, the wife of the colonel of the regiment, to accompany her to Brighton."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Elizabeth begs her father to stop Lydia; he refuses",
+      "weight": 3,
+      "quote": "We shall have no peace at Longbourn if Lydia does not go to Brighton. Let her go, then."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth hints she knows Darcy better, alarming Wickham at dinner",
+      "weight": 2,
+      "quote": "When I said that he improved on acquaintance, I did not mean that either his mind or manners were in a state of improvement; but that, from knowing him better, his disposition was better understood."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth and Wickham part with cool civility",
+      "weight": 2,
+      "quote": "they parted at last with mutual civility, and possibly a mutual desire of never meeting again."
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "lydia-bennet",
+        "mrs-forster",
+        "kitty-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Lydia leaves with Mrs. Forster for Meryton, departing for Brighton next morning",
+      "weight": 2,
+      "quote": "When the party broke up, Lydia returned with Mrs. Forster to Meryton, from whence they were to set out early the next morning."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

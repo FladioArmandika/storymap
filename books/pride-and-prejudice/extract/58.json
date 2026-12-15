@@ -1,0 +1,302 @@
+{
+  "chapter": 58,
+  "title": "Elizabeth accepts Darcy",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On a walk from Longbourn, Elizabeth thanks Darcy for helping Lydia. He proposes again, she accepts, and they talk over the past.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "dearest, loveliest Elizabeth"
+      ],
+      "blurb": "Second daughter, now engaged to Darcy",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "his friend"
+      ],
+      "blurb": "Proud gentleman, humbled, now accepted by Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley",
+        "his friend"
+      ],
+      "blurb": "Jane's fiancé, who forgave Darcy's interference",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "your sister"
+      ],
+      "blurb": "Eldest sister, engaged to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister, afraid of Darcy, calls on Maria",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [],
+      "blurb": "Mother, who stays home from the walk",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Middle sister, too busy to walk",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "her Ladyship",
+        "his aunt"
+      ],
+      "blurb": "Darcy's aunt, whose report gave him hope",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "my poor sister"
+      ],
+      "blurb": "Youngest sister, whose slip revealed Darcy's help",
+      "onPage": false
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "my aunt"
+      ],
+      "blurb": "Aunt Darcy thought had betrayed his secret",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana"
+      ],
+      "blurb": "Darcy's sister, delighted with Elizabeth",
+      "onPage": false
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, whom Kitty visits",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "engaged",
+      "note": "Elizabeth accepts Darcy's renewed proposal",
+      "status": "changed"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "engaged",
+      "note": "Engaged; Darcy delighted",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Bingley forgave Darcy's concealment of Jane's visit",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Her report of Elizabeth gave him hope",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "darcy",
+        "jane-bennet",
+        "elizabeth-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Bingley brings Darcy to Longbourn; the young people walk out",
+      "weight": 1,
+      "quote": "Bingley, who wanted to be alone with Jane, proposed their all walking out. It was agreed to."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth thanks Darcy for his kindness to Lydia",
+      "weight": 2,
+      "quote": "I can no longer help thanking you for your unexampled kindness to my poor sister."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy says he thought only of her, and renews his addresses",
+      "weight": 3,
+      "quote": "If your feelings are still what they were last April, tell me so at once. My affections and wishes are unchanged; but one word from you will silence me on this subject for ever."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth accepts Darcy, her feelings much changed",
+      "weight": 3,
+      "quote": "gave him to understand that her sentiments had undergone so material a change since the period to which he alluded, as to make her receive with gratitude and pleasure his present assurances."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "lady-catherine",
+        "elizabeth-bennet"
+      ],
+      "text": "Lady Catherine's account of Elizabeth's defiance gave Darcy hope",
+      "weight": 2,
+      "quote": "It taught me to hope,” said he, “as I had scarcely ever allowed myself to hope before."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy confesses his pride and says Elizabeth humbled him",
+      "weight": 2,
+      "quote": "By you, I was properly humbled. I came to you without a doubt of my reception."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "Darcy reveals he confessed his interference to Bingley, who forgave him",
+      "weight": 2,
+      "quote": "He was angry. But his anger, I am persuaded, lasted no longer than he remained in any doubt of your sister’s sentiments. He has heartily forgiven me now."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

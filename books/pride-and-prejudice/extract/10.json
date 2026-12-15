@@ -1,0 +1,287 @@
+{
+  "chapter": 10,
+  "title": "Darcy's letter and the shrubbery walk",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At Netherfield, Elizabeth spars with Darcy over Bingley's character. Darcy grows bewitched by her, and a jealous Miss Bingley mocks her connections.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Miss Bennet"
+      ],
+      "blurb": "Witty second daughter, unaware Darcy admires her",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud guest, bewitched by Elizabeth despite her connections",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, jealously courts Darcy and mocks Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, snubs Elizabeth on the walk",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Indolent brother-in-law, plays piquet",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley",
+        "Charles"
+      ],
+      "blurb": "Easygoing host, teased by Darcy for being easily persuaded",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest Bennet daughter, recovering at Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Miss Darcy",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Darcy's young sister, recipient of his long letter",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "your mother-in-law"
+      ],
+      "blurb": "Elizabeth's talkative mother, mocked by Miss Bingley",
+      "onPage": false
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "uncle Philips"
+      ],
+      "blurb": "Meryton attorney uncle, mocked by Miss Bingley",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "aunt Philips"
+      ],
+      "blurb": "Elizabeth's aunt, mocked by Miss Bingley",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mr-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Darcy bewitched; only her connections hold him back",
+      "status": "changed"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Jealous Miss Bingley wants Elizabeth gone",
+      "status": "new"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Fawns over his letter and handwriting",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "darcy",
+      "type": "friend",
+      "note": "Darcy teases Bingley over his yielding nature",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Darcy writes his sister long letters",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "miss-bingley",
+      "type": "family",
+      "note": "Brother and sister squabble about letter-writing",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "darcy",
+        "miss-darcy"
+      ],
+      "text": "Miss Bingley fawns over Darcy's letter to his sister",
+      "weight": 1,
+      "quote": "How delighted Miss Darcy will be to receive such a letter!"
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "bingley"
+      ],
+      "text": "Darcy calls Bingley's humility an indirect boast",
+      "weight": 2,
+      "quote": "Nothing is more deceitful,” said Darcy, “than the appearance of humility. It is often only carelessness of opinion, and sometimes an indirect boast."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "bingley"
+      ],
+      "text": "Elizabeth and Darcy debate yielding to a friend's persuasion",
+      "weight": 2,
+      "quote": "To yield without conviction is no compliment to the understanding of either."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth notices Darcy often staring at her and assumes disapproval",
+      "weight": 2,
+      "quote": "Elizabeth could not help observing, as she turned over some music-books that lay on the instrument, how frequently Mr. Darcy’s eyes were fixed on her."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth refuses a reel; Darcy is bewitched by her",
+      "weight": 3,
+      "quote": "Darcy had never been so bewitched by any woman as he was by her."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Jealous Miss Bingley mocks Elizabeth's family to Darcy in the shrubbery",
+      "weight": 2,
+      "quote": "Miss Bingley saw, or suspected, enough to be jealous; and her great anxiety for the recovery of her dear friend Jane received some assistance from her desire of getting rid of Elizabeth."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-hurst",
+        "miss-bingley",
+        "darcy"
+      ],
+      "text": "Snubbed on the walk, Elizabeth runs off hoping to go home soon",
+      "weight": 1,
+      "quote": "She then ran gaily off, rejoicing, as she rambled about, in the hope of being at home again in a day or two."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

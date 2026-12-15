@@ -1,0 +1,338 @@
+{
+  "chapter": 44,
+  "title": "Georgiana Darcy visits Lambton",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darcy brings Georgiana and Bingley to meet Elizabeth at Lambton and invites the party to dine. Elizabeth lies awake, grateful and unsure of her feelings.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Miss Bennet",
+        "her niece"
+      ],
+      "blurb": "Second daughter, now grateful to Darcy and unsure of her heart",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her brother",
+        "the brother"
+      ],
+      "blurb": "Pemberley's owner, plainly still in love with Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana",
+        "Miss Darcy",
+        "his sister"
+      ],
+      "blurb": "Darcy's shy sixteen-year-old sister, eager to know Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Darcy's friend, who seems still to remember Jane tenderly",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "her husband",
+        "her uncle"
+      ],
+      "blurb": "Elizabeth's uncle, off to fish at Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt",
+        "the aunt"
+      ],
+      "blurb": "Elizabeth's aunt, who accepts the Pemberley dinner invitation",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, whom Bingley seems to recall with regret",
+      "onPage": false
+    },
+    {
+      "id": "mrs-reynolds",
+      "name": "Mrs. Reynolds",
+      "aliases": [
+        "his servant",
+        "the housekeeper"
+      ],
+      "blurb": "Pemberley's housekeeper, whose praise of Darcy the Gardiners trust",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Left debts in Derbyshire that Darcy paid",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Bingley's sister, who hoped he would marry Georgiana",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "lambton",
+      "name": "Lambton",
+      "lat": 53.25,
+      "lon": -1.6,
+      "kind": "town"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "lambton",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "darcy",
+      "place": "lambton",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-darcy",
+      "place": "lambton",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "bingley",
+      "place": "lambton",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "miss-darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "bingley",
+      "place": "pemberley",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Darcy visibly still in love with her",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-darcy",
+      "type": "friend",
+      "note": "Introduced; Georgiana shy but eager to please",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Brother brings sister to meet Elizabeth",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley seems to remember Jane tenderly",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Cordial reunion at Lambton",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "mr-gardiner",
+      "type": "friend",
+      "note": "Darcy courts the Gardiners' good opinion",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Darcy paid debts Wickham left in Derbyshire",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "darcy",
+        "miss-darcy",
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Darcy brings his sister to the Lambton inn to meet Elizabeth",
+      "weight": 3,
+      "quote": "Miss Darcy and her brother appeared, and this formidable introduction took place."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-darcy"
+      ],
+      "text": "Elizabeth finds Georgiana shy rather than proud",
+      "weight": 2,
+      "quote": "Since her being at Lambton, she had heard that Miss Darcy was exceedingly proud; but the observation of a very few minutes convinced her that she was only exceedingly shy."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "bingley",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Bingley arrives, recalls the Netherfield ball and asks after her sisters",
+      "weight": 2,
+      "quote": "It is above eight months. We have not met since the 26th of November, when we were all dancing together at Netherfield."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "darcy",
+        "miss-darcy",
+        "mr-gardiner",
+        "mrs-gardiner",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy and Georgiana invite the party to dine at Pemberley",
+      "weight": 2,
+      "quote": "Mr. Darcy called on his sister to join him in expressing their wish of seeing Mr. and Mrs. Gardiner, and Miss Bennet, to dinner at Pemberley, before they left the country."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "mr-gardiner",
+        "mrs-gardiner",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "The Gardiners conclude Darcy is very much in love with Elizabeth",
+      "weight": 2,
+      "quote": "It was evident that she was much better acquainted with Mr. Darcy than they had before any idea of; it was evident that he was very much in love with her."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "wickham",
+        "darcy"
+      ],
+      "text": "Lambton gossip: Wickham left debts that Darcy paid",
+      "weight": 1,
+      "quote": "it was yet a well-known fact that, on his quitting Derbyshire, he had left many debts behind him, which Mr. Darcy afterwards discharged."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth lies awake, feeling gratitude and growing regard for Darcy",
+      "weight": 3,
+      "quote": "It was gratitude;—gratitude, not merely for having once loved her, but for loving her still well enough to forgive all the petulance and acrimony of her manner in rejecting him"
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "mr-gardiner"
+      ],
+      "text": "Mr. Gardiner leaves to fish with the gentlemen at Pemberley",
+      "weight": 1,
+      "quote": "Mr. Gardiner left them soon after breakfast."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

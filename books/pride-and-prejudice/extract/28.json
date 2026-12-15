@@ -1,0 +1,345 @@
+{
+  "chapter": 28,
+  "title": "Arrival at Hunsford Parsonage",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth arrives at Hunsford, sees Charlotte content with Collins, meets sickly Miss de Bourgh at the gate, and the party is invited to Rosings.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Elizabeth",
+        "Miss Elizabeth",
+        "my dear Eliza"
+      ],
+      "blurb": "Second daughter, visiting Charlotte at Hunsford Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria",
+        "my sister Maria"
+      ],
+      "blurb": "Charlotte's sister, awed by the Rosings ladies",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Charlotte's father, bowing to Miss de Bourgh from the doorway",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "her cousin",
+        "her husband"
+      ],
+      "blurb": "Pompous rector showing off his house, garden and patroness",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Mrs. Collins",
+        "her friend",
+        "his wife",
+        "my dear Charlotte"
+      ],
+      "blurb": "Mrs. Collins, contentedly managing her husband and home",
+      "onPage": true
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [
+        "Miss De Bourgh",
+        "her daughter"
+      ],
+      "blurb": "Lady Catherine's small, thin, sickly-looking daughter",
+      "onPage": true
+    },
+    {
+      "id": "mrs-jenkinson",
+      "name": "Mrs. Jenkinson",
+      "aliases": [
+        "the old lady"
+      ],
+      "blurb": "Older lady who lives with the de Bourghs",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship"
+      ],
+      "blurb": "Collins's patroness at Rosings, invites the party to dine",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "her sister"
+      ],
+      "blurb": "Eldest sister, left in London looking well",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "him"
+      ],
+      "blurb": "Bingley's friend, Elizabeth jokes Miss de Bourgh suits him",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "maria-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "miss-de-bourgh",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-jenkinson",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Charlotte welcomes Elizabeth with liveliest pleasure",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "married",
+      "note": "Charlotte quietly manages her foolish husband",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Collins reveres his patroness, dines at Rosings weekly",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-jenkinson",
+      "b": "miss-de-bourgh",
+      "type": "servant",
+      "note": "Lives with the de Bourghs as companion",
+      "status": "new"
+    },
+    {
+      "a": "maria-lucas",
+      "b": "miss-lucas",
+      "type": "family",
+      "note": "Sisters; Charlotte shows Maria her house",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mr-collins",
+      "type": "family",
+      "note": "Cousin who seems to show her what she lost",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "maria-lucas",
+        "sir-william-lucas",
+        "mr-collins",
+        "miss-lucas"
+      ],
+      "text": "The travellers arrive at Hunsford Parsonage, welcomed by Collins and Charlotte",
+      "weight": 3,
+      "quote": "Mr. Collins and Charlotte appeared at the door, and the carriage stopped at the small gate, which led by a short gravel walk to the house, amidst the nods and smiles of the whole party."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins shows off house and garden, as if to show Elizabeth her loss",
+      "weight": 2,
+      "quote": "she could not help fancying that in displaying the good proportion of the room, its aspect, and its furniture, he addressed himself particularly to her, as if wishing to make her feel what she had lost in refusing him."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "miss-lucas",
+        "elizabeth-bennet",
+        "maria-lucas"
+      ],
+      "text": "Charlotte shows her home; Elizabeth sees she is content",
+      "weight": 2,
+      "quote": "When Mr. Collins could be forgotten, there was really a great air of comfort throughout, and by Charlotte’s evident enjoyment of it, Elizabeth supposed he must be often forgotten."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "mr-collins",
+        "miss-lucas",
+        "elizabeth-bennet",
+        "lady-catherine"
+      ],
+      "text": "At dinner Collins praises Lady Catherine's affability and carriages",
+      "weight": 1,
+      "quote": "We dine at Rosings twice every week, and are never allowed to walk home. Her Ladyship’s carriage is regularly ordered for us."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "miss-de-bourgh",
+        "mrs-jenkinson",
+        "maria-lucas",
+        "elizabeth-bennet",
+        "mr-collins",
+        "miss-lucas",
+        "sir-william-lucas"
+      ],
+      "text": "Miss de Bourgh and Mrs. Jenkinson stop their phaeton at the gate",
+      "weight": 2,
+      "quote": "it was two ladies, stopping in a low phaeton at the garden gate."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-de-bourgh",
+        "darcy"
+      ],
+      "text": "Elizabeth judges sickly Miss de Bourgh a proper wife for Darcy",
+      "weight": 1,
+      "quote": "She looks sickly and cross. Yes, she will do for him very well."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "miss-lucas",
+        "mr-collins",
+        "elizabeth-bennet",
+        "maria-lucas",
+        "sir-william-lucas",
+        "lady-catherine"
+      ],
+      "text": "The whole party is invited to dine at Rosings next day",
+      "weight": 2,
+      "quote": "Charlotte explained by letting them know that the whole party was asked to dine at Rosings the next day."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

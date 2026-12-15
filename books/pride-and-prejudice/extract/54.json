@@ -1,0 +1,299 @@
+{
+  "chapter": 54,
+  "title": "Bingley dines at Longbourn",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At a Longbourn dinner Bingley sits by Jane again, but Elizabeth barely speaks to Darcy. Jane insists she feels only indifference.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "My dear Lizzy",
+        "her sister"
+      ],
+      "blurb": "Second daughter, longing to talk with the silent Darcy",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "her sister",
+        "my dear Jane"
+      ],
+      "blurb": "Eldest sister, insists she is indifferent to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "Teasing, teasing man",
+        "his friend"
+      ],
+      "blurb": "Dines at Longbourn, quiet but watching Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Sits by Jane again at dinner, clearly admiring her",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "Her prudent mother",
+        "her mother"
+      ],
+      "blurb": "Mother, cold to Darcy, sure Jane will win Bingley",
+      "onPage": true
+    },
+    {
+      "id": "mrs-long",
+      "name": "Mrs. Long",
+      "aliases": [],
+      "blurb": "Neighbour at the dinner who praised Jane's beauty",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "your sister"
+      ],
+      "blurb": "Darcy's sister, staying at Pemberley till Christmas",
+      "onPage": true
+    },
+    {
+      "id": "mrs-annesley",
+      "name": "Mrs. Annesley",
+      "aliases": [],
+      "blurb": "Georgiana's companion, with her at Pemberley",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mrs-annesley",
+      "place": "pemberley",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley's admiration for Jane plainly renewed",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Elizabeth hopes, unsure, he still loves her",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth teases Jane about her claimed indifference",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Bingley glances at Darcy as he sits by Jane",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Darcy says his sister stays at Pemberley",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth walks out, vexed by Darcy's silent, grave visit",
+      "weight": 2,
+      "quote": "Why, if he came only to be silent, grave, and indifferent,” said she, “did he come at all?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane claims she can now meet Bingley as an indifferent acquaintance",
+      "weight": 1,
+      "quote": "I know my own strength, and I shall never be embarrassed again by his coming."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "jane-bennet",
+        "darcy"
+      ],
+      "text": "At the Tuesday dinner Bingley takes his old place by Jane",
+      "weight": 3,
+      "quote": "On entering the room, he seemed to hesitate; but Jane happened to look round, and happened to smile: it was decided. He placed himself by her."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "darcy",
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy sits by Mrs. Bennet; they speak coldly and rarely",
+      "weight": 1,
+      "quote": "She was not near enough to hear any of their discourse; but she could see how seldom they spoke to each other, and how formal and cold was their manner whenever they did."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth asks Darcy briefly about Georgiana, then talk fails",
+      "weight": 2,
+      "quote": "Is your sister at Pemberley still?” “Yes; she will remain there till Christmas."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "darcy",
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet sits Darcy at whist, away from Elizabeth",
+      "weight": 1,
+      "quote": "all her views were overthrown, by seeing him fall a victim to her mother’s rapacity for whist players, and in a few moments after seated with the rest of the party."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Mrs. Bennet is sure Jane will win Bingley at last",
+      "weight": 2,
+      "quote": "she had seen enough of Bingley’s behaviour to Jane to be convinced that she would get him at last"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane insists she wishes nothing more than Bingley's friendship",
+      "weight": 2,
+      "quote": "I assure you that I have now learnt to enjoy his conversation as an agreeable and sensible young man without having a wish beyond it."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

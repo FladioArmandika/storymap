@@ -1,0 +1,345 @@
+{
+  "chapter": 30,
+  "title": "Darcy arrives at Rosings",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth settles into Hunsford life. Before Easter, Darcy and Colonel Fitzwilliam arrive at Rosings and call at the Parsonage, where Elizabeth tests Darcy about Jane.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Elizabeth"
+      ],
+      "blurb": "Second daughter visiting Hunsford, tests Darcy about Jane",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Mrs. Collins",
+        "her friend",
+        "his wife"
+      ],
+      "blurb": "Mrs. Collins, cleverly keeps her husband in his book room",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "her cousin",
+        "her husband"
+      ],
+      "blurb": "Pompous rector, eagerly watches for Darcy's arrival",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Charlotte's father, leaves Hunsford after a week",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship",
+        "this great lady"
+      ],
+      "blurb": "Meddling patroness who polices her parish and the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [
+        "Miss De Bourgh",
+        "his cousin"
+      ],
+      "blurb": "Lady Catherine's daughter, intended by her for Darcy",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "his cousin"
+      ],
+      "blurb": "Lady Catherine's nephew, visiting Rosings; calls at the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "the younger son of his uncle, Lord ----"
+      ],
+      "blurb": "Darcy's cousin, about thirty, gentlemanly and pleasant",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Miss Bennet",
+        "My eldest sister"
+      ],
+      "blurb": "Eldest sister, in London three months",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister with hopeless designs on Darcy",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lady-catherine",
+      "place": "rosings-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-de-bourgh",
+      "place": "rosings-park",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "rosings-park",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "darcy",
+      "place": "rosings-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "rosings-park",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mr-collins",
+      "place": "rosings-park",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "darcy",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "colonel-fitzwilliam",
+      "type": "family",
+      "note": "Cousins; both nephews of Lady Catherine",
+      "status": "new"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "colonel-fitzwilliam",
+      "type": "family",
+      "note": "Aunt and nephew",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-de-bourgh",
+      "type": "family",
+      "note": "Cousins; Lady Catherine destines them to marry",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "rival",
+      "note": "Cool meeting; she probes him about Jane",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Her designs on him seem hopeless",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Pleasant half hours of conversation",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Carries parish concerns to her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "sir-william-lucas",
+        "mr-collins",
+        "miss-lucas"
+      ],
+      "text": "Sir William leaves after a week, satisfied with Charlotte's marriage",
+      "weight": 1,
+      "quote": "Sir William stayed only a week at Hunsford; but his visit was long enough to convince him of his daughter’s being most comfortably settled, and of her possessing such a husband and such a neighbour as were not often met with."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "lady-catherine",
+        "miss-lucas"
+      ],
+      "text": "Lady Catherine calls and criticises the Parsonage household",
+      "weight": 1,
+      "quote": "She examined into their employments, looked at their work, and advised them to do it differently; found fault with the arrangement of the furniture, or detected the housemaid in negligence"
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth enjoys solitary walks in the grove by the park",
+      "weight": 1,
+      "quote": "Her favourite walk, and where she frequently went while the others were calling on Lady Catherine, was along the open grove which edged that side of the park, where there was a nice sheltered path, which no one seemed to value but herself"
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "darcy",
+        "colonel-fitzwilliam",
+        "mr-collins"
+      ],
+      "text": "Darcy arrives at Rosings with his cousin Colonel Fitzwilliam",
+      "weight": 2,
+      "quote": "There were two nephews of Lady Catherine to require them, for Mr. Darcy had brought with him a Colonel Fitzwilliam, the younger son of his uncle, Lord ——"
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "colonel-fitzwilliam",
+        "mr-collins",
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy and Fitzwilliam unexpectedly call at the Parsonage",
+      "weight": 2,
+      "quote": "I may thank you, Eliza, for this piece of civility. Mr. Darcy would never have come so soon to wait upon me."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth asks Darcy if he saw Jane in town; he seems confused",
+      "weight": 2,
+      "quote": "My eldest sister has been in town these three months. Have you never happened to see her there?"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,361 @@
+{
+  "chapter": 31,
+  "title": "Elizabeth plays at Rosings",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On Easter evening at Rosings, Colonel Fitzwilliam charms Elizabeth. She plays the pianoforte and teases Darcy, while Lady Catherine lectures everyone on music.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Miss Bennet",
+        "Mrs. Collins's pretty friend",
+        "the fair performer"
+      ],
+      "blurb": "Second daughter visiting Hunsford; plays at Rosings and teases Darcy",
+      "onPage": true
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "Fitzwilliam"
+      ],
+      "blurb": "Darcy's cousin, taken with Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "Your cousin",
+        "her other nephew"
+      ],
+      "blurb": "Lady Catherine's nephew, watches Elizabeth closely as she plays",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Her Ladyship",
+        "Lady Catherine",
+        "his aunt"
+      ],
+      "blurb": "Overbearing patroness who claims great natural taste in music",
+      "onPage": true
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Anne de Bourgh",
+      "aliases": [
+        "Anne",
+        "Miss De Bourgh",
+        "his cousin"
+      ],
+      "blurb": "Lady Catherine's sickly daughter; Darcy shows her no love",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Mrs. Collins"
+      ],
+      "blurb": "Mrs. Collins, has no instrument at the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Pompous rector, guest at Rosings on Easter evening",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, staying at the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana",
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, a skilled musician who practises constantly",
+      "onPage": false
+    },
+    {
+      "id": "mrs-jenkinson",
+      "name": "Mrs. Jenkinson",
+      "aliases": [],
+      "blurb": "Miss de Bourgh's companion, whose room has a pianoforte",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister with hopeless designs on Darcy",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "rosings-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "darcy",
+      "place": "rosings-park",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "lady-catherine",
+      "place": "rosings-park",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "miss-de-bourgh",
+      "place": "rosings-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "rosings-park",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "miss-lucas",
+      "place": "rosings-park",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "mr-collins",
+      "place": "rosings-park",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "maria-lucas",
+      "place": "rosings-park",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "colonel-fitzwilliam",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Talks agreeably with her; she has caught his fancy",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Watches her play; they trade teasing remarks",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Aunt who talks mostly to him; he's ashamed of her",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "colonel-fitzwilliam",
+      "type": "family",
+      "note": "Cousins; Fitzwilliam teases Darcy about strangers",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Praises his sister's musical skill affectionately",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-de-bourgh",
+      "type": "family",
+      "note": "Cousins; Elizabeth sees no sign of love",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas",
+        "mr-collins",
+        "maria-lucas",
+        "lady-catherine"
+      ],
+      "text": "Parsonage party finally invited to Rosings on Easter evening",
+      "weight": 1,
+      "quote": "it was not till Easter-day, almost a week after the gentlemen’s arrival, that they were honoured by such an attention, and then they were merely asked on leaving church to come there in the evening."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "colonel-fitzwilliam",
+        "elizabeth-bennet"
+      ],
+      "text": "Colonel Fitzwilliam sits by Elizabeth and charms her with his conversation",
+      "weight": 2,
+      "quote": "Colonel Fitzwilliam seemed really glad to see them: anything was a welcome relief to him at Rosings; and Mrs. Collins’s pretty friend had, moreover, caught his fancy very much."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "lady-catherine",
+        "darcy"
+      ],
+      "text": "Lady Catherine boasts of her musical taste; Darcy is ashamed of her",
+      "weight": 1,
+      "quote": "If I had ever learnt, I should have been a great proficient."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Darcy stands by the pianoforte watching Elizabeth, and she teases him",
+      "weight": 2,
+      "quote": "There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises with every attempt to intimidate me."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "colonel-fitzwilliam"
+      ],
+      "text": "Elizabeth mocks Darcy's conduct at the assembly ball; he pleads shyness",
+      "weight": 2,
+      "quote": "I certainly have not the talent which some people possess"
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy compliments Elizabeth: neither of them performs to strangers",
+      "weight": 2,
+      "quote": "No one admitted to the privilege of hearing you can think anything wanting. We neither of us perform to strangers."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "miss-de-bourgh"
+      ],
+      "text": "Elizabeth sees no sign that Darcy loves Miss de Bourgh",
+      "weight": 2,
+      "quote": "Elizabeth looked at Darcy, to see how cordially he assented to his cousin’s praise: but neither at that moment nor at any other could she discern any symptom of love"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

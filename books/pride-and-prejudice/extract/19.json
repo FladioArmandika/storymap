@@ -1,0 +1,222 @@
+{
+  "chapter": 19,
+  "title": "Mr. Collins proposes to Elizabeth",
+  "narrators": [],
+  "dateStart": "11-27",
+  "dateEnd": "11-27",
+  "summary": "The morning after the ball, Collins proposes to Elizabeth. She refuses again and again, but he insists her refusals are only coquetry.",
+  "characters": [
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "my cousin"
+      ],
+      "blurb": "Pompous rector who proposes to Elizabeth and ignores her refusal",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy",
+        "Miss Elizabeth",
+        "my dear cousin",
+        "my fair cousin"
+      ],
+      "blurb": "Second daughter, firmly refuses Collins's proposal",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "ma'am",
+        "madam",
+        "the mother"
+      ],
+      "blurb": "Mother eager for Elizabeth to accept Collins",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine",
+        "one of the younger girls"
+      ],
+      "blurb": "Younger sister sent upstairs by her mother",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship",
+        "the very noble lady"
+      ],
+      "blurb": "Collins's patroness, who told him to marry",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "your honoured father"
+      ],
+      "blurb": "Father Elizabeth means to appeal to against Collins",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [
+        "Miss De Bourgh"
+      ],
+      "blurb": "Lady Catherine's daughter, Darcy's cousin",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 3
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Proposes formally; firmly refused",
+      "status": "changed"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Patroness advised him to marry",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Mother insists she hear Collins out",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins asks Mrs. Bennet for a private audience with Elizabeth",
+      "weight": 2,
+      "quote": "May I hope, madam, for your interest with your fair daughter Elizabeth, when I solicit for the honour of a private audience with her in the course of this morning?"
+    },
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Mrs. Bennet makes Elizabeth stay and leaves with Kitty",
+      "weight": 1,
+      "quote": "Lizzy, I insist upon your staying and hearing Mr. Collins."
+    },
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet",
+        "lady-catherine"
+      ],
+      "text": "Collins explains his reasons for marrying, citing Lady Catherine's advice",
+      "weight": 2,
+      "quote": "Mr. Collins, you must marry. A clergyman like you must marry."
+    },
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth declines Collins's proposal",
+      "weight": 3,
+      "quote": "I am very sensible of the honour of your proposals, but it is impossible for me to do otherwise than decline them."
+    },
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins insists her refusals are just elegant female coquetry",
+      "weight": 2,
+      "quote": "I shall choose to attribute it to your wish of increasing my love by suspense, according to the usual practice of elegant females."
+    },
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Elizabeth leaves in silence, meaning to ask her father's help",
+      "weight": 2,
+      "quote": "To such perseverance in wilful self-deception Elizabeth would make no reply, and immediately and in silence withdrew"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

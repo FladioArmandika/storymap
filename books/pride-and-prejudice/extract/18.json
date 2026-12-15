@@ -1,0 +1,527 @@
+{
+  "chapter": 18,
+  "title": "The Netherfield ball",
+  "narrators": [],
+  "dateStart": "11-26",
+  "dateEnd": "11-26",
+  "summary": "At the Netherfield ball Wickham is absent, Elizabeth spars with Darcy while dancing, and her family embarrasses itself before Darcy and Bingley's sisters.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy",
+        "Miss Bennet",
+        "Miss Eliza",
+        "Miss Elizabeth"
+      ],
+      "blurb": "Second daughter, defends Wickham, mortified by her family",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud gentleman, Lady Catherine's nephew, watchful of Bingley and Jane",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham"
+      ],
+      "blurb": "Officer, son of the late Mr. Darcy's steward; skips the ball",
+      "onPage": true
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [],
+      "blurb": "Officer who explains Wickham's absence",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister, worn out by the ball",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Host devoted to Jane, leaving for London next day",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Miss Lucas"
+      ],
+      "blurb": "Elizabeth's friend who kindly diverts Collins",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "her cousin"
+      ],
+      "blurb": "Pompous rector who clings to Elizabeth and accosts Darcy",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Courtly neighbour who hints at Jane's marriage to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, warns Elizabeth against Wickham",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest daughter, happy in Bingley's attentions",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "madam"
+      ],
+      "blurb": "Mother loudly predicting Jane's marriage to Bingley",
+      "onPage": true
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Sir William's wife, bored by Mrs. Bennet's boasting",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Sister who sings too long at supper",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Father who stops Mary singing, amused by the scene",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "his sisters"
+      ],
+      "blurb": "Bingley's married sister, deriding the Bennets",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship"
+      ],
+      "blurb": "Collins's patroness and Darcy's aunt",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [
+        "Miss De Bourgh"
+      ],
+      "blurb": "Darcy's cousin, Lady Catherine's daughter",
+      "onPage": false
+    },
+    {
+      "id": "late-mr-darcy",
+      "name": "The late Mr. Darcy",
+      "aliases": [],
+      "blurb": "Darcy's late father, whose steward was Wickham's father",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 2
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 3
+    },
+    {
+      "character": "mary-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 5
+    },
+    {
+      "character": "mr-bennet",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 6
+    },
+    {
+      "character": "mr-collins",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 7
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 8
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 9
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 10
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 11
+    },
+    {
+      "character": "mr-denny",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 12
+    },
+    {
+      "character": "miss-lucas",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 13
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 14
+    },
+    {
+      "character": "lady-lucas",
+      "place": "netherfield-park",
+      "date": "11-26",
+      "order": 15
+    },
+    {
+      "character": "wickham",
+      "place": "london",
+      "date": "11-25",
+      "order": 16
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 17
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 18
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 19
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 20
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 21
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 22
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-26",
+      "order": 23
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "rival",
+      "note": "Tense dance; she needles him about Wickham",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Wickham avoids the ball to shun Darcy",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Openly devoted to Jane all evening",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Stays by her side to recommend himself",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Sneering warning about Wickham",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Confidante; rescues her from Collins",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "lady-catherine",
+      "type": "family",
+      "note": "Darcy is Lady Catherine's nephew",
+      "status": "new"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Collins pays respects to her nephew",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Bingley vouches for Darcy's honour",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-denny",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Reports Wickham's absence",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-denny",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Wickham is absent; Denny hints he is avoiding Darcy",
+      "weight": 2,
+      "quote": "I do not imagine his business would have called him away just now, if he had not wished to avoid a certain gentleman here."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-collins"
+      ],
+      "text": "Elizabeth suffers two awkward dances with Collins",
+      "weight": 1,
+      "quote": "The two first dances, however, brought a return of distress: they were dances of mortification."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth dances with Darcy and reproaches him over Wickham",
+      "weight": 3,
+      "quote": "He has been so unlucky as to lose your friendship"
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "sir-william-lucas",
+        "darcy",
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "Sir William hints at Jane's match; Darcy watches gravely",
+      "weight": 2,
+      "quote": "Sir William’s allusion to his friend seemed to strike him forcibly, and his eyes were directed, with a very serious expression, towards Bingley and Jane, who were dancing together."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Miss Bingley warns Elizabeth that Wickham wronged Darcy",
+      "weight": 2,
+      "quote": "I find that the young man forgot to tell you, among his other communications, that he was the son of old Wickham, the late Mr. Darcy’s steward."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "mr-collins",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins introduces himself to Darcy, who receives him coldly",
+      "weight": 1,
+      "quote": "Mr. Darcy was eyeing him with unrestrained wonder; and when at last Mr. Collins allowed him to speak, replied with an air of distant civility."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "mrs-bennet",
+        "lady-lucas",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet loudly predicts Jane's marriage; Darcy overhears",
+      "weight": 3,
+      "quote": "for to her inexpressible vexation she could perceive that the chief of it was overheard by Mr. Darcy, who sat opposite to them."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "mary-bennet",
+        "mr-bennet"
+      ],
+      "text": "Mary sings twice until her father stops her",
+      "weight": 1,
+      "quote": "That will do extremely well, child. You have delighted us long enough."
+    },
+    {
+      "date": "11-26",
+      "place": "netherfield-park",
+      "characters": [
+        "bingley",
+        "mrs-bennet"
+      ],
+      "text": "Bingley promises to dine at Longbourn after a London trip",
+      "weight": 2,
+      "quote": "he readily engaged for taking the earliest opportunity of waiting on her after his return from London, whither he was obliged to go the next day for a short time."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

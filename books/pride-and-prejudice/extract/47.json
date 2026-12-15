@@ -1,0 +1,424 @@
+{
+  "chapter": 47,
+  "title": "Lydia's note to Mrs. Forster",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth and the Gardiners hurry to Longbourn. Mrs. Bennet laments, Mr. Gardiner promises help, and Jane shows Lydia's note and Mr. Bennet's search plans.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzie"
+      ],
+      "blurb": "Second daughter, full of self-reproach over keeping Wickham's character secret",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "brother",
+        "her uncle",
+        "my dear brother"
+      ],
+      "blurb": "Elizabeth's uncle, going to London to help Mr. Bennet",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Elizabeth's aunt, hoping Wickham means to marry Lydia",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, worn out nursing her mother, still hopeful",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "my mother"
+      ],
+      "blurb": "Mother, keeping her room, blaming everyone but herself",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Grave sister, drawing moral lessons from Lydia's fall",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Sister who knew of Lydia's love, now fretful",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Lydia Bennet",
+        "Lydia Wickham",
+        "poor dear Lydia"
+      ],
+      "blurb": "Youngest sister, eloped with Wickham, still missing",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "he"
+      ],
+      "blurb": "Officer who ran off with Lydia, said to owe debts",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "my brother",
+        "my father"
+      ],
+      "blurb": "Father, in London tracing the fugitives' hackney coach",
+      "onPage": true
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel, kind and attentive, now doubts Wickham",
+      "onPage": false
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [
+        "Harriet",
+        "My dear Harriet"
+      ],
+      "blurb": "Colonel's wife, recipient of Lydia's laughing farewell note",
+      "onPage": false
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [
+        "Denny"
+      ],
+      "blurb": "Officer who denied knowing of the elopement plan",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "My aunt Philips"
+      ],
+      "blurb": "Aunt who stayed at Longbourn to comfort the family",
+      "onPage": false
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Neighbour who walked over to condole and offer help",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy"
+      ],
+      "blurb": "Pemberley's owner, whom Wickham slandered",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "gardiners-carriage",
+      "name": "The Gardiners' carriage",
+      "lat": 52.6,
+      "lon": -1,
+      "kind": "vehicle"
+    },
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "epsom",
+      "name": "Epsom",
+      "lat": 51.336,
+      "lon": -0.267,
+      "kind": "town"
+    },
+    {
+      "id": "clapham",
+      "name": "Clapham",
+      "lat": 51.4618,
+      "lon": -0.1384,
+      "kind": "town"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "lat": 50.8225,
+      "lon": -0.1372,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "mr-bennet",
+      "place": "london",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Sisters reunited, regretting their silence about Wickham",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "mr-gardiner",
+      "type": "family",
+      "note": "Sister begs brother to find Lydia",
+      "status": "ongoing"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "wickham",
+      "type": "suitor",
+      "note": "Eloped together; marriage doubtful",
+      "status": "ongoing"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "mrs-forster",
+      "type": "friend",
+      "note": "Lydia's laughing farewell note to Harriet",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Rails against his villainous conduct",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Calls him profligate, false and deceitful",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "gardiners-carriage",
+      "characters": [
+        "mr-gardiner",
+        "mrs-gardiner",
+        "elizabeth-bennet"
+      ],
+      "text": "Gardiners hope Wickham means marriage; Elizabeth doubts it",
+      "weight": 2,
+      "quote": "It appears to me so very unlikely that any young man should form such a design against a girl who is by no means unprotected or friendless, and who was actually staying in his Colonel’s family, that I am strongly inclined to hope the best."
+    },
+    {
+      "date": null,
+      "place": "gardiners-carriage",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Elizabeth reveals Wickham's falseness and reproaches herself",
+      "weight": 2,
+      "quote": "We both know that he has been profligate in every sense of the word; that he has neither integrity nor honour; that he is as false and deceitful as he is insinuating."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner",
+        "jane-bennet"
+      ],
+      "text": "Travellers reach Longbourn; Jane has no news",
+      "weight": 2,
+      "quote": "They travelled as expeditiously as possible; and sleeping one night on the road, reached Longbourn by dinnertime the next day."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "mr-gardiner"
+      ],
+      "text": "Mrs. Bennet laments; Mr. Gardiner promises to join search in London",
+      "weight": 2,
+      "quote": "And now here’s Mr. Bennet gone away, and I know he will fight Wickham, wherever he meets him, and then he will be killed, and what is to become of us all?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mary-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mary moralises on the loss of female virtue",
+      "weight": 1,
+      "quote": "that loss of virtue in a female is irretrievable, that one false step involves her in endless ruin, that her reputation is no less brittle than it is beautiful"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane reports Wickham left Meryton in debt",
+      "weight": 1,
+      "quote": "it is said that he left Meryton greatly in debt: but I hope this may be false."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet",
+        "lydia-bennet"
+      ],
+      "text": "Jane shows Lydia's note announcing flight to Gretna Green",
+      "weight": 3,
+      "quote": "I am going to Gretna Green, and if you cannot guess with who, I shall think you a simpleton, for there is but one man in the world I love, and he is an angel."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Jane explains father's plan to trace the hackney coach",
+      "weight": 2,
+      "quote": "His principal object must be to discover the number of the hackney coach which took them from Clapham."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

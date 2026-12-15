@@ -1,0 +1,485 @@
+{
+  "chapter": 46,
+  "title": "Lydia elopes with Wickham",
+  "narrators": [
+    "jane-bennet"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane's letters tell Elizabeth that Lydia has eloped with Wickham. She tells Darcy, realises she loves him, and hurries home with the Gardiners.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "dearest Lizzy",
+        "their niece"
+      ],
+      "blurb": "Second daughter, devastated by Lydia's elopement and realising she loves Darcy",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy"
+      ],
+      "blurb": "Pemberley's owner, shocked and grave at news of Lydia's elopement",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "her uncle",
+        "his master",
+        "my uncle"
+      ],
+      "blurb": "Elizabeth's uncle, promising every help to find Lydia",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Elizabeth's aunt, curious how far Elizabeth trusts Darcy",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister, writing anxious letters begging her uncle's help",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "My youngest sister",
+        "poor Lydia"
+      ],
+      "blurb": "Youngest sister, eloped from Brighton with Wickham, whereabouts unknown",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "W.",
+        "Wickham"
+      ],
+      "blurb": "Officer who ran off with Lydia, likely without intending marriage",
+      "onPage": true
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [
+        "Colonel F."
+      ],
+      "blurb": "Militia colonel who traced the couple and came to Longbourn",
+      "onPage": true
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [
+        "Mrs. F.",
+        "his wife"
+      ],
+      "blurb": "Colonel's wife, to whom Lydia left a note",
+      "onPage": false
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [
+        "Denny"
+      ],
+      "blurb": "Officer who doubted Wickham meant to marry Lydia",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "My father",
+        "my father"
+      ],
+      "blurb": "Father, deeply affected, gone to London to search for Lydia",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "Our poor mother",
+        "my poor mother"
+      ],
+      "blurb": "Mother, made ill by the news and keeping her room",
+      "onPage": false
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Poor Kitty"
+      ],
+      "blurb": "Sister who knew of Lydia's attachment and kept it secret",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "my sister"
+      ],
+      "blurb": "Darcy's sister, whose Pemberley engagement must be cancelled",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "lambton",
+      "name": "Lambton",
+      "lat": 53.25,
+      "lon": -1.6,
+      "kind": "town"
+    },
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "lat": 50.8225,
+      "lon": -0.1372,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "clapham",
+      "name": "Clapham",
+      "lat": 51.4618,
+      "lon": -0.1384,
+      "kind": "town"
+    },
+    {
+      "id": "epsom",
+      "name": "Epsom",
+      "lat": 51.336,
+      "lon": -0.267,
+      "kind": "town"
+    },
+    {
+      "id": "barnet",
+      "name": "Barnet",
+      "lat": 51.6532,
+      "lon": -0.2003,
+      "kind": "town"
+    },
+    {
+      "id": "hatfield",
+      "name": "Hatfield",
+      "lat": 51.7636,
+      "lon": -0.2259,
+      "kind": "town"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "gardiners-carriage",
+      "name": "The Gardiners' carriage",
+      "lat": 53,
+      "lon": -1.45,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "lambton",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "epsom",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "wickham",
+      "place": "epsom",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "clapham",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "wickham",
+      "place": "clapham",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "london",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "wickham",
+      "place": "london",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "colonel-forster",
+      "place": "clapham",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "colonel-forster",
+      "place": "barnet",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "colonel-forster",
+      "place": "hatfield",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "colonel-forster",
+      "place": "longbourn",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "mr-bennet",
+      "place": "london",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "colonel-forster",
+      "place": "london",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "darcy",
+      "place": "lambton",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gardiners-carriage",
+      "date": null,
+      "order": 19
+    }
+  ],
+  "relationships": [
+    {
+      "a": "wickham",
+      "b": "lydia-bennet",
+      "type": "suitor",
+      "note": "Eloped together; marriage very doubtful",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Elizabeth realises she could have loved him",
+      "status": "changed"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Uncle promises every help for Lydia",
+      "status": "ongoing"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Jane writes begging Elizabeth to come home",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Father goes to London to find her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth finally receives two delayed letters from Jane at Lambton",
+      "weight": 1,
+      "quote": "but on the third her repining was over, and her sister justified, by the receipt of two letters from her at once, on one of which was marked that it had been mis-sent elsewhere."
+    },
+    {
+      "date": null,
+      "place": "brighton",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "colonel-forster",
+        "jane-bennet"
+      ],
+      "text": "Jane's first letter: Lydia has run off to Scotland with Wickham",
+      "weight": 3,
+      "quote": "from Colonel Forster, to inform us that she was gone off to Scotland with one of his officers; to own the truth, with Wickham!"
+    },
+    {
+      "date": null,
+      "place": "clapham",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "colonel-forster",
+        "mr-denny"
+      ],
+      "text": "Second letter: couple traced to Clapham, not gone to Scotland",
+      "weight": 3,
+      "quote": "He did trace them easily to Clapham, but no farther; for on entering that place, they removed into a hackney-coach, and dismissed the chaise that brought them from Epsom."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "colonel-forster",
+        "jane-bennet",
+        "mr-gardiner"
+      ],
+      "text": "Mr. Bennet goes to London; Jane begs Mr. Gardiner's help",
+      "weight": 2,
+      "quote": "My father is going to London with Colonel Forster instantly, to try to discover her."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Darcy arrives and Elizabeth tearfully tells him of Lydia's elopement",
+      "weight": 3,
+      "quote": "My youngest sister has left all her friends—has eloped; has thrown herself into the power of—of Mr. Wickham."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Seeing Darcy gloomy, Elizabeth realises she could have loved him",
+      "weight": 3,
+      "quote": "and never had she so honestly felt that she could have loved him, as now, when all love must be vain."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy promises secrecy and leaves",
+      "weight": 2,
+      "quote": "He readily assured her of his secrecy, again expressed his sorrow for her distress, wished it a happier conclusion than there was at present reason to hope"
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Gardiners return, promise help, and all set off for Longbourn",
+      "weight": 2,
+      "quote": "Elizabeth, after all the misery of the morning, found herself, in a shorter space of time than she could have supposed, seated in the carriage, and on the road to Longbourn."
+    }
+  ],
+  "states": [
+    {
+      "character": "lydia-bennet",
+      "state": "missing",
+      "note": "Eloped with Wickham; lost trace near London"
+    },
+    {
+      "character": "wickham",
+      "state": "missing",
+      "note": "Fled with Lydia; untraced beyond Clapham"
+    }
+  ],
+  "reveals": []
+}

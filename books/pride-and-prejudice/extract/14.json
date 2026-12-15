@@ -1,0 +1,290 @@
+{
+  "chapter": 14,
+  "title": "Mr. Collins reads Fordyce's Sermons",
+  "narrators": [],
+  "dateStart": "11-18",
+  "dateEnd": "11-18",
+  "summary": "At dinner Collins praises Lady Catherine and her daughter, amusing Mr. Bennet; his reading of sermons is cut short by Lydia's chatter.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [],
+      "blurb": "Father who draws out his absurd cousin for amusement",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "his cousin",
+        "his guest"
+      ],
+      "blurb": "Pompous clergyman who boasts of flattering Lady Catherine",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "mamma"
+      ],
+      "blurb": "Mother curious about Lady Catherine's heiress daughter",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Second daughter sharing her father's silent amusement",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [],
+      "blurb": "Eldest daughter who hushes Lydia",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister who stares when Collins refuses novels",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "my young cousin"
+      ],
+      "blurb": "Youngest sister who interrupts Collins's sermon reading",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship"
+      ],
+      "blurb": "Collins's widowed patroness at Rosings Park",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [
+        "the heiress of Rosings"
+      ],
+      "blurb": "Lady Catherine's sickly only daughter and heiress",
+      "onPage": false
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "my uncle Philips"
+      ],
+      "blurb": "Meryton uncle thinking of dismissing his servant",
+      "onPage": false
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my aunt"
+      ],
+      "blurb": "Aunt who passes gossip to Lydia",
+      "onPage": false
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel who may hire Philips's servant",
+      "onPage": false
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [],
+      "blurb": "Officer Lydia hopes is returning from town",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 1
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 4
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 5
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 6
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Fawning rector to his patroness",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "miss-de-bourgh",
+      "type": "family",
+      "note": "Mother and only daughter",
+      "status": "new"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "mr-collins",
+      "type": "family",
+      "note": "Cousins; Bennet mocks him privately",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Share silent amusement at Collins",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins"
+      ],
+      "text": "Collins praises Lady Catherine's affability and condescension at dinner",
+      "weight": 2,
+      "quote": "he protested that he had never in his life witnessed such behaviour in a person of rank—such affability and condescension, as he had himself experienced from Lady Catherine."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet",
+        "miss-de-bourgh"
+      ],
+      "text": "Collins describes Miss de Bourgh, sickly heiress of Rosings",
+      "weight": 2,
+      "quote": "She has one only daughter, the heiress of Rosings, and of very extensive property."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Mr. Bennet relishes his cousin's absurd boasts of studied flattery",
+      "weight": 2,
+      "quote": "His cousin was as absurd as he had hoped; and he listened to him with the keenest enjoyment, maintaining at the same time the most resolute composure of countenance"
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "kitty-bennet",
+        "lydia-bennet"
+      ],
+      "text": "Collins refuses a novel and reads Fordyce's Sermons",
+      "weight": 1,
+      "quote": "Other books were produced, and after some deliberation he chose “Fordyce’s Sermons."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "mr-collins"
+      ],
+      "text": "Lydia interrupts with gossip about officers; Collins takes offence",
+      "weight": 2,
+      "quote": "I shall walk to Meryton to-morrow to hear more about it, and to ask when Mr. Denny comes back from town."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mr-bennet"
+      ],
+      "text": "Collins abandons reading and plays backgammon with Mr. Bennet",
+      "weight": 1,
+      "quote": "Then, turning to Mr. Bennet, he offered himself as his antagonist at backgammon."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

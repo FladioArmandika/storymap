@@ -1,0 +1,324 @@
+{
+  "chapter": 43,
+  "title": "Elizabeth visits Pemberley",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Touring Pemberley, Elizabeth hears the housekeeper praise Darcy, then meets him unexpectedly. He is warmly civil to the Gardiners and asks to introduce his sister.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "her niece",
+        "the lady"
+      ],
+      "blurb": "Second daughter, softened toward Darcy after visiting Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "its owner",
+        "my master",
+        "the owner"
+      ],
+      "blurb": "Pemberley's owner, now strikingly civil to Elizabeth and the Gardiners",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "her uncle"
+      ],
+      "blurb": "Elizabeth's uncle, keen fisherman invited to fish at Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Elizabeth's aunt, surprised by Darcy's pleasant manners",
+      "onPage": true
+    },
+    {
+      "id": "mrs-reynolds",
+      "name": "Mrs. Reynolds",
+      "aliases": [
+        "the good lady who showed us the house",
+        "the housekeeper"
+      ],
+      "blurb": "Pemberley's housekeeper, who has known Darcy since he was four",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "his sister",
+        "my sister"
+      ],
+      "blurb": "Darcy's accomplished sister, arriving at Pemberley tomorrow",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "our poor friend",
+        "poor Wickham"
+      ],
+      "blurb": "Steward's son whose miniature hangs at Pemberley",
+      "onPage": false
+    },
+    {
+      "id": "late-mr-darcy",
+      "name": "The late Mr. Darcy",
+      "aliases": [
+        "her late master",
+        "his father"
+      ],
+      "blurb": "Darcy's father, who raised Wickham at his own expense",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley"
+      ],
+      "blurb": "Coming to Pemberley tomorrow with Darcy's party",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "his sisters"
+      ],
+      "blurb": "Bingley's sister, in Darcy's party arriving tomorrow",
+      "onPage": false
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "his sisters"
+      ],
+      "blurb": "Bingley's married sister, in Darcy's arriving party",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "lambton",
+      "name": "Lambton",
+      "lat": 53.25,
+      "lon": -1.6,
+      "kind": "town"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-reynolds",
+      "place": "pemberley",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "lambton",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mrs-reynolds",
+      "b": "darcy",
+      "type": "servant",
+      "note": "Housekeeper who praises her master highly",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Meet again at Pemberley; he is gentle and civil",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "mr-gardiner",
+      "type": "friend",
+      "note": "Darcy invites him to fish at Pemberley",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Devoted brother who does anything to please her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Elizabeth admires Pemberley and thinks she might have been its mistress",
+      "weight": 2,
+      "quote": "They were all of them warm in their admiration; and at that moment she felt that to be mistress of Pemberley might be something!"
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "mrs-reynolds",
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Mrs. Reynolds shows Wickham's miniature and says he turned out wild",
+      "weight": 2,
+      "quote": "He is now gone into the army,” she added; “but I am afraid he has turned out very wild."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "mrs-reynolds",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Housekeeper praises Darcy as good-tempered, generous master and brother",
+      "weight": 3,
+      "quote": "I have never had a cross word from him in my life, and I have known him ever since he was four years old."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth softens before Darcy's portrait in the gallery",
+      "weight": 2,
+      "quote": "There was certainly at this moment, in Elizabeth’s mind, a more gentle sensation towards the original than she had ever felt in the height of their acquaintance."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy arrives unexpectedly; both blush at the awkward meeting",
+      "weight": 3,
+      "quote": "Their eyes instantly met, and the cheeks of each were overspread with the deepest blush."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Darcy asks to meet the Gardiners and invites Mr. Gardiner to fish",
+      "weight": 2,
+      "quote": "The conversation soon turned upon fishing; and she heard Mr. Darcy invite him, with the greatest civility, to fish there as often as he chose, while he continued in the neighbourhood"
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "miss-darcy"
+      ],
+      "text": "Darcy asks to introduce his sister to Elizabeth",
+      "weight": 3,
+      "quote": "Will you allow me, or do I ask too much, to introduce my sister to your acquaintance during your stay at Lambton?"
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner",
+        "wickham",
+        "darcy"
+      ],
+      "text": "Elizabeth hints to the Gardiners that Wickham's story is false",
+      "weight": 2,
+      "quote": "his character was by no means so faulty, nor Wickham’s so amiable, as they had been considered in Hertfordshire."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,460 @@
+{
+  "chapter": 7,
+  "title": "Jane falls ill at Netherfield",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Sent to Netherfield on horseback in the rain, Jane falls ill; Elizabeth walks three miles to nurse her and is invited to stay.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "my dear Mr. Bennet"
+      ],
+      "blurb": "Sarcastic father with an entailed estate of two thousand a year",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "mamma",
+        "my dear"
+      ],
+      "blurb": "Matchmaking mother who sends Jane out into the rain",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, ill with a violent cold at Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzie",
+        "Lizzy"
+      ],
+      "blurb": "Witty second daughter who walks to Netherfield to nurse Jane",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Younger Bennet sister obsessed with officers",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest Bennet sister, admirer of Captain Carter",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Pedantic Bennet daughter who moralises about exertion",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister; invites Jane to dine at Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, attentive to the sick Jane",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rich, good-humoured host of Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud friend of Bingley, admires Elizabeth's glowing complexion",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Mrs. Hurst's husband, thinking only of breakfast",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my aunt",
+        "their aunt"
+      ],
+      "blurb": "Mrs. Bennet's sister in Meryton, source of officer gossip",
+      "onPage": false
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [],
+      "blurb": "Meryton attorney, married to Mrs. Bennet's sister",
+      "onPage": false
+    },
+    {
+      "id": "captain-carter",
+      "name": "Captain Carter",
+      "aliases": [],
+      "blurb": "Militia officer Lydia admires, leaving for London",
+      "onPage": false
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Militia colonel Mrs. Bennet thought looked becoming",
+      "onPage": false
+    },
+    {
+      "id": "mr-jones",
+      "name": "Mr. Jones",
+      "aliases": [
+        "the apothecary"
+      ],
+      "blurb": "Apothecary who diagnoses Jane's violent cold",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "meryton",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "meryton",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "meryton",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "mr-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "mr-jones",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mrs-philips",
+      "b": "mrs-bennet",
+      "type": "family",
+      "note": "Sisters",
+      "status": "new"
+    },
+    {
+      "a": "mr-philips",
+      "b": "mrs-philips",
+      "type": "married",
+      "note": "Husband and wife in Meryton",
+      "status": "new"
+    },
+    {
+      "a": "mrs-philips",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Aunt feeding nieces officer gossip",
+      "status": "new"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "captain-carter",
+      "type": "suitor",
+      "note": "Lydia admires the officer",
+      "status": "new"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "jane-bennet",
+      "type": "friend",
+      "note": "Invites Jane to dine; cares for her",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth nurses her sick sister",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Admires her glowing complexion",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "mrs-bennet",
+      "type": "married",
+      "note": "Disagree over daughters' silliness",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "kitty-bennet",
+        "lydia-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet calls Kitty and Lydia silly for chasing officers",
+      "weight": 1,
+      "quote": "From all that I can collect by your manner of talking, you must be two of the silliest girls in the country."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "miss-bingley",
+        "mrs-bennet"
+      ],
+      "text": "Miss Bingley's note invites Jane to dine at Netherfield",
+      "weight": 2,
+      "quote": "Mrs. Bennet was prevented replying by the entrance of the footman with a note for Miss Bennet; it came from Netherfield, and the servant waited for an answer."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mrs. Bennet sends Jane on horseback; heavy rain follows",
+      "weight": 2,
+      "quote": "Jane had not been gone long before it rained hard. Her sisters were uneasy for her, but her mother was delighted."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane writes that she is ill and must stay",
+      "weight": 2,
+      "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth walks three muddy miles alone to Netherfield",
+      "weight": 3,
+      "quote": "Elizabeth continued her walk alone, crossing field after field at a quick pace, jumping over stiles and springing over puddles, with impatient activity"
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "miss-bingley",
+        "mrs-hurst"
+      ],
+      "text": "Darcy admires Elizabeth's glow; the sisters hold her in contempt",
+      "weight": 2,
+      "quote": "The former was divided between admiration of the brilliancy which exercise had given to her complexion and doubt as to the occasion’s justifying her coming so far alone."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "mr-jones",
+        "jane-bennet"
+      ],
+      "text": "The apothecary finds Jane has a violent cold",
+      "weight": 1,
+      "quote": "The apothecary came; and having examined his patient, said, as might be supposed, that she had caught a violent cold, and that they must endeavour to get the better of it"
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth is invited to stay at Netherfield",
+      "weight": 2,
+      "quote": "Miss Bingley was obliged to convert the offer of the chaise into an invitation to remain at Netherfield for the present."
+    }
+  ],
+  "states": [
+    {
+      "character": "jane-bennet",
+      "state": "injured",
+      "note": "Feverish with a violent cold"
+    }
+  ],
+  "reveals": []
+}

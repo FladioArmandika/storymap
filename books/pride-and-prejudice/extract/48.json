@@ -1,0 +1,409 @@
+{
+  "chapter": 48,
+  "title": "Mr. Bennet comes home",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The London search fails, and Wickham's gaming debts come to light. Collins sends a cruel letter, and Mr. Bennet comes home blaming himself.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "her niece"
+      ],
+      "blurb": "Second daughter, anxious, aware she misses Darcy",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest sister, nearly hopeless, horrified by Wickham's gaming",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Sister threatened with strict rules, cries",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "her husband",
+        "his brother",
+        "its master",
+        "papa"
+      ],
+      "blurb": "Father, back from a failed search, blaming himself",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his sister"
+      ],
+      "blurb": "Mother, wanting her husband to fight Wickham",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "his brother-in-law",
+        "their uncle"
+      ],
+      "blurb": "Uncle, staying in London to continue the search",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "his wife"
+      ],
+      "blurb": "Aunt, home to London, puzzled about Elizabeth and Darcy",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "their other aunt"
+      ],
+      "blurb": "Aunt who brings fresh tales of Wickham's misdeeds",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "the young man"
+      ],
+      "blurb": "Runaway officer with large gaming debts, hidden in London",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "poor Lydia",
+        "your daughter"
+      ],
+      "blurb": "Youngest sister, still missing with Wickham",
+      "onPage": false
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Colonel who reports Wickham has no relations, large debts",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Cousin who sends a cruel letter of condolence",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Mrs. Collins",
+        "my dear Charlotte"
+      ],
+      "blurb": "Mrs. Collins, blamed Lydia's fault on indulgence",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Collins's patroness, thinks no one will marry into the family",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "her Derbyshire friend"
+      ],
+      "blurb": "Pemberley's owner, has not written to Elizabeth",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mr-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-philips",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "He admits she was right about Lydia",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "kitty-bennet",
+      "type": "family",
+      "note": "He teases her with strict new rules",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "mr-bennet",
+      "type": "family",
+      "note": "Brothers-in-law searching London together",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "mr-bennet",
+      "type": "family",
+      "note": "Cousin sends a cruel letter of condolence",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "lydia-bennet",
+      "type": "suitor",
+      "note": "Hidden together somewhere in London",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "colonel-forster",
+      "type": "ally",
+      "note": "Forster makes inquiries about Wickham for him",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "She misses him; no letter from Pemberley",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-gardiner"
+      ],
+      "text": "Mr. Gardiner leaves for London to help Mr. Bennet search",
+      "weight": 2,
+      "quote": "Mr. Gardiner had waited only for the letters before he set off."
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "wickham",
+        "mrs-philips"
+      ],
+      "text": "All Meryton now blackens Wickham's name",
+      "weight": 2,
+      "quote": "All Meryton seemed striving to blacken the man who, but three months before, had been almost an angel of light."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "mr-gardiner",
+        "mr-bennet"
+      ],
+      "text": "Gardiner writes that they will search London hotels; Forster consulted",
+      "weight": 2,
+      "quote": "it told them, that on his arrival he had immediately found out his brother, and persuaded him to come to Gracechurch Street."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "jane-bennet",
+        "elizabeth-bennet",
+        "lady-catherine",
+        "miss-lucas"
+      ],
+      "text": "Collins writes that Lydia's death would have been better",
+      "weight": 2,
+      "quote": "The death of your daughter would have been a blessing in comparison of this."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "wickham",
+        "colonel-forster",
+        "jane-bennet"
+      ],
+      "text": "Wickham found to have no relations and heavy gaming debts",
+      "weight": 3,
+      "quote": "for it had just transpired that he had left gaming debts behind him to a very considerable amount."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Mr. Bennet returns home as Mrs. Gardiner leaves for London",
+      "weight": 2,
+      "quote": "The coach, therefore, took them the first stage of their journey, and brought its master back to Longbourn."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth knows her feelings for Darcy deepen her distress",
+      "weight": 2,
+      "quote": "was perfectly aware that, had she known nothing of Darcy, she could have borne the dread of Lydia’s infamy somewhat better."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mr. Bennet blames himself for Lydia's fall",
+      "weight": 3,
+      "quote": "Who should suffer but myself? It has been my own doing, and I ought to feel it."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Mr. Bennet bans officers and balls, and Kitty cries",
+      "weight": 1,
+      "quote": "No officer is ever to enter my house again, nor even to pass through the village."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

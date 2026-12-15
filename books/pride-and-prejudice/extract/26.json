@@ -1,0 +1,468 @@
+{
+  "chapter": 26,
+  "title": "Mrs. Gardiner's caution and Jane's disappointment",
+  "narrators": [
+    "jane-bennet"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Mrs. Gardiner warns Elizabeth about Wickham. Charlotte marries Collins, Caroline snubs Jane in London, and Wickham turns to the heiress Miss King.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Elizabeth",
+        "Lizzy",
+        "My dearest Lizzy",
+        "my dear sister"
+      ],
+      "blurb": "Second daughter, promises to visit Hunsford, untroubled by Wickham's defection",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "My aunt",
+        "her aunt",
+        "my dear aunt"
+      ],
+      "blurb": "Aunt who warns Elizabeth against an imprudent match with Wickham",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "him",
+        "that gentleman"
+      ],
+      "blurb": "Officer now courting the newly rich Miss King",
+      "onPage": false
+    },
+    {
+      "id": "miss-king",
+      "name": "Miss King",
+      "aliases": [
+        "the young lady"
+      ],
+      "blurb": "Young lady newly come into ten thousand pounds",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "the bridegroom"
+      ],
+      "blurb": "Marries Charlotte and takes her home to Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Miss Lucas",
+        "her friend",
+        "the bride"
+      ],
+      "blurb": "Now Mrs. Collins, writes cheerfully from Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother, grudgingly wishes Charlotte and Collins happy",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest daughter in London, realises Caroline has deceived her",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley",
+        "the sister",
+        "the visitor"
+      ],
+      "blurb": "Bingley's sister, coldly drops Jane in London",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [],
+      "blurb": "Bingley's married sister, going out when Jane calls",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley",
+        "the brother",
+        "their brother"
+      ],
+      "blurb": "In London, never calls on Jane; may give up Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "that abominable Mr. Darcy"
+      ],
+      "blurb": "Bingley's friend, keeps him much engaged in London",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "Mr. Darcy's sister"
+      ],
+      "blurb": "Darcy's sister, expected to dine with the Bingleys",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Collins's patroness, friendly to Charlotte by her letters",
+      "onPage": false
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "My father",
+        "Sir William"
+      ],
+      "blurb": "Charlotte's father, to visit Hunsford in March",
+      "onPage": false
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, to visit Hunsford in March",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "My father",
+        "Your father"
+      ],
+      "blurb": "Father who trusts Elizabeth's judgment and likes Wickham",
+      "onPage": false
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister, upset by Wickham's defection",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister, upset by Wickham's defection",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "grosvenor-street",
+      "name": "Mr. Hurst's house, Grosvenor Street",
+      "lat": 51.5115,
+      "lon": -0.149,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jane-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mr-collins",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jane-bennet",
+      "place": "grosvenor-street",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "miss-bingley",
+      "place": "grosvenor-street",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "grosvenor-street",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "jane-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "miss-bingley",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "miss-bingley",
+      "place": "grosvenor-street",
+      "date": null,
+      "order": 15
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mrs-gardiner",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Aunt advises niece against Wickham",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "married",
+      "note": "Wed and settled at Hunsford",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Still correspond, but intimacy is over",
+      "status": "changed"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "miss-bingley",
+      "type": "friend",
+      "note": "Jane ends acquaintance after Caroline's coldness",
+      "status": "changed"
+    },
+    {
+      "a": "wickham",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "His attentions to Elizabeth are over",
+      "status": "changed"
+    },
+    {
+      "a": "wickham",
+      "b": "miss-king",
+      "type": "suitor",
+      "note": "Courts her for her ten thousand pounds",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Never calls; Elizabeth gives up hope",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-gardiner",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Gardiner warns Elizabeth against an imprudent attachment to Wickham",
+      "weight": 2,
+      "quote": "Seriously, I would have you be on your guard. Do not involve yourself, or endeavour to involve him, in an affection which the want of fortune would make so very imprudent."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Charlotte makes Elizabeth promise to visit her at Hunsford",
+      "weight": 2,
+      "quote": "I am not likely to leave Kent for some time. Promise me, therefore, to come to Hunsford."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "mr-collins",
+        "miss-lucas"
+      ],
+      "text": "Charlotte marries Collins; they leave for Kent",
+      "weight": 3,
+      "quote": "The wedding took place: the bride and bridegroom set off for Kent from the church door, and everybody had as much to say or to hear on the subject as usual."
+    },
+    {
+      "date": null,
+      "place": "grosvenor-street",
+      "characters": [
+        "jane-bennet",
+        "miss-bingley",
+        "mrs-hurst"
+      ],
+      "text": "Jane calls on Caroline, who says Bingley is busy with Darcy",
+      "weight": 2,
+      "quote": "She wrote again when the visit was paid, and she had seen Miss Bingley."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "miss-bingley",
+        "jane-bennet"
+      ],
+      "text": "Caroline's cold, late return visit ends Jane's illusions",
+      "weight": 3,
+      "quote": "When she did come, it was very evident that she had no pleasure in it; she made a slight, formal apology for not calling before, said not a word of wishing to see me again"
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "wickham",
+        "miss-king"
+      ],
+      "text": "Wickham turns his attentions to the heiress Miss King",
+      "weight": 2,
+      "quote": "The sudden acquisition of ten thousand pounds was the most remarkable charm of the young lady to whom he was now rendering himself agreeable"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Elizabeth writes to her aunt that she was never much in love",
+      "weight": 1,
+      "quote": "I am now convinced, my dear aunt, that I have never been much in love"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

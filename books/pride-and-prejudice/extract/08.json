@@ -1,0 +1,311 @@
+{
+  "chapter": 8,
+  "title": "Evening at Netherfield",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At Netherfield, Bingley's sisters mock Elizabeth and the Bennets' connections; Elizabeth spars with Darcy over accomplished women as Jane worsens.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza Bennet",
+        "Miss Eliza Bennet",
+        "Miss Elizabeth Bennet"
+      ],
+      "blurb": "Witty second daughter nursing Jane, doubts Darcy's ideal woman",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, growing worse with her cold at Netherfield",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley",
+        "Charles"
+      ],
+      "blurb": "Kind host of Netherfield, anxious for Jane, defends Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud owner of Pemberley, admires Elizabeth's eyes",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, courts Darcy and disparages Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, mocks Elizabeth's muddy walk",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Indolent man who lives to eat, drink and play cards",
+      "onPage": true
+    },
+    {
+      "id": "mr-jones",
+      "name": "Mr. Jones",
+      "aliases": [
+        "the apothecary"
+      ],
+      "blurb": "Apothecary to be sent for if Jane is not better",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Miss Darcy",
+      "aliases": [
+        "your sister"
+      ],
+      "blurb": "Darcy's young, accomplished sister, praised by Miss Bingley",
+      "onPage": false
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "their uncle"
+      ],
+      "blurb": "Meryton attorney, the Bennets' uncle, scorned by the sisters",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mr-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley anxious and tender over sick Jane",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Darcy still admires her eyes despite the mud",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Caroline flatters Darcy and his Pemberley",
+      "status": "new"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Caroline disparages Elizabeth behind her back",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Brother and sister",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "miss-bingley",
+      "type": "family",
+      "note": "Brother and sister disagree over Elizabeth",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-hurst",
+      "b": "mr-hurst",
+      "type": "married",
+      "note": "Husband and wife",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth devotedly nurses her sister",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-bingley",
+        "mrs-hurst",
+        "bingley"
+      ],
+      "text": "At dinner the sisters' indifference to Jane renews Elizabeth's dislike",
+      "weight": 1,
+      "quote": "and their indifference towards Jane, when not immediately before them, restored Elizabeth to the enjoyment of all her original dislike."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "mrs-hurst",
+        "bingley"
+      ],
+      "text": "Sisters mock Elizabeth's muddy walk; Bingley defends her",
+      "weight": 2,
+      "quote": "Yes, and her petticoat; I hope you saw her petticoat, six inches deep in mud, I am absolutely certain, and the gown which had been let down to hide it not doing its office."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "miss-bingley"
+      ],
+      "text": "Darcy says Elizabeth's fine eyes were brightened by exercise",
+      "weight": 2,
+      "quote": "Not at all,” he replied: “they were brightened by the exercise."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "darcy",
+        "miss-bingley",
+        "mrs-hurst",
+        "bingley"
+      ],
+      "text": "Sisters laugh at Bennets' low connections; Darcy says it hurts marriage chances",
+      "weight": 2,
+      "quote": "But it must very materially lessen their chance of marrying men of any consideration in the world,” replied Darcy."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "darcy",
+        "bingley"
+      ],
+      "text": "Miss Bingley flatters Darcy about Pemberley's library and Derbyshire",
+      "weight": 1,
+      "quote": "What a delightful library you have at Pemberley, Mr. Darcy!"
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "miss-bingley"
+      ],
+      "text": "Elizabeth spars with Darcy over what makes a woman accomplished",
+      "weight": 2,
+      "quote": "I am no longer surprised at your knowing only six accomplished women. I rather wonder now at your knowing any"
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "elizabeth-bennet",
+        "bingley",
+        "jane-bennet",
+        "mr-jones"
+      ],
+      "text": "Jane worsens; Mr. Jones to be sent for in the morning",
+      "weight": 2,
+      "quote": "it was settled that Mr. Jones should be sent for early in the morning, if Miss Bennet were not decidedly better."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

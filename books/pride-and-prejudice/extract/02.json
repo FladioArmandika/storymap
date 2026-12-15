@@ -1,0 +1,251 @@
+{
+  "chapter": 2,
+  "title": "Mr. Bennet reveals his visit to Bingley",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Mr. Bennet secretly calls on Bingley, then teases his family before revealing the visit, to Mrs. Bennet's delight.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "my dear Mr. Bennet"
+      ],
+      "blurb": "Sarcastic father who secretly visited Bingley to tease his wife",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his wife",
+        "mamma"
+      ],
+      "blurb": "Nervous wife, overjoyed that her husband called on Bingley",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Second Bennet daughter, her father's favourite",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Bennet daughter scolded for coughing",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Bookish Bennet daughter who reads and makes extracts",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest and tallest Bennet daughter",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rich young tenant of Netherfield, now visited by Mr. Bennet",
+      "onPage": false
+    },
+    {
+      "id": "mrs-long",
+      "name": "Mrs. Long",
+      "aliases": [],
+      "blurb": "Neighbour with two nieces; Mrs. Bennet calls her hypocritical",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-bennet",
+      "b": "mrs-bennet",
+      "type": "married",
+      "note": "He teases her; she is delighted by his visit",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Father and favoured second daughter",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "kitty-bennet",
+      "type": "family",
+      "note": "Mother scolds Kitty for coughing",
+      "status": "new"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "mary-bennet",
+      "type": "family",
+      "note": "Father teases bookish Mary",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Mother indulges her youngest",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "bingley",
+      "type": "colleague",
+      "note": "Mr. Bennet has called on Bingley",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "mrs-long",
+      "type": "rival",
+      "note": "Mrs. Bennet distrusts her over the nieces",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "mr-bennet",
+        "bingley"
+      ],
+      "text": "Mr. Bennet secretly calls on Mr. Bingley",
+      "weight": 2,
+      "quote": "Mr. Bennet was among the earliest of those who waited on Mr. Bingley."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet",
+        "mrs-long"
+      ],
+      "text": "Mrs. Bennet dismisses Mrs. Long as selfish and hypocritical",
+      "weight": 1,
+      "quote": "She is a selfish, hypocritical woman, and I have no opinion of her."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet",
+        "kitty-bennet",
+        "mary-bennet"
+      ],
+      "text": "Mr. Bennet teases his wife and daughters about introductions",
+      "weight": 1,
+      "quote": "For you are a young lady of deep reflection, I know, and read great books, and make extracts."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet reveals he has already visited Bingley",
+      "weight": 3,
+      "quote": "It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "lydia-bennet"
+      ],
+      "text": "Mrs. Bennet rejoices; Lydia expects to dance with Bingley",
+      "weight": 2,
+      "quote": "Oh,” said Lydia, stoutly, “I am not afraid; for though I am the youngest, I’m the tallest."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

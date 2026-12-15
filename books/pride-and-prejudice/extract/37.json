@@ -1,0 +1,427 @@
+{
+  "chapter": 37,
+  "title": "Elizabeth's last week at Hunsford",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darcy and Fitzwilliam leave Rosings. Lady Catherine fusses over Elizabeth's journey home, while Elizabeth broods over the letter, her family's faults and Jane's loss.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Miss Bennet",
+        "madam"
+      ],
+      "blurb": "Second daughter, regretful and low-spirited, preparing to leave Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "the two gentlemen"
+      ],
+      "blurb": "Refused suitor who has left Rosings; his letter haunts Elizabeth",
+      "onPage": false
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "the dear Colonel",
+        "the two gentlemen"
+      ],
+      "blurb": "Darcy's cousin, who has left Rosings with him",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Rector who sees the gentlemen off and consoles Lady Catherine",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship",
+        "madam",
+        "the mother"
+      ],
+      "blurb": "Darcy's aunt, dictating how Elizabeth should travel home",
+      "onPage": true
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Anne de Bourgh",
+      "aliases": [
+        "Miss de Bourgh",
+        "daughter",
+        "her daughter"
+      ],
+      "blurb": "Lady Catherine's sickly daughter, who offers her hand in farewell",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Mrs. Collins"
+      ],
+      "blurb": "Mrs. Collins, Elizabeth's hostess at the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, who repacks her trunk on Lady Catherine's advice",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "Her father",
+        "my father",
+        "your father"
+      ],
+      "blurb": "Elizabeth's father, who laughs at his daughters but never restrains them",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "your mother"
+      ],
+      "blurb": "Mother who indulges her youngest daughters",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister, who lost Bingley through her family's folly",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Darcy's friend, whom the letter clears of all blame",
+      "onPage": false
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Weak-spirited younger sister, led by Lydia",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Self-willed, careless youngest sister who flirts with officers",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Officer whose true character now troubles Elizabeth",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "my niece Georgiana"
+      ],
+      "blurb": "Darcy's sister, sent to Ramsgate with two men-servants",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "My uncle",
+        "Your uncle"
+      ],
+      "blurb": "London uncle who will send a servant for the girls",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "ramsgate",
+      "name": "Ramsgate",
+      "lat": 51.3358,
+      "lon": 1.4167,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-collins",
+      "place": "rosings-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "rosings-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mr-collins",
+      "place": "rosings-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-lucas",
+      "place": "rosings-park",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "maria-lucas",
+      "place": "rosings-park",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "lady-catherine",
+      "place": "rosings-park",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "miss-de-bourgh",
+      "place": "rosings-park",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "She now feels gratitude and respect, but no regret",
+      "status": "changed"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Aunt who thinks he is attached to Rosings",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Aunt who sent servants with her to Ramsgate",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Hurries to console his patroness",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Grieves at what Jane has lost",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "His real character now depresses her",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "darcy",
+        "colonel-fitzwilliam",
+        "mr-collins"
+      ],
+      "text": "Darcy and Fitzwilliam leave Rosings; Collins sees them off",
+      "weight": 2,
+      "quote": "The two gentlemen left Rosings the next morning; and Mr. Collins having been in waiting near the lodges, to make them his parting obeisance"
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet",
+        "mr-collins",
+        "miss-de-bourgh"
+      ],
+      "text": "Lady Catherine laments the loss of her nephews at dinner",
+      "weight": 1,
+      "quote": "but Darcy seemed to feel it most acutely—more, I think, than last year. His attachment to Rosings certainly increases."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "lady-catherine",
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth declines Lady Catherine's urging to stay longer",
+      "weight": 2,
+      "quote": "I am much obliged to your Ladyship for your kind invitation,” replied Elizabeth; “but it is not in my power to accept it. I must be in town next Saturday."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "lady-catherine",
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Lady Catherine insists the girls travel with a servant",
+      "weight": 1,
+      "quote": "When my niece Georgiana went to Ramsgate last summer, I made a point of her having two men-servants go with her."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth studies Darcy's letter but does not regret refusing him",
+      "weight": 3,
+      "quote": "His attachment excited gratitude, his general character respect: but she could not approve him; nor could she for a moment repent her refusal, or feel the slightest inclination ever to see him again."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "kitty-bennet",
+        "lydia-bennet",
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Elizabeth despairs over her family's faults and her younger sisters",
+      "weight": 2,
+      "quote": "They were ignorant, idle, and vain."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Elizabeth grieves that family folly cost Jane her happiness",
+      "weight": 2,
+      "quote": "How grievous then was the thought that, of a situation so desirable in every respect, so replete with advantage, so promising for happiness, Jane had been deprived, by the folly and indecorum of her own family!"
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "lady-catherine",
+        "miss-de-bourgh",
+        "elizabeth-bennet",
+        "maria-lucas"
+      ],
+      "text": "Farewell evening at Rosings; Lady Catherine invites them back next year",
+      "weight": 1,
+      "quote": "When they parted, Lady Catherine, with great condescension, wished them a good journey, and invited them to come to Hunsford again next year"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

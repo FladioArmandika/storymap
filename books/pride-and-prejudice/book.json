@@ -1,0 +1,43 @@
+{
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "year": 1813,
+  "gutenberg": 1342,
+  "blurb": "A rich young bachelor, Mr Bingley, has taken Netherfield Park, and Mrs Bennet, with five unmarried daughters, is determined that one of them shall have him.",
+  "cast": {
+    "elizabeth-bennet": {
+      "color": "#e7a1b0",
+      "short": "Elizabeth"
+    },
+    "darcy": {
+      "color": "#8fa8d8",
+      "short": "Darcy"
+    },
+    "jane-bennet": {
+      "color": "#d4a55a",
+      "short": "Jane"
+    },
+    "bingley": {
+      "color": "#7fb8a4",
+      "short": "Bingley"
+    },
+    "mrs-bennet": {
+      "color": "#e0884a"
+    },
+    "mr-bennet": {
+      "color": "#a39684"
+    },
+    "wickham": {
+      "color": "#a9c46c",
+      "short": "Wickham"
+    },
+    "mr-collins": {
+      "color": "#b48ad6",
+      "short": "Collins"
+    },
+    "lydia-bennet": {
+      "color": "#e05a8a",
+      "short": "Lydia"
+    }
+  }
+}

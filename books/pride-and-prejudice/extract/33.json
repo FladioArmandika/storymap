@@ -1,0 +1,314 @@
+{
+  "chapter": 33,
+  "title": "Fitzwilliam reveals Darcy's interference",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Colonel Fitzwilliam tells Elizabeth that Darcy saved a friend from an imprudent marriage. She realises Darcy separated Jane and Bingley, and stays home in anger.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "her"
+      ],
+      "blurb": "Second daughter, furious to learn Darcy separated Jane and Bingley",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "my cousin",
+        "your cousin"
+      ],
+      "blurb": "Keeps meeting Elizabeth in the park; boasted of parting a friend from a woman",
+      "onPage": true
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "Fitzwilliam",
+        "the younger son of an earl"
+      ],
+      "blurb": "Darcy's cousin, joint guardian of Miss Darcy; lets slip Darcy's interference",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister, low-spirited in London over Bingley",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley",
+        "their brother"
+      ],
+      "blurb": "Darcy's friend, steered away from marrying Jane",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, ward of Darcy and Fitzwilliam",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, fond of Miss Darcy",
+      "onPage": false
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [],
+      "blurb": "Bingley's married sister, fond of Miss Darcy",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Mrs. Collins"
+      ],
+      "blurb": "Mrs. Collins, lets Elizabeth stay home unwell",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "her husband"
+      ],
+      "blurb": "Rector, fears Lady Catherine will be displeased",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Darcy's aunt, hosting tea at Rosings",
+      "onPage": false
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Elizabeth's father, defended in her thoughts",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother, a weak point in Elizabeth's defence",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "rosings-park",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "rosings-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "rosings-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Seeks her out on walks in the park",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Blames him for Jane's suffering",
+      "status": "changed"
+    },
+    {
+      "a": "colonel-fitzwilliam",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Walks with her; hints he must marry money",
+      "status": "ongoing"
+    },
+    {
+      "a": "colonel-fitzwilliam",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Cousin and joint guardian",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Darcy saved him from an imprudent marriage",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Grieves for Jane's suffering",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Darcy keeps meeting Elizabeth in the park and walks with her",
+      "weight": 2,
+      "quote": "More than once did Elizabeth, in her ramble within the park, unexpectedly meet Mr. Darcy."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "colonel-fitzwilliam"
+      ],
+      "text": "Fitzwilliam says younger sons cannot marry where they like",
+      "weight": 1,
+      "quote": "But in matters of greater weight, I may suffer from the want of money. Younger sons cannot marry where they like."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "colonel-fitzwilliam",
+        "elizabeth-bennet",
+        "miss-darcy"
+      ],
+      "text": "Fitzwilliam reveals he shares guardianship of Miss Darcy",
+      "weight": 1,
+      "quote": "I am joined with him in the guardianship of Miss Darcy."
+    },
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "colonel-fitzwilliam",
+        "elizabeth-bennet",
+        "darcy",
+        "bingley"
+      ],
+      "text": "Fitzwilliam reveals Darcy saved a friend from an imprudent marriage",
+      "weight": 3,
+      "quote": "that he congratulated himself on having lately saved a friend from the inconveniences of a most imprudent marriage, but without mentioning names or any other particulars"
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Elizabeth concludes Darcy's pride ruined Jane's happiness",
+      "weight": 3,
+      "quote": "He had ruined for a while every hope of happiness for the most affectionate, generous heart in the world; and no one could say how lasting an evil he might have inflicted."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas",
+        "mr-collins"
+      ],
+      "text": "With a headache, Elizabeth skips tea at Rosings to avoid Darcy",
+      "weight": 2,
+      "quote": "it determined her not to attend her cousins to Rosings, where they were engaged to drink tea."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

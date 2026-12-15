@@ -1,0 +1,344 @@
+{
+  "chapter": 52,
+  "title": "Mrs. Gardiner's letter",
+  "narrators": [
+    "mrs-gardiner"
+  ],
+  "dateStart": "09-06",
+  "dateEnd": null,
+  "summary": "Mrs. Gardiner's letter reveals Darcy found Lydia and Wickham and paid for the marriage. Elizabeth, humbled, coolly silences Wickham.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "my dear Elizabeth",
+        "my dear Niece",
+        "my dear sister"
+      ],
+      "blurb": "Second daughter, learns Darcy saved Lydia and is humbled",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "M. Gardiner",
+        "her aunt"
+      ],
+      "blurb": "Aunt whose letter reveals Darcy's part; she likes him",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "our kind friend",
+        "our visitor"
+      ],
+      "blurb": "Secretly found Lydia and paid for her marriage",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "my dear sister's brother"
+      ],
+      "blurb": "Lydia's husband, bribed into marriage by Darcy",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "your sister"
+      ],
+      "blurb": "Youngest sister, refused to leave Wickham",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "Mr. Gardiner",
+        "your uncle"
+      ],
+      "blurb": "Uncle forced to let Darcy pay, taking false credit",
+      "onPage": false
+    },
+    {
+      "id": "mrs-younge",
+      "name": "Mrs. Younge",
+      "aliases": [
+        "a lady"
+      ],
+      "blurb": "Ex-governess letting lodgings; bribed to reveal Wickham's whereabouts",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "your father"
+      ],
+      "blurb": "Father, left town before Darcy called",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [],
+      "blurb": "Mother, driving to Meryton with Lydia",
+      "onPage": false
+    },
+    {
+      "id": "mrs-reynolds",
+      "name": "Mrs. Reynolds",
+      "aliases": [
+        "Poor Reynolds",
+        "the old housekeeper"
+      ],
+      "blurb": "Pemberley housekeeper Wickham asks about",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, Elizabeth likes her very much",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Anne de Bourgh",
+      "aliases": [
+        "Miss de Bourgh"
+      ],
+      "blurb": "Elizabeth jokes Darcy may marry her",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "edward-street",
+      "name": "Mrs. Younge's house, Edward Street",
+      "lat": 51.5205,
+      "lon": -0.1445,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "kympton",
+      "name": "Kympton",
+      "lat": 53.24,
+      "lon": -1.63,
+      "kind": "town"
+    },
+    {
+      "id": "st-clements",
+      "name": "St. Clement's church",
+      "lat": 51.5131,
+      "lon": -0.1141,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": "09-06",
+      "order": 2
+    },
+    {
+      "character": "mrs-younge",
+      "place": "edward-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "darcy",
+      "place": "edward-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "darcy",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "wickham",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Elizabeth suspects he acted for her sake",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "mr-gardiner",
+      "type": "ally",
+      "note": "Settled Lydia's marriage together; Darcy paid",
+      "status": "new"
+    },
+    {
+      "a": "mrs-gardiner",
+      "b": "darcy",
+      "type": "friend",
+      "note": "Aunt openly likes him",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Darcy bribed him to marry Lydia",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "mrs-younge",
+      "type": "enemy",
+      "note": "Bribed her for Wickham's address",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "family",
+      "note": "Brother-in-law; she coolly silences him",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mrs-gardiner",
+      "type": "family",
+      "note": "Aunt confides Darcy's secret",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth reads her aunt's long reply in the copse",
+      "weight": 2,
+      "quote": "She was no sooner in possession of it, than hurrying into the little copse, where she was least likely to be interrupted, she sat down on one of the benches, and prepared to be happy"
+    },
+    {
+      "date": null,
+      "place": "edward-street",
+      "characters": [
+        "darcy",
+        "mrs-younge",
+        "wickham"
+      ],
+      "text": "Darcy finds Wickham through Mrs. Younge in London",
+      "weight": 3,
+      "quote": "This Mrs. Younge was, he knew, intimately acquainted with Wickham; and he went to her for intelligence of him, as soon as he got to town."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Lydia refuses to leave Wickham; Darcy arranges marriage",
+      "weight": 3,
+      "quote": "But he found Lydia absolutely resolved on remaining where she was. She cared for none of her friends; she wanted no help of his; she would not hear of leaving Wickham."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "darcy",
+        "mr-gardiner"
+      ],
+      "text": "Darcy insists on paying everything himself, overruling Mr. Gardiner",
+      "weight": 3,
+      "quote": "Nothing was to be done that he did not do himself; though I am sure (and I do not speak it to be thanked, therefore say nothing about it) your uncle would most readily have settled the whole."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth, humbled, grows proud of Darcy and regrets her rudeness",
+      "weight": 3,
+      "quote": "For herself she was humbled; but she was proud of him,—proud that in a cause of compassion and honour he had been able to get the better of himself."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet"
+      ],
+      "text": "Wickham probes about Pemberley and Kympton; Elizabeth hints she knows truth",
+      "weight": 2,
+      "quote": "I mention it because it is the living which I ought to have had. A most delightful place! Excellent parsonage-house!"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth offers peace as brother and sister",
+      "weight": 1,
+      "quote": "Come, Mr. Wickham, we are brother and sister, you know. Do not let us quarrel about the past."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

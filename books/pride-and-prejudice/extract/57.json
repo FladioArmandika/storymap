@@ -1,0 +1,251 @@
+{
+  "chapter": 57,
+  "title": "Mr. Collins's letter about Darcy",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth worries that Lady Catherine will sway Darcy. Mr. Bennet reads her Collins's warning letter and laughs at the idea of Darcy courting her.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "my cousin",
+        "my cousin Elizabeth",
+        "your daughter Elizabeth"
+      ],
+      "blurb": "Second daughter, hurt by her father's mockery of the Darcy rumour",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Father who finds the Darcy report delightfully absurd",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship",
+        "his aunt"
+      ],
+      "blurb": "Darcy's aunt, likely to urge him against Elizabeth",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her noble admirer",
+        "the nephew",
+        "this young gentleman"
+      ],
+      "blurb": "Rumoured suitor of Elizabeth; his return is uncertain",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Cousin whose letter warns against a match with Darcy",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Mrs. Collins",
+        "his dear Charlotte",
+        "the Collinses"
+      ],
+      "blurb": "Mrs. Collins, expecting a child",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "his friend"
+      ],
+      "blurb": "Jane's fiancé, whom Darcy promised to rejoin at Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "my eldest daughter"
+      ],
+      "blurb": "Eldest sister, engaged to Bingley",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "my son-in-law"
+      ],
+      "blurb": "Lydia's husband, mocked by Mr. Bennet for impudence",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "my cousin Lydia"
+      ],
+      "blurb": "Youngest sister, whose scandal Collins condemns",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Rumoured engagement; Elizabeth fears his aunt will sway him",
+      "status": "ongoing"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "elizabeth-bennet",
+      "type": "enemy",
+      "note": "Opposes any match with her nephew",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Father unknowingly mortifies her with his jokes",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "married",
+      "note": "Expecting their first child",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "wickham",
+      "type": "family",
+      "note": "Mocks his son-in-law's impudence and hypocrisy",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "lady-catherine",
+        "darcy"
+      ],
+      "text": "Elizabeth fears Lady Catherine will turn Darcy against marrying her",
+      "weight": 2,
+      "quote": "From what she had said of her resolution to prevent the marriage, it occurred to Elizabeth that she must meditate an application to her nephew"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "bingley"
+      ],
+      "text": "Elizabeth resolves to give Darcy up if he fails to return",
+      "weight": 2,
+      "quote": "If he is satisfied with only regretting me, when he might have obtained my affections and hand, I shall soon cease to regret him at all."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet",
+        "mr-collins",
+        "darcy",
+        "lady-catherine"
+      ],
+      "text": "Mr. Bennet reads Collins's letter warning against a match with Darcy",
+      "weight": 3,
+      "quote": "We have reason to imagine that his aunt, Lady Catherine de Bourgh, does not look on the match with a friendly eye."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mr-bennet",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Collins condemns Mr. Bennet for receiving Lydia and Wickham",
+      "weight": 1,
+      "quote": "It was an encouragement of vice; and had I been the rector of Longbourn, I should very strenuously have opposed it."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "miss-lucas"
+      ],
+      "text": "Collins announces Charlotte is expecting a child",
+      "weight": 1,
+      "quote": "The rest of his letter is only about his dear Charlotte’s situation, and his expectation of a young olive-branch."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Mr. Bennet laughs at the idea; Elizabeth hides her hurt feelings",
+      "weight": 2,
+      "quote": "Elizabeth had never been more at a loss to make her feelings appear what they were not. It was necessary to laugh when she would rather have cried."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

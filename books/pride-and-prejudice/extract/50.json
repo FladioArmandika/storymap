@@ -1,0 +1,247 @@
+{
+  "chapter": 50,
+  "title": "Wickham to join the Regulars",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Mr. Bennet accepts Gardiner's terms. Elizabeth sees Darcy would have suited her, Wickham will join a northern regiment, and the couple may visit Longbourn.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her husband"
+      ],
+      "blurb": "Father, accepts terms but refuses Lydia any mark of affection",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "their mother"
+      ],
+      "blurb": "Mother, triumphant, planning houses and wedding clothes",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Second daughter, realises Darcy was the man to suit her",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister, urges father to receive Lydia",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Miss Lydia Bennet",
+        "his daughter",
+        "my niece"
+      ],
+      "blurb": "Youngest sister, soon to marry Wickham and go north",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham"
+      ],
+      "blurb": "Lydia's bridegroom, leaving the militia for the Regulars",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "E. Gardiner",
+        "Mr. Gardiner",
+        "her uncle",
+        "his brother"
+      ],
+      "blurb": "Uncle who arranged the marriage and pays Wickham's debts",
+      "onPage": false
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [],
+      "blurb": "Aunt hosting Lydia in London",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy"
+      ],
+      "blurb": "The man Elizabeth now knows would have suited her",
+      "onPage": false
+    },
+    {
+      "id": "colonel-forster",
+      "name": "Colonel Forster",
+      "aliases": [],
+      "blurb": "Asked to assure Wickham's Brighton creditors",
+      "onPage": false
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [],
+      "blurb": "Colonel's wife, of whom Lydia is fond",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "She now would gladly accept him, but despairs",
+      "status": "changed"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Father too angry to send her a message",
+      "status": "changed"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "wickham",
+      "type": "engaged",
+      "note": "Marriage to be completed within a week",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "mr-gardiner",
+      "type": "family",
+      "note": "Bennet wishes to repay his brother-in-law",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-gardiner"
+      ],
+      "text": "Mr. Bennet writes accepting Gardiner's marriage terms",
+      "weight": 2,
+      "quote": "he then delivered on paper his perfect approbation of all that was done, and his willingness to fulfil the engagements that had been made for him."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet"
+      ],
+      "text": "Mrs. Bennet comes downstairs, triumphant, hunting houses for Lydia",
+      "weight": 1,
+      "quote": "It was a fortnight since Mrs. Bennet had been down stairs, but on this happy day she again took her seat at the head of her table, and in spirits oppressively high."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet refuses to receive the couple or buy Lydia clothes",
+      "weight": 2,
+      "quote": "I will not encourage the imprudence of either, by receiving them at Longbourn."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth realises Darcy would have suited her, now too late",
+      "weight": 3,
+      "quote": "She began now to comprehend that he was exactly the man who, in disposition and talents, would most suit her."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-gardiner",
+        "wickham",
+        "colonel-forster"
+      ],
+      "text": "Gardiner writes that Wickham will quit the militia for a northern regiment",
+      "weight": 2,
+      "quote": "It is Mr. Wickham’s intention to go into the Regulars; and, among his former friends, there are still some who are able and willing to assist him in the army."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet",
+        "mr-bennet",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Jane and Elizabeth persuade their father to receive the newlyweds",
+      "weight": 2,
+      "quote": "When Mr. Bennet wrote again to his brother, therefore, he sent his permission for them to come; and it was settled, that, as soon as the ceremony was over, they should proceed to Longbourn."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

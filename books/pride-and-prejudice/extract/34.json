@@ -1,0 +1,223 @@
+{
+  "chapter": 34,
+  "title": "Darcy's first proposal",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Alone at the Parsonage, Elizabeth gets a sudden proposal from Darcy. She angrily refuses him, accusing him over Jane and Wickham.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "madam"
+      ],
+      "blurb": "Second daughter, angrily refuses Darcy's proposal",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy"
+      ],
+      "blurb": "Proud suitor, proposes to Elizabeth and is refused",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "a most beloved sister",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, whose letters show quiet unhappiness",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "his friend",
+        "my friend"
+      ],
+      "blurb": "Darcy's friend, whom Darcy admits parting from Jane",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "that gentleman"
+      ],
+      "blurb": "Officer whose grievances Elizabeth throws at Darcy",
+      "onPage": false
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "his cousin"
+      ],
+      "blurb": "Darcy's cousin, leaving Kent with him",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte"
+      ],
+      "blurb": "Mrs. Collins, returning from Rosings",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Darcy's aunt, whose carriage brings the party home",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Proposes and is angrily refused",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Grieves over Jane's sad letters",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Darcy scorns Wickham's 'misfortunes'",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Darcy admits separating him from Jane",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth rereads Jane's letters and sees her unhappiness",
+      "weight": 1,
+      "quote": "Elizabeth noticed every sentence conveying the idea of uneasiness, with an attention which it had hardly received on the first perusal."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy unexpectedly calls and declares his love",
+      "weight": 3,
+      "quote": "In vain have I struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth refuses him and accuses him of ruining Jane's happiness",
+      "weight": 3,
+      "quote": "do you think that any consideration would tempt me to accept the man who has been the means of ruining, perhaps for ever, the happiness of a most beloved sister?"
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet",
+        "bingley"
+      ],
+      "text": "Darcy admits separating Bingley from Jane and rejoices in it",
+      "weight": 2,
+      "quote": "I have no wish of denying that I did everything in my power to separate my friend from your sister, or that I rejoice in my success. Towards him I have been kinder than towards myself."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy",
+        "wickham"
+      ],
+      "text": "Elizabeth charges Darcy with wronging Wickham; Darcy is contemptuous",
+      "weight": 2,
+      "quote": "His misfortunes!” repeated Darcy, contemptuously,—“yes, his misfortunes have been great indeed."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth calls him the last man she would marry; he leaves",
+      "weight": 3,
+      "quote": "I had not known you a month before I felt that you were the last man in the world whom I could ever be prevailed on to marry."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth cries for half an hour, then hides from Charlotte",
+      "weight": 1,
+      "quote": "She knew not how to support herself, and, from actual weakness, sat down and cried for half an hour."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

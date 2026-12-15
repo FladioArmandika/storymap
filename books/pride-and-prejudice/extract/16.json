@@ -1,0 +1,463 @@
+{
+  "chapter": 16,
+  "title": "Wickham's story at Mrs. Philips's party",
+  "narrators": [],
+  "dateStart": "11-20",
+  "dateEnd": "11-20",
+  "summary": "At Mrs. Philips's card party, Wickham tells Elizabeth that Darcy cruelly denied him a promised living. Elizabeth goes home full of him.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Miss Bennet",
+        "his cousin Elizabeth"
+      ],
+      "blurb": "Second daughter, charmed by Wickham and newly set against Darcy",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [],
+      "blurb": "Eldest daughter, at the Philips party",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister at the Philips party",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister, absorbed in lottery tickets",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Sister at the Philips party",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "their cousin"
+      ],
+      "blurb": "Pompous rector who boasts of Rosings and loses at whist",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "their aunt"
+      ],
+      "blurb": "Meryton aunt hosting cards, impressed by Collins",
+      "onPage": true
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "their uncle",
+        "uncle Philips"
+      ],
+      "blurb": "Broad-faced Meryton attorney uncle, breathing port wine",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "Mr. Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Charming officer claiming Darcy cheated him of a living",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "the present Mr. Darcy",
+        "this Mr. Darcy"
+      ],
+      "blurb": "Rich Derbyshire gentleman Wickham accuses of injustice",
+      "onPage": false
+    },
+    {
+      "id": "late-mr-darcy",
+      "name": "The late Mr. Darcy",
+      "aliases": [
+        "his father"
+      ],
+      "blurb": "Darcy's late father, Wickham's godfather",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Miss Darcy",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Darcy's proud young sister, living in London",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship"
+      ],
+      "blurb": "Collins's patroness, Darcy's aunt, said to be arrogant",
+      "onPage": false
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [],
+      "blurb": "Heiress expected to marry her cousin Darcy",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [],
+      "blurb": "Amiable friend of Darcy",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister whose hopes of Darcy seem vain",
+      "onPage": false
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [
+        "my friend Denny"
+      ],
+      "blurb": "Officer who tempted Wickham to join the militia",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "philips-house",
+      "name": "Mr. Philips's house",
+      "lat": 51.9453,
+      "lon": -0.2716,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-collins",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 3
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 4
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 5
+    },
+    {
+      "character": "mary-bennet",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 6
+    },
+    {
+      "character": "mrs-philips",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 7
+    },
+    {
+      "character": "mr-philips",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 8
+    },
+    {
+      "character": "wickham",
+      "place": "philips-house",
+      "date": "11-20",
+      "order": 9
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 10
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 11
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 12
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 13
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 14
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": "11-20",
+      "order": 15
+    },
+    {
+      "character": "miss-darcy",
+      "place": "london",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "wickham",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Raised together; Wickham says Darcy hates and wronged him",
+      "status": "changed"
+    },
+    {
+      "a": "wickham",
+      "b": "late-mr-darcy",
+      "type": "mentor",
+      "note": "Godfather who promised Wickham a church living",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "late-mr-darcy",
+      "type": "family",
+      "note": "Father and son",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Charmed, she believes his story against Darcy",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Now thinks him cruel and dishonest",
+      "status": "changed"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Aunt to Darcy through her sister Lady Anne",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-de-bourgh",
+      "type": "family",
+      "note": "Cousins, believed destined to marry",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Careful guardian of his sister",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "mrs-philips",
+      "type": "friend",
+      "note": "She listens raptly to his Rosings stories",
+      "status": "new"
+    },
+    {
+      "a": "wickham",
+      "b": "mr-denny",
+      "type": "friend",
+      "note": "Denny tempted him to join the militia",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "mr-collins",
+        "mrs-philips"
+      ],
+      "text": "Collins compares the Philips drawing-room to a parlour at Rosings",
+      "weight": 1,
+      "quote": "he was so much struck with the size and furniture of the apartment, that he declared he might almost have supposed himself in the small summer breakfast parlour at Rosings"
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet"
+      ],
+      "text": "Wickham singles out Elizabeth and sits beside her",
+      "weight": 2,
+      "quote": "Mr. Wickham was the happy man towards whom almost every female eye was turned, and Elizabeth was the happy woman by whom he finally seated himself"
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet",
+        "late-mr-darcy"
+      ],
+      "text": "Wickham says he was the late Mr. Darcy's godson and favourite",
+      "weight": 2,
+      "quote": "He was my godfather, and excessively attached to me."
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Wickham claims Darcy gave his promised church living to another",
+      "weight": 3,
+      "quote": "Certain it is that the living became vacant two years ago, exactly as I was of an age to hold it, and that it was given to another man"
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet",
+        "miss-darcy"
+      ],
+      "text": "Wickham describes Miss Darcy as very proud",
+      "weight": 1,
+      "quote": "she is too much like her brother,—very, very proud."
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "mr-collins",
+        "mrs-philips"
+      ],
+      "text": "Collins loses every point at whist and dismisses it",
+      "weight": 1,
+      "quote": "It had not been very great; he had lost every point"
+    },
+    {
+      "date": "11-20",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet",
+        "lady-catherine",
+        "darcy",
+        "miss-de-bourgh"
+      ],
+      "text": "Wickham reveals Lady Catherine is Darcy's aunt; Darcy may marry her daughter",
+      "weight": 2,
+      "quote": "Her daughter, Miss de Bourgh, will have a very large fortune, and it is believed that she and her cousin will unite the two estates."
+    },
+    {
+      "date": "11-20",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "lydia-bennet",
+        "mr-collins"
+      ],
+      "text": "Elizabeth rides home thinking only of Wickham",
+      "weight": 2,
+      "quote": "Elizabeth went away with her head full of him."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

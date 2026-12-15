@@ -1,0 +1,351 @@
+{
+  "chapter": 59,
+  "title": "The family learns of the engagement",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth tells an incredulous Jane of her engagement. Darcy wins Mr. Bennet's consent, Elizabeth convinces her father, and Mrs. Bennet is overjoyed.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "My dear Lizzy",
+        "his favourite child",
+        "my Lizzy",
+        "my sweetest Lizzy"
+      ],
+      "blurb": "Second daughter, engaged to Darcy with her parents' consent",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy",
+        "that disagreeable Mr. Darcy",
+        "this man",
+        "your husband"
+      ],
+      "blurb": "Elizabeth's fiancé, now winning Mr. Bennet's esteem",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "My dearest sister"
+      ],
+      "blurb": "Eldest sister, engaged to Bingley, delighted for Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley",
+        "our dear Bingley"
+      ],
+      "blurb": "Jane's fiancé, who helps Darcy and Elizabeth get time alone",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother, overjoyed at Darcy's ten thousand a year",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Father who consents and comes to esteem Darcy",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister who stays home from the walk",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Middle sister, mentioned by her father",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister, whose marriage Darcy arranged",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "the fellow"
+      ],
+      "blurb": "Lydia's husband, whose debts Darcy paid",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "your uncle"
+      ],
+      "blurb": "Uncle wrongly thought to have paid for Lydia",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Cousin whose warning letter Mr. Bennet recalls",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "oakham-mount",
+      "name": "Oakham Mount",
+      "lat": 51.958,
+      "lon": -0.29,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "oakham-mount",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "darcy",
+      "place": "oakham-mount",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "engaged",
+      "note": "Engagement now approved by both parents",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Sisters share secrets late into the night",
+      "status": "ongoing"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "bingley",
+      "type": "engaged",
+      "note": "Acknowledged lovers, happy together",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Anxious father reconciled to her choice",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "darcy",
+      "type": "ally",
+      "note": "Darcy rises hourly in Mr. Bennet's esteem",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "darcy",
+      "type": "friend",
+      "note": "Bingley helps the lovers walk alone",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth tells an incredulous Jane she is engaged to Darcy",
+      "weight": 3,
+      "quote": "At night she opened her heart to Jane. Though suspicion was very far from Miss Bennet’s general habits, she was absolutely incredulous here."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Jane, convinced, rejoices; Elizabeth reveals Darcy's part in Lydia's marriage",
+      "weight": 2,
+      "quote": "When convinced on that article, Miss Bennet had nothing further to wish."
+    },
+    {
+      "date": null,
+      "place": "oakham-mount",
+      "characters": [
+        "mrs-bennet",
+        "darcy",
+        "elizabeth-bennet",
+        "bingley",
+        "kitty-bennet"
+      ],
+      "text": "Mrs. Bennet sends Darcy and Elizabeth walking to Oakham Mount",
+      "weight": 1,
+      "quote": "I advise Mr. Darcy, and Lizzy, and Kitty,” said Mrs. Bennet, “to walk to Oakham Mount this morning."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "darcy",
+        "mr-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy asks Mr. Bennet's consent; the father questions Elizabeth gravely",
+      "weight": 3,
+      "quote": "Lizzy,” said he, “what are you doing? Are you out of your senses to be accepting this man? Have not you always hated him?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Elizabeth convinces her father of her love; he approves",
+      "weight": 3,
+      "quote": "Well, my dear,” said he, when she ceased speaking, “I have no more to say. If this be the case, he deserves you."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet",
+        "darcy"
+      ],
+      "text": "Mr. Bennet learns Darcy paid for Lydia's marriage",
+      "weight": 2,
+      "quote": "This is an evening of wonders, indeed! And so, Darcy did everything; made up the match, gave the money, paid the fellow’s debts, and got him his commission!"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet, told the news, is wildly delighted by Darcy's wealth",
+      "weight": 2,
+      "quote": "Ten thousand a year! Oh, Lord! what will become of me? I shall go distracted."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Mr. Bennet gets to know Darcy and esteems him more",
+      "weight": 1,
+      "quote": "Elizabeth had the satisfaction of seeing her father taking pains to get acquainted with him; and Mr. Bennet soon assured her that he was rising every hour in his esteem."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

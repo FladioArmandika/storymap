@@ -1,0 +1,239 @@
+{
+  "chapter": 4,
+  "title": "Jane confides her admiration of Bingley",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane admits she admires Bingley; Elizabeth distrusts his proud sisters; Bingley and Darcy judge the assembly very differently.",
+  "characters": [
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, candid and kind, admires Bingley",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Quick-witted second daughter, unconvinced by Bingley's sisters",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Easy-tempered heir to a trade fortune, smitten with Jane",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Clever, haughty friend of Bingley, scornful of Meryton",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Miss Bingley",
+      "aliases": [],
+      "blurb": "Bingley's proud sister who keeps his house",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [],
+      "blurb": "Bingley's proud married sister",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Mrs. Hurst's husband, more fashion than fortune",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jane-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Sisters confiding after the ball",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley thinks Jane an angel",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "darcy",
+      "type": "friend",
+      "note": "Steady friendship despite opposite characters",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "miss-bingley",
+      "type": "family",
+      "note": "Sister who keeps his house",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "mrs-hurst",
+      "type": "family",
+      "note": "Elder sister treating his house as home",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-hurst",
+      "b": "mr-hurst",
+      "type": "married",
+      "note": "Married man of more fashion than fortune",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane confesses to Elizabeth how much she admires Bingley",
+      "weight": 2,
+      "quote": "When Jane and Elizabeth were alone, the former, who had been cautious in her praise of Mr. Bingley before, expressed to her sister how very much she admired him."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth teases Jane for never seeing a fault in anybody",
+      "weight": 1,
+      "quote": "You never see a fault in anybody. All the world are good and agreeable in your eyes."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-bingley",
+        "mrs-hurst"
+      ],
+      "text": "Elizabeth judges Bingley's sisters proud and conceited",
+      "weight": 2,
+      "quote": "They were, in fact, very fine ladies; not deficient in good-humour when they were pleased, nor in the power of being agreeable where they chose it; but proud and conceited."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "bingley"
+      ],
+      "text": "Bingley's inherited trade fortune and hasty lease of Netherfield explained",
+      "weight": 1,
+      "quote": "Mr. Bingley inherited property to the amount of nearly a hundred thousand pounds from his father, who had intended to purchase an estate, but did not live to do it."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "bingley",
+        "darcy"
+      ],
+      "text": "Bingley praises the assembly; Darcy finds no beauty or fashion there",
+      "weight": 2,
+      "quote": "Darcy, on the contrary, had seen a collection of people in whom there was little beauty and no fashion, for none of whom he had felt the smallest interest, and from none received either attention or pleasure."
+    },
+    {
+      "date": null,
+      "place": "netherfield-park",
+      "characters": [
+        "miss-bingley",
+        "mrs-hurst",
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "The sisters pronounce Jane a sweet girl, encouraging Bingley",
+      "weight": 2,
+      "quote": "Miss Bennet was therefore established as a sweet girl; and their brother felt authorized by such commendation to think of her as he chose."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

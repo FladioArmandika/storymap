@@ -1,0 +1,432 @@
+{
+  "chapter": 42,
+  "title": "The tour to Derbyshire",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Longbourn grows calmer after Lydia leaves. The Gardiners shorten their tour to Derbyshire, and Elizabeth agrees to visit Pemberley once told the family is away.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "My love",
+        "her niece"
+      ],
+      "blurb": "Second daughter touring Derbyshire, wary of meeting Darcy",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "Her father",
+        "her father"
+      ],
+      "blurb": "Father who married unwisely and mocks his wife",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his wife"
+      ],
+      "blurb": "Mother whose folly long ago ended her husband's affection",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "her sister"
+      ],
+      "blurb": "Sister slowly getting over the regiment's departure",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "her other sister"
+      ],
+      "blurb": "Youngest sister in Brighton, writing short letters",
+      "onPage": true
+    },
+    {
+      "id": "mrs-forster",
+      "name": "Mrs. Forster",
+      "aliases": [],
+      "blurb": "Colonel's wife looking after Lydia in Brighton",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "their cousin Jane"
+      ],
+      "blurb": "Eldest sister left in charge of the Gardiner children",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Aunt who once lived at Lambton, eager to see Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "her uncle"
+      ],
+      "blurb": "Uncle whose business shortens the tour",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "its owner"
+      ],
+      "blurb": "Pemberley's owner, whom Elizabeth dreads meeting",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham"
+      ],
+      "blurb": "Officer gone with the regiment; grew up at Pemberley",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "lat": 50.8225,
+      "lon": -0.1372,
+      "kind": "town"
+    },
+    {
+      "id": "oxford",
+      "name": "Oxford",
+      "lat": 51.752,
+      "lon": -1.2577,
+      "kind": "city"
+    },
+    {
+      "id": "blenheim",
+      "name": "Blenheim",
+      "lat": 51.8414,
+      "lon": -1.3611,
+      "kind": "landmark"
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "lat": 52.2823,
+      "lon": -1.5849,
+      "kind": "town"
+    },
+    {
+      "id": "kenilworth",
+      "name": "Kenilworth",
+      "lat": 52.3477,
+      "lon": -1.5809,
+      "kind": "town"
+    },
+    {
+      "id": "birmingham",
+      "name": "Birmingham",
+      "lat": 52.4862,
+      "lon": -1.8904,
+      "kind": "city"
+    },
+    {
+      "id": "lambton",
+      "name": "Lambton",
+      "lat": 53.25,
+      "lon": -1.6,
+      "kind": "town"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "brighton",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mrs-forster",
+      "place": "brighton",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "wickham",
+      "place": "brighton",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "meryton",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "oxford",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "oxford",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "oxford",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "blenheim",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "warwick",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "kenilworth",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "birmingham",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "lambton",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "lambton",
+      "date": null,
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-bennet",
+      "b": "mrs-bennet",
+      "type": "married",
+      "note": "Unhappy marriage; he amuses himself with her folly",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mrs-gardiner",
+      "type": "family",
+      "note": "Aunt takes Elizabeth touring Derbyshire",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mr-gardiner",
+      "type": "family",
+      "note": "Uncle on the northern tour",
+      "status": "ongoing"
+    },
+    {
+      "a": "lydia-bennet",
+      "b": "mrs-forster",
+      "type": "friend",
+      "note": "Lydia stays with her at Brighton",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Refused suitor she dreads meeting at Pemberley",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Elizabeth reflects on her parents' ill-matched marriage and her father's failings",
+      "weight": 2,
+      "quote": "Elizabeth, however, had never been blind to the impropriety of her father’s behaviour as a husband."
+    },
+    {
+      "date": null,
+      "place": "brighton",
+      "characters": [
+        "lydia-bennet",
+        "mrs-forster",
+        "mrs-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Lydia's letters from Brighton come rarely and are very short",
+      "weight": 1,
+      "quote": "When Lydia went away she promised to write very often and very minutely to her mother and Kitty; but her letters were always long expected, and always very short."
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "kitty-bennet"
+      ],
+      "text": "By mid-June Kitty can go into Meryton without crying",
+      "weight": 1,
+      "quote": "by the middle of June Kitty was so much recovered as to be able to enter Meryton without tears"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-gardiner",
+        "mr-gardiner",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Gardiner's letter cuts the tour from the Lakes to Derbyshire",
+      "weight": 2,
+      "quote": "they were obliged to give up the Lakes, and substitute a more contracted tour; and, according to the present plan, were to go no farther northward than Derbyshire."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-gardiner",
+        "mrs-gardiner",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "The Gardiners leave their children with Jane and set off with Elizabeth",
+      "weight": 2,
+      "quote": "The Gardiners stayed only one night at Longbourn, and set off the next morning with Elizabeth in pursuit of novelty and amusement."
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "mrs-gardiner",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Mrs. Gardiner proposes visiting Pemberley; Elizabeth dreads meeting Darcy",
+      "weight": 2,
+      "quote": "The possibility of meeting Mr. Darcy, while viewing the place, instantly occurred. It would be dreadful!"
+    },
+    {
+      "date": null,
+      "place": "lambton",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Told the family is away, Elizabeth agrees to visit Pemberley",
+      "weight": 3,
+      "quote": "To Pemberley, therefore, they were to go."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

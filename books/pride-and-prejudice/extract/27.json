@@ -1,0 +1,340 @@
+{
+  "chapter": 27,
+  "title": "Elizabeth stops in London on the way",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth says goodbye to Wickham and travels with the Lucases to London. Mrs. Gardiner discusses Jane and Wickham and invites her on a summer tour.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy",
+        "her niece",
+        "my dear Elizabeth"
+      ],
+      "blurb": "Second daughter, on her way to Hunsford, invited to the Lakes",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Father who will miss Elizabeth and asks her to write",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham",
+        "our friend"
+      ],
+      "blurb": "Officer courting Miss King, parts warmly from Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Charlotte's father, a dull travelling companion to Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria",
+        "his second daughter"
+      ],
+      "blurb": "Charlotte's good-humoured but empty-headed sister, travelling to Hunsford",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest daughter in London, healthy but sometimes low",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt",
+        "my dear aunt"
+      ],
+      "blurb": "Aunt who invites Elizabeth on a summer tour",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [
+        "her uncle"
+      ],
+      "blurb": "London uncle, host to Elizabeth and the Lucases",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte"
+      ],
+      "blurb": "Now Mrs. Collins, awaiting Elizabeth's visit at Hunsford",
+      "onPage": false
+    },
+    {
+      "id": "miss-king",
+      "name": "Miss King",
+      "aliases": [],
+      "blurb": "Heiress of ten thousand pounds whom Wickham pursues",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, whose acquaintance Jane has given up",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [],
+      "blurb": "Collins's patroness, whom Wickham describes to Elizabeth",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "wickham",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "maria-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Part warmly; she still thinks him the most amiable",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "miss-king",
+      "type": "suitor",
+      "note": "Pursues her after she inherits a fortune",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mrs-gardiner",
+      "type": "family",
+      "note": "Aunt invites her on a summer tour",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Happy reunion in Gracechurch Street",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Elizabeth now looks forward to visiting Charlotte",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mr-bennet",
+      "type": "family",
+      "note": "Father sorry to see her go",
+      "status": "ongoing"
+    },
+    {
+      "a": "sir-william-lucas",
+      "b": "maria-lucas",
+      "type": "family",
+      "note": "Father and daughter travel together",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas"
+      ],
+      "text": "Elizabeth settles on a March visit to Charlotte at Hunsford",
+      "weight": 2,
+      "quote": "March was to take Elizabeth to Hunsford."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Mr. Bennet, sorry to lose her, asks Elizabeth to write",
+      "weight": 1,
+      "quote": "The only pain was in leaving her father, who would certainly miss her, and who, when it came to the point, so little liked her going, that he told her to write to him, and almost promised to answer her letter."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth and Wickham part on friendly terms",
+      "weight": 2,
+      "quote": "The farewell between herself and Mr. Wickham was perfectly friendly; on his side even more."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "sir-william-lucas",
+        "maria-lucas",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth travels with the Lucases to London; Jane welcomes them",
+      "weight": 2,
+      "quote": "It was a journey of only twenty-four miles, and they began it so early as to be in Gracechurch Street by noon."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner",
+        "jane-bennet",
+        "miss-bingley"
+      ],
+      "text": "Mrs. Gardiner reports Jane's low spirits and that Jane has given up Caroline",
+      "weight": 2,
+      "quote": "Their first subject was her sister; and she was more grieved than astonished to hear, in reply to her minute inquiries, that though Jane always struggled to support her spirits, there were periods of dejection."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner",
+        "wickham",
+        "miss-king"
+      ],
+      "text": "Aunt and niece argue over whether Wickham is mercenary",
+      "weight": 2,
+      "quote": "But, my dear Elizabeth,” she added, “what sort of girl is Miss King? I should be sorry to think our friend mercenary."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner",
+        "mr-gardiner"
+      ],
+      "text": "The Gardiners invite Elizabeth on a summer tour, perhaps to the Lakes",
+      "weight": 2,
+      "quote": "We have not quite determined how far it shall carry us,” said Mrs. Gardiner; “but perhaps, to the Lakes."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,375 @@
+{
+  "chapter": 23,
+  "title": "Sir William announces the engagement",
+  "narrators": [],
+  "dateStart": "11-30",
+  "dateEnd": "12-16",
+  "summary": "Sir William announces Charlotte's engagement to the angry Bennets. Bingley stays away, and Collins returns to court Charlotte while Mrs. Bennet laments the entail.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Second daughter, estranged from Charlotte, anxious for Jane",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his wife"
+      ],
+      "blurb": "Mother, furious at the match and dreading the entail",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her husband",
+        "my dear",
+        "their father"
+      ],
+      "blurb": "Father, amused that Charlotte proves as foolish as his wife",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest daughter, quietly suffering Bingley's continued absence",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Youngest sister, rudely disbelieves Sir William",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister, treats the match as gossip",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Charlotte's father, announces her engagement at Longbourn",
+      "onPage": true
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Charlotte's mother, triumphant over Mrs. Bennet",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Miss Lucas",
+        "his amiable Charlotte"
+      ],
+      "blurb": "Engaged to Collins; friendship with Elizabeth now strained",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Charlotte's fiancé, returns to Longbourn to court her",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley"
+      ],
+      "blurb": "Absent in London, rumoured not to return this winter",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline"
+      ],
+      "blurb": "Bingley's sister, Jane awaits her reply",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Collins's patroness, approves his marriage",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy"
+      ],
+      "blurb": "Darcy's sister, feared to attract Bingley",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "his overpowering friend"
+      ],
+      "blurb": "Bingley's friend, feared to keep him away",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 3
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 5
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 6
+    },
+    {
+      "character": "sir-william-lucas",
+      "place": "longbourn",
+      "date": "11-30",
+      "order": 7
+    },
+    {
+      "character": "lady-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "miss-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "12-16",
+      "order": 10
+    },
+    {
+      "character": "mr-collins",
+      "place": "lucas-lodge",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "engaged",
+      "note": "Engagement announced; Lady Catherine wants early wedding",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Restraint between them; confidence lost",
+      "status": "changed"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "miss-lucas",
+      "type": "rival",
+      "note": "Sees Charlotte as her successor at Longbourn",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "lady-lucas",
+      "type": "rival",
+      "note": "Lady Lucas triumphs over a daughter well married",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Absent, rumoured gone for the winter",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth turns fonder to Jane",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-30",
+      "place": "longbourn",
+      "characters": [
+        "sir-william-lucas",
+        "mrs-bennet",
+        "lydia-bennet",
+        "elizabeth-bennet",
+        "jane-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Sir William announces Charlotte's engagement; Mrs. Bennet and Lydia disbelieve him",
+      "weight": 3,
+      "quote": "Good Lord! Sir William, how can you tell such a story? Do not you know that Mr. Collins wants to marry Lizzy?"
+    },
+    {
+      "date": "11-30",
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet blames Elizabeth and feels barbarously used",
+      "weight": 2,
+      "quote": "Two inferences, however, were plainly deduced from the whole: one, that Elizabeth was the real cause of all the mischief; and the other, that she herself had been barbarously used by them all"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas"
+      ],
+      "text": "Elizabeth feels her friendship with Charlotte can never be the same",
+      "weight": 2,
+      "quote": "Between Elizabeth and Charlotte there was a restraint which kept them mutually silent on the subject; and Elizabeth felt persuaded that no real confidence could ever subsist between them again."
+    },
+    {
+      "date": "12-03",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mr-bennet"
+      ],
+      "text": "Collins's letter announces his return and Lady Catherine's approval",
+      "weight": 1,
+      "quote": "The promised letter of thanks from Mr. Collins arrived on Tuesday, addressed to their father, and written with all the solemnity of gratitude which a twelve-month’s abode in the family might have prompted."
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "bingley",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Rumour says Bingley will not return to Netherfield all winter",
+      "weight": 2,
+      "quote": "Day after day passed away without bringing any other tidings of him than the report which shortly prevailed in Meryton of his coming no more to Netherfield the whole winter"
+    },
+    {
+      "date": "12-16",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "miss-lucas"
+      ],
+      "text": "Collins returns and spends his days courting Charlotte at Lucas Lodge",
+      "weight": 2,
+      "quote": "Mr. Collins returned most punctually on the Monday fortnight, but his reception at Longbourn was not quite so gracious as it had been on his first introduction."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "mr-bennet"
+      ],
+      "text": "Mrs. Bennet laments the entail; Mr. Bennet answers drily",
+      "weight": 1,
+      "quote": "I cannot bear to think that they should have all this estate. If it was not for the entail, I should not mind it."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

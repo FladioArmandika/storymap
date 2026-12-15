@@ -1,0 +1,298 @@
+{
+  "chapter": 24,
+  "title": "Jane gives up hope of Bingley",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Caroline's letter ends Jane's hopes of Bingley. Elizabeth blames his sisters and Darcy, and Wickham's story turns Meryton against Darcy.",
+  "characters": [
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "My dear Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest daughter, gives up hope of Bingley, refuses to blame anyone",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy",
+        "My dear Lizzy"
+      ],
+      "blurb": "Second daughter, angry at Bingley's weakness and his friends",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "an affectionate mother",
+        "my dear mother"
+      ],
+      "blurb": "Mother, still fretting over Bingley's absence",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "sir"
+      ],
+      "blurb": "Father, teases that Jane is crossed in love",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, writes that they will stay in London",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley",
+        "her brother",
+        "that person"
+      ],
+      "blurb": "Staying at Darcy's London house for the winter",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy",
+        "his friend"
+      ],
+      "blurb": "Bingley's friend, now condemned in Hertfordshire as the worst of men",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy"
+      ],
+      "blurb": "Darcy's sister, praised by Caroline as Bingley's intended",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte"
+      ],
+      "blurb": "Engaged to Collins; Elizabeth condemns the match",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "our cousin"
+      ],
+      "blurb": "Charlotte's fiancé, called conceited and pompous by Elizabeth",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham"
+      ],
+      "blurb": "Officer, now openly spreading his grievances against Darcy",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "bingley",
+      "place": "london",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jane-bennet",
+      "b": "bingley",
+      "type": "suitor",
+      "note": "Jane's hopes of Bingley end",
+      "status": "changed"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Sisters confide; Elizabeth praises Jane's goodness",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Elizabeth condemns Charlotte's marriage",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "miss-darcy",
+      "type": "friend",
+      "note": "Caroline boasts of growing intimacy",
+      "status": "new"
+    },
+    {
+      "a": "wickham",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Wickham's grievances now openly told",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Mr. Bennet teases her about Wickham",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "miss-bingley",
+        "bingley",
+        "miss-darcy"
+      ],
+      "text": "Caroline's letter says the party stays in London all winter",
+      "weight": 3,
+      "quote": "Miss Bingley’s letter arrived, and put an end to doubt."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane vows to forget Bingley and blames no one",
+      "weight": 2,
+      "quote": "But I will not repine. It cannot last long. He will be forgot, and we shall all be as we were before."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "miss-lucas",
+        "mr-collins"
+      ],
+      "text": "Elizabeth condemns Charlotte's marriage to Collins",
+      "weight": 2,
+      "quote": "My dear Jane, Mr. Collins is a conceited, pompous, narrow-minded, silly man: you know he is, as well as I do"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "bingley",
+        "darcy"
+      ],
+      "text": "Elizabeth blames Bingley's sisters and Darcy for influencing him",
+      "weight": 2,
+      "quote": "You persist, then, in supposing his sisters influence him?” “Yes, in conjunction with his friend."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Mr. Bennet jokes that Wickham should jilt Elizabeth",
+      "weight": 1,
+      "quote": "Let Wickham be your man. He is a pleasant fellow, and would jilt you creditably."
+    },
+    {
+      "date": null,
+      "place": "meryton",
+      "characters": [
+        "wickham",
+        "darcy",
+        "jane-bennet"
+      ],
+      "text": "Wickham's story spreads; everyone but Jane condemns Darcy",
+      "weight": 2,
+      "quote": "but by everybody else Mr. Darcy was condemned as the worst of men."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

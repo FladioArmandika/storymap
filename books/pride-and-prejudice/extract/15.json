@@ -1,0 +1,433 @@
+{
+  "chapter": 15,
+  "title": "Mr. Wickham appears in Meryton",
+  "narrators": [],
+  "dateStart": "11-19",
+  "dateEnd": "11-19",
+  "summary": "Collins turns his marriage hopes to Elizabeth; in Meryton the sisters meet charming Wickham, and Darcy and Wickham coldly meet.",
+  "characters": [
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "his cousin",
+        "their cousin"
+      ],
+      "blurb": "Pompous rector seeking a wife among his Bennet cousins",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [],
+      "blurb": "Mother steering Collins from Jane toward Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [],
+      "blurb": "Father who sends Collins out of his library",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest daughter, Bingley's principal object",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Second daughter, now Collins's chosen bride; puzzled by Darcy and Wickham",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Younger sister chasing officers in Meryton",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Miss Lydia"
+      ],
+      "blurb": "Youngest sister eager to meet the officers",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Sister who stays home from the Meryton walk",
+      "onPage": false
+    },
+    {
+      "id": "mr-denny",
+      "name": "Mr. Denny",
+      "aliases": [],
+      "blurb": "Officer who introduces his friend Wickham",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "Mr. Wickham",
+      "aliases": [
+        "his friend",
+        "the stranger"
+      ],
+      "blurb": "Charming new militia lieutenant; strangely known to Darcy",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud gentleman who turns white or red seeing Wickham",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rides toward Longbourn to inquire after Jane",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "their aunt"
+      ],
+      "blurb": "Meryton aunt inviting nieces and Wickham to cards",
+      "onPage": true
+    },
+    {
+      "id": "mr-philips",
+      "name": "Mr. Philips",
+      "aliases": [
+        "her husband"
+      ],
+      "blurb": "Meryton uncle to invite Wickham to dinner",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Collins's patroness who gave him the Hunsford living",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "philips-house",
+      "name": "Mr. Philips's house",
+      "lat": 51.9453,
+      "lon": -0.2716,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 2
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 3
+    },
+    {
+      "character": "mr-collins",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 4
+    },
+    {
+      "character": "jane-bennet",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 6
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 7
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 8
+    },
+    {
+      "character": "mr-denny",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 9
+    },
+    {
+      "character": "wickham",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 10
+    },
+    {
+      "character": "darcy",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 11
+    },
+    {
+      "character": "bingley",
+      "place": "meryton",
+      "date": "11-19",
+      "order": 12
+    },
+    {
+      "character": "mrs-philips",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 13
+    },
+    {
+      "character": "jane-bennet",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 14
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 15
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 16
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 17
+    },
+    {
+      "character": "mr-collins",
+      "place": "philips-house",
+      "date": "11-19",
+      "order": 18
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 19
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 20
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 21
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 22
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-19",
+      "order": 23
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Collins settles on Elizabeth as his intended wife",
+      "status": "new"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Rector of Hunsford under her patronage",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-denny",
+      "b": "wickham",
+      "type": "friend",
+      "note": "Denny brought Wickham from London",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Cold, startled meeting; cause unknown",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Rides to Longbourn to inquire after her",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-philips",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Aunt welcoming her nieces",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "mr-collins",
+      "type": "ally",
+      "note": "Encourages his marriage plan, steers him to Elizabeth",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-19",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet warns Collins off Jane; he switches his choice to Elizabeth",
+      "weight": 3,
+      "quote": "Mr. Collins had only to change from Jane to Elizabeth—and it was soon done—done while Mrs. Bennet was stirring the fire."
+    },
+    {
+      "date": "11-19",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins"
+      ],
+      "text": "Mr. Bennet sends Collins on the Meryton walk to regain his library",
+      "weight": 1,
+      "quote": "his civility, therefore, was most prompt in inviting Mr. Collins to join his daughters in their walk"
+    },
+    {
+      "date": "11-19",
+      "place": "meryton",
+      "characters": [
+        "mr-denny",
+        "wickham",
+        "kitty-bennet",
+        "lydia-bennet",
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Denny introduces Mr. Wickham, newly commissioned in the militia",
+      "weight": 3,
+      "quote": "Mr. Denny addressed them directly, and entreated permission to introduce his friend, Mr. Wickham, who had returned with him the day before from town, and, he was happy to say, had accepted a commission in their corps."
+    },
+    {
+      "date": "11-19",
+      "place": "meryton",
+      "characters": [
+        "darcy",
+        "wickham",
+        "bingley",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy and Wickham meet; both change colour, puzzling Elizabeth",
+      "weight": 3,
+      "quote": "Both changed colour, one looked white, the other red. Mr. Wickham, after a few moments, touched his hat—a salutation which Mr. Darcy just deigned to return."
+    },
+    {
+      "date": "11-19",
+      "place": "philips-house",
+      "characters": [
+        "mrs-philips",
+        "mr-collins",
+        "lydia-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Mrs. Philips invites the family and Wickham to cards and supper",
+      "weight": 2,
+      "quote": "Some of them were to dine with the Philipses the next day, and their aunt promised to make her husband call on Mr. Wickham, and give him an invitation also, if the family from Longbourn would come in the evening."
+    },
+    {
+      "date": "11-19",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet"
+      ],
+      "text": "Collins praises Mrs. Philips's elegance to a gratified Mrs. Bennet",
+      "weight": 1,
+      "quote": "He protested that, except Lady Catherine and her daughter, he had never seen a more elegant woman"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

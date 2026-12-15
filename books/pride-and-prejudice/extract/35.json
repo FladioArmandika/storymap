@@ -1,0 +1,357 @@
+{
+  "chapter": 35,
+  "title": "Darcy's letter",
+  "narrators": [
+    "darcy"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darcy hands Elizabeth a letter. In it he explains why he separated Bingley from Jane, and tells of Wickham's greed and his attempt to elope with Georgiana.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "madam"
+      ],
+      "blurb": "Second daughter, reads Darcy's letter of explanation",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy"
+      ],
+      "blurb": "Refused suitor, writes to justify his conduct",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "the companion of my youth"
+      ],
+      "blurb": "Officer whom Darcy shows to be idle and greedy",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Mr. Bingley",
+        "my friend"
+      ],
+      "blurb": "Darcy's friend, who still doesn't know Jane was in London",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Miss Bennet",
+        "your elder sister",
+        "your sister"
+      ],
+      "blurb": "Eldest sister, whom Darcy thought indifferent to Bingley",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "His sisters",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, helped Darcy part Bingley from Jane",
+      "onPage": false
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [],
+      "blurb": "Told Darcy that people expected Bingley and Jane to marry",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana",
+        "My sister"
+      ],
+      "blurb": "Darcy's sister, nearly eloped with Wickham at fifteen",
+      "onPage": false
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "my cousin",
+        "my mother's nephew"
+      ],
+      "blurb": "Darcy's cousin, co-guardian of Georgiana, executor of the will",
+      "onPage": false
+    },
+    {
+      "id": "late-mr-darcy",
+      "name": "The late Mr. Darcy",
+      "aliases": [
+        "My excellent father",
+        "my father"
+      ],
+      "blurb": "Wickham's godfather, who left him a living",
+      "onPage": false
+    },
+    {
+      "id": "old-mr-wickham",
+      "name": "Mr. Wickham the elder",
+      "aliases": [
+        "his own father"
+      ],
+      "blurb": "Wickham's father, steward of the Pemberley estates",
+      "onPage": false
+    },
+    {
+      "id": "mrs-younge",
+      "name": "Mrs. Younge",
+      "aliases": [
+        "the lady who presided over it"
+      ],
+      "blurb": "Georgiana's companion who helped Wickham's plot",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "your mother"
+      ],
+      "blurb": "Mother whose impropriety Darcy cites",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "ramsgate",
+      "name": "Ramsgate",
+      "lat": 51.3358,
+      "lon": 1.4167,
+      "kind": "town"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "rosings-park",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "rosings-park",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Refused, he writes to defend himself",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Darcy exposes Wickham's greed and vice",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "miss-darcy",
+      "type": "prey",
+      "note": "Tried to elope with her for her fortune",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Brother and guardian",
+      "status": "ongoing"
+    },
+    {
+      "a": "colonel-fitzwilliam",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Cousin and co-guardian",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "miss-bingley",
+      "type": "ally",
+      "note": "Together they kept Bingley away from Jane",
+      "status": "new"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Persuaded Bingley that Jane was indifferent",
+      "status": "ongoing"
+    },
+    {
+      "a": "late-mr-darcy",
+      "b": "wickham",
+      "type": "mentor",
+      "note": "Godfather who paid for his education",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-mr-wickham",
+      "b": "late-mr-darcy",
+      "type": "servant",
+      "note": "Steward of the Pemberley estates",
+      "status": "new"
+    },
+    {
+      "a": "old-mr-wickham",
+      "b": "wickham",
+      "type": "family",
+      "note": "Father and son",
+      "status": "new"
+    },
+    {
+      "a": "mrs-younge",
+      "b": "wickham",
+      "type": "ally",
+      "note": "Helped him in the Ramsgate plot",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rosings-park",
+      "characters": [
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Darcy meets Elizabeth at the park gate and hands her a letter",
+      "weight": 3,
+      "quote": "I have been walking in the grove some time, in the hope of meeting you. Will you do me the honour of reading that letter?"
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "darcy",
+        "bingley",
+        "jane-bennet",
+        "miss-bingley"
+      ],
+      "text": "Darcy explains that he believed Jane indifferent and persuaded Bingley against her",
+      "weight": 3,
+      "quote": "I did not believe her to be indifferent because I wished it; I believed it on impartial conviction, as truly as I wished it in reason."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "darcy",
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "Darcy admits hiding from Bingley that Jane was in London",
+      "weight": 2,
+      "quote": "it is that I condescended to adopt the measures of art so far as to conceal from him your sister’s being in town."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "wickham",
+        "late-mr-darcy"
+      ],
+      "text": "Wickham gave up the church living in exchange for three thousand pounds",
+      "weight": 3,
+      "quote": "He resigned all claim to assistance in the church, were it possible that he could ever be in a situation to receive it, and accepted in return three thousand pounds."
+    },
+    {
+      "date": null,
+      "place": "ramsgate",
+      "characters": [
+        "wickham",
+        "miss-darcy",
+        "mrs-younge",
+        "darcy"
+      ],
+      "text": "At Ramsgate, Wickham tried to elope with fifteen-year-old Georgiana",
+      "weight": 3,
+      "quote": "and last summer she went with the lady who presided over it to Ramsgate; and thither also went Mr. Wickham, undoubtedly by design"
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "darcy",
+        "colonel-fitzwilliam"
+      ],
+      "text": "Darcy names Colonel Fitzwilliam as a witness to the truth of his account",
+      "weight": 2,
+      "quote": "For the truth of everything here related, I can appeal more particularly to the testimony of Colonel Fitzwilliam"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

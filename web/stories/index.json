@@ -49,6 +49,13 @@
     "chapters": 15
   },
   {
+    "slug": "pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "chapters": 61
+  },
+  {
     "slug": "jekyll-hyde",
     "title": "Strange Case of Dr Jekyll and Mr Hyde",
     "author": "Robert Louis Stevenson",

@@ -1,0 +1,273 @@
+{
+  "chapter": 38,
+  "title": "Elizabeth leaves Hunsford",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Collins delivers pompous farewells. Elizabeth and Maria leave Hunsford for the Gardiners' London house, where Elizabeth holds back from telling Jane about Darcy's proposal.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Miss Elizabeth",
+        "her companion",
+        "my dear cousin"
+      ],
+      "blurb": "Second daughter, longing to tell Jane of Darcy's proposal",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Rector who boasts of Rosings and his happy marriage",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Mrs. Collins",
+        "My dear Charlotte",
+        "Poor Charlotte"
+      ],
+      "blurb": "Mrs. Collins, content with her home, parish and poultry",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria"
+      ],
+      "blurb": "Charlotte's sister, eager to tell of dining at Rosings",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, looking well in London, going home soon",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt"
+      ],
+      "blurb": "Aunt who has planned many engagements for her nieces",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Mr. Gardiner",
+      "aliases": [],
+      "blurb": "London uncle hosting the travellers for a few days",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy"
+      ],
+      "blurb": "Refused suitor whose proposal Elizabeth keeps secret for now",
+      "onPage": false
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine"
+      ],
+      "blurb": "Collins's patroness, sent the travellers' respects",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Jane's lost admirer, a painful subject",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-collins",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "maria-lucas",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "married",
+      "note": "Collins claims they share one mind",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Affectionate parting; Elizabeth pities her",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth wants to confide but holds back",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Boasts of his intimacy at Rosings",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "mr-collins",
+        "elizabeth-bennet"
+      ],
+      "text": "Collins makes parting speeches, boasting of Rosings and his marriage",
+      "weight": 2,
+      "quote": "My dear Charlotte and I have but one mind and one way of thinking. There is in everything a most remarkable resemblance of character and ideas between us."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas"
+      ],
+      "text": "Elizabeth parts from Charlotte, who chose her life with open eyes",
+      "weight": 2,
+      "quote": "Poor Charlotte! it was melancholy to leave her to such society! But she had chosen it with her eyes open"
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "elizabeth-bennet",
+        "maria-lucas",
+        "mr-collins"
+      ],
+      "text": "Elizabeth and Maria leave by chaise for London",
+      "weight": 2,
+      "quote": "Elizabeth made no objection: the door was then allowed to be shut, and the carriage drove off."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "maria-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Maria marvels at events; Elizabeth thinks of what she must conceal",
+      "weight": 1,
+      "quote": "Elizabeth privately added, “And how much I shall have to conceal!"
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "maria-lucas",
+        "jane-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "They reach the Gardiners' house, where Jane looks well",
+      "weight": 2,
+      "quote": "Their journey was performed without much conversation, or any alarm; and within four hours of their leaving Hunsford they reached Mr. Gardiner’s house, where they were to remain a few days."
+    },
+    {
+      "date": null,
+      "place": "gracechurch-street",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet"
+      ],
+      "text": "Elizabeth delays telling Jane of Darcy's proposal",
+      "weight": 2,
+      "quote": "It was not without an effort, meanwhile, that she could wait even for Longbourn, before she told her sister of Mr. Darcy’s proposals."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

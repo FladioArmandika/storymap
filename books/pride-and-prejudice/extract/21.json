@@ -1,0 +1,445 @@
+{
+  "chapter": 21,
+  "title": "Caroline Bingley's letter",
+  "narrators": [],
+  "dateStart": "11-27",
+  "dateEnd": "11-28",
+  "summary": "Collins turns to Charlotte; Wickham escorts the sisters home; Caroline's letter says the Netherfield party has left for London and hints Bingley will marry Georgiana.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy",
+        "my dear Lizzy"
+      ],
+      "blurb": "Second daughter, sure Caroline is scheming against Jane",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "my dearest Jane"
+      ],
+      "blurb": "Eldest daughter, hurt by Caroline's letter about Bingley",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "the gentleman"
+      ],
+      "blurb": "Resentful rejected suitor, now attentive to Charlotte",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Miss Lucas",
+        "her friend"
+      ],
+      "blurb": "Elizabeth's friend, kindly listens to Collins",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother, ill-humoured, still expects Bingley back soon",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Father, introduced to Wickham",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "Wickham"
+      ],
+      "blurb": "Officer who skipped the ball to avoid Darcy",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "their aunt"
+      ],
+      "blurb": "Meryton aunt where Wickham's absence is discussed",
+      "onPage": true
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Caroline",
+        "Miss Bingley"
+      ],
+      "blurb": "Bingley's sister, writes that the party has left for good",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "Charles",
+        "Mr. Bingley",
+        "my brother"
+      ],
+      "blurb": "Gone to London on business, may not return this winter",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Gone to London, eager to see his sister",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Miss Darcy",
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, whom Caroline hopes Bingley will marry",
+      "onPage": false
+    },
+    {
+      "id": "mrs-hurst",
+      "name": "Mrs. Hurst",
+      "aliases": [
+        "Louisa"
+      ],
+      "blurb": "Bingley's married sister, gone to London",
+      "onPage": true
+    },
+    {
+      "id": "mr-hurst",
+      "name": "Mr. Hurst",
+      "aliases": [],
+      "blurb": "Bingley's brother-in-law with a house in Grosvenor Street",
+      "onPage": true
+    },
+    {
+      "id": "miss-de-bourgh",
+      "name": "Miss de Bourgh",
+      "aliases": [],
+      "blurb": "Lady Catherine's daughter, possible match for Darcy",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    },
+    {
+      "id": "philips-house",
+      "name": "Mr. Philips's house",
+      "lat": 51.9453,
+      "lon": -0.2716,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "grosvenor-street",
+      "name": "Mr. Hurst's house, Grosvenor Street",
+      "lat": 51.5115,
+      "lon": -0.149,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 1
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 2
+    },
+    {
+      "character": "miss-lucas",
+      "place": "longbourn",
+      "date": "11-27",
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "meryton",
+      "date": "11-28",
+      "order": 4
+    },
+    {
+      "character": "jane-bennet",
+      "place": "meryton",
+      "date": "11-28",
+      "order": 5
+    },
+    {
+      "character": "wickham",
+      "place": "meryton",
+      "date": "11-28",
+      "order": 6
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "philips-house",
+      "date": "11-28",
+      "order": 7
+    },
+    {
+      "character": "jane-bennet",
+      "place": "philips-house",
+      "date": "11-28",
+      "order": 8
+    },
+    {
+      "character": "wickham",
+      "place": "philips-house",
+      "date": "11-28",
+      "order": 9
+    },
+    {
+      "character": "mrs-philips",
+      "place": "philips-house",
+      "date": "11-28",
+      "order": 10
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-28",
+      "order": 11
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-28",
+      "order": 12
+    },
+    {
+      "character": "wickham",
+      "place": "longbourn",
+      "date": "11-28",
+      "order": 13
+    },
+    {
+      "character": "bingley",
+      "place": "london",
+      "date": "11-27",
+      "order": 14
+    },
+    {
+      "character": "miss-bingley",
+      "place": "grosvenor-street",
+      "date": "11-28",
+      "order": 15
+    },
+    {
+      "character": "mrs-hurst",
+      "place": "grosvenor-street",
+      "date": "11-28",
+      "order": 16
+    },
+    {
+      "character": "mr-hurst",
+      "place": "grosvenor-street",
+      "date": "11-28",
+      "order": 17
+    },
+    {
+      "character": "darcy",
+      "place": "london",
+      "date": "11-28",
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-collins",
+      "b": "miss-lucas",
+      "type": "suitor",
+      "note": "Collins transfers his attentions to Charlotte",
+      "status": "new"
+    },
+    {
+      "a": "wickham",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Attends her closely, meets her parents",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "Avoided ball to avoid meeting Darcy",
+      "status": "ongoing"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "His departure leaves Jane uncertain",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "jane-bennet",
+      "type": "friend",
+      "note": "Letter seemingly warns Jane off Bingley",
+      "status": "changed"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "miss-darcy",
+      "type": "friend",
+      "note": "Caroline hopes Georgiana will marry Bingley",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Elizabeth comforts Jane about Bingley",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-27",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Resentful Collins turns his attentions to Charlotte Lucas",
+      "weight": 2,
+      "quote": "the assiduous attentions which he had been so sensible of himself were transferred for the rest of the day to Miss Lucas, whose civility in listening to him was a seasonable relief to them all, and especially to her friend."
+    },
+    {
+      "date": "11-28",
+      "place": "philips-house",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet"
+      ],
+      "text": "Wickham admits he stayed away from the ball to avoid Darcy",
+      "weight": 2,
+      "quote": "To Elizabeth, however, he voluntarily acknowledged that the necessity of his absence had been self-imposed."
+    },
+    {
+      "date": "11-28",
+      "place": "longbourn",
+      "characters": [
+        "wickham",
+        "elizabeth-bennet",
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Wickham walks the sisters home and meets her parents",
+      "weight": 1,
+      "quote": "as Wickham and another officer walked back with them to Longbourn, and during the walk he particularly attended to her."
+    },
+    {
+      "date": "11-28",
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "miss-bingley",
+        "elizabeth-bennet"
+      ],
+      "text": "Caroline's letter says the Netherfield party has left for London",
+      "weight": 3,
+      "quote": "The whole party have left Netherfield by this time, and are on their way to town; and without any intention of coming back again."
+    },
+    {
+      "date": "11-28",
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "miss-bingley",
+        "bingley",
+        "miss-darcy"
+      ],
+      "text": "Letter hints Bingley will marry Georgiana Darcy",
+      "weight": 3,
+      "quote": "I really do not think Georgiana Darcy has her equal for beauty, elegance, and accomplishments"
+    },
+    {
+      "date": "11-28",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "miss-bingley"
+      ],
+      "text": "Elizabeth argues Caroline is scheming to part Bingley and Jane",
+      "weight": 2,
+      "quote": "Miss Bingley sees that her brother is in love with you and wants him to marry Miss Darcy."
+    },
+    {
+      "date": "11-28",
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet"
+      ],
+      "text": "Mrs. Bennet laments the departure but expects Bingley back",
+      "weight": 1,
+      "quote": "though he had been invited only to a family dinner, she would take care to have two full courses."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

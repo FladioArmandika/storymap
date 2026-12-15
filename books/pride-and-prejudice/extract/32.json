@@ -1,0 +1,293 @@
+{
+  "chapter": 32,
+  "title": "Darcy calls at the Parsonage",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darcy calls on Elizabeth alone at the Parsonage. Afterwards he and Fitzwilliam visit almost daily, and Charlotte suspects Darcy loves Elizabeth.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Miss Bennet",
+        "My dear Eliza"
+      ],
+      "blurb": "Second daughter at Hunsford, puzzled by Darcy's frequent visits",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy"
+      ],
+      "blurb": "Lady Catherine's nephew, calls often at the Parsonage, mostly silent",
+      "onPage": true
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Mrs. Collins"
+      ],
+      "blurb": "Mrs. Collins, suspects Darcy loves Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "maria-lucas",
+      "name": "Maria Lucas",
+      "aliases": [
+        "Maria",
+        "her sister"
+      ],
+      "blurb": "Charlotte's sister, staying at the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "colonel-fitzwilliam",
+      "name": "Colonel Fitzwilliam",
+      "aliases": [
+        "his cousin"
+      ],
+      "blurb": "Darcy's cousin, admires Elizabeth, visits for her company",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "their aunt"
+      ],
+      "blurb": "Darcy's aunt, sometimes joins visits to the Parsonage",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley",
+        "his friend"
+      ],
+      "blurb": "Darcy's friend, unlikely to return to Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest sister in London, Elizabeth writing to her",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [],
+      "blurb": "Elizabeth's former favourite, recalled through Fitzwilliam",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins"
+      ],
+      "blurb": "Rector of Hunsford, Charlotte's husband",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "hunsford-parsonage",
+      "name": "Hunsford Parsonage",
+      "lat": 51.281,
+      "lon": 0.081,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    },
+    {
+      "id": "rosings-park",
+      "name": "Rosings Park",
+      "lat": 51.285,
+      "lon": 0.085,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "darcy",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "maria-lucas",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "darcy",
+      "place": "rosings-park",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "colonel-fitzwilliam",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "lady-catherine",
+      "place": "hunsford-parsonage",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Calls often and gazes at her; she laughs it off",
+      "status": "changed"
+    },
+    {
+      "a": "colonel-fitzwilliam",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Admires her and enjoys her company",
+      "status": "ongoing"
+    },
+    {
+      "a": "miss-lucas",
+      "b": "elizabeth-bennet",
+      "type": "friend",
+      "note": "Charlotte schemes to see Eliza well married",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "colonel-fitzwilliam",
+      "type": "family",
+      "note": "Cousins walking to the Parsonage together",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy calls unexpectedly and finds Elizabeth alone",
+      "weight": 2,
+      "quote": "when the door opened, and to her very great surprise Mr. Darcy, and Mr. Darcy only, entered the room."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Elizabeth probes Darcy about Bingley leaving Netherfield",
+      "weight": 2,
+      "quote": "I should not be surprised,” said Darcy, “if he were to give it up as soon as any eligible purchase offers."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Darcy draws his chair close, then coldly withdraws",
+      "weight": 2,
+      "quote": "Mr. Darcy drew his chair a little towards her, and said, “You cannot have a right to such very strong local attachment. You cannot have been always at Longbourn."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "miss-lucas",
+        "elizabeth-bennet"
+      ],
+      "text": "Charlotte suggests Darcy must be in love with Elizabeth",
+      "weight": 2,
+      "quote": "My dear Eliza, he must be in love with you, or he would never have called on us in this familiar way."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "darcy",
+        "colonel-fitzwilliam",
+        "elizabeth-bennet"
+      ],
+      "text": "The cousins call at the Parsonage almost every day",
+      "weight": 1,
+      "quote": "the two cousins found a temptation from this period of walking thither almost every day."
+    },
+    {
+      "date": null,
+      "place": "hunsford-parsonage",
+      "characters": [
+        "miss-lucas",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Charlotte watches Darcy's earnest gaze at Elizabeth",
+      "weight": 1,
+      "quote": "He certainly looked at her friend a great deal, but the expression of that look was disputable."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

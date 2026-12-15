@@ -1,0 +1,291 @@
+{
+  "chapter": 13,
+  "title": "Mr. Collins arrives at Longbourn",
+  "narrators": [],
+  "dateStart": "11-18",
+  "dateEnd": "11-18",
+  "summary": "Mr. Bennet reads a letter from his cousin Mr. Collins, heir to Longbourn, who arrives that afternoon full of pompous compliments and apologies.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her husband",
+        "my dear"
+      ],
+      "blurb": "Father amused by his pompous cousin's letter",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "his wife",
+        "madam",
+        "my dear",
+        "their mother"
+      ],
+      "blurb": "Mother bitter about the entail, softened by Collins's letter",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane"
+      ],
+      "blurb": "Eldest daughter, credits Collins's wish to make amends",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Witty second daughter who thinks Collins an oddity",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Studious sister who praises Collins's letter's composition",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [
+        "Catherine"
+      ],
+      "blurb": "Younger sister uninterested in a cousin without scarlet coat",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Lydia, my love"
+      ],
+      "blurb": "Youngest sister, cares only for officers",
+      "onPage": true
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "Mr. Collins",
+        "my cousin",
+        "their cousin"
+      ],
+      "blurb": "Pompous clergyman cousin, heir to Longbourn under the entail",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "her Ladyship",
+        "the Right Honourable Lady Catherine de Bourgh"
+      ],
+      "blurb": "Widowed patroness who gave Collins his Hunsford rectory",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Mrs. Bennet wrongly guesses he is the expected guest",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [],
+      "blurb": "Elizabeth's friend who might call in to dinner",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "hunsford",
+      "name": "Hunsford",
+      "lat": 51.28,
+      "lon": 0.08,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 3
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 4
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 5
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 6
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 7
+    },
+    {
+      "character": "lady-catherine",
+      "place": "hunsford",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-collins",
+      "place": "longbourn",
+      "date": "11-18",
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-bennet",
+      "b": "mr-collins",
+      "type": "family",
+      "note": "Cousins; Collins is heir to Longbourn",
+      "status": "new"
+    },
+    {
+      "a": "mr-collins",
+      "b": "lady-catherine",
+      "type": "servant",
+      "note": "Her clergyman, deeply deferential to his patroness",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "mr-collins",
+      "type": "family",
+      "note": "Resents the entail but softened by his letter",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet announces a stranger is coming to dinner",
+      "weight": 1,
+      "quote": "I hope, my dear,” said Mr. Bennet to his wife, as they were at breakfast the next morning, “that you have ordered a good dinner to-day, because I have reason to expect an addition to our family party."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins",
+        "mrs-bennet"
+      ],
+      "text": "The guest is cousin Mr. Collins, heir to Longbourn's entail",
+      "weight": 3,
+      "quote": "It is from my cousin, Mr. Collins, who, when I am dead, may turn you all out of this house as soon as he pleases."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mr-collins",
+        "lady-catherine"
+      ],
+      "text": "Collins's letter offers an olive branch and praises his patroness",
+      "weight": 2,
+      "quote": "I have been so fortunate as to be distinguished by the patronage of the Right Honourable Lady Catherine de Bourgh, widow of Sir Lewis de Bourgh"
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mr-bennet"
+      ],
+      "text": "Elizabeth thinks him an oddity; Mr. Bennet expects absurdity",
+      "weight": 1,
+      "quote": "There is a mixture of servility and self-importance in his letter which promises well. I am impatient to see him."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet"
+      ],
+      "text": "Collins arrives punctually and compliments the daughters' beauty",
+      "weight": 3,
+      "quote": "Mr. Collins was punctual to his time, and was received with great politeness by the whole family."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet"
+      ],
+      "text": "Collins hints he has come prepared to admire his cousins",
+      "weight": 2,
+      "quote": "But I can assure the young ladies that I come prepared to admire them."
+    },
+    {
+      "date": "11-18",
+      "place": "longbourn",
+      "characters": [
+        "mr-collins",
+        "mrs-bennet"
+      ],
+      "text": "Collins offends Mrs. Bennet about the cooking and apologizes at length",
+      "weight": 1,
+      "quote": "He begged pardon for having displeased her. In a softened tone she declared herself not at all offended; but he continued to apologize for about a quarter of an hour."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

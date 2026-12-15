@@ -1,0 +1,303 @@
+{
+  "chapter": 5,
+  "title": "The Lucases discuss the ball",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The Lucas daughters visit Longbourn after the assembly; everyone discusses Bingley's admiration for Jane and Darcy's pride.",
+  "characters": [
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "Miss Lucas"
+      ],
+      "blurb": "Sensible eldest Lucas daughter, about 27, Elizabeth's close friend",
+      "onPage": true
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Knighted former Meryton tradesman, endlessly civil, lives at Lucas Lodge",
+      "onPage": false
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Sir William's good-natured wife, Mrs. Bennet's neighbour",
+      "onPage": false
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "ma'am"
+      ],
+      "blurb": "Matchmaking mother, hopeful about Bingley, scornful of Darcy",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Eliza",
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Witty second daughter, stung by Darcy's slight",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "the eldest Miss Bennet"
+      ],
+      "blurb": "Eldest Bennet daughter, Bingley thinks her the prettiest",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Bookish Bennet daughter who moralizes on pride and vanity",
+      "onPage": true
+    },
+    {
+      "id": "young-lucas",
+      "name": "Young Lucas",
+      "aliases": [
+        "a young Lucas",
+        "the boy"
+      ],
+      "blurb": "Lucas boy who would gladly be rich and proud",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rich newcomer who called Jane the prettiest at the ball",
+      "onPage": false
+    },
+    {
+      "id": "darcy",
+      "name": "Mr. Darcy",
+      "aliases": [
+        "Darcy"
+      ],
+      "blurb": "Proud, rich friend of Bingley, disliked by the neighbourhood",
+      "onPage": false
+    },
+    {
+      "id": "mrs-long",
+      "name": "Mrs. Long",
+      "aliases": [],
+      "blurb": "Neighbour Darcy sat beside silently for half an hour",
+      "onPage": false
+    },
+    {
+      "id": "mr-robinson",
+      "name": "Mr. Robinson",
+      "aliases": [],
+      "blurb": "Guest who asked Bingley which lady was prettiest",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Miss Bingley",
+      "aliases": [],
+      "blurb": "Bingley's sister, says Darcy is agreeable among intimates",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "lucas-lodge",
+      "name": "Lucas Lodge",
+      "lat": 51.955,
+      "lon": -0.295,
+      "kind": "building"
+    },
+    {
+      "id": "meryton",
+      "name": "Meryton",
+      "lat": 51.945,
+      "lon": -0.272,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "miss-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "young-lucas",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-lucas",
+      "type": "friend",
+      "note": "Intimate friends",
+      "status": "new"
+    },
+    {
+      "a": "sir-william-lucas",
+      "b": "lady-lucas",
+      "type": "married",
+      "note": "Husband and wife of Lucas Lodge",
+      "status": "new"
+    },
+    {
+      "a": "miss-lucas",
+      "b": "sir-william-lucas",
+      "type": "family",
+      "note": "Eldest daughter",
+      "status": "new"
+    },
+    {
+      "a": "young-lucas",
+      "b": "miss-lucas",
+      "type": "family",
+      "note": "Brother and sister",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "lady-lucas",
+      "type": "friend",
+      "note": "Close neighbours",
+      "status": "new"
+    },
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Called her the prettiest woman present",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lucas-lodge",
+      "characters": [
+        "sir-william-lucas"
+      ],
+      "text": "Knighted Sir William leaves trade and settles at Lucas Lodge",
+      "weight": 1,
+      "quote": "he had removed with his family to a house about a mile from Meryton, denominated from that period Lucas Lodge; where he could think with pleasure of his own importance"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "miss-lucas",
+        "mrs-bennet",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Lucas daughters visit Longbourn to discuss the assembly",
+      "weight": 1,
+      "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "miss-lucas",
+        "bingley",
+        "jane-bennet",
+        "mr-robinson"
+      ],
+      "text": "Charlotte reports Bingley called Jane the prettiest woman there",
+      "weight": 2,
+      "quote": "‘Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point.’"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "jane-bennet",
+        "darcy",
+        "mrs-long"
+      ],
+      "text": "Mrs. Bennet condemns Darcy's rudeness to Mrs. Long; Jane defends him",
+      "weight": 1,
+      "quote": "Mrs. Long told me last night that he sat close to her for half an hour without once opening his lips."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "miss-lucas",
+        "darcy"
+      ],
+      "text": "Elizabeth vows never to dance with Darcy, mortified by his pride",
+      "weight": 2,
+      "quote": "That is very true,” replied Elizabeth, “and I could easily forgive his pride, if he had not mortified mine"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mary-bennet"
+      ],
+      "text": "Mary lectures on the difference between pride and vanity",
+      "weight": 1,
+      "quote": "Pride relates more to our opinion of ourselves; vanity to what we would have others think of us."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

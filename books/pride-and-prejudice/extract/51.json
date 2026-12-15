@@ -1,0 +1,385 @@
+{
+  "chapter": 51,
+  "title": "Lydia lets slip Darcy's secret",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The newly married Lydia and Wickham visit Longbourn without shame. Lydia lets slip that Darcy was at her wedding, and Elizabeth writes to her aunt.",
+  "characters": [
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Mrs. Wickham",
+        "his lady",
+        "my dear Lydia",
+        "the bride"
+      ],
+      "blurb": "Youngest sister, now Mrs. Wickham, boastful and unabashed",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Mr. Wickham",
+        "my dear Wickham",
+        "my husband"
+      ],
+      "blurb": "Lydia's husband, impudently at ease, bound for Newcastle",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy"
+      ],
+      "blurb": "Second daughter, desperate to know why Darcy attended the wedding",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet"
+      ],
+      "blurb": "Eldest sister, shocked by Lydia, refuses to pry",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her husband",
+        "papa"
+      ],
+      "blurb": "Father, gravely cold to the newly married couple",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "mamma"
+      ],
+      "blurb": "Mother, rapturous at Lydia's return as a bride",
+      "onPage": true
+    },
+    {
+      "id": "mrs-hill",
+      "name": "Mrs. Hill",
+      "aliases": [],
+      "blurb": "Longbourn housekeeper, shown Lydia's ring",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "my uncle"
+      ],
+      "blurb": "Uncle who gave Lydia away at St. Clement's",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "her aunt",
+        "my aunt",
+        "my dear aunt"
+      ],
+      "blurb": "Aunt who lectured Lydia; Elizabeth writes asking her to explain",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy"
+      ],
+      "blurb": "Secretly present at Lydia's wedding with Wickham",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [],
+      "blurb": "Aunt Lydia longs to visit as a bride",
+      "onPage": false
+    },
+    {
+      "id": "william-goulding",
+      "name": "William Goulding",
+      "aliases": [],
+      "blurb": "Neighbour Lydia showed her wedding ring to",
+      "onPage": false
+    },
+    {
+      "id": "mr-stone",
+      "name": "Mr. Stone",
+      "aliases": [
+        "that horrid man Mr. Stone"
+      ],
+      "blurb": "Man who called Mr. Gardiner away on business",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "st-clements",
+      "name": "St. Clement's church",
+      "lat": 51.5131,
+      "lon": -0.1141,
+      "kind": "building"
+    },
+    {
+      "id": "gracechurch-street",
+      "name": "Gracechurch Street",
+      "lat": 51.5118,
+      "lon": -0.0857,
+      "kind": "landmark"
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle",
+      "lat": 54.9783,
+      "lon": -1.6178,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lydia-bennet",
+      "place": "st-clements",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "wickham",
+      "place": "st-clements",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "st-clements",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "st-clements",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "darcy",
+      "place": "st-clements",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "wickham",
+      "place": "longbourn",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "mrs-hill",
+      "place": "longbourn",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "gracechurch-street",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lydia-bennet",
+      "b": "wickham",
+      "type": "married",
+      "note": "Married at St. Clement's, London",
+      "status": "changed"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "wickham",
+      "type": "family",
+      "note": "Cold reception of new son-in-law",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "mrs-gardiner",
+      "type": "family",
+      "note": "Elizabeth writes asking about Darcy's presence",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "wickham",
+      "type": "ally",
+      "note": "Darcy secretly attended Wickham's wedding",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "His secret role stirs her hopeful curiosity",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-clements",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "mr-gardiner",
+        "mrs-gardiner"
+      ],
+      "text": "Lydia and Wickham marry at St. Clement's, London",
+      "weight": 3,
+      "quote": "We were married, you know, at St. Clement’s, because Wickham’s lodgings were in that parish."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "mrs-bennet",
+        "mr-bennet",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "The newlyweds arrive at Longbourn, quite unashamed",
+      "weight": 2,
+      "quote": "Lydia was Lydia still; untamed, unabashed, wild, noisy, and fearless."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "lydia-bennet",
+        "wickham"
+      ],
+      "text": "Mr. Bennet receives the couple coldly",
+      "weight": 1,
+      "quote": "His countenance rather gained in austerity; and he scarcely opened his lips."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Lydia boasts of her ring; Elizabeth flees the room",
+      "weight": 1,
+      "quote": "Elizabeth could bear it no longer. She got up and ran out of the room; and returned no more, till she heard them passing through the hall to the dining-parlour."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "jane-bennet"
+      ],
+      "text": "Lydia takes Jane's place as a married woman",
+      "weight": 1,
+      "quote": "Ah, Jane, I take your place now, and you must go lower, because I am a married woman."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "wickham",
+        "lydia-bennet"
+      ],
+      "text": "The couple will stay ten days before going to Newcastle",
+      "weight": 2,
+      "quote": "Their visitors were not to remain above ten days with them."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "elizabeth-bennet",
+        "jane-bennet",
+        "darcy"
+      ],
+      "text": "Lydia lets slip that Darcy was at her wedding",
+      "weight": 3,
+      "quote": "Mr. Darcy!” repeated Elizabeth, in utter amazement."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "mrs-gardiner"
+      ],
+      "text": "Elizabeth writes to her aunt asking for an explanation",
+      "weight": 2,
+      "quote": "She could not bear such suspense; and hastily seizing a sheet of paper, wrote a short letter to her aunt, to request an explanation of what Lydia had dropped, if it were compatible with the secrecy which had been intended."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

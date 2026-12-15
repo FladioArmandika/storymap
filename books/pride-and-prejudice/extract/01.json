@@ -1,0 +1,223 @@
+{
+  "chapter": 1,
+  "title": "Netherfield Park is let at last",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Mrs. Bennet tells her husband that rich, single Mr. Bingley has taken Netherfield and urges him to visit; he teases her.",
+  "characters": [
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [],
+      "blurb": "Sarcastic, reserved father of five daughters; favours Lizzy",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "his lady",
+        "his wife"
+      ],
+      "blurb": "Nervous wife whose life's business is marrying off her daughters",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Mr. Bingley",
+      "aliases": [
+        "Bingley"
+      ],
+      "blurb": "Rich single young man from the north renting Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Lizzy",
+      "aliases": [],
+      "blurb": "Bennet daughter, her father's favourite for her quickness",
+      "onPage": false
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane",
+      "aliases": [],
+      "blurb": "Bennet daughter, the handsomest by her mother's account",
+      "onPage": false
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [],
+      "blurb": "Bennet daughter, good-humoured by her mother's account",
+      "onPage": false
+    },
+    {
+      "id": "mrs-long",
+      "name": "Mrs. Long",
+      "aliases": [],
+      "blurb": "Neighbour who brought news of Netherfield's new tenant",
+      "onPage": false
+    },
+    {
+      "id": "sir-william-lucas",
+      "name": "Sir William Lucas",
+      "aliases": [
+        "Sir William"
+      ],
+      "blurb": "Neighbour determined to visit Bingley for his daughters' sake",
+      "onPage": false
+    },
+    {
+      "id": "lady-lucas",
+      "name": "Lady Lucas",
+      "aliases": [],
+      "blurb": "Sir William's wife, also planning to visit Bingley",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mr-bennet",
+      "b": "mrs-bennet",
+      "type": "married",
+      "note": "Married twenty-three years; he teases, she frets",
+      "status": "new"
+    },
+    {
+      "a": "mr-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Father who favours Lizzy",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Mother praises Jane's beauty",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "lydia-bennet",
+      "type": "family",
+      "note": "Mother praises Lydia's good humour",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Mother thinks Lizzy no better than others",
+      "status": "new"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "bingley",
+      "type": "prey",
+      "note": "She wants him to marry a daughter",
+      "status": "new"
+    },
+    {
+      "a": "sir-william-lucas",
+      "b": "lady-lucas",
+      "type": "married",
+      "note": "Neighbouring couple",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "mr-bennet",
+        "mrs-long"
+      ],
+      "text": "Mrs. Bennet announces Netherfield Park has been let",
+      "weight": 2,
+      "quote": "My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "bingley"
+      ],
+      "text": "The tenant is Bingley, a rich single young man",
+      "weight": 3,
+      "quote": "Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!"
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "mr-bennet",
+        "bingley"
+      ],
+      "text": "Mrs. Bennet urges her husband to call on Bingley",
+      "weight": 2,
+      "quote": "But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Mr. Bennet singles out Lizzy for her quickness",
+      "weight": 1,
+      "quote": "They have none of them much to recommend them,” replied he: “they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet teases his wife and refuses to commit to visiting",
+      "weight": 1,
+      "quote": "Depend upon it, my dear, that when there are twenty, I will visit them all."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

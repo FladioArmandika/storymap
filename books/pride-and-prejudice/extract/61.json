@@ -1,0 +1,437 @@
+{
+  "chapter": 61,
+  "title": "After the weddings",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jane and Elizabeth marry. Elizabeth settles at Pemberley, the Bingleys move nearby, Lydia begs for money, and Lady Catherine is finally reconciled.",
+  "characters": [
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Proud mother, still nervous and silly",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "Mrs. Darcy",
+        "his wife",
+        "such a mistress"
+      ],
+      "blurb": "Darcy's wife, mistress of Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Mrs. Bingley"
+      ],
+      "blurb": "Bingley's wife, living near Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her father",
+        "her husband"
+      ],
+      "blurb": "Father who often visits Pemberley unexpectedly",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley"
+      ],
+      "blurb": "Jane's husband, who buys an estate near Derbyshire",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "her brother",
+        "her nephew"
+      ],
+      "blurb": "Elizabeth's husband, reconciled with his aunt",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Improves living mostly with her elder sisters",
+      "onPage": true
+    },
+    {
+      "id": "mary-bennet",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Only daughter left at home with her mother",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Mrs. Wickham",
+        "his wife"
+      ],
+      "blurb": "Extravagant wife, begging her sisters for money",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Wickham",
+        "my dear Wickham"
+      ],
+      "blurb": "Lydia's indifferent husband, never received at Pemberley",
+      "onPage": false
+    },
+    {
+      "id": "miss-bingley",
+      "name": "Caroline Bingley",
+      "aliases": [
+        "Miss Bingley",
+        "his sisters"
+      ],
+      "blurb": "Mortified, but civil to Elizabeth to keep visiting Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "Georgiana"
+      ],
+      "blurb": "Darcy's sister, living at Pemberley, devoted to Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "lady-catherine",
+      "name": "Lady Catherine de Bourgh",
+      "aliases": [
+        "Lady Catherine",
+        "his aunt"
+      ],
+      "blurb": "Darcy's aunt, abusive at first, later visits Pemberley",
+      "onPage": true
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "her uncle",
+        "the Gardiners"
+      ],
+      "blurb": "Uncle, intimate and beloved friend of the Darcys",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [
+        "aunt",
+        "the Gardiners"
+      ],
+      "blurb": "Aunt whose tour brought Elizabeth and Darcy together",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "pemberley",
+      "name": "Pemberley",
+      "lat": 53.23,
+      "lon": -1.61,
+      "kind": "building"
+    },
+    {
+      "id": "bingley-estate",
+      "name": "Bingley's estate near Derbyshire",
+      "lat": 53,
+      "lon": -1.2,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jane-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mr-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jane-bennet",
+      "place": "bingley-estate",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "bingley",
+      "place": "bingley-estate",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mary-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "miss-darcy",
+      "place": "pemberley",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "pemberley",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "miss-bingley",
+      "place": "pemberley",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "lady-catherine",
+      "place": "pemberley",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "mr-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "mrs-gardiner",
+      "place": "pemberley",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "married",
+      "note": "Married; live happily at Pemberley",
+      "status": "changed"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "bingley",
+      "type": "married",
+      "note": "Married; move near Derbyshire",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "miss-darcy",
+      "type": "family",
+      "note": "Sisters-in-law who love each other",
+      "status": "new"
+    },
+    {
+      "a": "lady-catherine",
+      "b": "darcy",
+      "type": "family",
+      "note": "Breach over marriage, later reconciled",
+      "status": "changed"
+    },
+    {
+      "a": "wickham",
+      "b": "lydia-bennet",
+      "type": "married",
+      "note": "His affection sinks into indifference",
+      "status": "changed"
+    },
+    {
+      "a": "miss-bingley",
+      "b": "elizabeth-bennet",
+      "type": "rival",
+      "note": "Drops resentment, pays every arrear of civility",
+      "status": "changed"
+    },
+    {
+      "a": "mr-gardiner",
+      "b": "darcy",
+      "type": "friend",
+      "note": "Most intimate terms; Darcy loves them",
+      "status": "changed"
+    },
+    {
+      "a": "mrs-gardiner",
+      "b": "elizabeth-bennet",
+      "type": "family",
+      "note": "Beloved aunt, warmly thanked",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane and Elizabeth marry on the same day",
+      "weight": 3,
+      "quote": "Happy for all her maternal feelings was the day on which Mrs. Bennet got rid of her two most deserving daughters."
+    },
+    {
+      "date": null,
+      "place": "bingley-estate",
+      "characters": [
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "After a year, the Bingleys buy an estate near Derbyshire",
+      "weight": 2,
+      "quote": "he bought an estate in a neighbouring county to Derbyshire; and Jane and Elizabeth, in addition to every other source of happiness, were within thirty miles of each other."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "kitty-bennet"
+      ],
+      "text": "Kitty improves greatly living mostly with her elder sisters",
+      "weight": 1,
+      "quote": "Kitty, to her very material advantage, spent the chief of her time with her two elder sisters."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "lydia-bennet",
+        "elizabeth-bennet",
+        "wickham"
+      ],
+      "text": "Lydia writes asking Elizabeth to find Wickham a paid place",
+      "weight": 2,
+      "quote": "I am sure Wickham would like a place at court very much; and I do not think we shall have quite money enough to live upon without some help."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "miss-bingley",
+        "elizabeth-bennet"
+      ],
+      "text": "Miss Bingley hides her mortification to keep visiting Pemberley",
+      "weight": 1,
+      "quote": "Miss Bingley was very deeply mortified by Darcy’s marriage; but as she thought it advisable to retain the right of visiting at Pemberley, she dropped all her resentment"
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "miss-darcy",
+        "elizabeth-bennet",
+        "darcy"
+      ],
+      "text": "Georgiana makes her home at Pemberley and loves Elizabeth",
+      "weight": 2,
+      "quote": "Pemberley was now Georgiana’s home; and the attachment of the sisters was exactly what Darcy had hoped to see."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "lady-catherine",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Lady Catherine, at first abusive, is reconciled and visits Pemberley",
+      "weight": 3,
+      "quote": "she condescended to wait on them at Pemberley, in spite of that pollution which its woods had received, not merely from the presence of such a mistress, but the visits of her uncle and aunt from the city."
+    },
+    {
+      "date": null,
+      "place": "pemberley",
+      "characters": [
+        "mr-gardiner",
+        "mrs-gardiner",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "The Darcys stay close to the grateful, beloved Gardiners",
+      "weight": 2,
+      "quote": "With the Gardiners they were always on the most intimate terms. Darcy, as well as Elizabeth, really loved them"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

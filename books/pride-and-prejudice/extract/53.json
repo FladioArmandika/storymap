@@ -1,0 +1,370 @@
+{
+  "chapter": 53,
+  "title": "Bingley returns to Netherfield",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lydia and Wickham leave for Newcastle. Bingley returns to Netherfield and calls at Longbourn with Darcy, and his admiration for Jane returns.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Lizzy",
+        "her sister"
+      ],
+      "blurb": "Second daughter, unsettled by Darcy's silent return",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Mr. Darcy",
+        "his friend",
+        "that tall, proud man"
+      ],
+      "blurb": "Returns with Bingley, grave and quiet at Longbourn",
+      "onPage": true
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Mr. Bingley",
+        "her former lover",
+        "her master"
+      ],
+      "blurb": "Returns to Netherfield, admires Jane again",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "her sister"
+      ],
+      "blurb": "Eldest sister, claims indifference to Bingley's return",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother",
+        "his wife",
+        "madam",
+        "mamma"
+      ],
+      "blurb": "Mother, fawns on Bingley and snubs Darcy",
+      "onPage": true
+    },
+    {
+      "id": "mr-bennet",
+      "name": "Mr. Bennet",
+      "aliases": [
+        "her husband"
+      ],
+      "blurb": "Father, mocks Wickham and refuses to call on Bingley",
+      "onPage": true
+    },
+    {
+      "id": "lydia-bennet",
+      "name": "Lydia",
+      "aliases": [
+        "Miss Lydia Bennet",
+        "his wife",
+        "my dear Lydia"
+      ],
+      "blurb": "Youngest sister, Wickham's wife, leaves for Newcastle",
+      "onPage": true
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "George Wickham, Esq.",
+        "Mr. Wickham"
+      ],
+      "blurb": "Lydia's husband, leaving to join the Regulars at Newcastle",
+      "onPage": true
+    },
+    {
+      "id": "kitty-bennet",
+      "name": "Kitty",
+      "aliases": [],
+      "blurb": "Sister who spots Darcy riding with Bingley",
+      "onPage": true
+    },
+    {
+      "id": "mrs-philips",
+      "name": "Mrs. Philips",
+      "aliases": [
+        "my aunt",
+        "sister"
+      ],
+      "blurb": "Aunt who brings news of Bingley's return",
+      "onPage": true
+    },
+    {
+      "id": "mrs-gardiner",
+      "name": "Mrs. Gardiner",
+      "aliases": [],
+      "blurb": "Aunt whose letter Elizabeth hasn't shown Jane",
+      "onPage": false
+    },
+    {
+      "id": "mr-gardiner",
+      "name": "Edward Gardiner",
+      "aliases": [
+        "my brother Gardiner"
+      ],
+      "blurb": "Uncle who drew up Lydia's marriage notice",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, Elizabeth asks after her",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    },
+    {
+      "id": "netherfield-park",
+      "name": "Netherfield Park",
+      "lat": 51.96,
+      "lon": -0.26,
+      "kind": "building"
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle",
+      "lat": 54.9783,
+      "lon": -1.6178,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mr-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "kitty-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lydia-bennet",
+      "place": "newcastle",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "wickham",
+      "place": "newcastle",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mrs-philips",
+      "place": "longbourn",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "bingley",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "darcy",
+      "place": "netherfield-park",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "bingley",
+      "place": "longbourn",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "darcy",
+      "place": "longbourn",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "bingley",
+      "b": "jane-bennet",
+      "type": "suitor",
+      "note": "Bingley's admiration for Jane rekindles",
+      "status": "changed"
+    },
+    {
+      "a": "darcy",
+      "b": "elizabeth-bennet",
+      "type": "suitor",
+      "note": "Darcy returns to seek her; she now cares for him",
+      "status": "ongoing"
+    },
+    {
+      "a": "wickham",
+      "b": "lydia-bennet",
+      "type": "married",
+      "note": "Newlyweds leave together for Newcastle",
+      "status": "ongoing"
+    },
+    {
+      "a": "darcy",
+      "b": "bingley",
+      "type": "friend",
+      "note": "Darcy accompanies Bingley to Longbourn",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-bennet",
+      "b": "darcy",
+      "type": "enemy",
+      "note": "She snubs Darcy, not knowing he saved Lydia",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "lydia-bennet",
+        "wickham",
+        "mrs-bennet"
+      ],
+      "text": "Lydia and Wickham leave Longbourn for Newcastle",
+      "weight": 2,
+      "quote": "The day of his and Lydia’s departure soon came; and Mrs. Bennet was forced to submit to a separation, which, as her husband by no means entered into her scheme of their all going to Newcastle, was likely to continue at least a twelvemonth."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "wickham"
+      ],
+      "text": "Mr. Bennet mocks his charming new son-in-law",
+      "weight": 1,
+      "quote": "He simpers, and smirks, and makes love to us all. I am prodigiously proud of him."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-philips",
+        "mrs-bennet",
+        "bingley"
+      ],
+      "text": "Mrs. Philips brings news that Bingley is returning to Netherfield",
+      "weight": 2,
+      "quote": "The housekeeper at Netherfield had received orders to prepare for the arrival of her master, who was coming down in a day or two, to shoot there for several weeks."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "elizabeth-bennet"
+      ],
+      "text": "Jane insists the news leaves her indifferent",
+      "weight": 1,
+      "quote": "I do assure you that the news does not affect me either with pleasure or pain."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mr-bennet",
+        "mrs-bennet"
+      ],
+      "text": "Mr. Bennet refuses to call on Bingley again",
+      "weight": 1,
+      "quote": "You forced me into visiting him last year, and promised, if I went to see him, he should marry one of my daughters."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "darcy",
+        "elizabeth-bennet",
+        "jane-bennet",
+        "mrs-bennet",
+        "kitty-bennet"
+      ],
+      "text": "Bingley and Darcy call at Longbourn",
+      "weight": 3,
+      "quote": "Jane resolutely kept her place at the table; but Elizabeth, to satisfy her mother, went to the window—she looked—she saw Mr. Darcy with him, and sat down again by her sister."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "darcy",
+        "elizabeth-bennet"
+      ],
+      "text": "Mrs. Bennet slights Darcy, shaming Elizabeth",
+      "weight": 2,
+      "quote": "Elizabeth, who knew this to be levelled at Mr. Darcy, was in such misery of shame that she could hardly keep her seat."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "bingley",
+        "jane-bennet"
+      ],
+      "text": "Bingley's admiration for Jane revives; the gentlemen are invited to dine",
+      "weight": 3,
+      "quote": "When the gentlemen rose to go away, Mrs. Bennet was mindful of her intended civility, and they were invited and engaged to dine at Longbourn in a few days’ time."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,234 @@
+{
+  "chapter": 40,
+  "title": "Elizabeth confides in Jane",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Elizabeth tells Jane of Darcy's proposal and Wickham's true character. They agree to keep quiet, and Mrs. Bennet grumbles about Bingley and the Collinses.",
+  "characters": [
+    {
+      "id": "elizabeth-bennet",
+      "name": "Elizabeth Bennet",
+      "aliases": [
+        "Elizabeth",
+        "Lizzy"
+      ],
+      "blurb": "Second daughter, confides in Jane but keeps Bingley's part secret",
+      "onPage": true
+    },
+    {
+      "id": "jane-bennet",
+      "name": "Jane Bennet",
+      "aliases": [
+        "Jane",
+        "Miss Bennet",
+        "poor Jane"
+      ],
+      "blurb": "Eldest sister, shocked by Wickham, still loves Bingley",
+      "onPage": true
+    },
+    {
+      "id": "mrs-bennet",
+      "name": "Mrs. Bennet",
+      "aliases": [
+        "her mother"
+      ],
+      "blurb": "Mother, resentful of Bingley and of the Collinses",
+      "onPage": true
+    },
+    {
+      "id": "darcy",
+      "name": "Fitzwilliam Darcy",
+      "aliases": [
+        "Darcy",
+        "Mr. Darcy"
+      ],
+      "blurb": "Refused suitor, now cleared in Elizabeth's and Jane's eyes",
+      "onPage": false
+    },
+    {
+      "id": "wickham",
+      "name": "George Wickham",
+      "aliases": [
+        "Poor Wickham",
+        "Wickham"
+      ],
+      "blurb": "Officer whose true wickedness the sisters agree to keep secret",
+      "onPage": false
+    },
+    {
+      "id": "bingley",
+      "name": "Charles Bingley",
+      "aliases": [
+        "Bingley",
+        "his friend"
+      ],
+      "blurb": "Jane's lost admirer, unlikely to return to Netherfield",
+      "onPage": false
+    },
+    {
+      "id": "miss-darcy",
+      "name": "Georgiana Darcy",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Darcy's sister, whose story Elizabeth keeps private",
+      "onPage": false
+    },
+    {
+      "id": "miss-lucas",
+      "name": "Charlotte Lucas",
+      "aliases": [
+        "Charlotte",
+        "the Collinses"
+      ],
+      "blurb": "Mrs. Collins, whom Mrs. Bennet suspects of eyeing Longbourn",
+      "onPage": false
+    },
+    {
+      "id": "mr-collins",
+      "name": "William Collins",
+      "aliases": [
+        "the Collinses"
+      ],
+      "blurb": "Heir to Longbourn through the entail",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "longbourn",
+      "name": "Bennet family home",
+      "lat": 51.95,
+      "lon": -0.28,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "elizabeth-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jane-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mrs-bennet",
+      "place": "longbourn",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-bennet",
+      "b": "jane-bennet",
+      "type": "family",
+      "note": "Sisters sharing secrets of Darcy and Wickham",
+      "status": "ongoing"
+    },
+    {
+      "a": "jane-bennet",
+      "b": "bingley",
+      "type": "suitor",
+      "note": "Jane still tenderly attached to absent Bingley",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "wickham",
+      "type": "enemy",
+      "note": "Elizabeth now knows his falseness",
+      "status": "changed"
+    },
+    {
+      "a": "elizabeth-bennet",
+      "b": "darcy",
+      "type": "suitor",
+      "note": "Elizabeth now believes the merit is all Darcy's",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "darcy"
+      ],
+      "text": "Elizabeth tells Jane of Darcy's proposal and her refusal",
+      "weight": 3,
+      "quote": "she related to her the next morning the chief of the scene between Mr. Darcy and herself."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "wickham"
+      ],
+      "text": "Elizabeth reveals the letter's account of Wickham; Jane is shocked",
+      "weight": 3,
+      "quote": "She then spoke of the letter, repeating the whole of its contents as far as they concerned George Wickham."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "wickham"
+      ],
+      "text": "The sisters agree not to expose Wickham publicly",
+      "weight": 2,
+      "quote": "Wickham will soon be gone; and, therefore, it will not signify to anybody here what he really is."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "elizabeth-bennet",
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Elizabeth keeps secret Bingley's regard for Jane",
+      "weight": 2,
+      "quote": "She dared not relate the other half of Mr. Darcy’s letter, nor explain to her sister how sincerely she had been valued by his friend."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "jane-bennet",
+        "bingley"
+      ],
+      "text": "Jane remains unhappy, still attached to Bingley",
+      "weight": 1,
+      "quote": "Jane was not happy. She still cherished a very tender affection for Bingley."
+    },
+    {
+      "date": null,
+      "place": "longbourn",
+      "characters": [
+        "mrs-bennet",
+        "elizabeth-bennet",
+        "bingley",
+        "miss-lucas",
+        "mr-collins"
+      ],
+      "text": "Mrs. Bennet rails at Bingley and the Collinses' entail",
+      "weight": 1,
+      "quote": "Well, if they can be easy with an estate that is not lawfully their own, so much the better. I should be ashamed of having one that was only entailed on me."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}
