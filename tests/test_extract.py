@@ -119,5 +119,31 @@ class Schema(unittest.TestCase):
         self.assertEqual(s["properties"]["states"]["items"]["properties"]["state"]["enum"], STATES)
 
 
+class Locate(unittest.TestCase):
+    TEXT = ("\u201cI have come,\u201d said he, \u201cto see the _Count_--and\nno one else.\u201d\n\n"
+            "The road was long; the night  was cold.\n")
+
+    def test_finds_the_books_own_wording(self):
+        # straight quotes, a typed em dash, other case, no italics marks and one space: still the same passage
+        got = extract.locate('"to see the count \u2014 and no one else."', self.TEXT)
+        self.assertEqual(got, "to see the Count\u2014and no one else.")
+
+    def test_spacing_and_line_breaks_dont_matter(self):
+        self.assertEqual(extract.locate("The road was long; the night was cold.", self.TEXT), "The road was long; the night was cold.")
+
+    def test_a_paraphrase_or_a_scrap_is_not_a_quote(self):
+        self.assertEqual(extract.locate("The road was long and the night was cold.", self.TEXT), "")
+        self.assertEqual(extract.locate("said he", self.TEXT), "")  # too short to point anywhere
+
+    def test_tidy_keeps_found_quotes_and_drops_invented_ones(self):
+        data = chapter(2, characters=[char("mina")], events=[
+            {"date": None, "place": None, "characters": ["mina"], "text": "a", "weight": 1, "quote": "the night was cold"},
+            {"date": None, "place": None, "characters": ["mina"], "text": "b", "weight": 1, "quote": "The moon was bright and full."},
+            {"date": None, "place": None, "characters": ["mina"], "text": "c", "weight": 1, "quote": ""}])
+        notes = extract.tidy(data, 2, SO_FAR, STATES, self.TEXT)
+        self.assertEqual([e["quote"] for e in data["events"]], ["the night was cold.", "", ""])
+        self.assertEqual(sum("isn't in the chapter" in n for n in notes), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

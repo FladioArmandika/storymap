@@ -55,7 +55,7 @@ def schema(states: list[str]) -> dict:
         "relationships": arr(obj({"a": s, "b": s, "type": enum(REL_TYPES), "note": s,
                                   "status": enum(["new", "changed", "ongoing"])})),
         "events": arr(obj({"date": nullable(s), "place": nullable(s), "characters": arr(s), "text": s,
-                           "weight": {"type": "integer"}})),
+                           "weight": {"type": "integer"}, "quote": s})),
         "states": arr(obj({"character": s, "state": enum(states), "note": s})),
         "reveals": arr(obj({"from": s, "into": s, "text": s})),
     })
@@ -211,7 +211,44 @@ def pick_backend() -> str:
 
 # ---------- checking the answer ----------
 
-def tidy(data: dict, n: int, so_far: dict, states: list[str]) -> list[str]:
+# Gutenberg texts and Claude spell punctuation differently: curly or straight quotes, -- or an em dash, _italics_.
+FOLD = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2014": "-", "\u2013": "-", "_": None})
+
+
+def locate(quote: str, text: str) -> str:
+    """The passage of text that quote copies, as the book prints it, or "" if the text has no such passage.
+
+    Matching ignores case, spacing and the punctuation spellings above, so a faithful quote is found however
+    it was typed. What comes back is the book's own wording, never the model's, so a quote can't misquote.
+    """
+    def fold(s):
+        chars, where = [], []
+        for i, ch in enumerate(s):
+            for c in ch.translate(FOLD).lower().replace("-", " - "):
+                if c.isspace():
+                    if chars and chars[-1] != " ":
+                        chars.append(" "); where.append(i)
+                else:
+                    chars.append(c); where.append(i)
+        return "".join(chars), where
+
+    # -- and an em dash read the same
+    q, _ = fold(quote.replace("--", "\u2014").strip().strip('"\u201c\u201d\'.,;: '))
+    q = q.strip()
+    if len(q) < 12:
+        return ""
+    source = text.replace("--", "\u2014")
+    t, where = fold(source)
+    at = t.find(q)
+    if at < 0:
+        return ""
+    end = where[at + len(q) - 1] + 1
+    if end < len(source) and source[end] in ".!?":  # end on the book's own full stop
+        end += 1
+    return " ".join(source[where[at]:end].replace("_", "").split())
+
+
+def tidy(data: dict, n: int, so_far: dict, states: list[str], text: str = "") -> list[str]:
     """Fix what can be fixed in place and return a note for everything else.
 
     The schema guarantees the shape; this checks that ids point somewhere. A reference to someone or
@@ -277,6 +314,11 @@ def tidy(data: dict, n: int, so_far: dict, states: list[str]) -> list[str]:
             e["place"] = None
         e["date"] = date(e["date"])
         e["weight"] = min(3, max(1, e["weight"]))
+        if e.get("quote"):
+            found = locate(e["quote"], text) if text else ""
+            if not found:
+                notes.append(f"dropped a quote that isn't in the chapter: {e['quote'][:60]!r}")
+            e["quote"] = found
     data["states"] = [s for s in data["states"] if s["state"] in states and char(s["character"])]
     reveals = []
     for rv in data["reveals"]:
@@ -347,7 +389,7 @@ def main() -> int:
         except ExtractError as e:
             print(f"ch {n:02d}  failed: {e}", flush=True)
             return 1
-        notes = tidy(data, n, so_far, states)
+        notes = tidy(data, n, so_far, states, (BOOKS / args.book / "chapters" / f"{n:02d}.txt").read_text())
         extract_path(args.book, n).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
         print(f"ch {n:02d}  {len(data['characters'])} characters, {len(data['places'])} places, "
               f"{len(data['events'])} events, {len(data['relationships'])} relationships"
