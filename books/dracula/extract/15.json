@@ -1,113 +1,444 @@
 {
   "chapter": 15,
   "title": "Dr. Seward's Diary (continued)",
-  "narrators": ["john-seward", "abraham-van-helsing"],
+  "narrators": [
+    "john-seward",
+    "abraham-van-helsing"
+  ],
   "dateStart": "09-27",
   "dateEnd": "09-29",
   "summary": "Van Helsing proves to Seward that Lucy is Un-Dead: her coffin empty by night, full by day; then he seeks Arthur's consent.",
   "characters": [
-    { "id": "john-seward", "name": "John Seward",
-      "aliases": ["Dr. Seward", "friend John", "John Seward, M. D."],
+    {
+      "id": "john-seward",
+      "name": "John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "friend John",
+        "John Seward, M. D."
+      ],
       "blurb": "Asylum doctor who loved Lucy; torn between doubt and belief",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["Van Helsing", "Dr. Van Helsing", "the Professor", "Professor"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Dr. Van Helsing",
+        "the Professor",
+        "Professor"
+      ],
       "blurb": "Dutch professor convinced Lucy is Un-Dead; plans to free her",
-      "onPage": true },
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Lucy", "Miss Lucy", "the bloofer lady", "the Un-Dead", "the dead Un-Dead"],
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "Miss Lucy",
+        "the bloofer lady",
+        "the Un-Dead",
+        "the dead Un-Dead"
+      ],
       "blurb": "Buried a week, yet rosy in her coffin; preys on children",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Arthur Holmwood",
-      "aliases": ["Arthur", "Lord Godalming", "My Lord Godalming", "your Lordship"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Arthur",
+        "Lord Godalming",
+        "My Lord Godalming",
+        "your Lordship"
+      ],
       "blurb": "Lucy's fiancé, now Lord Godalming; outraged by Van Helsing's request",
-      "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey Morris",
-      "aliases": ["Quincey", "Quincey Morris", "Morris", "that so fine young man of America"],
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Quincey",
+        "Quincey Morris",
+        "Morris",
+        "that so fine young man of America"
+      ],
       "blurb": "American who gave Lucy blood; vouches for Van Helsing's honesty",
-      "onPage": true },
-    { "id": "dr-vincent", "name": "Dr. Vincent",
-      "aliases": ["Dr. Vincent", "Vincent"],
+      "onPage": true
+    },
+    {
+      "id": "dr-vincent",
+      "name": "Dr. Vincent",
+      "aliases": [
+        "Dr. Vincent",
+        "Vincent"
+      ],
       "blurb": "North Hospital doctor treating a bitten child; suspects bats",
-      "onPage": true },
-    { "id": "hampstead-children", "name": "Hampstead children",
-      "aliases": ["the child", "this poor little mite", "a tiny child", "the little children"],
+      "onPage": true
+    },
+    {
+      "id": "hampstead-children",
+      "name": "Hampstead children",
+      "aliases": [
+        "the child",
+        "this poor little mite",
+        "a tiny child",
+        "the little children"
+      ],
       "blurb": "Children lured away and bitten by the 'bloofer lady'",
-      "onPage": true },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Mr. Jonathan", "Harker"],
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Mr. Jonathan",
+        "Harker"
+      ],
       "blurb": "His diaries taught Van Helsing the vampire's cunning",
-      "onPage": false },
-    { "id": "dracula", "name": "Dracula",
-      "aliases": ["the vampire", "that other", "this great Un-Dead"],
+      "onPage": false
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "aliases": [
+        "the vampire",
+        "that other",
+        "this great Un-Dead"
+      ],
       "blurb": "Vampire who bit Lucy; strong as twenty men, summons wolves",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "north-hospital", "name": "North Hospital", "lat": 51.556, "lon": -0.165, "kind": "building" },
-    { "id": "jack-straws-castle", "name": "Jack Straw's Castle", "lat": 51.5627, "lon": -0.1795, "kind": "building" },
-    { "id": "kingstead-churchyard", "name": "Kingstead churchyard (Westenra tomb)", "lat": 51.567, "lon": -0.147, "kind": "landmark" },
-    { "id": "hampstead-heath", "name": "Hampstead Heath", "lat": 51.5608, "lon": -0.163, "kind": "landmark" },
-    { "id": "seward-asylum", "name": "Dr. Seward's asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "berkeley-hotel", "name": "Berkeley Hotel", "lat": 51.5075, "lon": -0.1425, "kind": "building" }
+    {
+      "id": "north-hospital",
+      "name": "North Hospital",
+      "lat": 51.556,
+      "lon": -0.165,
+      "kind": "building"
+    },
+    {
+      "id": "jack-straws-castle",
+      "name": "Jack Straw's Castle",
+      "lat": 51.5627,
+      "lon": -0.1795,
+      "kind": "building"
+    },
+    {
+      "id": "kingstead-churchyard",
+      "name": "Kingstead churchyard (Westenra tomb)",
+      "lat": 51.567,
+      "lon": -0.147,
+      "kind": "landmark"
+    },
+    {
+      "id": "hampstead-heath",
+      "name": "Hampstead Heath",
+      "lat": 51.5608,
+      "lon": -0.163,
+      "kind": "landmark"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "berkeley-hotel",
+      "name": "Berkeley Hotel",
+      "lat": 51.5075,
+      "lon": -0.1425,
+      "kind": "building"
+    }
   ],
   "movements": [
-    { "character": "john-seward", "place": "north-hospital", "date": "09-26", "order": 1 },
-    { "character": "abraham-van-helsing", "place": "north-hospital", "date": "09-26", "order": 2 },
-    { "character": "dr-vincent", "place": "north-hospital", "date": "09-26", "order": 3 },
-    { "character": "hampstead-children", "place": "north-hospital", "date": "09-26", "order": 4 },
-    { "character": "john-seward", "place": "jack-straws-castle", "date": "09-26", "order": 5 },
-    { "character": "abraham-van-helsing", "place": "jack-straws-castle", "date": "09-26", "order": 6 },
-    { "character": "john-seward", "place": "kingstead-churchyard", "date": "09-26", "order": 7 },
-    { "character": "abraham-van-helsing", "place": "kingstead-churchyard", "date": "09-26", "order": 8 },
-    { "character": "hampstead-children", "place": "kingstead-churchyard", "date": "09-27", "order": 9 },
-    { "character": "john-seward", "place": "hampstead-heath", "date": "09-27", "order": 10 },
-    { "character": "abraham-van-helsing", "place": "hampstead-heath", "date": "09-27", "order": 11 },
-    { "character": "hampstead-children", "place": "hampstead-heath", "date": "09-27", "order": 12 },
-    { "character": "john-seward", "place": "kingstead-churchyard", "date": "09-27", "order": 13 },
-    { "character": "abraham-van-helsing", "place": "kingstead-churchyard", "date": "09-27", "order": 14 },
-    { "character": "lucy-westenra", "place": "kingstead-churchyard", "date": "09-27", "order": 15 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "09-27", "order": 16 },
-    { "character": "abraham-van-helsing", "place": "berkeley-hotel", "date": "09-28", "order": 17 },
-    { "character": "john-seward", "place": "berkeley-hotel", "date": "09-28", "order": 18 },
-    { "character": "arthur-holmwood", "place": "berkeley-hotel", "date": "09-28", "order": 19 },
-    { "character": "quincey-morris", "place": "berkeley-hotel", "date": "09-28", "order": 20 }
+    {
+      "character": "john-seward",
+      "place": "north-hospital",
+      "date": "09-26",
+      "order": 1
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "north-hospital",
+      "date": "09-26",
+      "order": 2
+    },
+    {
+      "character": "dr-vincent",
+      "place": "north-hospital",
+      "date": "09-26",
+      "order": 3
+    },
+    {
+      "character": "hampstead-children",
+      "place": "north-hospital",
+      "date": "09-26",
+      "order": 4
+    },
+    {
+      "character": "john-seward",
+      "place": "jack-straws-castle",
+      "date": "09-26",
+      "order": 5
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "jack-straws-castle",
+      "date": "09-26",
+      "order": 6
+    },
+    {
+      "character": "john-seward",
+      "place": "kingstead-churchyard",
+      "date": "09-26",
+      "order": 7
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "kingstead-churchyard",
+      "date": "09-26",
+      "order": 8
+    },
+    {
+      "character": "hampstead-children",
+      "place": "kingstead-churchyard",
+      "date": "09-27",
+      "order": 9
+    },
+    {
+      "character": "john-seward",
+      "place": "hampstead-heath",
+      "date": "09-27",
+      "order": 10
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "hampstead-heath",
+      "date": "09-27",
+      "order": 11
+    },
+    {
+      "character": "hampstead-children",
+      "place": "hampstead-heath",
+      "date": "09-27",
+      "order": 12
+    },
+    {
+      "character": "john-seward",
+      "place": "kingstead-churchyard",
+      "date": "09-27",
+      "order": 13
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "kingstead-churchyard",
+      "date": "09-27",
+      "order": 14
+    },
+    {
+      "character": "lucy-westenra",
+      "place": "kingstead-churchyard",
+      "date": "09-27",
+      "order": 15
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-27",
+      "order": 16
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "berkeley-hotel",
+      "date": "09-28",
+      "order": 17
+    },
+    {
+      "character": "john-seward",
+      "place": "berkeley-hotel",
+      "date": "09-28",
+      "order": 18
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "berkeley-hotel",
+      "date": "09-28",
+      "order": 19
+    },
+    {
+      "character": "quincey-morris",
+      "place": "berkeley-hotel",
+      "date": "09-28",
+      "order": 20
+    }
   ],
   "relationships": [
-    { "a": "abraham-van-helsing", "b": "john-seward", "type": "mentor",
-      "note": "Seward doubts him, yet follows him to the tomb", "status": "ongoing" },
-    { "a": "john-seward", "b": "lucy-westenra", "type": "suitor",
-      "note": "His love for her turns to loathing of the Un-Dead", "status": "changed" },
-    { "a": "lucy-westenra", "b": "hampstead-children", "type": "prey",
-      "note": "As the 'bloofer lady' she bites Hampstead children", "status": "new" },
-    { "a": "dracula", "b": "lucy-westenra", "type": "prey",
-      "note": "Bit her during a sleepwalking trance", "status": "ongoing" },
-    { "a": "arthur-holmwood", "b": "abraham-van-helsing", "type": "ally",
-      "note": "Outraged by the plan, but agrees to come", "status": "changed" },
-    { "a": "quincey-morris", "b": "abraham-van-helsing", "type": "friend",
-      "note": "Quincey vouches for the Professor's honesty", "status": "ongoing" }
+    {
+      "a": "abraham-van-helsing",
+      "b": "john-seward",
+      "type": "mentor",
+      "note": "Seward doubts him, yet follows him to the tomb",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "His love for her turns to loathing of the Un-Dead",
+      "status": "changed"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "hampstead-children",
+      "type": "prey",
+      "note": "As the 'bloofer lady' she bites Hampstead children",
+      "status": "new"
+    },
+    {
+      "a": "dracula",
+      "b": "lucy-westenra",
+      "type": "prey",
+      "note": "Bit her during a sleepwalking trance",
+      "status": "ongoing"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "abraham-van-helsing",
+      "type": "ally",
+      "note": "Outraged by the plan, but agrees to come",
+      "status": "changed"
+    },
+    {
+      "a": "quincey-morris",
+      "b": "abraham-van-helsing",
+      "type": "friend",
+      "note": "Quincey vouches for the Professor's honesty",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "09-26", "place": "north-hospital", "characters": ["abraham-van-helsing", "john-seward", "dr-vincent", "hampstead-children"],
-      "text": "Bitten child's throat shows punctures like Lucy's; he wants the 'bloofer lady'", "weight": 2 },
-    { "date": "09-26", "place": "kingstead-churchyard", "characters": ["abraham-van-helsing", "john-seward"],
-      "text": "Van Helsing opens Lucy's coffin at night: it is empty", "weight": 3 },
-    { "date": "09-27", "place": "kingstead-churchyard", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra", "hampstead-children"],
-      "text": "A white figure flits among graves; Van Helsing finds a lost child", "weight": 2 },
-    { "date": "09-27", "place": "hampstead-heath", "characters": ["abraham-van-helsing", "john-seward", "hampstead-children"],
-      "text": "They leave the child on the Heath for a policeman to find", "weight": 1 },
-    { "date": "09-27", "place": "kingstead-churchyard", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra"],
-      "text": "By day Lucy lies in her coffin, rosier, teeth sharper than before", "weight": 3 },
-    { "date": "09-27", "place": "kingstead-churchyard", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra"],
-      "text": "Van Helsing declares Lucy Un-Dead; will stake her, but needs Arthur first", "weight": 3 },
-    { "date": "09-27", "place": "berkeley-hotel", "characters": ["abraham-van-helsing", "john-seward", "dracula"],
-      "text": "Van Helsing leaves a farewell note: read the diaries, destroy the vampire", "weight": 2 },
-    { "date": "09-27", "place": "kingstead-churchyard", "characters": ["abraham-van-helsing", "lucy-westenra"],
-      "text": "Van Helsing seals the tomb with garlic and crucifix to watch alone", "weight": 1 },
-    { "date": "09-28", "place": "berkeley-hotel", "characters": ["abraham-van-helsing", "arthur-holmwood", "quincey-morris", "john-seward"],
-      "text": "Van Helsing asks to open Lucy's coffin; Arthur is outraged, then agrees", "weight": 3 }
+    {
+      "date": "09-26",
+      "place": "north-hospital",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "dr-vincent",
+        "hampstead-children"
+      ],
+      "text": "Bitten child's throat shows punctures like Lucy's; he wants the 'bloofer lady'",
+      "weight": 2,
+      "quote": "There was no mistaking the similarity to those which had been on Lucy’s throat."
+    },
+    {
+      "date": "09-26",
+      "place": "kingstead-churchyard",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "Van Helsing opens Lucy's coffin at night: it is empty",
+      "weight": 3,
+      "quote": "I drew near and looked. The coffin was empty."
+    },
+    {
+      "date": "09-27",
+      "place": "kingstead-churchyard",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra",
+        "hampstead-children"
+      ],
+      "text": "A white figure flits among graves; Van Helsing finds a lost child",
+      "weight": 2,
+      "quote": "I heard the rustle of actual movement where I had first seen the white figure, and coming over, found the Professor holding in his arms a tiny child."
+    },
+    {
+      "date": "09-27",
+      "place": "hampstead-heath",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "hampstead-children"
+      ],
+      "text": "They leave the child on the Heath for a policeman to find",
+      "weight": 1,
+      "quote": "At the edge of Hampstead Heath we heard a policeman’s heavy tramp, and laying the child on the pathway, we waited and watched until he saw it as he flashed his lantern to and fro."
+    },
+    {
+      "date": "09-27",
+      "place": "kingstead-churchyard",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "By day Lucy lies in her coffin, rosier, teeth sharper than before",
+      "weight": 3,
+      "quote": "The lips were red, nay redder than before; and on the cheeks was a delicate bloom."
+    },
+    {
+      "date": "09-27",
+      "place": "kingstead-churchyard",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Van Helsing declares Lucy Un-Dead; will stake her, but needs Arthur first",
+      "weight": 3,
+      "quote": "I shall cut off her head and fill her mouth with garlic, and I shall drive a stake through her body."
+    },
+    {
+      "date": "09-27",
+      "place": "berkeley-hotel",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "dracula"
+      ],
+      "text": "Van Helsing leaves a farewell note: read the diaries, destroy the vampire",
+      "weight": 2,
+      "quote": "Take the papers that are with this, the diaries of Harker and the rest, and read them, and then find this great Un-Dead, and cut off his head and burn his heart or drive a stake through it"
+    },
+    {
+      "date": "09-27",
+      "place": "kingstead-churchyard",
+      "characters": [
+        "abraham-van-helsing",
+        "lucy-westenra"
+      ],
+      "text": "Van Helsing seals the tomb with garlic and crucifix to watch alone",
+      "weight": 1,
+      "quote": "Therefore I shall fix some things she like not—garlic and a crucifix—and so seal up the door of the tomb."
+    },
+    {
+      "date": "09-28",
+      "place": "berkeley-hotel",
+      "characters": [
+        "abraham-van-helsing",
+        "arthur-holmwood",
+        "quincey-morris",
+        "john-seward"
+      ],
+      "text": "Van Helsing asks to open Lucy's coffin; Arthur is outraged, then agrees",
+      "weight": 3,
+      "quote": "Oh, it is hard to think of it, and I cannot understand; but at least I shall go with you and wait."
+    }
   ],
   "states": [
-    { "character": "lucy-westenra", "state": "undead", "note": "Coffin empty by night; sharp teeth, rosy by day" }
+    {
+      "character": "lucy-westenra",
+      "state": "undead",
+      "note": "Coffin empty by night; sharp teeth, rosy by day"
+    }
   ]
 }

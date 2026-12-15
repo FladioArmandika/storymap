@@ -183,14 +183,16 @@
         "fix"
       ],
       "text": "Passepartout concludes Fix is a spy sent by the Reform Club",
-      "weight": 2
+      "weight": 2,
+      "quote": "Fix, he thought, could only be an agent of Mr. Fogg’s friends at the Reform Club, sent to follow him up, and to ascertain that he really went round the world as had been agreed upon."
     },
     {
       "date": "10-30",
       "place": "straits-of-malacca",
       "characters": [],
       "text": "The Rangoon enters the Strait of Malacca",
-      "weight": 1
+      "weight": 1,
+      "quote": "During the afternoon of Wednesday, 30th October, the “Rangoon” entered the Strait of Malacca, which separates the peninsula of that name from Sumatra."
     },
     {
       "date": "10-31",
@@ -201,7 +203,8 @@
         "fix"
       ],
       "text": "Fogg and Aouda drive round Singapore, secretly followed by Fix",
-      "weight": 2
+      "weight": 2,
+      "quote": "Fix, who suspected Mr. Fogg’s every movement, followed them cautiously, without being himself perceived; while Passepartout, laughing in his sleeve at Fix’s manœuvres, went about his usual errands."
     },
     {
       "date": "10-31",
@@ -211,14 +214,16 @@
         "suttee-widow"
       ],
       "text": "Passepartout gives Aouda mangoes; the Rangoon leaves Singapore",
-      "weight": 1
+      "weight": 1,
+      "quote": "He was only too glad to offer some mangoes to Aouda, who thanked him very gracefully for them."
     },
     {
       "date": null,
       "place": "rangoon",
       "characters": [],
       "text": "Storms and the ship's defects slow the voyage to Hong Kong",
-      "weight": 2
+      "weight": 2,
+      "quote": "Owing to the defective construction of the “Rangoon,” however, unusual precautions became necessary in unfavourable weather"
     },
     {
       "date": null,
@@ -228,7 +233,8 @@
         "fix"
       ],
       "text": "Passepartout's sly teasing makes Fix fear he is found out",
-      "weight": 3
+      "weight": 3,
+      "quote": "He was evidently suspected; somehow or other the Frenchman had found out that he was a detective."
     },
     {
       "date": null,
@@ -238,7 +244,8 @@
         "passepartout"
       ],
       "text": "Fix resolves to tell Passepartout everything if Hong Kong arrest fails",
-      "weight": 3
+      "weight": 3,
+      "quote": "If he did not find it practicable to arrest Fogg at Hong Kong, and if Fogg made preparations to leave that last foothold of English territory, he, Fix, would tell Passepartout all."
     }
   ],
   "states": [],

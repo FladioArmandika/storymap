@@ -203,7 +203,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg is locked in the Liverpool Custom House, to go to London tomorrow",
-      "weight": 3
+      "weight": 3,
+      "quote": "Phileas Fogg was in prison. He had been shut up in the Custom House, and he was to be transferred to London the next day."
     },
     {
       "date": "12-21",
@@ -213,7 +214,8 @@
         "suttee-widow"
       ],
       "text": "Passepartout blames himself; he and Aouda wait under the portico",
-      "weight": 2
+      "weight": 2,
+      "quote": "Aouda and he had remained, despite the cold, under the portico of the Custom House."
     },
     {
       "date": "12-21",
@@ -222,7 +224,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg finds his watch two hours fast; London still reachable",
-      "weight": 1
+      "weight": 1,
+      "quote": "The Custom House clock struck one. Mr. Fogg observed that his watch was two hours too fast."
     },
     {
       "date": "12-21",
@@ -233,7 +236,8 @@
         "bank-robber"
       ],
       "text": "Fix announces real robber arrested three days ago; Fogg is free",
-      "weight": 3
+      "weight": 3,
+      "quote": "Sir,” he stammered, “sir—forgive me—most—unfortunate resemblance—robber arrested three days ago—you are free!"
     },
     {
       "date": "12-21",
@@ -244,7 +248,8 @@
         "passepartout"
       ],
       "text": "Fogg knocks Fix down with one rapid blow",
-      "weight": 2
+      "weight": 2,
+      "quote": "drew back his arms, and with the precision of a machine knocked Fix down."
     },
     {
       "date": "12-21",
@@ -255,7 +260,8 @@
         "suttee-widow"
       ],
       "text": "Express missed; Fogg orders a special train leaving at three",
-      "weight": 2
+      "weight": 2,
+      "quote": "The express train had left thirty-five minutes before. Phileas Fogg then ordered a special train."
     },
     {
       "date": "12-21",
@@ -266,7 +272,8 @@
         "suttee-widow"
       ],
       "text": "Fogg reaches London at 8.50, five minutes late; wager lost",
-      "weight": 3
+      "weight": 3,
+      "quote": "Having made the tour of the world, he was behind-hand five minutes. He had lost the wager!"
     }
   ],
   "states": [

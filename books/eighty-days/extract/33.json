@@ -365,7 +365,8 @@
         "andrew-speedy"
       ],
       "text": "Fogg bribes the crew, locks up Speedy, steers for Liverpool",
-      "weight": 3
+      "weight": 3,
+      "quote": "This was why Phileas Fogg was in command instead of Captain Speedy; why the captain was a prisoner in his cabin; and why, in short, the “Henrietta” was directing her course towards Liverpool."
     },
     {
       "date": "12-13",
@@ -375,7 +376,8 @@
         "passepartout"
       ],
       "text": "Storm off Newfoundland; Fogg keeps full steam and holds course",
-      "weight": 2
+      "weight": 2,
+      "quote": "But Phileas Fogg was a bold mariner, and knew how to maintain headway against the sea; and he kept on his course, without even decreasing his steam."
     },
     {
       "date": "12-16",
@@ -386,7 +388,8 @@
         "fix"
       ],
       "text": "Engineer warns coal will run out before Liverpool",
-      "weight": 2
+      "weight": 2,
+      "quote": "though we had coal enough to go on short steam from New York to Bordeaux, we haven’t enough to go with all steam from New York to Liverpool."
     },
     {
       "date": "12-18",
@@ -398,7 +401,8 @@
         "fix"
       ],
       "text": "Fogg buys the Henrietta from Speedy for $60,000",
-      "weight": 3
+      "weight": 3,
+      "quote": "Here are sixty thousand,” replied Phileas Fogg, handing the captain a roll of bank-bills."
     },
     {
       "date": "12-19",
@@ -408,7 +412,8 @@
         "passepartout"
       ],
       "text": "Ship's woodwork burned as fuel until only a hulk remains",
-      "weight": 2
+      "weight": 2,
+      "quote": "The railings, fittings, the greater part of the deck, and top sides disappeared on the 20th, and the “Henrietta” was now only a flat hulk."
     },
     {
       "date": "12-21",
@@ -421,7 +426,8 @@
         "suttee-widow"
       ],
       "text": "Party lands at Queenstown, takes mail train to Dublin",
-      "weight": 2
+      "weight": 2,
+      "quote": "They all got upon the train, which was just ready to start, at half-past one; at dawn of day they were in Dublin"
     },
     {
       "date": "12-21",
@@ -433,7 +439,8 @@
         "suttee-widow"
       ],
       "text": "Fast steamer carries them from Dublin to Liverpool",
-      "weight": 1
+      "weight": 1,
+      "quote": "and they lost no time in embarking on a steamer which, disdaining to rise upon the waves, invariably cut through them."
     },
     {
       "date": "12-21",
@@ -443,7 +450,8 @@
         "phileas-fogg"
       ],
       "text": "Fix arrests Fogg in the Queen's name on Liverpool quay",
-      "weight": 3
+      "weight": 3,
+      "quote": "I arrest you in the Queen’s name!"
     }
   ],
   "states": [

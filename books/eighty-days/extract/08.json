@@ -195,7 +195,8 @@
         "passepartout"
       ],
       "text": "Fix joins Passepartout on the quay and offers to show him a shop",
-      "weight": 1
+      "weight": 1,
+      "quote": "I will show you an excellent shop for getting what you want."
     },
     {
       "date": "10-09",
@@ -205,7 +206,8 @@
         "passepartout"
       ],
       "text": "Passepartout refuses to reset his watch, still on London time",
-      "weight": 1
+      "weight": 1,
+      "quote": "I regulate my watch? Never!"
     },
     {
       "date": "10-09",
@@ -216,7 +218,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout reveals the wager, hasty departure and Fogg's banknotes",
-      "weight": 3
+      "weight": 3,
+      "quote": "Yes, and in eighty days! He says it is on a wager; but, between us, I don’t believe a word of it."
     },
     {
       "date": "10-09",
@@ -225,7 +228,8 @@
         "passepartout"
       ],
       "text": "Passepartout frets over the gas-burner left on at home",
-      "weight": 1
+      "weight": 1,
+      "quote": "My gas-burner, which I forgot to turn off, and which is at this moment burning at my expense."
     },
     {
       "date": "10-09",
@@ -235,7 +239,8 @@
         "british-consul"
       ],
       "text": "Fix tells the consul he is certain Fogg is the robber",
-      "weight": 2
+      "weight": 2,
+      "quote": "Consul,” said he, “I have no longer any doubt. I have spotted my man."
     },
     {
       "date": "10-09",
@@ -244,7 +249,8 @@
         "fix"
       ],
       "text": "Fix wires London asking for an arrest warrant sent to Bombay",
-      "weight": 3
+      "weight": 3,
+      "quote": "Send a dispatch to London for a warrant of arrest to be dispatched instantly to Bombay, take passage on board the ‘Mongolia,’ follow my rogue to India"
     },
     {
       "date": "10-09",
@@ -255,7 +261,8 @@
         "passepartout"
       ],
       "text": "Fix boards the Mongolia, which steams out into the Red Sea",
-      "weight": 2
+      "weight": 2,
+      "quote": "A quarter of an hour later found Fix, with a small bag in his hand, proceeding on board the “Mongolia;” and, ere many moments longer, the noble steamer rode out at full steam upon the waters of the Red Sea."
     }
   ],
   "states": [],

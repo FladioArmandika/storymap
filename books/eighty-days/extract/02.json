@@ -74,7 +74,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout reflects on Fogg's composure and perfect exactitude",
-      "weight": 1
+      "weight": 1,
+      "quote": "Phileas Fogg was, indeed, exactitude personified, and this was betrayed even in the expression of his very hands and feet; for in men, as well as in animals, the limbs themselves are expressive of the passions."
     },
     {
       "date": null,
@@ -84,7 +85,8 @@
         "lord-longferry"
       ],
       "text": "Passepartout left Lord Longferry's service over his drunken nights",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout, desirous of respecting the gentleman whom he served, ventured a mild remonstrance on such conduct; which, being ill-received, he took his leave."
     },
     {
       "date": "10-02",
@@ -93,7 +95,8 @@
         "passepartout"
       ],
       "text": "Passepartout inspects the house from cellar to garret",
-      "weight": 2
+      "weight": 2,
+      "quote": "He began its inspection without delay, scouring it from cellar to garret."
     },
     {
       "date": "10-02",
@@ -103,7 +106,8 @@
         "phileas-fogg"
       ],
       "text": "He finds a card listing Fogg's exact daily routine",
-      "weight": 2
+      "weight": 2,
+      "quote": "He suddenly observed, hung over the clock, a card which, upon inspection, proved to be a programme of the daily routine of the house."
     },
     {
       "date": "10-02",
@@ -112,7 +116,8 @@
         "passepartout"
       ],
       "text": "Passepartout joyfully decides he has found his ideal master",
-      "weight": 2
+      "weight": 2,
+      "quote": "This is just what I wanted! Ah, we shall get on together, Mr. Fogg and I! What a domestic and regular gentleman! A real machine; well, I don’t mind serving a machine."
     }
   ],
   "states": [],

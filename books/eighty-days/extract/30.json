@@ -266,7 +266,8 @@
         "fix"
       ],
       "text": "Passepartout and two others missing; Proctor badly wounded, Fix grazed",
-      "weight": 2
+      "weight": 2,
+      "quote": "Three passengers including Passepartout had disappeared."
     },
     {
       "date": "12-08",
@@ -278,7 +279,8 @@
         "suttee-widow"
       ],
       "text": "Fogg vows to rescue Passepartout; captain sends thirty volunteers with him",
-      "weight": 3
+      "weight": 3,
+      "quote": "No, sir, you shall not go alone,” cried the captain, touched in spite of himself. “No! you are a brave man. Thirty volunteers!” he added, turning to the soldiers."
     },
     {
       "date": "12-08",
@@ -288,7 +290,8 @@
         "suttee-widow"
       ],
       "text": "Fix stays to guard Aouda, berating himself for letting Fogg go",
-      "weight": 2
+      "weight": 2,
+      "quote": "He now saw the folly of which he had been guilty in letting Fogg go alone."
     },
     {
       "date": "12-08",
@@ -297,7 +300,8 @@
         "engineer-forster"
       ],
       "text": "Runaway locomotive returns backward to rejoin the stranded train",
-      "weight": 2
+      "weight": 2,
+      "quote": "Nevertheless, he began to rebuild the fire in the furnace; the pressure again mounted, and the locomotive returned, running backwards to Fort Kearney."
     },
     {
       "date": "12-08",
@@ -309,7 +313,8 @@
         "fix"
       ],
       "text": "Train leaves with Proctor; Aouda and Fix remain behind",
-      "weight": 2
+      "weight": 2,
+      "quote": "The engineer whistled, the train started, and soon disappeared, mingling its white smoke with the eddies of the densely falling snow."
     },
     {
       "date": "12-09",
@@ -320,7 +325,8 @@
         "sioux-raiders"
       ],
       "text": "Fogg's squad fights Sioux and frees the three prisoners",
-      "weight": 3
+      "weight": 3,
+      "quote": "They had met and fought the Indians ten miles south of Fort Kearney."
     },
     {
       "date": "12-09",
@@ -331,7 +337,8 @@
         "fix"
       ],
       "text": "Rescuers return at dawn; train gone, next one not till evening",
-      "weight": 3
+      "weight": 3,
+      "quote": "The train! the train!” cried he."
     }
   ],
   "states": [

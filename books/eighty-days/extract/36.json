@@ -206,7 +206,8 @@
         "bank-robber"
       ],
       "text": "Real bank robber James Strand arrested at Edinburgh",
-      "weight": 3
+      "weight": 3,
+      "quote": "It is time to relate what a change took place in English public opinion when it transpired that the real bankrobber, a certain James Strand, had been arrested, on the 17th day of December, at Edinburgh."
     },
     {
       "date": null,
@@ -216,14 +217,16 @@
         "lord-albemarle"
       ],
       "text": "Fogg bonds revive; London anxiously seeks news; Albemarle bets again",
-      "weight": 2
+      "weight": 2,
+      "quote": "The bonds were quoted, no longer at a hundred below par, but at twenty, at ten, and at five; and paralytic old Lord Albemarle bet even in his favour."
     },
     {
       "date": "12-21",
       "place": "reform-club",
       "characters": [],
       "text": "Huge crowd gathers in Pall Mall around the Reform Club",
-      "weight": 1
+      "weight": 1,
+      "quote": "A great crowd was collected in Pall Mall and the neighbouring streets on Saturday evening; it seemed like a multitude of brokers permanently established around the Reform Club."
     },
     {
       "date": "12-21",
@@ -236,7 +239,8 @@
         "thomas-flanagan"
       ],
       "text": "Five rivals wait; Stuart declares the bet as good as won",
-      "weight": 2
+      "weight": 2,
+      "quote": "Well, gentlemen,” resumed Andrew Stuart, “if Phileas Fogg had come in the 7:23 train, he would have got here by this time. We can, therefore, regard the bet as won."
     },
     {
       "date": "12-21",
@@ -249,7 +253,8 @@
         "thomas-flanagan"
       ],
       "text": "Rivals start a rubber of whist, counting the final seconds",
-      "weight": 1
+      "weight": 1,
+      "quote": "Their anxiety was becoming intense; but, not wishing to betray it, they readily assented to Mr. Fallentin’s proposal of a rubber."
     },
     {
       "date": "12-21",
@@ -263,7 +268,8 @@
         "thomas-flanagan"
       ],
       "text": "Fogg enters at the last second: \"Here I am, gentlemen!\"",
-      "weight": 3
+      "weight": 3,
+      "quote": "At the fifty-seventh second the door of the saloon opened; and the pendulum had not beat the sixtieth second when Phileas Fogg appeared"
     }
   ],
   "states": [],

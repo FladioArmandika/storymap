@@ -10,6 +10,7 @@
 // other site for anything, and that nothing logs an error.
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
+import { readFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -190,6 +191,26 @@ await test("links: chapter addresses, old links, the picker, and remembering you
     await Promise.all([page.waitForURL(`${ORIGIN}/${b.slug}/`), page.selectOption("#bookPick", b.slug)]);
     assert.match(await page.textContent("h1"), new RegExp(b.title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
+  assert.deepEqual(page.problems, []);
+  await page.close();
+});
+
+await test("an event opens to show the passage it comes from", async () => {
+  const page = await open();
+  const story = books.map((b) => JSON.parse(readFileSync(join(WEB, `stories/${b.slug}.json`), "utf8")))
+    .find((s) => s.chapters.some((c) => (c.events || []).some((e) => e.quote)));
+  if (!story) return; // no book has quotes yet
+  const n = story.chapters.find((c) => (c.events || []).some((e) => e.quote)).chapter;
+  await ready(page, `${ORIGIN}/${story.slug}/${n}/`);
+  const li = page.locator("#events li.has-quote").first();
+  assert.equal(await li.getAttribute("aria-expanded"), "false");
+  assert.equal(await li.locator(".ev-quote").isVisible(), false);
+  await li.click();
+  assert.equal(await li.getAttribute("aria-expanded"), "true");
+  const quote = await li.locator(".ev-quote").textContent();
+  assert.ok(quote.length > 10 && story.chapters[n - 1].events.some((e) => e.quote === quote), "the quote from the data");
+  await li.press("Enter");
+  assert.equal(await li.locator(".ev-quote").isVisible(), false);
   assert.deepEqual(page.problems, []);
   await page.close();
 });

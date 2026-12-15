@@ -189,7 +189,8 @@
         "passepartout"
       ],
       "text": "Half-drugged Passepartout staggers aboard the departing Carnatic and collapses",
-      "weight": 3
+      "weight": 3,
+      "quote": "Passepartout had but few steps to go; and, rushing upon the plank, he crossed it, and fell unconscious on the deck, just as the “Carnatic” was moving off."
     },
     {
       "date": "11-08",
@@ -198,7 +199,8 @@
         "passepartout"
       ],
       "text": "Passepartout wakes at sea and recalls Fix's revelation",
-      "weight": 2
+      "weight": 2,
+      "quote": "He began to collect his sense, which he found a difficult task; but at last he recalled the events of the evening before, Fix’s revelation, and the opium-house."
     },
     {
       "date": "11-08",
@@ -209,7 +211,8 @@
         "suttee-widow"
       ],
       "text": "Purser's list shows Fogg and Aouda are not aboard",
-      "weight": 3
+      "weight": 3,
+      "quote": "Passepartout scanned the list, but his master’s name was not upon it."
     },
     {
       "date": "11-08",
@@ -219,7 +222,8 @@
         "fix"
       ],
       "text": "Passepartout realizes Fix's trick and blames himself; he is penniless",
-      "weight": 2
+      "weight": 2,
+      "quote": "It was his fault, then, that Mr. Fogg and Aouda had missed the steamer."
     },
     {
       "date": "11-13",
@@ -228,7 +232,8 @@
         "passepartout"
       ],
       "text": "Carnatic reaches Yokohama; Passepartout goes ashore alone",
-      "weight": 3
+      "weight": 3,
+      "quote": "Passepartout went timidly ashore on this so curious territory of the Sons of the Sun."
     },
     {
       "date": "11-13",
@@ -237,7 +242,8 @@
         "passepartout"
       ],
       "text": "Hungry Passepartout wanders the European and Japanese quarters and fields",
-      "weight": 1
+      "weight": 1,
+      "quote": "He went on till he found himself in the fields, in the midst of vast rice plantations."
     },
     {
       "date": "11-13",
@@ -246,7 +252,8 @@
         "passepartout"
       ],
       "text": "Night falls; supperless Passepartout roams the lantern-lit streets",
-      "weight": 1
+      "weight": 1,
+      "quote": "Night came, and Passepartout re-entered the native quarter, where he wandered through the streets, lit by vari-coloured lanterns, looking on at the dancers, who were executing skilful steps and boundings, and the astrologers who stood in the open air with their telescopes."
     }
   ],
   "states": [

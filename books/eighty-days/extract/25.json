@@ -300,7 +300,8 @@
         "passepartout"
       ],
       "text": "Party lands at San Francisco; Passepartout falls through rotten planks",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout, in his joy on reaching at last the American continent, thought he would manifest it by executing a perilous vault in fine style; but, tumbling upon some worm-eaten planks, he fell through them."
     },
     {
       "date": "12-03",
@@ -311,7 +312,8 @@
         "passepartout"
       ],
       "text": "Breakfast at International Hotel; Passepartout goes to buy firearms",
-      "weight": 1
+      "weight": 1,
+      "quote": "As he was going out, he met Passepartout, who asked him if it would not be well, before taking the train, to purchase some dozens of Enfield rifles and Colt’s revolvers."
     },
     {
       "date": "12-03",
@@ -322,7 +324,8 @@
         "suttee-widow"
       ],
       "text": "Fix 'by chance' meets Fogg and joins his walk",
-      "weight": 2
+      "weight": 2,
+      "quote": "He had not proceeded two hundred steps, however, when, “by the greatest chance in the world,” he met Fix."
     },
     {
       "date": "12-03",
@@ -334,7 +337,8 @@
         "stamp-proctor"
       ],
       "text": "Election riot engulfs them; Fix takes Proctor's blow meant for Fogg",
-      "weight": 3
+      "weight": 3,
+      "quote": "raised his clenched fist to strike Mr. Fogg, whom he would have given a crushing blow, had not Fix rushed in and received it in his stead."
     },
     {
       "date": "12-03",
@@ -344,7 +348,8 @@
         "stamp-proctor"
       ],
       "text": "Fogg and Colonel Proctor exchange names, promising to meet again",
-      "weight": 2
+      "weight": 2,
+      "quote": "Englishman!” returned the other. “We will meet again!"
     },
     {
       "date": "12-03",
@@ -354,7 +359,8 @@
         "fix"
       ],
       "text": "Fogg vows to return to America to confront Proctor",
-      "weight": 2
+      "weight": 2,
+      "quote": "I will come back to America to find him,” said Phileas Fogg calmly."
     },
     {
       "date": "12-03",
@@ -366,7 +372,8 @@
         "fix"
       ],
       "text": "Party boards the six o'clock train for New York",
-      "weight": 2
+      "weight": 2,
+      "quote": "Phileas Fogg got into the train, which started off at full speed."
     }
   ],
   "states": [],

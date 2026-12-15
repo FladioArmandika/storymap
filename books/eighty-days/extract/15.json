@@ -312,7 +312,8 @@
         "pagoda-priests"
       ],
       "text": "Fix bribes Malabar Hill priests and sends them to Calcutta",
-      "weight": 3
+      "weight": 3,
+      "quote": "Knowing that the English authorities dealt very severely with this kind of misdemeanour, he promised them a goodly sum in damages, and sent them forward to Calcutta by the next train."
     },
     {
       "date": "10-25",
@@ -324,7 +325,8 @@
         "fix"
       ],
       "text": "Policeman summoned by Fix arrests Fogg and Passepartout at the station",
-      "weight": 2
+      "weight": 2,
+      "quote": "He hastened for a policeman; and this was how the party came to be arrested and brought before Judge Obadiah."
     },
     {
       "date": "10-25",
@@ -337,7 +339,8 @@
         "passepartout"
       ],
       "text": "Sacrilege charge read; Passepartout's lost shoes produced as evidence",
-      "weight": 2
+      "weight": 2,
+      "quote": "And as a proof,” added the clerk, “here are the desecrator’s very shoes, which he left behind him."
     },
     {
       "date": "10-25",
@@ -348,7 +351,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout gets fifteen days and £300; Fogg a week and £150",
-      "weight": 3
+      "weight": 3,
+      "quote": "I condemn Phileas Fogg to a week’s imprisonment and a fine of one hundred and fifty pounds."
     },
     {
       "date": "10-25",
@@ -359,7 +363,8 @@
         "fix"
       ],
       "text": "Fogg pays £2,000 bail and walks free",
-      "weight": 3
+      "weight": 3,
+      "quote": "This sum will be restored to you upon your release from prison,” said the judge. “Meanwhile, you are liberated on bail."
     },
     {
       "date": "10-25",
@@ -371,7 +376,8 @@
         "fix"
       ],
       "text": "Party boards the Rangoon early; Fix vows to pursue Fogg",
-      "weight": 3
+      "weight": 3,
+      "quote": "I’ll follow him to the end of the world if necessary; but, at the rate he is going on, the stolen money will soon be exhausted."
     }
   ],
   "states": [],

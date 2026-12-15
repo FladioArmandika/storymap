@@ -1,141 +1,566 @@
 {
   "chapter": 26,
   "title": "Dr. Seward's Diary",
-  "narrators": ["john-seward", "mina-murray", "jonathan-harker"],
+  "narrators": [
+    "john-seward",
+    "mina-murray",
+    "jonathan-harker"
+  ],
   "dateStart": "10-29",
   "dateEnd": "11-04",
   "summary": "At Galatz the box's trail leads to a murdered agent; Mina deduces the river route, and the hunters split three ways.",
   "characters": [
-    { "id": "john-seward", "name": "Dr. John Seward",
-      "aliases": ["Dr. Seward", "Seward", "John"],
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Seward",
+        "John"
+      ],
       "blurb": "Rides the riverbank with Morris to guard against a landing",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["Van Helsing", "Dr. Van Helsing", "Professor Van Helsing", "the Professor"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Dr. Van Helsing",
+        "Professor Van Helsing",
+        "the Professor"
+      ],
       "blurb": "Takes Mina overland toward Castle Dracula",
-      "onPage": true },
-    { "id": "mina-murray", "name": "Mina Harker",
-      "aliases": ["Mrs. Harker", "Madam Mina", "Mina", "my darling"],
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mrs. Harker",
+        "Madam Mina",
+        "Mina",
+        "my darling"
+      ],
       "blurb": "Her trances fade; her reasoning puts the hunters back on the trail",
-      "onPage": true },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Jonathan", "Harker", "Friend Jonathan", "my husband"],
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "Harker",
+        "Friend Jonathan",
+        "my husband"
+      ],
       "blurb": "Chases the box upriver by steam launch with Godalming",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Lord Godalming",
-      "aliases": ["Lord Godalming", "Godalming", "my Lord Godalming", "Art"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Lord Godalming",
+      "aliases": [
+        "Lord Godalming",
+        "Godalming",
+        "my Lord Godalming",
+        "Art"
+      ],
       "blurb": "Buys and pilots the steam launch up the Sereth",
-      "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey Morris",
-      "aliases": ["Mr. Morris", "Morris", "Quincey"],
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Mr. Morris",
+        "Morris",
+        "Quincey"
+      ],
       "blurb": "Rides the riverbank with Seward, Winchesters ready",
-      "onPage": true },
-    { "id": "dracula", "name": "Count Dracula",
-      "aliases": ["the Count", "Count Dracula", "Mr. de Ville", "the old fox", "our enemy", "the Vampire"],
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "Count Dracula",
+        "Mr. de Ville",
+        "the old fox",
+        "our enemy",
+        "the Vampire"
+      ],
       "blurb": "Escaped the ship in his box, now moving upriver",
-      "onPage": false },
-    { "id": "captain-donelson", "name": "Captain Donelson",
-      "aliases": ["Donelson", "Captain Donelson", "the Captain", "the skipper"],
+      "onPage": false
+    },
+    {
+      "id": "captain-donelson",
+      "name": "Captain Donelson",
+      "aliases": [
+        "Donelson",
+        "Captain Donelson",
+        "the Captain",
+        "the skipper"
+      ],
       "blurb": "Scottish captain of the Czarina Catherine; ran fog-bound to Galatz",
-      "onPage": true },
-    { "id": "immanuel-hildesheim", "name": "Immanuel Hildesheim",
-      "aliases": ["Immanuel Hildesheim", "Hildesheim"],
+      "onPage": true
+    },
+    {
+      "id": "immanuel-hildesheim",
+      "name": "Immanuel Hildesheim",
+      "aliases": [
+        "Immanuel Hildesheim",
+        "Hildesheim"
+      ],
       "blurb": "Galatz agent who cleared the box for 'Mr. de Ville'",
-      "onPage": true },
-    { "id": "petrof-skinsky", "name": "Petrof Skinsky",
-      "aliases": ["Petrof Skinsky", "Skinsky"],
+      "onPage": true
+    },
+    {
+      "id": "petrof-skinsky",
+      "name": "Petrof Skinsky",
+      "aliases": [
+        "Petrof Skinsky",
+        "Skinsky"
+      ],
       "blurb": "Dealer with river Slovaks who took the box; found murdered",
-      "onPage": false },
-    { "id": "szgany", "name": "The Szgany",
-      "aliases": ["Szgany"],
+      "onPage": false
+    },
+    {
+      "id": "szgany",
+      "name": "The Szgany",
+      "aliases": [
+        "Szgany"
+      ],
       "blurb": "Gypsies who, Mina surmises, carried the Count from his castle",
-      "onPage": false },
-    { "id": "the-three-women", "name": "The Three Women",
-      "aliases": ["those others that you, Jonathan, saw"],
+      "onPage": false
+    },
+    {
+      "id": "the-three-women",
+      "name": "The Three Women",
+      "aliases": [
+        "those others that you, Jonathan, saw"
+      ],
       "blurb": "Vampire women at the castle Jonathan once saw",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "varna", "name": "Varna", "lat": 43.214, "lon": 27.914, "kind": "city" },
-    { "id": "bucharest", "name": "Bucharest", "lat": 44.426, "lon": 26.103, "kind": "city" },
-    { "id": "galatz", "name": "Galatz", "lat": 45.435, "lon": 28.008, "kind": "city" },
-    { "id": "czarina-catherine", "name": "Czarina Catherine", "lat": 45.43, "lon": 28.03, "kind": "ship" },
-    { "id": "sereth-river", "name": "River Sereth", "lat": 45.90, "lon": 27.20, "kind": "landmark" },
-    { "id": "fundu", "name": "Fundu", "lat": 46.52, "lon": 26.96, "kind": "town" },
-    { "id": "bistritza-river", "name": "River Bistritza", "lat": 47.15, "lon": 25.75, "kind": "landmark" },
-    { "id": "veresti", "name": "Veresti", "lat": 47.60, "lon": 26.40, "kind": "town" }
+    {
+      "id": "varna",
+      "name": "Varna",
+      "lat": 43.214,
+      "lon": 27.914,
+      "kind": "city"
+    },
+    {
+      "id": "bucharest",
+      "name": "Bucharest",
+      "lat": 44.426,
+      "lon": 26.103,
+      "kind": "city"
+    },
+    {
+      "id": "galatz",
+      "name": "Galatz",
+      "lat": 45.435,
+      "lon": 28.008,
+      "kind": "city"
+    },
+    {
+      "id": "czarina-catherine",
+      "name": "Czarina Catherine",
+      "lat": 45.43,
+      "lon": 28.03,
+      "kind": "ship"
+    },
+    {
+      "id": "sereth-river",
+      "name": "River Sereth",
+      "lat": 45.9,
+      "lon": 27.2,
+      "kind": "landmark"
+    },
+    {
+      "id": "fundu",
+      "name": "Fundu",
+      "lat": 46.52,
+      "lon": 26.96,
+      "kind": "town"
+    },
+    {
+      "id": "bistritza-river",
+      "name": "River Bistritza",
+      "lat": 47.15,
+      "lon": 25.75,
+      "kind": "landmark"
+    },
+    {
+      "id": "veresti",
+      "name": "Veresti",
+      "lat": 47.6,
+      "lon": 26.4,
+      "kind": "town"
+    }
   ],
   "movements": [
-    { "character": "john-seward", "place": "bucharest", "date": "10-29", "order": 1 },
-    { "character": "abraham-van-helsing", "place": "bucharest", "date": "10-29", "order": 2 },
-    { "character": "mina-murray", "place": "bucharest", "date": "10-29", "order": 3 },
-    { "character": "jonathan-harker", "place": "bucharest", "date": "10-29", "order": 4 },
-    { "character": "arthur-holmwood", "place": "bucharest", "date": "10-29", "order": 5 },
-    { "character": "quincey-morris", "place": "bucharest", "date": "10-29", "order": 6 },
-    { "character": "john-seward", "place": "galatz", "date": "10-30", "order": 7 },
-    { "character": "abraham-van-helsing", "place": "galatz", "date": "10-30", "order": 8 },
-    { "character": "mina-murray", "place": "galatz", "date": "10-30", "order": 9 },
-    { "character": "jonathan-harker", "place": "galatz", "date": "10-30", "order": 10 },
-    { "character": "arthur-holmwood", "place": "galatz", "date": "10-30", "order": 11 },
-    { "character": "quincey-morris", "place": "galatz", "date": "10-30", "order": 12 },
-    { "character": "captain-donelson", "place": "czarina-catherine", "date": "10-30", "order": 13 },
-    { "character": "immanuel-hildesheim", "place": "galatz", "date": "10-30", "order": 14 },
-    { "character": "dracula", "place": "galatz", "date": "10-29", "order": 15 },
-    { "character": "dracula", "place": "sereth-river", "date": "10-30", "order": 16 },
-    { "character": "quincey-morris", "place": "sereth-river", "date": "10-30", "order": 17 },
-    { "character": "john-seward", "place": "sereth-river", "date": "10-30", "order": 18 },
-    { "character": "jonathan-harker", "place": "sereth-river", "date": "10-30", "order": 19 },
-    { "character": "arthur-holmwood", "place": "sereth-river", "date": "10-30", "order": 20 },
-    { "character": "abraham-van-helsing", "place": "veresti", "date": "10-31", "order": 21 },
-    { "character": "mina-murray", "place": "veresti", "date": "10-31", "order": 22 },
-    { "character": "jonathan-harker", "place": "fundu", "date": "11-01", "order": 23 },
-    { "character": "arthur-holmwood", "place": "fundu", "date": "11-01", "order": 24 },
-    { "character": "jonathan-harker", "place": "bistritza-river", "date": "11-02", "order": 25 },
-    { "character": "arthur-holmwood", "place": "bistritza-river", "date": "11-02", "order": 26 },
-    { "character": "john-seward", "place": "fundu", "date": "11-03", "order": 27 },
-    { "character": "quincey-morris", "place": "fundu", "date": "11-03", "order": 28 },
-    { "character": "john-seward", "place": "bistritza-river", "date": "11-04", "order": 29 },
-    { "character": "quincey-morris", "place": "bistritza-river", "date": "11-04", "order": 30 }
+    {
+      "character": "john-seward",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 1
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 2
+    },
+    {
+      "character": "mina-murray",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 3
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 4
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 5
+    },
+    {
+      "character": "quincey-morris",
+      "place": "bucharest",
+      "date": "10-29",
+      "order": 6
+    },
+    {
+      "character": "john-seward",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 7
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 8
+    },
+    {
+      "character": "mina-murray",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 9
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 10
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 11
+    },
+    {
+      "character": "quincey-morris",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 12
+    },
+    {
+      "character": "captain-donelson",
+      "place": "czarina-catherine",
+      "date": "10-30",
+      "order": 13
+    },
+    {
+      "character": "immanuel-hildesheim",
+      "place": "galatz",
+      "date": "10-30",
+      "order": 14
+    },
+    {
+      "character": "dracula",
+      "place": "galatz",
+      "date": "10-29",
+      "order": 15
+    },
+    {
+      "character": "dracula",
+      "place": "sereth-river",
+      "date": "10-30",
+      "order": 16
+    },
+    {
+      "character": "quincey-morris",
+      "place": "sereth-river",
+      "date": "10-30",
+      "order": 17
+    },
+    {
+      "character": "john-seward",
+      "place": "sereth-river",
+      "date": "10-30",
+      "order": 18
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "sereth-river",
+      "date": "10-30",
+      "order": 19
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "sereth-river",
+      "date": "10-30",
+      "order": 20
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "veresti",
+      "date": "10-31",
+      "order": 21
+    },
+    {
+      "character": "mina-murray",
+      "place": "veresti",
+      "date": "10-31",
+      "order": 22
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "fundu",
+      "date": "11-01",
+      "order": 23
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "fundu",
+      "date": "11-01",
+      "order": 24
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "bistritza-river",
+      "date": "11-02",
+      "order": 25
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "bistritza-river",
+      "date": "11-02",
+      "order": 26
+    },
+    {
+      "character": "john-seward",
+      "place": "fundu",
+      "date": "11-03",
+      "order": 27
+    },
+    {
+      "character": "quincey-morris",
+      "place": "fundu",
+      "date": "11-03",
+      "order": 28
+    },
+    {
+      "character": "john-seward",
+      "place": "bistritza-river",
+      "date": "11-04",
+      "order": 29
+    },
+    {
+      "character": "quincey-morris",
+      "place": "bistritza-river",
+      "date": "11-04",
+      "order": 30
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "married",
-      "note": "Released from his promise; they part at Galatz", "status": "changed" },
-    { "a": "abraham-van-helsing", "b": "mina-murray", "type": "ally",
-      "note": "He escorts her alone toward the castle", "status": "ongoing" },
-    { "a": "jonathan-harker", "b": "arthur-holmwood", "type": "ally",
-      "note": "Share the steam launch chasing the box upriver", "status": "new" },
-    { "a": "john-seward", "b": "quincey-morris", "type": "friend",
-      "note": "Old hunting partners ride the bank together", "status": "ongoing" },
-    { "a": "dracula", "b": "petrof-skinsky", "type": "servant",
-      "note": "Skinsky took his box; likely murdered by him", "status": "new" },
-    { "a": "dracula", "b": "immanuel-hildesheim", "type": "servant",
-      "note": "Hired by letter as 'de Ville' to clear the box", "status": "new" },
-    { "a": "dracula", "b": "szgany", "type": "servant",
-      "note": "Mina surmises they carried him from the castle", "status": "ongoing" }
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Released from his promise; they part at Galatz",
+      "status": "changed"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "mina-murray",
+      "type": "ally",
+      "note": "He escorts her alone toward the castle",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "arthur-holmwood",
+      "type": "ally",
+      "note": "Share the steam launch chasing the box upriver",
+      "status": "new"
+    },
+    {
+      "a": "john-seward",
+      "b": "quincey-morris",
+      "type": "friend",
+      "note": "Old hunting partners ride the bank together",
+      "status": "ongoing"
+    },
+    {
+      "a": "dracula",
+      "b": "petrof-skinsky",
+      "type": "servant",
+      "note": "Skinsky took his box; likely murdered by him",
+      "status": "new"
+    },
+    {
+      "a": "dracula",
+      "b": "immanuel-hildesheim",
+      "type": "servant",
+      "note": "Hired by letter as 'de Ville' to clear the box",
+      "status": "new"
+    },
+    {
+      "a": "dracula",
+      "b": "szgany",
+      "type": "servant",
+      "note": "Mina surmises they carried him from the castle",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "10-28", "place": "varna", "characters": ["mina-murray", "abraham-van-helsing", "dracula"],
-      "text": "Mina's trance: the Count, near land, has left his earth-chest", "weight": 2 },
-    { "date": "10-29", "place": "bucharest", "characters": ["mina-murray", "abraham-van-helsing", "john-seward"],
-      "text": "On the train, Mina's trances weaken; she hears wolves and strange tongues", "weight": 1 },
-    { "date": "10-30", "place": "czarina-catherine", "characters": ["captain-donelson", "abraham-van-helsing", "john-seward", "jonathan-harker"],
-      "text": "Captain Donelson describes a fog-bound, devil-swift voyage and the box's collection", "weight": 2 },
-    { "date": "10-30", "place": "galatz", "characters": ["immanuel-hildesheim", "abraham-van-helsing", "john-seward", "jonathan-harker"],
-      "text": "Hildesheim admits he passed the box, per de Ville's orders, to Skinsky", "weight": 2 },
-    { "date": "10-30", "place": "galatz", "characters": ["petrof-skinsky"],
-      "text": "Skinsky found dead in St. Peter's churchyard, throat torn open", "weight": 3 },
-    { "date": "10-30", "place": "galatz", "characters": ["mina-murray"],
-      "text": "Mina deduces the box goes upriver by the Sereth and Bistritza", "weight": 3 },
-    { "date": "10-30", "place": "galatz", "characters": ["jonathan-harker", "arthur-holmwood", "john-seward", "quincey-morris", "abraham-van-helsing", "mina-murray"],
-      "text": "Hunters split: launch upriver, riders on the bank, Mina and Van Helsing overland", "weight": 3 },
-    { "date": "10-31", "place": "veresti", "characters": ["abraham-van-helsing", "mina-murray"],
-      "text": "Mina and Van Helsing reach Veresti and buy carriage and horses", "weight": 2 },
-    { "date": "11-01", "place": "fundu", "characters": ["jonathan-harker", "arthur-holmwood"],
-      "text": "Flying a Roumanian flag, the launch turns into the Bistritza at Fundu", "weight": 1 },
-    { "date": "11-04", "place": "bistritza-river", "characters": ["jonathan-harker", "arthur-holmwood"],
-      "text": "The launch is damaged forcing the rapids; Godalming repairs it", "weight": 2 }
+    {
+      "date": "10-28",
+      "place": "varna",
+      "characters": [
+        "mina-murray",
+        "abraham-van-helsing",
+        "dracula"
+      ],
+      "text": "Mina's trance: the Count, near land, has left his earth-chest",
+      "weight": 2,
+      "quote": "You see, my friends. He is close to land: he has left his earth-chest. But he has yet to get on shore."
+    },
+    {
+      "date": "10-29",
+      "place": "bucharest",
+      "characters": [
+        "mina-murray",
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "On the train, Mina's trances weaken; she hears wolves and strange tongues",
+      "weight": 1,
+      "quote": "I can hear, far off, confused sounds—as of men talking in strange tongues, fierce-falling water, and the howling of wolves."
+    },
+    {
+      "date": "10-30",
+      "place": "czarina-catherine",
+      "characters": [
+        "captain-donelson",
+        "abraham-van-helsing",
+        "john-seward",
+        "jonathan-harker"
+      ],
+      "text": "Captain Donelson describes a fog-bound, devil-swift voyage and the box's collection",
+      "weight": 2,
+      "quote": "Gin we were nigh a ship, or a port, or a headland, a fog fell on us and travelled wi’ us, till when after it had lifted and we looked out, the deil a thing could we see."
+    },
+    {
+      "date": "10-30",
+      "place": "galatz",
+      "characters": [
+        "immanuel-hildesheim",
+        "abraham-van-helsing",
+        "john-seward",
+        "jonathan-harker"
+      ],
+      "text": "Hildesheim admits he passed the box, per de Ville's orders, to Skinsky",
+      "weight": 2,
+      "quote": "This he was to give in charge to a certain Petrof Skinsky, who dealt with the Slovaks who traded down the river to the port."
+    },
+    {
+      "date": "10-30",
+      "place": "galatz",
+      "characters": [
+        "petrof-skinsky"
+      ],
+      "text": "Skinsky found dead in St. Peter's churchyard, throat torn open",
+      "weight": 3,
+      "quote": "the body of Skinsky had been found inside the wall of the churchyard of St. Peter, and that the throat had been torn open as if by some wild animal."
+    },
+    {
+      "date": "10-30",
+      "place": "galatz",
+      "characters": [
+        "mina-murray"
+      ],
+      "text": "Mina deduces the box goes upriver by the Sereth and Bistritza",
+      "weight": 3,
+      "quote": "I have examined the map and find that the river most suitable for the Slovaks to have ascended is either the Pruth or the Sereth."
+    },
+    {
+      "date": "10-30",
+      "place": "galatz",
+      "characters": [
+        "jonathan-harker",
+        "arthur-holmwood",
+        "john-seward",
+        "quincey-morris",
+        "abraham-van-helsing",
+        "mina-murray"
+      ],
+      "text": "Hunters split: launch upriver, riders on the bank, Mina and Van Helsing overland",
+      "weight": 3,
+      "quote": "while you, my Lord Godalming and friend Jonathan go in your so swift little steamboat up the river, and whilst John and Quincey guard the bank where perchance he might be landed, I will take Madam Mina right into the heart of the enemy’s country."
+    },
+    {
+      "date": "10-31",
+      "place": "veresti",
+      "characters": [
+        "abraham-van-helsing",
+        "mina-murray"
+      ],
+      "text": "Mina and Van Helsing reach Veresti and buy carriage and horses",
+      "weight": 2,
+      "quote": "Dr. Van Helsing has returned. He has got the carriage and horses; we are to have some dinner, and to start in an hour."
+    },
+    {
+      "date": "11-01",
+      "place": "fundu",
+      "characters": [
+        "jonathan-harker",
+        "arthur-holmwood"
+      ],
+      "text": "Flying a Roumanian flag, the launch turns into the Bistritza at Fundu",
+      "weight": 1,
+      "quote": "so at Fundu, where the Bistritza runs into the Sereth, we got a Roumanian flag which we now fly conspicuously."
+    },
+    {
+      "date": "11-04",
+      "place": "bistritza-river",
+      "characters": [
+        "jonathan-harker",
+        "arthur-holmwood"
+      ],
+      "text": "The launch is damaged forcing the rapids; Godalming repairs it",
+      "weight": 2,
+      "quote": "Godalming is an amateur fitter himself, and evidently it was he who put the launch in trim again."
+    }
   ],
   "states": [
-    { "character": "petrof-skinsky", "state": "dead", "note": "Throat torn open; found in St. Peter's churchyard" }
+    {
+      "character": "petrof-skinsky",
+      "state": "dead",
+      "note": "Throat torn open; found in St. Peter's churchyard"
+    }
   ]
 }

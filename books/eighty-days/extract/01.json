@@ -101,7 +101,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg keeps a rigidly fixed routine at the Reform Club",
-      "weight": 1
+      "weight": 1,
+      "quote": "He breakfasted and dined at the club, at hours mathematically fixed, in the same room, at the same table, never taking his meals with other members, much less bringing a guest with him"
     },
     {
       "date": "10-02",
@@ -111,7 +112,8 @@
         "james-forster"
       ],
       "text": "Fogg dismisses James Forster over shaving water two degrees too cool",
-      "weight": 2
+      "weight": 2,
+      "quote": "On this very 2nd of October he had dismissed James Forster, because that luckless youth had brought him shaving-water at eighty-four degrees Fahrenheit instead of eighty-six"
     },
     {
       "date": "10-02",
@@ -121,7 +123,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout describes his past trades and his hope for a quiet life",
-      "weight": 2
+      "weight": 2,
+      "quote": "I have come to monsieur in the hope of living with him a tranquil life, and forgetting even the name of Passepartout."
     },
     {
       "date": "10-02",
@@ -131,7 +134,8 @@
         "passepartout"
       ],
       "text": "Fogg hires Passepartout at 11:29 a.m. and says his watch is slow",
-      "weight": 3
+      "weight": 3,
+      "quote": "Now from this moment, twenty-nine minutes after eleven, a.m., this Wednesday, 2nd October, you are in my service."
     },
     {
       "date": "10-02",
@@ -142,7 +146,8 @@
         "passepartout"
       ],
       "text": "Fogg leaves for the club; Forster departs; Passepartout is left alone",
-      "weight": 1
+      "weight": 1,
+      "quote": "He heard it shut again; it was his predecessor, James Forster, departing in his turn. Passepartout remained alone in the house in Saville Row."
     }
   ],
   "states": [],

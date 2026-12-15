@@ -1,64 +1,390 @@
 {
   "chapter": 22,
   "title": "Jonathan Harker's Journal",
-  "narrators": ["jonathan-harker"],
+  "narrators": [
+    "jonathan-harker"
+  ],
   "dateStart": "10-03",
   "dateEnd": "10-03",
   "summary": "The Sacred Wafer scars Mina's forehead; the men sterilise the Carfax boxes, then break into the Piccadilly house and find eight of nine.",
   "characters": [
-    { "id": "jonathan-harker", "name": "Jonathan Harker", "aliases": ["Jonathan", "friend Jonathan", "my child"], "blurb": "Writes to stay sane; vows to follow Mina even into vampirism", "onPage": true },
-    { "id": "mina-murray", "name": "Mina Harker", "aliases": ["Mina", "Madam Mina", "my child"], "blurb": "Back in full confidence; branded by the Sacred Wafer", "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing", "aliases": ["Dr. Van Helsing", "Van Helsing", "the Professor"], "blurb": "Plans the day's hunt to sterilise every lair before sunset", "onPage": true },
-    { "id": "john-seward", "name": "Dr. John Seward", "aliases": ["Dr. Seward", "Jack"], "blurb": "Will certify Renfield's death as a fall from bed", "onPage": true },
-    { "id": "arthur-holmwood", "name": "Lord Godalming", "aliases": ["Lord Godalming", "Arthur", "Godalming"], "blurb": "Uses his title to have the Piccadilly lock picked", "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey Morris", "aliases": ["Morris", "Quincey", "Quincey Morris", "Friend Quincey"], "blurb": "Urges cabs, not heraldic carriages; sets out for the other lairs", "onPage": true },
-    { "id": "renfield", "name": "Renfield", "aliases": ["Renfield", "poor Renfield"], "blurb": "Found dead with neck broken and face crushed", "onPage": false },
-    { "id": "dracula", "name": "Count Dracula", "aliases": ["the Count", "that monster", "our old fox", "He"], "blurb": "Out of sight; his lairs are sterilised one by one", "onPage": false },
-    { "id": "lucy-westenra", "name": "Lucy Westenra", "aliases": ["Lucy", "poor Lucy"], "blurb": "Her fate makes Jonathan fear for Mina's teeth", "onPage": false }
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "friend Jonathan",
+        "my child"
+      ],
+      "blurb": "Writes to stay sane; vows to follow Mina even into vampirism",
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mina",
+        "Madam Mina",
+        "my child"
+      ],
+      "blurb": "Back in full confidence; branded by the Sacred Wafer",
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Dr. Van Helsing",
+        "Van Helsing",
+        "the Professor"
+      ],
+      "blurb": "Plans the day's hunt to sterilise every lair before sunset",
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Jack"
+      ],
+      "blurb": "Will certify Renfield's death as a fall from bed",
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Lord Godalming",
+      "aliases": [
+        "Lord Godalming",
+        "Arthur",
+        "Godalming"
+      ],
+      "blurb": "Uses his title to have the Piccadilly lock picked",
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Morris",
+        "Quincey",
+        "Quincey Morris",
+        "Friend Quincey"
+      ],
+      "blurb": "Urges cabs, not heraldic carriages; sets out for the other lairs",
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "poor Renfield"
+      ],
+      "blurb": "Found dead with neck broken and face crushed",
+      "onPage": false
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "that monster",
+        "our old fox",
+        "He"
+      ],
+      "blurb": "Out of sight; his lairs are sterilised one by one",
+      "onPage": false
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "poor Lucy"
+      ],
+      "blurb": "Her fate makes Jonathan fear for Mina's teeth",
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "seward-asylum", "name": "Dr. Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "carfax", "name": "Carfax", "lat": 51.484, "lon": 0.242, "kind": "building" },
-    { "id": "green-park", "name": "Green Park", "lat": 51.504, "lon": -0.143, "kind": "landmark" },
-    { "id": "piccadilly", "name": "347 Piccadilly", "lat": 51.507, "lon": -0.142, "kind": "building" },
-    { "id": "mile-end", "name": "Mile End", "lat": 51.525, "lon": -0.035, "kind": "building" },
-    { "id": "bermondsey", "name": "Bermondsey", "lat": 51.498, "lon": -0.063, "kind": "building" }
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    },
+    {
+      "id": "green-park",
+      "name": "Green Park",
+      "lat": 51.504,
+      "lon": -0.143,
+      "kind": "landmark"
+    },
+    {
+      "id": "piccadilly",
+      "name": "347 Piccadilly",
+      "lat": 51.507,
+      "lon": -0.142,
+      "kind": "building"
+    },
+    {
+      "id": "mile-end",
+      "name": "Mile End",
+      "lat": 51.525,
+      "lon": -0.035,
+      "kind": "building"
+    },
+    {
+      "id": "bermondsey",
+      "name": "Bermondsey",
+      "lat": 51.498,
+      "lon": -0.063,
+      "kind": "building"
+    }
   ],
   "movements": [
-    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "mina-murray", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-03", "order": 1 },
-    { "character": "jonathan-harker", "place": "carfax", "date": "10-03", "order": 2 },
-    { "character": "abraham-van-helsing", "place": "carfax", "date": "10-03", "order": 2 },
-    { "character": "john-seward", "place": "carfax", "date": "10-03", "order": 2 },
-    { "character": "arthur-holmwood", "place": "carfax", "date": "10-03", "order": 2 },
-    { "character": "quincey-morris", "place": "carfax", "date": "10-03", "order": 2 },
-    { "character": "jonathan-harker", "place": "green-park", "date": "10-03", "order": 3 },
-    { "character": "abraham-van-helsing", "place": "green-park", "date": "10-03", "order": 3 },
-    { "character": "john-seward", "place": "green-park", "date": "10-03", "order": 3 },
-    { "character": "arthur-holmwood", "place": "piccadilly", "date": "10-03", "order": 3 },
-    { "character": "quincey-morris", "place": "piccadilly", "date": "10-03", "order": 3 },
-    { "character": "jonathan-harker", "place": "piccadilly", "date": "10-03", "order": 4 },
-    { "character": "abraham-van-helsing", "place": "piccadilly", "date": "10-03", "order": 4 },
-    { "character": "john-seward", "place": "piccadilly", "date": "10-03", "order": 4 }
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "quincey-morris",
+      "place": "seward-asylum",
+      "date": "10-03",
+      "order": 1
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "carfax",
+      "date": "10-03",
+      "order": 2
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "carfax",
+      "date": "10-03",
+      "order": 2
+    },
+    {
+      "character": "john-seward",
+      "place": "carfax",
+      "date": "10-03",
+      "order": 2
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "carfax",
+      "date": "10-03",
+      "order": 2
+    },
+    {
+      "character": "quincey-morris",
+      "place": "carfax",
+      "date": "10-03",
+      "order": 2
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "green-park",
+      "date": "10-03",
+      "order": 3
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "green-park",
+      "date": "10-03",
+      "order": 3
+    },
+    {
+      "character": "john-seward",
+      "place": "green-park",
+      "date": "10-03",
+      "order": 3
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "piccadilly",
+      "date": "10-03",
+      "order": 3
+    },
+    {
+      "character": "quincey-morris",
+      "place": "piccadilly",
+      "date": "10-03",
+      "order": 3
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "piccadilly",
+      "date": "10-03",
+      "order": 4
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "piccadilly",
+      "date": "10-03",
+      "order": 4
+    },
+    {
+      "character": "john-seward",
+      "place": "piccadilly",
+      "date": "10-03",
+      "order": 4
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "married", "note": "He resolves not to let her face vampirism alone", "status": "ongoing" },
-    { "a": "abraham-van-helsing", "b": "mina-murray", "type": "friend", "note": "Charges her to live; she promises to try", "status": "ongoing" },
-    { "a": "mina-murray", "b": "dracula", "type": "prey", "note": "His taint makes the holy Wafer burn her", "status": "ongoing" },
-    { "a": "arthur-holmwood", "b": "quincey-morris", "type": "ally", "note": "Pair up to break in and raid the lairs", "status": "ongoing" }
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "He resolves not to let her face vampirism alone",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "mina-murray",
+      "type": "friend",
+      "note": "Charges her to live; she promises to try",
+      "status": "ongoing"
+    },
+    {
+      "a": "mina-murray",
+      "b": "dracula",
+      "type": "prey",
+      "note": "His taint makes the holy Wafer burn her",
+      "status": "ongoing"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "quincey-morris",
+      "type": "ally",
+      "note": "Pair up to break in and raid the lairs",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "10-03", "place": "seward-asylum", "characters": ["mina-murray", "abraham-van-helsing"], "text": "Mina vows to die rather than harm others; Van Helsing forbids it", "weight": 2 },
-    { "date": "10-03", "place": "seward-asylum", "characters": ["abraham-van-helsing", "mina-murray"], "text": "The Sacred Wafer sears a scar into Mina's forehead", "weight": 3 },
-    { "date": "10-03", "place": "seward-asylum", "characters": ["jonathan-harker", "mina-murray", "abraham-van-helsing", "john-seward", "arthur-holmwood", "quincey-morris"], "text": "All kneel and swear to free Mina from her sorrow", "weight": 2 },
-    { "date": "10-03", "place": "carfax", "characters": ["abraham-van-helsing", "jonathan-harker", "john-seward", "arthur-holmwood", "quincey-morris"], "text": "The Carfax earth boxes are sterilised with pieces of the Host", "weight": 3 },
-    { "date": "10-03", "place": "piccadilly", "characters": ["arthur-holmwood", "quincey-morris"], "text": "A locksmith openly opens the Piccadilly house for Lord Godalming", "weight": 2 },
-    { "date": "10-03", "place": "piccadilly", "characters": ["jonathan-harker", "abraham-van-helsing", "john-seward", "arthur-holmwood", "quincey-morris"], "text": "Only eight of nine boxes are found; all are sterilised", "weight": 3 },
-    { "date": "10-03", "place": "piccadilly", "characters": ["arthur-holmwood", "quincey-morris"], "text": "Count's deeds and keys found; Arthur and Quincey leave for his other houses", "weight": 2 }
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "mina-murray",
+        "abraham-van-helsing"
+      ],
+      "text": "Mina vows to die rather than harm others; Van Helsing forbids it",
+      "weight": 2,
+      "quote": "Because if I find in myself—and I shall watch keenly for it—a sign of harm to any that I love, I shall die!"
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "abraham-van-helsing",
+        "mina-murray"
+      ],
+      "text": "The Sacred Wafer sears a scar into Mina's forehead",
+      "weight": 3,
+      "quote": "As he had placed the Wafer on Mina’s forehead, it had seared it—had burned into the flesh as though it had been a piece of white-hot metal."
+    },
+    {
+      "date": "10-03",
+      "place": "seward-asylum",
+      "characters": [
+        "jonathan-harker",
+        "mina-murray",
+        "abraham-van-helsing",
+        "john-seward",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "All kneel and swear to free Mina from her sorrow",
+      "weight": 2,
+      "quote": "Then without a word we all knelt down together, and, all holding hands, swore to be true to each other. We men pledged ourselves to raise the veil of sorrow from the head of her whom, each in his own way, we loved"
+    },
+    {
+      "date": "10-03",
+      "place": "carfax",
+      "characters": [
+        "abraham-van-helsing",
+        "jonathan-harker",
+        "john-seward",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "The Carfax earth boxes are sterilised with pieces of the Host",
+      "weight": 3,
+      "quote": "One by one we treated in the same way each of the great boxes, and left them as we had found them to all appearance; but in each was a portion of the Host."
+    },
+    {
+      "date": "10-03",
+      "place": "piccadilly",
+      "characters": [
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "A locksmith openly opens the Piccadilly house for Lord Godalming",
+      "weight": 2,
+      "quote": "All at once the door opened under a slight push from him, and he and the two others entered the hall."
+    },
+    {
+      "date": "10-03",
+      "place": "piccadilly",
+      "characters": [
+        "jonathan-harker",
+        "abraham-van-helsing",
+        "john-seward",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "Only eight of nine boxes are found; all are sterilised",
+      "weight": 3,
+      "quote": "In the dining-room, which lay at the back of the hall, we found eight boxes of earth. Eight boxes only out of the nine, which we sought!"
+    },
+    {
+      "date": "10-03",
+      "place": "piccadilly",
+      "characters": [
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "Count's deeds and keys found; Arthur and Quincey leave for his other houses",
+      "weight": 2,
+      "quote": "Lord Godalming and Quincey Morris taking accurate notes of the various addresses of the houses in the East and the South, took with them the keys in a great bunch, and set out to destroy the boxes in these places."
+    }
   ],
   "states": []
 }

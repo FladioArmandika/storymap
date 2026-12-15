@@ -259,7 +259,8 @@
         "john-seward"
       ],
       "text": "Van Helsing arrives and urges Seward to record every doubt and surmise",
-      "weight": 1
+      "weight": 1,
+      "quote": "Nothing is too small. I counsel you, put down in record even your doubts and surmises."
     },
     {
       "date": "09-07",
@@ -270,7 +271,8 @@
         "lucy-westenra"
       ],
       "text": "Lucy found chalk-white and near death for want of blood",
-      "weight": 3
+      "weight": 3,
+      "quote": "She was ghastly, chalkily pale; the red seemed to have gone even from her lips and gums, and the bones of her face stood out prominently; her breathing was painful to see or hear."
     },
     {
       "date": "09-07",
@@ -281,7 +283,8 @@
         "abraham-van-helsing"
       ],
       "text": "Arthur arrives and gives his blood in a transfusion to Lucy",
-      "weight": 3
+      "weight": 3,
+      "quote": "As the transfusion went on something like life seemed to come back to poor Lucy’s cheeks, and through Arthur’s growing pallor the joy of his face seemed absolutely to shine."
     },
     {
       "date": "09-07",
@@ -292,7 +295,8 @@
         "lucy-westenra"
       ],
       "text": "Two punctures found on Lucy's throat under her velvet band",
-      "weight": 3
+      "weight": 3,
+      "quote": "Just over the external jugular vein there were two punctures, not large, but not wholesome-looking."
     },
     {
       "date": "09-08",
@@ -302,7 +306,8 @@
         "lucy-westenra"
       ],
       "text": "Seward watches all night; Lucy, unafraid, sleeps peacefully",
-      "weight": 1
+      "weight": 1,
+      "quote": "All night long I watched by her. She never stirred, but slept on and on in a deep, tranquil, life-giving, health-giving sleep."
     },
     {
       "date": "09-10",
@@ -313,7 +318,8 @@
         "lucy-westenra"
       ],
       "text": "After Seward sleeps, Lucy is found drained and white again",
-      "weight": 3
+      "weight": 3,
+      "quote": "There on the bed, seemingly in a swoon, lay poor Lucy, more horribly white and wan-looking than ever."
     },
     {
       "date": "09-10",
@@ -324,7 +330,8 @@
         "abraham-van-helsing"
       ],
       "text": "Seward gives his own blood; Van Helsing forbids telling Arthur",
-      "weight": 2
+      "weight": 2,
+      "quote": "Mind, nothing must be said of this. If our young lover should turn up unexpected, as before, no word to him."
     },
     {
       "date": "09-11",
@@ -335,7 +342,8 @@
         "john-seward"
       ],
       "text": "Van Helsing seals Lucy's room with garlic and hangs a wreath on her",
-      "weight": 3
+      "weight": 3,
+      "quote": "First he fastened up the windows and latched them securely; next, taking a handful of the flowers, he rubbed them all over the sashes"
     }
   ],
   "states": []

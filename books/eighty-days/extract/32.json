@@ -210,7 +210,8 @@
         "phileas-fogg",
         "passepartout"
       ],
-      "weight": 2
+      "weight": 2,
+      "quote": "Mr. Fogg learned all this in consulting his “Bradshaw,” which gave him the daily movements of the transatlantic steamers."
     },
     {
       "text": "Party crosses the Hudson and spends the night at St. Nicholas Hotel",
@@ -222,7 +223,8 @@
         "suttee-widow",
         "fix"
       ],
-      "weight": 1
+      "weight": 1,
+      "quote": "The party crossed the Hudson in the Jersey City ferryboat, and drove in a carriage to the St. Nicholas Hotel, on Broadway."
     },
     {
       "text": "Fogg searches the Hudson alone and finds the steamer Henrietta",
@@ -231,7 +233,8 @@
       "characters": [
         "phileas-fogg"
       ],
-      "weight": 2
+      "weight": 2,
+      "quote": "Phileas Fogg hailed a boat, got into it, and soon found himself on board the “Henrietta,” iron-hulled, wood-built above."
     },
     {
       "text": "Captain Speedy refuses Liverpool, charter or sale of his ship",
@@ -241,7 +244,8 @@
         "phileas-fogg",
         "andrew-speedy"
       ],
-      "weight": 2
+      "weight": 2,
+      "quote": "I will buy it of you."
     },
     {
       "text": "Fogg buys four passages to Bordeaux at $2,000 apiece",
@@ -251,7 +255,8 @@
         "phileas-fogg",
         "andrew-speedy"
       ],
-      "weight": 3
+      "weight": 3,
+      "quote": "I offer you two thousand."
     },
     {
       "text": "Fogg's party boards the Henrietta just before nine o'clock",
@@ -263,7 +268,8 @@
         "suttee-widow",
         "fix"
       ],
-      "weight": 2
+      "weight": 2,
+      "quote": "They were on board when the “Henrietta” made ready to weigh anchor."
     }
   ],
   "states": [],

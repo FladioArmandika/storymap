@@ -385,7 +385,8 @@
         "kiouni"
       ],
       "text": "Party rides Kiouni through forest and hostile Bundelcund, crossing the Vindhias",
-      "weight": 2
+      "weight": 2,
+      "quote": "The principal chain of the Vindhias was crossed by eight in the evening, and another halt was made on the northern slope, in a ruined bungalow."
     },
     {
       "date": "10-22",
@@ -398,7 +399,8 @@
         "kiouni"
       ],
       "text": "Travellers spend a cold night in a ruined bungalow",
-      "weight": 1
+      "weight": 1,
+      "quote": "The night was cold. The Parsee lit a fire in the bungalow with a few dry branches, and the warmth was very grateful"
     },
     {
       "date": "10-23",
@@ -411,7 +413,8 @@
         "kiouni"
       ],
       "text": "They pass Kallenger; Allahabad only twelve miles away",
-      "weight": 1
+      "weight": 1,
+      "quote": "Allahabad was now only twelve miles to the north-east."
     },
     {
       "date": "10-23",
@@ -426,7 +429,8 @@
         "bundelcund-rajah"
       ],
       "text": "Hidden in a thicket, they watch a Kali procession with a young widow",
-      "weight": 3
+      "weight": 3,
+      "quote": "Sir Francis, recognising the statue, whispered, “The goddess Kali; the goddess of love and death."
     },
     {
       "date": "10-23",
@@ -437,7 +441,8 @@
         "phileas-fogg"
       ],
       "text": "Sir Francis explains suttee; guide says the drugged widow is unwilling",
-      "weight": 2
+      "weight": 2,
+      "quote": "That was because they had intoxicated her with fumes of hemp and opium."
     },
     {
       "date": "10-23",
@@ -447,7 +452,8 @@
         "brigadier-general"
       ],
       "text": "Fogg proposes saving the woman with his twelve spare hours",
-      "weight": 3
+      "weight": 3,
+      "quote": "I have yet twelve hours to spare; I can devote them to that."
     }
   ],
   "states": [

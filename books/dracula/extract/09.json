@@ -431,7 +431,8 @@
         "great-bat"
       ],
       "text": "Renfield escapes to Carfax chapel again; calms as a bat flies west",
-      "weight": 3
+      "weight": 3,
+      "quote": "Then I caught the patient’s eye and followed it, but could trace nothing as it looked into the moonlit sky except a big bat, which was flapping its silent and ghostly way to the west."
     },
     {
       "date": "08-24",
@@ -442,7 +443,8 @@
         "sister-agatha"
       ],
       "text": "Mina marries Jonathan at his bedside and seals his journal unread",
-      "weight": 3
+      "weight": 3,
+      "quote": "I took the book from under his pillow, and wrapped it up in white paper, and tied it with a little bit of pale blue ribbon which was round my neck"
     },
     {
       "date": "08-24",
@@ -452,7 +454,8 @@
         "arthur-holmwood"
       ],
       "text": "Home at Hillingham, Lucy dreams again and wakes weak and afraid",
-      "weight": 2
+      "weight": 2,
+      "quote": "Last night I seemed to be dreaming again just as I was at Whitby."
     },
     {
       "date": "08-25",
@@ -461,7 +464,8 @@
         "lucy-westenra"
       ],
       "text": "Flapping at her window at night; Lucy wakes ghastly pale, throat aching",
-      "weight": 2
+      "weight": 2,
+      "quote": "This morning I am horribly weak. My face is ghastly pale, and my throat pains me."
     },
     {
       "date": "08-30",
@@ -471,7 +475,8 @@
         "arthur-holmwood"
       ],
       "text": "Lucy writes she is well; wedding to Arthur set for 28 September",
-      "weight": 1
+      "weight": 1,
+      "quote": "P. P. S.—We are to be married on 28 September."
     },
     {
       "date": "08-31",
@@ -481,7 +486,8 @@
         "john-seward"
       ],
       "text": "Arthur begs Seward to examine Lucy, who worsens without known cause",
-      "weight": 2
+      "weight": 2,
+      "quote": "Lucy is ill; that is, she has no special disease, but she looks awful, and is getting worse every day."
     },
     {
       "date": "09-01",
@@ -491,7 +497,8 @@
         "lucy-westenra"
       ],
       "text": "Seward finds Lucy bloodless but not anaemic, and summons Van Helsing",
-      "weight": 3
+      "weight": 3,
+      "quote": "I could easily see that she is somewhat bloodless, but I could not see the usual anæmic signs"
     },
     {
       "date": "09-03",
@@ -502,7 +509,8 @@
         "lucy-westenra"
       ],
       "text": "Van Helsing examines Lucy: much blood lost, yet no anaemia; “life and death”",
-      "weight": 3
+      "weight": 3,
+      "quote": "With you I agree that there has been much blood lost; it has been, but is not. But the conditions of her are in no way anæmic."
     },
     {
       "date": "09-04",
@@ -512,7 +520,8 @@
         "john-seward"
       ],
       "text": "Renfield raves at noon and sunset: “He has deserted me”",
-      "weight": 2
+      "weight": 2,
+      "quote": "All over! all over! He has deserted me. No hope for me now unless I do it for myself!"
     },
     {
       "date": "09-06",
@@ -522,7 +531,8 @@
         "abraham-van-helsing"
       ],
       "text": "Seward wires Van Helsing: terrible change for the worse, come at once",
-      "weight": 2
+      "weight": 2,
+      "quote": "6 September.—Terrible change for the worse. Come at once; do not lose an hour."
     }
   ],
   "states": []

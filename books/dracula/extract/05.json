@@ -1,91 +1,305 @@
 {
   "chapter": 5,
   "title": "Letters and Dr. Seward's Diary",
-  "narrators": ["mina-murray", "lucy-westenra", "john-seward", "quincey-morris", "arthur-holmwood"],
+  "narrators": [
+    "mina-murray",
+    "lucy-westenra",
+    "john-seward",
+    "quincey-morris",
+    "arthur-holmwood"
+  ],
   "dateStart": "05-09",
   "dateEnd": "05-26",
   "summary": "Mina writes of shorthand and Jonathan; Lucy refuses Seward and Quincey and accepts Arthur; Seward studies his patient Renfield.",
   "characters": [
-    { "id": "mina-murray", "name": "Mina Murray",
-      "aliases": ["Miss Mina Murray", "Mina Murray", "Mina"],
+    {
+      "id": "mina-murray",
+      "name": "Mina Murray",
+      "aliases": [
+        "Miss Mina Murray",
+        "Mina Murray",
+        "Mina"
+      ],
       "blurb": "Assistant schoolmistress engaged to Jonathan, practising shorthand to help him",
-      "onPage": true },
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Miss Lucy Westenra", "Lucy Westenra", "Lucy", "Miss Lucy", "little girl"],
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Miss Lucy Westenra",
+        "Lucy Westenra",
+        "Lucy",
+        "Miss Lucy",
+        "little girl"
+      ],
       "blurb": "Mina's childhood friend, nearly twenty; three proposals in one day",
-      "onPage": true },
-    { "id": "john-seward", "name": "Dr. John Seward",
-      "aliases": ["Dr. John Seward", "Dr. Seward", "Jack Seward", "number One"],
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Dr. John Seward",
+        "Dr. Seward",
+        "Jack Seward",
+        "number One"
+      ],
       "blurb": "Twenty-nine-year-old doctor running a lunatic asylum; refused by Lucy",
-      "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey P. Morris",
-      "aliases": ["Quincey P. Morris", "Mr. Quincey P. Morris", "Mr. Morris", "number Two"],
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey P. Morris",
+      "aliases": [
+        "Quincey P. Morris",
+        "Mr. Quincey P. Morris",
+        "Mr. Morris",
+        "number Two"
+      ],
       "blurb": "Adventurous, good-humoured Texan; refused by Lucy but stays her friend",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Arthur Holmwood",
-      "aliases": ["Mr. Holmwood", "Arthur", "Hon. Arthur Holmwood", "Art", "number Three"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Mr. Holmwood",
+        "Arthur",
+        "Hon. Arthur Holmwood",
+        "Art",
+        "number Three"
+      ],
       "blurb": "Tall, curly-haired man Lucy loves; now engaged to her",
-      "onPage": true },
-    { "id": "renfield", "name": "R. M. Renfield",
-      "aliases": ["R. M. Renfield"],
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "R. M. Renfield",
+      "aliases": [
+        "R. M. Renfield"
+      ],
       "blurb": "Strong, excitable 59-year-old asylum patient with a mysterious fixed idea",
-      "onPage": true },
-    { "id": "mrs-westenra", "name": "Mrs. Westenra",
-      "aliases": ["mamma"],
+      "onPage": true
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "mamma"
+      ],
       "blurb": "Lucy's mother, who gets on well with Arthur",
-      "onPage": false },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Jonathan"],
+      "onPage": false
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan"
+      ],
       "blurb": "Mina's fiancé; she believes him well and returning soon",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "london", "name": "London", "lat": 51.507, "lon": -0.128, "kind": "city" },
-    { "id": "seward-asylum", "name": "Dr. Seward's asylum", "lat": 51.486, "lon": 0.236, "kind": "building" }
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    }
   ],
   "movements": [
-    { "character": "lucy-westenra", "place": "london", "date": "05-24", "order": 1 },
-    { "character": "john-seward", "place": "london", "date": "05-24", "order": 2 },
-    { "character": "quincey-morris", "place": "london", "date": "05-24", "order": 3 },
-    { "character": "arthur-holmwood", "place": "london", "date": "05-24", "order": 4 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "05-25", "order": 5 },
-    { "character": "renfield", "place": "seward-asylum", "date": "05-25", "order": 6 }
+    {
+      "character": "lucy-westenra",
+      "place": "london",
+      "date": "05-24",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "london",
+      "date": "05-24",
+      "order": 2
+    },
+    {
+      "character": "quincey-morris",
+      "place": "london",
+      "date": "05-24",
+      "order": 3
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "london",
+      "date": "05-24",
+      "order": 4
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "05-25",
+      "order": 5
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "05-25",
+      "order": 6
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "engaged",
-      "note": "Mina learns shorthand to help Jonathan once married", "status": "changed" },
-    { "a": "mina-murray", "b": "lucy-westenra", "type": "friend",
-      "note": "Childhood confidantes who share every secret", "status": "new" },
-    { "a": "lucy-westenra", "b": "arthur-holmwood", "type": "engaged",
-      "note": "Lucy loves Arthur and accepts his proposal", "status": "new" },
-    { "a": "john-seward", "b": "lucy-westenra", "type": "suitor",
-      "note": "Proposed and was refused; offers his friendship", "status": "new" },
-    { "a": "quincey-morris", "b": "lucy-westenra", "type": "suitor",
-      "note": "Refused, won a kiss, vowed to be her friend", "status": "new" },
-    { "a": "quincey-morris", "b": "arthur-holmwood", "type": "friend",
-      "note": "Old comrades from prairies, Marquesas and Titicaca", "status": "new" },
-    { "a": "quincey-morris", "b": "john-seward", "type": "friend",
-      "note": "Old pals from the Korea", "status": "new" },
-    { "a": "arthur-holmwood", "b": "john-seward", "type": "friend",
-      "note": "Arthur introduced Seward to Lucy", "status": "new" },
-    { "a": "lucy-westenra", "b": "mrs-westenra", "type": "family",
-      "note": "Mother and daughter; mamma likes Arthur", "status": "new" }
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "engaged",
+      "note": "Mina learns shorthand to help Jonathan once married",
+      "status": "changed"
+    },
+    {
+      "a": "mina-murray",
+      "b": "lucy-westenra",
+      "type": "friend",
+      "note": "Childhood confidantes who share every secret",
+      "status": "new"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "arthur-holmwood",
+      "type": "engaged",
+      "note": "Lucy loves Arthur and accepts his proposal",
+      "status": "new"
+    },
+    {
+      "a": "john-seward",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Proposed and was refused; offers his friendship",
+      "status": "new"
+    },
+    {
+      "a": "quincey-morris",
+      "b": "lucy-westenra",
+      "type": "suitor",
+      "note": "Refused, won a kiss, vowed to be her friend",
+      "status": "new"
+    },
+    {
+      "a": "quincey-morris",
+      "b": "arthur-holmwood",
+      "type": "friend",
+      "note": "Old comrades from prairies, Marquesas and Titicaca",
+      "status": "new"
+    },
+    {
+      "a": "quincey-morris",
+      "b": "john-seward",
+      "type": "friend",
+      "note": "Old pals from the Korea",
+      "status": "new"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "john-seward",
+      "type": "friend",
+      "note": "Arthur introduced Seward to Lucy",
+      "status": "new"
+    },
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Mother and daughter; mamma likes Arthur",
+      "status": "new"
+    }
   ],
   "events": [
-    { "date": "05-09", "place": null, "characters": ["mina-murray", "jonathan-harker"],
-      "text": "Mina writes Lucy: practising shorthand; Jonathan well, home in a week", "weight": 2 },
-    { "date": null, "place": "london", "characters": ["lucy-westenra", "mina-murray", "arthur-holmwood"],
-      "text": "Lucy confides to Mina that she loves Arthur Holmwood", "weight": 2 },
-    { "date": "05-24", "place": "london", "characters": ["john-seward", "lucy-westenra"],
-      "text": "Dr. Seward proposes to Lucy and is gently refused", "weight": 2 },
-    { "date": "05-24", "place": "london", "characters": ["quincey-morris", "lucy-westenra"],
-      "text": "Quincey Morris proposes; refused, he asks only to be her friend", "weight": 2 },
-    { "date": "05-24", "place": "london", "characters": ["arthur-holmwood", "lucy-westenra"],
-      "text": "Arthur proposes and Lucy joyfully accepts him", "weight": 3 },
-    { "date": "05-25", "place": "seward-asylum", "characters": ["john-seward", "renfield"],
-      "text": "Heartsick Seward studies patient Renfield, a possibly dangerous man", "weight": 2 },
-    { "date": "05-25", "place": null, "characters": ["quincey-morris", "arthur-holmwood", "john-seward"],
-      "text": "Quincey invites Arthur and Seward to toast Arthur's engagement; Arthur accepts", "weight": 1 }
+    {
+      "date": "05-09",
+      "place": null,
+      "characters": [
+        "mina-murray",
+        "jonathan-harker"
+      ],
+      "text": "Mina writes Lucy: practising shorthand; Jonathan well, home in a week",
+      "weight": 2,
+      "quote": "I have just had a few hurried lines from Jonathan from Transylvania. He is well, and will be returning in about a week."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "lucy-westenra",
+        "mina-murray",
+        "arthur-holmwood"
+      ],
+      "text": "Lucy confides to Mina that she loves Arthur Holmwood",
+      "weight": 2,
+      "quote": "Oh, Mina, couldn’t you guess? I love him."
+    },
+    {
+      "date": "05-24",
+      "place": "london",
+      "characters": [
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Dr. Seward proposes to Lucy and is gently refused",
+      "weight": 2,
+      "quote": "Then he broke off and asked if I could love him in time; and when I shook my head his hands trembled"
+    },
+    {
+      "date": "05-24",
+      "place": "london",
+      "characters": [
+        "quincey-morris",
+        "lucy-westenra"
+      ],
+      "text": "Quincey Morris proposes; refused, he asks only to be her friend",
+      "weight": 2,
+      "quote": "Little girl, your honesty and pluck have made me a friend, and that’s rarer than a lover; it’s more unselfish anyhow."
+    },
+    {
+      "date": "05-24",
+      "place": "london",
+      "characters": [
+        "arthur-holmwood",
+        "lucy-westenra"
+      ],
+      "text": "Arthur proposes and Lucy joyfully accepts him",
+      "weight": 3,
+      "quote": "it seemed only a moment from his coming into the room till both his arms were round me, and he was kissing me. I am very, very happy"
+    },
+    {
+      "date": "05-25",
+      "place": "seward-asylum",
+      "characters": [
+        "john-seward",
+        "renfield"
+      ],
+      "text": "Heartsick Seward studies patient Renfield, a possibly dangerous man",
+      "weight": 2,
+      "quote": "R. M. Renfield, ætat 59.—Sanguine temperament; great physical strength; morbidly excitable; periods of gloom, ending in some fixed idea which I cannot make out."
+    },
+    {
+      "date": "05-25",
+      "place": null,
+      "characters": [
+        "quincey-morris",
+        "arthur-holmwood",
+        "john-seward"
+      ],
+      "text": "Quincey invites Arthur and Seward to toast Arthur's engagement; Arthur accepts",
+      "weight": 1,
+      "quote": "Count me in every time. I bear messages which will make both your ears tingle."
+    }
   ],
   "states": []
 }

@@ -372,7 +372,8 @@
         "stamp-proctor"
       ],
       "text": "Aouda spots Colonel Proctor among passengers at Green River",
-      "weight": 3
+      "weight": 3,
+      "quote": "Several passengers had got off at Green River, and were walking up and down the platforms; and among these Aouda recognised Colonel Stamp Proctor, the same who had so grossly insulted Phileas Fogg at the San Francisco meeting."
     },
     {
       "date": "12-07",
@@ -383,7 +384,8 @@
         "passepartout"
       ],
       "text": "Aouda, Fix and Passepartout agree Fogg must not see Proctor",
-      "weight": 2
+      "weight": 2,
+      "quote": "Should he perceive Colonel Proctor, we could not prevent a collision which might have terrible results. He must not see him."
     },
     {
       "date": "12-07",
@@ -394,7 +396,8 @@
         "suttee-widow"
       ],
       "text": "Fix proposes whist to keep Fogg absorbed in the car",
-      "weight": 2
+      "weight": 2,
+      "quote": "You were in the habit of playing whist,” resumed Fix, “on the steamers."
     },
     {
       "date": "12-07",
@@ -404,7 +407,8 @@
         "stamp-proctor"
       ],
       "text": "Red signal stops train: Medicine Bow bridge too shaky to cross",
-      "weight": 2
+      "weight": 2,
+      "quote": "No! you can’t pass. The bridge at Medicine Bow is shaky, and would not bear the weight of the train."
     },
     {
       "date": "12-07",
@@ -415,7 +419,8 @@
         "passepartout"
       ],
       "text": "Engineer Forster proposes crossing at full speed; passengers ignore Passepartout's idea",
-      "weight": 2
+      "weight": 2,
+      "quote": "No matter,” replied Forster; “I think that by putting on the very highest speed we might have a chance of getting over."
     },
     {
       "date": "12-07",
@@ -429,7 +434,8 @@
         "stamp-proctor"
       ],
       "text": "Train leaps the bridge at full speed; bridge collapses behind it",
-      "weight": 3
+      "weight": 3,
+      "quote": "But scarcely had the train passed the river, when the bridge, completely ruined, fell with a crash into the rapids of Medicine Bow."
     }
   ],
   "states": [],

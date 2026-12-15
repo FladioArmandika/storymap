@@ -265,7 +265,8 @@
         "lucy-westenra"
       ],
       "text": "Mina joins Lucy at Whitby, beneath the ruined abbey and clifftop churchyard",
-      "weight": 1
+      "weight": 1,
+      "quote": "Lucy met me at the station, looking sweeter and lovelier than ever, and we drove up to the house at the Crescent in which they have rooms."
     },
     {
       "date": "08-01",
@@ -276,7 +277,8 @@
         "lucy-westenra"
       ],
       "text": "Mr. Swales mocks lying tombstones; Lucy's favourite seat covers a suicide's grave",
-      "weight": 2
+      "weight": 2,
+      "quote": "It is my favourite seat, and I cannot leave it; and now I find I must go on sitting over the grave of a suicide."
     },
     {
       "date": "07-19",
@@ -286,7 +288,8 @@
         "john-seward"
       ],
       "text": "Renfield, having fed flies to spiders and spiders to sparrows, begs for a kitten",
-      "weight": 1
+      "weight": 1,
+      "quote": "A kitten, a nice little, sleek playful kitten, that I can play with, and teach, and feed—and feed—and feed!"
     },
     {
       "date": "07-20",
@@ -296,7 +299,8 @@
         "john-seward"
       ],
       "text": "Renfield eats his sparrows raw; Seward names him a zoöphagous maniac",
-      "weight": 2
+      "weight": 2,
+      "quote": "I shall have to invent a new classification for him, and call him a zoöphagous (life-eating) maniac"
     },
     {
       "date": "07-26",
@@ -307,7 +311,8 @@
         "peter-hawkins"
       ],
       "text": "Via Mr. Hawkins, Mina gets one odd line from Jonathan at Castle Dracula",
-      "weight": 2
+      "weight": 2,
+      "quote": "It is only a line dated from Castle Dracula, and says that he is just starting for home. That is not like Jonathan"
     },
     {
       "date": "07-26",
@@ -318,7 +323,8 @@
         "mrs-westenra"
       ],
       "text": "Lucy sleepwalks again; Mina locks their bedroom door every night",
-      "weight": 2
+      "weight": 2,
+      "quote": "Her mother has spoken to me about it, and we have decided that I am to lock the door of our room every night."
     },
     {
       "date": "08-06",
@@ -328,7 +334,8 @@
         "mina-murray"
       ],
       "text": "Old Mr. Swales foresees his own death in the wind off the sea",
-      "weight": 2
+      "weight": 2,
+      "quote": "There’s something in that wind and in the hoast beyont that sounds, and looks, and tastes, and smells like death. It’s in the air; I feel it comin’."
     },
     {
       "date": "08-06",
@@ -337,7 +344,8 @@
         "mina-murray"
       ],
       "text": "As a storm gathers, the coastguard watches a strangely steered Russian ship",
-      "weight": 2
+      "weight": 2,
+      "quote": "She is steered mighty strangely, for she doesn’t mind the hand on the wheel; changes about with every puff of wind."
     }
   ],
   "states": []

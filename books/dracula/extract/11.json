@@ -1,105 +1,377 @@
 {
   "chapter": 11,
   "title": "Lucy Westenra's Diary",
-  "narrators": ["lucy-westenra", "john-seward", "abraham-van-helsing"],
+  "narrators": [
+    "lucy-westenra",
+    "john-seward",
+    "abraham-van-helsing"
+  ],
   "dateStart": "09-12",
   "dateEnd": "09-18",
   "summary": "Lucy relapses after her mother removes the garlic; an escaped wolf smashes her window, Mrs. Westenra dies of fright, and Lucy is left alone.",
   "characters": [
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Lucy", "the dear child", "this poor thing", "darling"],
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "the dear child",
+        "this poor thing",
+        "darling"
+      ],
       "blurb": "Gravely weakened; left alone with her dead mother after the wolf attack",
-      "onPage": true },
-    { "id": "mrs-westenra", "name": "Mrs. Westenra",
-      "aliases": ["Mrs. Westenra", "mother", "dear mother", "this poor mother", "the poor lady"],
+      "onPage": true
+    },
+    {
+      "id": "mrs-westenra",
+      "name": "Mrs. Westenra",
+      "aliases": [
+        "Mrs. Westenra",
+        "mother",
+        "dear mother",
+        "this poor mother",
+        "the poor lady"
+      ],
       "blurb": "Lucy's mother; removes the garlic, then dies of fright",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["Van Helsing", "Dr. Van Helsing", "the Professor"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Dr. Van Helsing",
+        "the Professor"
+      ],
       "blurb": "Guards Lucy with garlic flowers; gives his own blood",
-      "onPage": true },
-    { "id": "john-seward", "name": "John Seward",
-      "aliases": ["Dr. Seward", "Seward"],
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "Seward"
+      ],
       "blurb": "Asylum doctor helping Van Helsing; wounded by his patient",
-      "onPage": true },
-    { "id": "renfield", "name": "Renfield",
-      "aliases": ["my patient", "my friend"],
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "my patient",
+        "my friend"
+      ],
       "blurb": "Seward's patient; attacks him and licks his spilled blood",
-      "onPage": true },
-    { "id": "thomas-bilder", "name": "Thomas Bilder",
-      "aliases": ["Thomas Bilder", "Mr. Bilder", "the keeper", "Thomas", "old Bilder", "Keeper"],
+      "onPage": true
+    },
+    {
+      "id": "thomas-bilder",
+      "name": "Thomas Bilder",
+      "aliases": [
+        "Thomas Bilder",
+        "Mr. Bilder",
+        "the keeper",
+        "Thomas",
+        "old Bilder",
+        "Keeper"
+      ],
       "blurb": "Zoo wolf-keeper interviewed about the escaped wolf",
-      "onPage": true },
-    { "id": "bersicker", "name": "Bersicker",
-      "aliases": ["Bersicker", "old Bersicker", "that 'ere wolf", "the wolf", "a big grey dog", "a great, gaunt grey wolf"],
+      "onPage": true
+    },
+    {
+      "id": "bersicker",
+      "name": "Bersicker",
+      "aliases": [
+        "Bersicker",
+        "old Bersicker",
+        "that 'ere wolf",
+        "the wolf",
+        "a big grey dog",
+        "a great, gaunt grey wolf"
+      ],
       "blurb": "Grey zoo wolf that escapes overnight and returns cut by glass",
-      "onPage": true },
-    { "id": "zoo-stranger", "name": "The tall, thin stranger",
-      "aliases": ["a tall, thin chap", "that there man"],
+      "onPage": true
+    },
+    {
+      "id": "zoo-stranger",
+      "name": "The tall, thin stranger",
+      "aliases": [
+        "a tall, thin chap",
+        "that there man"
+      ],
       "blurb": "Hook-nosed, red-eyed visitor who unsettles the zoo wolves",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Arthur Holmwood",
-      "aliases": ["dear Arthur", "Arthur"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "dear Arthur",
+        "Arthur"
+      ],
       "blurb": "Lucy's fiancé; addressed in her farewell note",
-      "onPage": false },
-    { "id": "mina-murray", "name": "Mina Murray",
-      "aliases": ["Mina"],
+      "onPage": false
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Murray",
+      "aliases": [
+        "Mina"
+      ],
       "blurb": "Lucy recalls Mina saving her on the Whitby cliff",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "hillingham", "name": "Hillingham", "lat": 51.590, "lon": -0.200, "kind": "building" },
-    { "id": "seward-asylum", "name": "Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "london-zoo", "name": "Zoological Gardens", "lat": 51.535, "lon": -0.153, "kind": "landmark" },
-    { "id": "antwerp", "name": "Antwerp", "lat": 51.219, "lon": 4.402, "kind": "city" }
+    {
+      "id": "hillingham",
+      "name": "Hillingham",
+      "lat": 51.59,
+      "lon": -0.2,
+      "kind": "building"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "london-zoo",
+      "name": "Zoological Gardens",
+      "lat": 51.535,
+      "lon": -0.153,
+      "kind": "landmark"
+    },
+    {
+      "id": "antwerp",
+      "name": "Antwerp",
+      "lat": 51.219,
+      "lon": 4.402,
+      "kind": "city"
+    }
   ],
   "movements": [
-    { "character": "lucy-westenra", "place": "hillingham", "date": "09-12", "order": 1 },
-    { "character": "john-seward", "place": "hillingham", "date": "09-13", "order": 2 },
-    { "character": "abraham-van-helsing", "place": "hillingham", "date": "09-13", "order": 3 },
-    { "character": "mrs-westenra", "place": "hillingham", "date": "09-13", "order": 4 },
-    { "character": "zoo-stranger", "place": "london-zoo", "date": "09-17", "order": 5 },
-    { "character": "bersicker", "place": "london-zoo", "date": "09-17", "order": 6 },
-    { "character": "thomas-bilder", "place": "london-zoo", "date": "09-17", "order": 7 },
-    { "character": "abraham-van-helsing", "place": "antwerp", "date": "09-17", "order": 8 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "09-17", "order": 9 },
-    { "character": "renfield", "place": "seward-asylum", "date": "09-17", "order": 10 },
-    { "character": "bersicker", "place": "hillingham", "date": "09-17", "order": 11 },
-    { "character": "bersicker", "place": "london-zoo", "date": "09-18", "order": 12 }
+    {
+      "character": "lucy-westenra",
+      "place": "hillingham",
+      "date": "09-12",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "hillingham",
+      "date": "09-13",
+      "order": 2
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "hillingham",
+      "date": "09-13",
+      "order": 3
+    },
+    {
+      "character": "mrs-westenra",
+      "place": "hillingham",
+      "date": "09-13",
+      "order": 4
+    },
+    {
+      "character": "zoo-stranger",
+      "place": "london-zoo",
+      "date": "09-17",
+      "order": 5
+    },
+    {
+      "character": "bersicker",
+      "place": "london-zoo",
+      "date": "09-17",
+      "order": 6
+    },
+    {
+      "character": "thomas-bilder",
+      "place": "london-zoo",
+      "date": "09-17",
+      "order": 7
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "antwerp",
+      "date": "09-17",
+      "order": 8
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-17",
+      "order": 9
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "09-17",
+      "order": 10
+    },
+    {
+      "character": "bersicker",
+      "place": "hillingham",
+      "date": "09-17",
+      "order": 11
+    },
+    {
+      "character": "bersicker",
+      "place": "london-zoo",
+      "date": "09-18",
+      "order": 12
+    }
   ],
   "relationships": [
-    { "a": "lucy-westenra", "b": "mrs-westenra", "type": "family",
-      "note": "Mother dies of fright in Lucy's bed", "status": "changed" },
-    { "a": "abraham-van-helsing", "b": "lucy-westenra", "type": "ally",
-      "note": "Her doctor, guarding her with garlic and blood", "status": "ongoing" },
-    { "a": "abraham-van-helsing", "b": "john-seward", "type": "mentor",
-      "note": "Professor directs Seward's watch over Lucy", "status": "ongoing" },
-    { "a": "arthur-holmwood", "b": "lucy-westenra", "type": "engaged",
-      "note": "Lucy's farewell note addresses dear Arthur", "status": "ongoing" },
-    { "a": "thomas-bilder", "b": "bersicker", "type": "servant",
-      "note": "Keeper who tends and recages the wolf", "status": "new" }
+    {
+      "a": "lucy-westenra",
+      "b": "mrs-westenra",
+      "type": "family",
+      "note": "Mother dies of fright in Lucy's bed",
+      "status": "changed"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "lucy-westenra",
+      "type": "ally",
+      "note": "Her doctor, guarding her with garlic and blood",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "john-seward",
+      "type": "mentor",
+      "note": "Professor directs Seward's watch over Lucy",
+      "status": "ongoing"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "lucy-westenra",
+      "type": "engaged",
+      "note": "Lucy's farewell note addresses dear Arthur",
+      "status": "ongoing"
+    },
+    {
+      "a": "thomas-bilder",
+      "b": "bersicker",
+      "type": "servant",
+      "note": "Keeper who tends and recages the wolf",
+      "status": "new"
+    }
   ],
   "events": [
-    { "date": "09-13", "place": "hillingham", "characters": ["mrs-westenra", "lucy-westenra"],
-      "text": "Mrs. Westenra removes the garlic flowers and opens the window; Lucy relapses", "weight": 2 },
-    { "date": "09-13", "place": "hillingham", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra"],
-      "text": "Van Helsing gives Lucy his own blood in another transfusion", "weight": 2 },
-    { "date": "09-17", "place": "london-zoo", "characters": ["zoo-stranger", "thomas-bilder", "bersicker"],
-      "text": "Red-eyed, sharp-toothed stranger strokes the wolf and unsettles the zoo wolves", "weight": 2 },
-    { "date": "09-17", "place": "seward-asylum", "characters": ["renfield", "john-seward"],
-      "text": "Renfield cuts Seward's wrist and licks up his blood", "weight": 2 },
-    { "date": "09-17", "place": "london-zoo", "characters": ["bersicker"],
-      "text": "Wolf Bersicker breaks out of his cage at night", "weight": 2 },
-    { "date": "09-17", "place": "hillingham", "characters": ["lucy-westenra", "mrs-westenra", "bersicker"],
-      "text": "A grey wolf smashes Lucy's window; her mother dies of fright", "weight": 3 },
-    { "date": "09-17", "place": "hillingham", "characters": ["lucy-westenra"],
-      "text": "Maids drugged with laudanum; Lucy alone with her mother's body", "weight": 2 },
-    { "date": "09-18", "place": "seward-asylum", "characters": ["abraham-van-helsing", "john-seward"],
-      "text": "Van Helsing's misaddressed telegram reaches Seward twenty-two hours late", "weight": 1 },
-    { "date": "09-18", "place": "london-zoo", "characters": ["bersicker", "thomas-bilder"],
-      "text": "Bersicker returns to the Zoo, his head cut by broken glass", "weight": 1 }
+    {
+      "date": "09-13",
+      "place": "hillingham",
+      "characters": [
+        "mrs-westenra",
+        "lucy-westenra"
+      ],
+      "text": "Mrs. Westenra removes the garlic flowers and opens the window; Lucy relapses",
+      "weight": 2,
+      "quote": "I feared that the heavy odour would be too much for the dear child in her weak state, so I took them all away and opened a bit of the window to let in a little fresh air."
+    },
+    {
+      "date": "09-13",
+      "place": "hillingham",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Van Helsing gives Lucy his own blood in another transfusion",
+      "weight": 2,
+      "quote": "No!” he said. “To-day you must operate. I shall provide. You are weakened already.” As he spoke he took off his coat and rolled up his shirt-sleeve."
+    },
+    {
+      "date": "09-17",
+      "place": "london-zoo",
+      "characters": [
+        "zoo-stranger",
+        "thomas-bilder",
+        "bersicker"
+      ],
+      "text": "Red-eyed, sharp-toothed stranger strokes the wolf and unsettles the zoo wolves",
+      "weight": 2,
+      "quote": "That there man kem over, and blessed but if he didn’t put in his hand and stroke the old wolf’s ears too!"
+    },
+    {
+      "date": "09-17",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield cuts Seward's wrist and licks up his blood",
+      "weight": 2,
+      "quote": "He was lying on his belly on the floor licking up, like a dog, the blood which had fallen from my wounded wrist."
+    },
+    {
+      "date": "09-17",
+      "place": "london-zoo",
+      "characters": [
+        "bersicker"
+      ],
+      "text": "Wolf Bersicker breaks out of his cage at night",
+      "weight": 2,
+      "quote": "Just before twelve o’clock I just took a look round afore turnin’ in, an’, bust me, but when I kem opposite to old Bersicker’s cage I see the rails broken and twisted about and the cage empty."
+    },
+    {
+      "date": "09-17",
+      "place": "hillingham",
+      "characters": [
+        "lucy-westenra",
+        "mrs-westenra",
+        "bersicker"
+      ],
+      "text": "A grey wolf smashes Lucy's window; her mother dies of fright",
+      "weight": 3,
+      "quote": "The window blind blew back with the wind that rushed in, and in the aperture of the broken panes there was the head of a great, gaunt grey wolf."
+    },
+    {
+      "date": "09-17",
+      "place": "hillingham",
+      "characters": [
+        "lucy-westenra"
+      ],
+      "text": "Maids drugged with laudanum; Lucy alone with her mother's body",
+      "weight": 2,
+      "quote": "I cannot leave her, and I am alone, save for the sleeping servants, whom some one has drugged. Alone with the dead!"
+    },
+    {
+      "date": "09-18",
+      "place": "seward-asylum",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "Van Helsing's misaddressed telegram reaches Seward twenty-two hours late",
+      "weight": 1,
+      "quote": "(Sent to Carfax, Sussex, as no county given; delivered late by twenty-two hours.)"
+    },
+    {
+      "date": "09-18",
+      "place": "london-zoo",
+      "characters": [
+        "bersicker",
+        "thomas-bilder"
+      ],
+      "text": "Bersicker returns to the Zoo, his head cut by broken glass",
+      "weight": 1,
+      "quote": "Here’s his head all cut and full of broken glass. ’E’s been a-gettin’ over some bloomin’ wall or other."
+    }
   ],
   "states": [
-    { "character": "mrs-westenra", "state": "dead", "note": "Heart fails at sight of the wolf" }
+    {
+      "character": "mrs-westenra",
+      "state": "dead",
+      "note": "Heart fails at sight of the wolf"
+    }
   ]
 }

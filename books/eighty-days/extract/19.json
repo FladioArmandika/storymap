@@ -155,7 +155,8 @@
         "passepartout"
       ],
       "text": "Passepartout wanders Hong Kong's busy Victoria port and gets shaved",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout wandered, with his hands in his pockets, towards the Victoria port, gazing as he went at the curious palanquins and other modes of conveyance, and the groups of Chinese, Japanese, and Europeans who passed to and fro in the streets."
     },
     {
       "date": "11-06",
@@ -165,7 +166,8 @@
         "fix"
       ],
       "text": "Fix books passage; Carnatic will sail this evening, not next morning",
-      "weight": 2
+      "weight": 2,
+      "quote": "The clerk, as he gave them the tickets, informed them that, the repairs on the “Carnatic” having been completed, the steamer would leave that very evening, and not next morning, as had been announced."
     },
     {
       "date": "11-06",
@@ -175,7 +177,8 @@
         "passepartout"
       ],
       "text": "Fix reveals he is a police detective hunting Fogg as robber",
-      "weight": 3
+      "weight": 3,
+      "quote": "I am a police detective, sent out here by the London office."
     },
     {
       "date": "11-06",
@@ -185,7 +188,8 @@
         "passepartout"
       ],
       "text": "Passepartout refuses Fix's bribe to help detain Fogg",
-      "weight": 2
+      "weight": 2,
+      "quote": ""
     },
     {
       "date": "11-06",
@@ -195,7 +199,8 @@
         "passepartout"
       ],
       "text": "Fix gives Passepartout opium; he falls unconscious",
-      "weight": 3
+      "weight": 3,
+      "quote": "He took it, put it between his lips, lit it, drew several puffs, and his head, becoming heavy under the influence of the narcotic, fell upon the table."
     },
     {
       "date": "11-06",
@@ -204,7 +209,8 @@
         "fix"
       ],
       "text": "Fix leaves, hoping Fogg misses the Carnatic's early departure",
-      "weight": 2
+      "weight": 2,
+      "quote": "Mr. Fogg will not be informed of the ‘Carnatic’s’ departure; and, if he is, he will have to go without this cursed Frenchman!"
     }
   ],
   "states": [

@@ -392,7 +392,8 @@
         "phileas-fogg"
       ],
       "text": "Fix proposes a sail-sledge to regain the lost hours",
-      "weight": 2
+      "weight": 2,
+      "quote": "No; on a sledge,” replied Fix. “On a sledge with sails. A man has proposed such a method to me."
     },
     {
       "date": "12-09",
@@ -404,7 +405,8 @@
         "passepartout"
       ],
       "text": "Fogg hires Mudge's sledge; Aouda refuses to stay behind",
-      "weight": 2
+      "weight": 2,
+      "quote": "But Aouda refused to separate from Mr. Fogg, and Passepartout was delighted with her decision; for nothing could induce him to leave his master while Fix was with him."
     },
     {
       "date": "12-09",
@@ -417,7 +419,8 @@
         "suttee-widow"
       ],
       "text": "Sledge races over frozen prairie at forty mph, outrunning wolves",
-      "weight": 2
+      "weight": 2,
+      "quote": "Passepartout, revolver in hand, held himself ready to fire on those which came too near."
     },
     {
       "date": "12-09",
@@ -430,7 +433,8 @@
         "suttee-widow"
       ],
       "text": "Party reaches Omaha around one and boards a departing train",
-      "weight": 2
+      "weight": 2,
+      "quote": "A train was ready to start when Mr. Fogg and his party reached the station, and they only had time to get into the cars."
     },
     {
       "date": "12-10",
@@ -442,7 +446,8 @@
         "suttee-widow"
       ],
       "text": "Train crosses Iowa and the Mississippi, reaching Chicago on the 10th",
-      "weight": 1
+      "weight": 1,
+      "quote": "During the night it crossed the Mississippi at Davenport, and by Rock Island entered Illinois. The next day, which was the 10th, at four o’clock in the evening, it reached Chicago"
     },
     {
       "date": "12-11",
@@ -454,7 +459,8 @@
         "suttee-widow"
       ],
       "text": "Express reaches the Cunard pier at 11:15 pm on the 11th",
-      "weight": 2
+      "weight": 2,
+      "quote": "At last the Hudson came into view; and, at a quarter-past eleven in the evening of the 11th, the train stopped in the station on the right bank of the river, before the very pier of the Cunard line."
     },
     {
       "date": "12-11",
@@ -466,7 +472,8 @@
         "suttee-widow"
       ],
       "text": "The China for Liverpool sailed forty-five minutes earlier",
-      "weight": 3
+      "weight": 3,
+      "quote": "The “China,” for Liverpool, had started three-quarters of an hour before!"
     }
   ],
   "states": [

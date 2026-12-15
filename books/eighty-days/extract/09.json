@@ -252,7 +252,8 @@
         "goa-tax-collector"
       ],
       "text": "Fogg ignores the Red Sea, playing whist with three fellow passengers",
-      "weight": 1
+      "weight": 1,
+      "quote": "he played whist indefatigably, for he had found partners as enthusiastic in the game as himself."
     },
     {
       "date": "10-10",
@@ -262,7 +263,8 @@
         "fix"
       ],
       "text": "Passepartout meets Fix on deck; Fix poses as Peninsular Company agent",
-      "weight": 3
+      "weight": 3,
+      "quote": "Several times. I am one of the agents of the Peninsular Company."
     },
     {
       "date": "10-13",
@@ -271,7 +273,8 @@
         "passepartout"
       ],
       "text": "Mongolia sights Mocha; Passepartout likens it to a coffee-cup",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout was ravished to behold this celebrated place, and thought that, with its circular walls and dismantled fort, it looked like an immense coffee-cup and saucer."
     },
     {
       "date": "10-14",
@@ -280,7 +283,8 @@
         "phileas-fogg"
       ],
       "text": "Ship coals at Steamer Point, reaching Aden fifteen hours early",
-      "weight": 1
+      "weight": 1,
+      "quote": "the “Mongolia,” instead of reaching Aden on the morning of the 15th, when she was due, arrived there on the evening of the 14th, a gain of fifteen hours."
     },
     {
       "date": "10-14",
@@ -291,7 +295,8 @@
         "fix"
       ],
       "text": "Fogg gets passport visaed at Aden; Fix follows unobserved",
-      "weight": 2
+      "weight": 2,
+      "quote": "Mr. Fogg and his servant went ashore at Aden to have the passport again visaed; Fix, unobserved, followed them."
     },
     {
       "date": "10-20",
@@ -302,7 +307,8 @@
         "fix"
       ],
       "text": "Mongolia reaches Bombay two days early; Fogg logs the gain",
-      "weight": 3
+      "weight": 3,
+      "quote": "This was a gain to Phileas Fogg of two days since his departure from London, and he calmly entered the fact in the itinerary, in the column of gains."
     }
   ],
   "states": [],

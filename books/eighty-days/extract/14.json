@@ -323,7 +323,8 @@
         "brigadier-general"
       ],
       "text": "Fogg praises Passepartout; Sir Francis warns Aouda must leave India",
-      "weight": 2
+      "weight": 2,
+      "quote": "He told Phileas Fogg that, should Aouda remain in India, she would inevitably fall again into the hands of her executioners."
     },
     {
       "date": "10-24",
@@ -332,7 +333,8 @@
         "passepartout"
       ],
       "text": "Passepartout buys European clothes for Aouda in Allahabad",
-      "weight": 1
+      "weight": 1,
+      "quote": "At last he came upon an elderly, crusty Jew, who sold second-hand articles, and from whom he purchased a dress of Scotch stuff, a large mantle, and a fine otter-skin pelisse"
     },
     {
       "date": "10-24",
@@ -344,7 +346,8 @@
         "passepartout"
       ],
       "text": "Fogg pays the guide and gives him Kiouni",
-      "weight": 2
+      "weight": 2,
+      "quote": "I have paid for your service, but not for your devotion. Would you like to have this elephant? He is yours."
     },
     {
       "date": "10-24",
@@ -355,7 +358,8 @@
         "phileas-fogg"
       ],
       "text": "Aouda wakes, learns of her rescue and thanks her deliverers",
-      "weight": 2
+      "weight": 2,
+      "quote": "Aouda pathetically thanked her deliverers, rather with tears than words; her fine eyes interpreted her gratitude better than her lips."
     },
     {
       "date": "10-24",
@@ -365,7 +369,8 @@
         "suttee-widow"
       ],
       "text": "Fogg offers to escort Aouda to Hong Kong; she accepts",
-      "weight": 3
+      "weight": 3,
+      "quote": "offered, in order to reassure her, to escort her to Hong Kong, where she might remain safely until the affair was hushed up—an offer which she eagerly and gratefully accepted."
     },
     {
       "date": "10-24",
@@ -377,7 +382,8 @@
         "passepartout"
       ],
       "text": "Sir Francis leaves the party at Benares to rejoin troops",
-      "weight": 2
+      "weight": 2,
+      "quote": "Benares was Sir Francis Cromarty’s destination, the troops he was rejoining being encamped some miles northward of the city."
     },
     {
       "date": "10-25",
@@ -388,7 +394,8 @@
         "suttee-widow"
       ],
       "text": "Calcutta reached on schedule; the two days gained are lost",
-      "weight": 2
+      "weight": 2,
+      "quote": "The two days gained between London and Bombay had been lost, as has been seen, in the journey across India."
     }
   ],
   "states": [],

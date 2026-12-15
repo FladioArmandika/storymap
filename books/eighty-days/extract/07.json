@@ -226,7 +226,8 @@
         "british-consul"
       ],
       "text": "Fix tells the consul his man is aboard; asks him to refuse visa",
-      "weight": 2
+      "weight": 2,
+      "quote": "Consul,” said he, without preamble, “I have strong reasons for believing that my man is a passenger on the ‘Mongolia.’"
     },
     {
       "date": "10-09",
@@ -238,7 +239,8 @@
         "fix"
       ],
       "text": "Fogg has his passport visaed to prove he came by Suez",
-      "weight": 3
+      "weight": 3,
+      "quote": "I know it, sir,” replied Phileas Fogg; “but I wish to prove, by your visa, that I came by Suez."
     },
     {
       "date": "10-09",
@@ -248,7 +250,8 @@
         "british-consul"
       ],
       "text": "Consul thinks Fogg honest but concedes he matches the description",
-      "weight": 2
+      "weight": 2,
+      "quote": "Well, he looks and acts like a perfectly honest man,” replied the consul."
     },
     {
       "date": "10-09",
@@ -257,7 +260,8 @@
         "fix"
       ],
       "text": "Fix sets off to question the talkative French servant",
-      "weight": 2
+      "weight": 2,
+      "quote": "The servant seems to me less mysterious than the master; besides, he’s a Frenchman, and can’t help talking. Excuse me for a little while, consul."
     },
     {
       "date": "10-09",
@@ -266,7 +270,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg's notebook shows him exactly on schedule after six and a half days",
-      "weight": 2
+      "weight": 2,
+      "quote": "On this Friday, October 9th, he noted his arrival at Suez, and observed that he had as yet neither gained nor lost."
     }
   ],
   "states": [],

@@ -232,7 +232,8 @@
         "suttee-widow"
       ],
       "text": "Fogg buys travel goods for Aouda and dines at the hotel",
-      "weight": 1
+      "weight": 1,
+      "quote": "The purchases made, they returned to the hotel, where they dined at a sumptuously served table-d’hôte; after which Aouda, shaking hands with her protector after the English fashion, retired to her room for rest."
     },
     {
       "date": "11-07",
@@ -242,7 +243,8 @@
         "suttee-widow"
       ],
       "text": "Passepartout gone; Fogg finds the Carnatic sailed the evening before",
-      "weight": 3
+      "weight": 3,
+      "quote": "Mr. Fogg then learned that the “Carnatic” had sailed the evening before."
     },
     {
       "date": "11-07",
@@ -253,7 +255,8 @@
         "suttee-widow"
       ],
       "text": "Fix meets Fogg face to face, hoping for a week's delay",
-      "weight": 2
+      "weight": 2,
+      "quote": "As he said “a week” Fix felt his heart leap for joy. Fogg detained at Hong Kong for a week!"
     },
     {
       "date": "11-07",
@@ -263,7 +266,8 @@
         "john-bunsby"
       ],
       "text": "Fogg hires Bunsby's Tankadere to catch the San Francisco steamer at Shanghai",
-      "weight": 3
+      "weight": 3,
+      "quote": "It is a bargain. Are you the master of the boat?"
     },
     {
       "date": "11-07",
@@ -273,7 +277,8 @@
         "fix"
       ],
       "text": "Fogg offers Fix passage, which he accepts",
-      "weight": 2
+      "weight": 2,
+      "quote": "Thanks, sir; I was about to ask the favour."
     },
     {
       "date": "11-07",
@@ -283,7 +288,8 @@
         "suttee-widow"
       ],
       "text": "Fogg pays police and French consulate to search for Passepartout",
-      "weight": 2
+      "weight": 2,
+      "quote": "Phileas Fogg there gave Passepartout’s description, and left a sum of money to be spent in the search for him."
     },
     {
       "date": "11-07",
@@ -295,7 +301,8 @@
         "john-bunsby"
       ],
       "text": "The Tankadere sails from Hong Kong at ten past three",
-      "weight": 3
+      "weight": 3,
+      "quote": "The sails and the English flag were hoisted at ten minutes past three."
     }
   ],
   "states": [],

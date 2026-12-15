@@ -274,7 +274,8 @@
         "suttee-widow"
       ],
       "text": "Guide reveals the victim is Aouda, an English-educated Parsee orphan",
-      "weight": 2
+      "weight": 2,
+      "quote": "She had received a thoroughly English education in that city, and, from her manners and intelligence, would be thought an European. Her name was Aouda."
     },
     {
       "date": "10-23",
@@ -287,7 +288,8 @@
         "suttee-brahmins"
       ],
       "text": "Armed guards at the pagoda doors foil a night entry",
-      "weight": 1
+      "weight": 1,
+      "quote": "Much to the guide’s disappointment, the guards of the rajah, lighted by torches, were watching at the doors and marching to and fro with naked sabres; probably the priests, too, were watching within."
     },
     {
       "date": "10-24",
@@ -298,7 +300,8 @@
         "suttee-brahmins"
       ],
       "text": "Attempt to dig through rear wall interrupted by alarm",
-      "weight": 2
+      "weight": 2,
+      "quote": "They were getting on rapidly, when suddenly a cry was heard in the interior of the temple, followed almost instantly by other cries replying from the outside."
     },
     {
       "date": "10-24",
@@ -309,7 +312,8 @@
         "phileas-fogg"
       ],
       "text": "At dawn Aouda is laid on the burning pyre; Fogg nearly rushes in",
-      "weight": 2
+      "weight": 2,
+      "quote": "At this moment Sir Francis and the guide seized Phileas Fogg, who, in an instant of mad generosity, was about to rush upon the pyre."
     },
     {
       "date": "10-24",
@@ -320,7 +324,8 @@
         "suttee-brahmins"
       ],
       "text": "Passepartout, posing as the risen rajah, carries Aouda off the pyre",
-      "weight": 3
+      "weight": 3,
+      "quote": "It was Passepartout himself, who had slipped upon the pyre in the midst of the smoke and, profiting by the still overhanging darkness, had delivered the young woman from death!"
     },
     {
       "date": "10-24",
@@ -335,7 +340,8 @@
         "suttee-brahmins"
       ],
       "text": "Party escapes on Kiouni under fire; a ball pierces Fogg's hat",
-      "weight": 2
+      "weight": 2,
+      "quote": "But the cries and noise, and a ball which whizzed through Phileas Fogg’s hat, apprised them that the trick had been discovered."
     }
   ],
   "states": [

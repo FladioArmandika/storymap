@@ -255,7 +255,8 @@
         "passepartout"
       ],
       "text": "Elder Hitch posts notices of a Mormon lecture on the train",
-      "weight": 1
+      "weight": 1,
+      "quote": "He went from one end of the train to the other, and affixed to the door of each car a notice written in manuscript."
     },
     {
       "date": "12-05",
@@ -265,7 +266,8 @@
         "passepartout"
       ],
       "text": "Hitch recounts Mormon history as listeners drift away",
-      "weight": 2
+      "weight": 2,
+      "quote": "The Elder’s story became somewhat wearisome, and his audience grew gradually less, until it was reduced to twenty passengers."
     },
     {
       "date": "12-05",
@@ -275,7 +277,8 @@
         "passepartout"
       ],
       "text": "Last listener Passepartout refuses to join the Mormons and leaves",
-      "weight": 2
+      "weight": 2,
+      "quote": "No!” replied Passepartout courageously, in his turn retiring from the car, and leaving the Elder to preach to vacancy."
     },
     {
       "date": "12-05",
@@ -287,7 +290,8 @@
         "suttee-widow"
       ],
       "text": "Train passes the Great Salt Lake",
-      "weight": 1
+      "weight": 1,
+      "quote": "During the lecture the train had been making good progress, and towards half-past twelve it reached the northwest border of the Great Salt Lake."
     },
     {
       "date": "12-05",
@@ -299,7 +303,8 @@
         "suttee-widow"
       ],
       "text": "During six-hour Ogden stop, party tours Salt Lake City",
-      "weight": 2
+      "weight": 2,
+      "quote": "The train reached Ogden at two o’clock, where it rested for six hours, Mr. Fogg and his party had time to pay a visit to Salt Lake City, connected with Ogden by a branch road"
     },
     {
       "date": "12-05",
@@ -309,7 +314,8 @@
         "passepartout"
       ],
       "text": "A Mormon fleeing his one wife leaps onto the departing train",
-      "weight": 1
+      "weight": 1,
+      "quote": "He rushed along the track, jumped on the rear platform of the train, and fell, exhausted, into one of the seats."
     }
   ],
   "states": [],

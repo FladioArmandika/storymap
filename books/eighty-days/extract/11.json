@@ -259,7 +259,8 @@
         "brigadier-general"
       ],
       "text": "Sir Francis Cromarty shares Fogg's carriage leaving Bombay",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout rode in the same carriage with his master, and a third passenger occupied a seat opposite to them. This was Sir Francis Cromarty, one of Mr. Fogg’s whist partners on the “Mongolia"
     },
     {
       "date": "10-20",
@@ -269,7 +270,8 @@
         "brigadier-general"
       ],
       "text": "Sir Francis warns of pagoda offence; Fogg unconcerned",
-      "weight": 1
+      "weight": 1,
+      "quote": "I don’t see how this affair could have delayed his master."
     },
     {
       "date": "10-21",
@@ -278,7 +280,8 @@
         "passepartout"
       ],
       "text": "Passepartout buys Indian slippers; now believes in the wager",
-      "weight": 1
+      "weight": 1,
+      "quote": "He came to regard his master’s project as intended in good earnest, believed in the reality of the bet, and therefore in the tour of the world and the necessity of making it without fail within the designated period."
     },
     {
       "date": "10-21",
@@ -288,7 +291,8 @@
         "brigadier-general"
       ],
       "text": "Passepartout refuses to reset his watch from London time",
-      "weight": 1
+      "weight": 1,
+      "quote": "Passepartout obstinately refused to alter his watch, which he kept at London time."
     },
     {
       "date": "10-22",
@@ -299,7 +303,8 @@
         "brigadier-general"
       ],
       "text": "Train halts at Kholby; railway to Allahabad unfinished",
-      "weight": 3
+      "weight": 3,
+      "quote": "Certainly. The railway isn’t finished."
     },
     {
       "date": "10-22",
@@ -311,7 +316,8 @@
         "kiouni"
       ],
       "text": "Fogg buys the elephant Kiouni for £2,000",
-      "weight": 3
+      "weight": 3,
+      "quote": "At two thousand pounds the Indian yielded."
     },
     {
       "date": "10-22",
@@ -324,7 +330,8 @@
         "kiouni"
       ],
       "text": "With a Parsee guide, party sets off by elephant toward Allahabad",
-      "weight": 2
+      "weight": 2,
+      "quote": "The Parsee perched himself on the elephant’s neck, and at nine o’clock they set out from the village, the animal marching off through the dense forest of palms by the shortest cut."
     }
   ],
   "states": [],

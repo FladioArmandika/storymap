@@ -114,7 +114,8 @@
         "phileas-fogg"
       ],
       "text": "News of the wager spreads; most newspapers call Fogg mad",
-      "weight": 1
+      "weight": 1,
+      "quote": "The Times, Standard, Morning Post, and Daily News, and twenty other highly respectable newspapers scouted Mr. Fogg’s project as madness; the Daily Telegraph alone hesitatingly supported him."
     },
     {
       "date": "10-07",
@@ -123,7 +124,8 @@
         "phileas-fogg"
       ],
       "text": "Royal Geographical Society article declares the journey utter folly",
-      "weight": 2
+      "weight": 2,
+      "quote": "At last a long article appeared, on the 7th of October, in the bulletin of the Royal Geographical Society, which treated the question from every point of view, and demonstrated the utter folly of the enterprise."
     },
     {
       "date": null,
@@ -132,7 +134,8 @@
         "phileas-fogg"
       ],
       "text": "\"Phileas Fogg bonds\" trade on 'Change, then collapse in value",
-      "weight": 1
+      "weight": 1,
+      "quote": "Bonds were issued, and made their appearance on ’Change; “Phileas Fogg bonds” were offered at par or at a premium, and a great business was done in them."
     },
     {
       "date": null,
@@ -142,7 +145,8 @@
         "phileas-fogg"
       ],
       "text": "Lord Albemarle, last backer, bets £5,000 on Fogg",
-      "weight": 1
+      "weight": 1,
+      "quote": "This noble lord, who was fastened to his chair, would have given his fortune to be able to make the tour of the world, if it took ten years; and he bet five thousand pounds on Phileas Fogg."
     },
     {
       "date": "10-09",
@@ -153,7 +157,8 @@
         "phileas-fogg"
       ],
       "text": "Fix wires Rowan from Suez: Fogg is the bank robber",
-      "weight": 3
+      "weight": 3,
+      "quote": "I’ve found the bank robber, Phileas Fogg. Send without delay warrant of arrest to Bombay."
     },
     {
       "date": "10-09",
@@ -163,7 +168,8 @@
         "bank-robber"
       ],
       "text": "Fogg's club photograph seems to match the robber's description",
-      "weight": 2
+      "weight": 2,
+      "quote": "His photograph, which was hung with those of the rest of the members at the Reform Club, was minutely examined, and it betrayed, feature by feature, the description of the robber which had been provided to the police."
     }
   ],
   "states": [],

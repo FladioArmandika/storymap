@@ -173,7 +173,8 @@
         "samuel-wilson"
       ],
       "text": "At the clergyman's, Passepartout learns tomorrow is Sunday, not Monday",
-      "weight": 3
+      "weight": 3,
+      "quote": "Because to-morrow—is Sunday!"
     },
     {
       "date": "12-21",
@@ -183,7 +184,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout drags Fogg out; ten minutes remain before the deadline",
-      "weight": 2
+      "weight": 2,
+      "quote": "Passepartout had seized his master by the collar, and was dragging him along with irresistible force."
     },
     {
       "date": "12-21",
@@ -192,7 +194,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg reaches the Reform Club at 8:45 and wins the wager",
-      "weight": 3
+      "weight": 3,
+      "quote": "The clock indicated a quarter before nine when he appeared in the great saloon."
     },
     {
       "date": null,
@@ -201,7 +204,8 @@
         "phileas-fogg"
       ],
       "text": "Travelling eastward, Fogg had unknowingly gained a whole day",
-      "weight": 2
+      "weight": 2,
+      "quote": "Phileas Fogg had, without suspecting it, gained one day on his journey, and this merely because he had travelled constantly eastward;"
     },
     {
       "date": "12-21",
@@ -212,7 +216,8 @@
         "fix"
       ],
       "text": "Fogg splits the remaining £1,000 between Passepartout and Fix",
-      "weight": 1
+      "weight": 1,
+      "quote": "He divided the one thousand pounds that remained between Passepartout and the unfortunate Fix, against whom he cherished no grudge."
     },
     {
       "date": "12-21",
@@ -222,7 +227,8 @@
         "suttee-widow"
       ],
       "text": "Fogg and Aouda reaffirm their engagement; his fortune is hers",
-      "weight": 2
+      "weight": 2,
+      "quote": "Pardon me, madam; my fortune belongs to you."
     },
     {
       "date": "12-23",
@@ -233,7 +239,8 @@
         "passepartout"
       ],
       "text": "Fogg marries Aouda; Passepartout gives the bride away",
-      "weight": 3
+      "weight": 3,
+      "quote": "It need not be said that the marriage took place forty-eight hours after, and that Passepartout, glowing and dazzling, gave the bride away."
     },
     {
       "date": "12-24",
@@ -243,7 +250,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout realises seventy-eight days were possible; Fogg shuts the door",
-      "weight": 1
+      "weight": 1,
+      "quote": "That we might have made the tour of the world in only seventy-eight days."
     }
   ],
   "states": [],

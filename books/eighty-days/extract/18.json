@@ -247,7 +247,8 @@
         "suttee-widow"
       ],
       "text": "Storm delays the Rangoon; Fogg calm, Fix pleased, Passepartout enraged",
-      "weight": 2
+      "weight": 2,
+      "quote": "The steamer was forced to proceed slowly, and the captain estimated that she would reach Hong Kong twenty hours behind time, and more if the storm lasted."
     },
     {
       "date": "11-06",
@@ -258,7 +259,8 @@
         "fix"
       ],
       "text": "Pilot reveals the Carnatic's departure delayed by boiler repairs",
-      "weight": 3
+      "weight": 3,
+      "quote": "Yes, sir; but they had to repair one of her boilers, and so her departure was postponed till to-morrow."
     },
     {
       "date": "11-06",
@@ -270,7 +272,8 @@
         "suttee-widow"
       ],
       "text": "Rangoon docks at Hong Kong, twenty-four hours late",
-      "weight": 2
+      "weight": 2,
+      "quote": "At one o’clock the “Rangoon” was at the quay, and the passengers were going ashore."
     },
     {
       "date": "11-06",
@@ -281,7 +284,8 @@
         "passepartout"
       ],
       "text": "Fogg lodges Aouda at the Club Hotel",
-      "weight": 1
+      "weight": 1,
+      "quote": "On landing, he conducted her to a palanquin, in which they repaired to the Club Hotel."
     },
     {
       "date": "11-06",
@@ -291,7 +295,8 @@
         "aouda-relative"
       ],
       "text": "Fogg learns Jeejeeh left China, probably living in Holland",
-      "weight": 3
+      "weight": 3,
+      "quote": "Meeting a broker, he made the inquiry, to learn that Jeejeeh had left China two years before, and, retiring from business with an immense fortune, had taken up his residence in Europe—in Holland the broker thought"
     },
     {
       "date": "11-06",
@@ -302,7 +307,8 @@
         "passepartout"
       ],
       "text": "Fogg invites Aouda to Europe; Passepartout sent to book three cabins",
-      "weight": 3
+      "weight": 3,
+      "quote": "Go to the ‘Carnatic,’ and engage three cabins."
     }
   ],
   "states": [],

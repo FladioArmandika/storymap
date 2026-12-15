@@ -141,7 +141,8 @@
         "british-consul"
       ],
       "text": "Fix impatiently awaits the Mongolia with the British consul",
-      "weight": 2
+      "weight": 2,
+      "quote": "The detective was evidently inspired by the hope of obtaining the splendid reward which would be the prize of success, and awaited with a feverish impatience, easy to understand, the arrival of the steamer “Mongolia."
     },
     {
       "date": "10-09",
@@ -151,14 +152,16 @@
         "british-consul"
       ],
       "text": "Consul warns the robber's description resembles an honest man",
-      "weight": 1
+      "weight": 1,
+      "quote": "Don’t you see, the description which you have there has a singular resemblance to an honest man?"
     },
     {
       "date": "10-09",
       "place": "suez",
       "characters": [],
       "text": "The Mongolia anchors at Suez at eleven o'clock",
-      "weight": 2
+      "weight": 2,
+      "quote": "Soon her gigantic hull appeared passing along between the banks, and eleven o’clock struck as she anchored in the road."
     },
     {
       "date": "10-09",
@@ -168,7 +171,8 @@
         "mongolia-passenger"
       ],
       "text": "Passenger shows Fix his master's passport, matching the robber's description",
-      "weight": 3
+      "weight": 3,
+      "quote": "An involuntary motion of surprise nearly escaped him, for the description in the passport was identical with that of the bank robber which he had received from Scotland Yard."
     },
     {
       "date": "10-09",
@@ -178,7 +182,8 @@
         "mongolia-passenger"
       ],
       "text": "Fix insists the master must visit the consulate in person",
-      "weight": 2
+      "weight": 2,
+      "quote": "But he must go to the consul’s in person, so as to establish his identity."
     },
     {
       "date": "10-09",
@@ -187,7 +192,8 @@
         "mongolia-passenger"
       ],
       "text": "Passenger returns to the steamer to fetch his master",
-      "weight": 1
+      "weight": 1,
+      "quote": "The passenger bowed to Fix, and returned to the steamer."
     }
   ],
   "states": [],

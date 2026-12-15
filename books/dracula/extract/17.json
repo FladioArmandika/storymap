@@ -1,113 +1,436 @@
 {
   "chapter": 17,
   "title": "Dr. Seward's Diary (continued)",
-  "narrators": ["john-seward", "mina-murray", "jonathan-harker"],
+  "narrators": [
+    "john-seward",
+    "mina-murray",
+    "jonathan-harker"
+  ],
   "dateStart": "09-29",
   "dateEnd": "09-30",
   "summary": "Mina joins Seward at the asylum and types his phonograph diary; Jonathan traces the earth boxes to Carfax, next door; Mina comforts Arthur and Quincey.",
   "characters": [
-    { "id": "john-seward", "name": "John Seward",
-      "aliases": ["Dr. Seward", "friend John"],
+    {
+      "id": "john-seward",
+      "name": "John Seward",
+      "aliases": [
+        "Dr. Seward",
+        "friend John"
+      ],
       "blurb": "Hosts Mina at the asylum; shares his phonograph diary",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["the Professor", "Van Helsing", "Professor Van Helsing", "Dr. Van Helsing"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "the Professor",
+        "Van Helsing",
+        "Professor Van Helsing",
+        "Dr. Van Helsing"
+      ],
       "blurb": "Hands Seward the Harkers' diaries, then leaves London briefly",
-      "onPage": true },
-    { "id": "mina-murray", "name": "Mina Harker",
-      "aliases": ["Mina Harker", "Mrs. Harker", "Madam Mina", "Mina", "Little girl"],
+      "onPage": true
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mina Harker",
+        "Mrs. Harker",
+        "Madam Mina",
+        "Mina",
+        "Little girl"
+      ],
       "blurb": "Jonathan's wife; types and orders every record of the case",
-      "onPage": true },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Jonathan", "Jonathan Harker", "Mr. Harker", "Harker"],
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "Jonathan Harker",
+        "Mr. Harker",
+        "Harker"
+      ],
       "blurb": "Traces the Count's fifty earth boxes from Whitby to Carfax",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Arthur Holmwood",
-      "aliases": ["Lord Godalming", "Art"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Lord Godalming",
+        "Art"
+      ],
       "blurb": "Grieving Lucy, he breaks down and finds comfort in Mina",
-      "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey Morris",
-      "aliases": ["Mr. Morris"],
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Mr. Morris"
+      ],
       "blurb": "Bears his grief bravely; Mina offers him friendship",
-      "onPage": true },
-    { "id": "renfield", "name": "Renfield",
-      "aliases": ["Renfield", "the patient Renfield"],
+      "onPage": true
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield",
+        "the patient Renfield"
+      ],
       "blurb": "Zoophagous patient, suddenly calm, asks to go home",
-      "onPage": true },
-    { "id": "mr-billington", "name": "Mr. Billington",
-      "aliases": ["Mr. Billington"],
+      "onPage": true
+    },
+    {
+      "id": "mr-billington",
+      "name": "Mr. Billington",
+      "aliases": [
+        "Mr. Billington"
+      ],
       "blurb": "Whitby host who kept the papers on the boxes' consignment",
-      "onPage": true },
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Lucy", "poor dear Lucy", "dear Lucy", "my poor Lucy"],
+      "onPage": true
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "poor dear Lucy",
+        "dear Lucy",
+        "my poor Lucy"
+      ],
       "blurb": "Mina's dear friend, dead and now at peace",
-      "onPage": false },
-    { "id": "dracula", "name": "Dracula",
-      "aliases": ["the Count", "Count Dracula", "that terrible Being", "this terrible monster", "this Thing", "the vampire", "master"],
+      "onPage": false
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "aliases": [
+        "the Count",
+        "Count Dracula",
+        "that terrible Being",
+        "this terrible monster",
+        "this Thing",
+        "the vampire",
+        "master"
+      ],
       "blurb": "His fifty boxes of earth went to Carfax, beside the asylum",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "berkeley-hotel", "name": "Berkeley Hotel", "lat": 51.5075, "lon": -0.1425, "kind": "building" },
-    { "id": "liverpool-street-station", "name": "Liverpool Street station", "lat": 51.5178, "lon": -0.0823, "kind": "building" },
-    { "id": "paddington-station", "name": "Paddington station", "lat": 51.5154, "lon": -0.1755, "kind": "building" },
-    { "id": "fenchurch-street-station", "name": "Fenchurch Street station", "lat": 51.5115, "lon": -0.0787, "kind": "building" },
-    { "id": "seward-asylum", "name": "Dr. Seward's asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "whitby", "name": "Whitby", "lat": 54.486, "lon": -0.615, "kind": "town" },
-    { "id": "kings-cross-station", "name": "King's Cross station", "lat": 51.5308, "lon": -0.1238, "kind": "building" },
-    { "id": "london", "name": "London", "lat": 51.507, "lon": -0.128, "kind": "city" },
-    { "id": "carfax", "name": "Carfax", "lat": 51.484, "lon": 0.242, "kind": "building" }
+    {
+      "id": "berkeley-hotel",
+      "name": "Berkeley Hotel",
+      "lat": 51.5075,
+      "lon": -0.1425,
+      "kind": "building"
+    },
+    {
+      "id": "liverpool-street-station",
+      "name": "Liverpool Street station",
+      "lat": 51.5178,
+      "lon": -0.0823,
+      "kind": "building"
+    },
+    {
+      "id": "paddington-station",
+      "name": "Paddington station",
+      "lat": 51.5154,
+      "lon": -0.1755,
+      "kind": "building"
+    },
+    {
+      "id": "fenchurch-street-station",
+      "name": "Fenchurch Street station",
+      "lat": 51.5115,
+      "lon": -0.0787,
+      "kind": "building"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "kings-cross-station",
+      "name": "King's Cross station",
+      "lat": 51.5308,
+      "lon": -0.1238,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "carfax",
+      "name": "Carfax",
+      "lat": 51.484,
+      "lon": 0.242,
+      "kind": "building"
+    }
   ],
   "movements": [
-    { "character": "abraham-van-helsing", "place": "berkeley-hotel", "date": "09-29", "order": 1 },
-    { "character": "john-seward", "place": "berkeley-hotel", "date": "09-29", "order": 2 },
-    { "character": "abraham-van-helsing", "place": "liverpool-street-station", "date": "09-29", "order": 3 },
-    { "character": "jonathan-harker", "place": "whitby", "date": "09-29", "order": 4 },
-    { "character": "mr-billington", "place": "whitby", "date": "09-29", "order": 5 },
-    { "character": "john-seward", "place": "paddington-station", "date": "09-29", "order": 6 },
-    { "character": "mina-murray", "place": "paddington-station", "date": "09-29", "order": 7 },
-    { "character": "john-seward", "place": "fenchurch-street-station", "date": "09-29", "order": 8 },
-    { "character": "mina-murray", "place": "fenchurch-street-station", "date": "09-29", "order": 9 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "09-29", "order": 10 },
-    { "character": "mina-murray", "place": "seward-asylum", "date": "09-29", "order": 11 },
-    { "character": "jonathan-harker", "place": "kings-cross-station", "date": "09-30", "order": 12 },
-    { "character": "jonathan-harker", "place": "london", "date": "09-30", "order": 13 },
-    { "character": "jonathan-harker", "place": "seward-asylum", "date": "09-30", "order": 14 },
-    { "character": "renfield", "place": "seward-asylum", "date": "09-30", "order": 15 },
-    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "09-30", "order": 16 },
-    { "character": "quincey-morris", "place": "seward-asylum", "date": "09-30", "order": 17 }
+    {
+      "character": "abraham-van-helsing",
+      "place": "berkeley-hotel",
+      "date": "09-29",
+      "order": 1
+    },
+    {
+      "character": "john-seward",
+      "place": "berkeley-hotel",
+      "date": "09-29",
+      "order": 2
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "liverpool-street-station",
+      "date": "09-29",
+      "order": 3
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "whitby",
+      "date": "09-29",
+      "order": 4
+    },
+    {
+      "character": "mr-billington",
+      "place": "whitby",
+      "date": "09-29",
+      "order": 5
+    },
+    {
+      "character": "john-seward",
+      "place": "paddington-station",
+      "date": "09-29",
+      "order": 6
+    },
+    {
+      "character": "mina-murray",
+      "place": "paddington-station",
+      "date": "09-29",
+      "order": 7
+    },
+    {
+      "character": "john-seward",
+      "place": "fenchurch-street-station",
+      "date": "09-29",
+      "order": 8
+    },
+    {
+      "character": "mina-murray",
+      "place": "fenchurch-street-station",
+      "date": "09-29",
+      "order": 9
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-29",
+      "order": 10
+    },
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "09-29",
+      "order": 11
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "kings-cross-station",
+      "date": "09-30",
+      "order": 12
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "london",
+      "date": "09-30",
+      "order": 13
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "09-30",
+      "order": 14
+    },
+    {
+      "character": "renfield",
+      "place": "seward-asylum",
+      "date": "09-30",
+      "order": 15
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "seward-asylum",
+      "date": "09-30",
+      "order": 16
+    },
+    {
+      "character": "quincey-morris",
+      "place": "seward-asylum",
+      "date": "09-30",
+      "order": 17
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "married",
-      "note": "Working day and night to order the evidence", "status": "ongoing" },
-    { "a": "mina-murray", "b": "john-seward", "type": "friend",
-      "note": "She types his diary; he comes to trust her", "status": "new" },
-    { "a": "mina-murray", "b": "arthur-holmwood", "type": "friend",
-      "note": "Vow to be like brother and sister", "status": "new" },
-    { "a": "mina-murray", "b": "quincey-morris", "type": "friend",
-      "note": "She offers comfort; he calls her 'little girl'", "status": "new" },
-    { "a": "abraham-van-helsing", "b": "mina-murray", "type": "ally",
-      "note": "Calls her a 'pearl among women'", "status": "ongoing" },
-    { "a": "renfield", "b": "dracula", "type": "servant",
-      "note": "His outbursts track the Count; he spoke of 'master'", "status": "ongoing" }
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Working day and night to order the evidence",
+      "status": "ongoing"
+    },
+    {
+      "a": "mina-murray",
+      "b": "john-seward",
+      "type": "friend",
+      "note": "She types his diary; he comes to trust her",
+      "status": "new"
+    },
+    {
+      "a": "mina-murray",
+      "b": "arthur-holmwood",
+      "type": "friend",
+      "note": "Vow to be like brother and sister",
+      "status": "new"
+    },
+    {
+      "a": "mina-murray",
+      "b": "quincey-morris",
+      "type": "friend",
+      "note": "She offers comfort; he calls her 'little girl'",
+      "status": "new"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "mina-murray",
+      "type": "ally",
+      "note": "Calls her a 'pearl among women'",
+      "status": "ongoing"
+    },
+    {
+      "a": "renfield",
+      "b": "dracula",
+      "type": "servant",
+      "note": "His outbursts track the Count; he spoke of 'master'",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "09-29", "place": "berkeley-hotel", "characters": ["abraham-van-helsing", "john-seward", "mina-murray"],
-      "text": "Mina wires she is coming; Van Helsing gives Seward the Harkers' diaries", "weight": 2 },
-    { "date": "09-29", "place": "paddington-station", "characters": ["john-seward", "mina-murray"],
-      "text": "Seward meets Mina Harker off the train, takes her to the asylum", "weight": 1 },
-    { "date": "09-29", "place": "seward-asylum", "characters": ["mina-murray", "john-seward", "lucy-westenra"],
-      "text": "Mina hears Seward's phonograph diary of Lucy's death and types it out", "weight": 3 },
-    { "date": "09-29", "place": "whitby", "characters": ["jonathan-harker", "mr-billington", "dracula"],
-      "text": "Jonathan finds the invoice: fifty cases of common earth", "weight": 2 },
-    { "date": "09-30", "place": "london", "characters": ["jonathan-harker", "dracula"],
-      "text": "Carriers confirm all fifty boxes went to the old chapel at Carfax", "weight": 3 },
-    { "date": "09-30", "place": "seward-asylum", "characters": ["john-seward", "jonathan-harker", "mina-murray", "dracula"],
-      "text": "Seward realises the Count's hiding-place is the house next door", "weight": 3 },
-    { "date": "09-30", "place": "seward-asylum", "characters": ["renfield", "john-seward"],
-      "text": "Renfield, suddenly placid and sane, asks to be discharged", "weight": 2 },
-    { "date": "09-30", "place": "seward-asylum", "characters": ["mina-murray", "arthur-holmwood", "quincey-morris"],
-      "text": "Mina comforts grieving Arthur and Quincey, sharing the collated papers", "weight": 2 }
+    {
+      "date": "09-29",
+      "place": "berkeley-hotel",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "mina-murray"
+      ],
+      "text": "Mina wires she is coming; Van Helsing gives Seward the Harkers' diaries",
+      "weight": 2,
+      "quote": "When the wire was despatched he had a cup of tea; over it he told me of a diary kept by Jonathan Harker when abroad, and gave me a typewritten copy of it, as also of Mrs. Harker’s diary at Whitby."
+    },
+    {
+      "date": "09-29",
+      "place": "paddington-station",
+      "characters": [
+        "john-seward",
+        "mina-murray"
+      ],
+      "text": "Seward meets Mina Harker off the train, takes her to the asylum",
+      "weight": 1,
+      "quote": "In due time we arrived. She knew, of course, that the place was a lunatic asylum, but I could see that she was unable to repress a shudder when we entered."
+    },
+    {
+      "date": "09-29",
+      "place": "seward-asylum",
+      "characters": [
+        "mina-murray",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Mina hears Seward's phonograph diary of Lucy's death and types it out",
+      "weight": 3,
+      "quote": "He accordingly set the phonograph at a slow pace, and I began to typewrite from the beginning of the seventh cylinder."
+    },
+    {
+      "date": "09-29",
+      "place": "whitby",
+      "characters": [
+        "jonathan-harker",
+        "mr-billington",
+        "dracula"
+      ],
+      "text": "Jonathan finds the invoice: fifty cases of common earth",
+      "weight": 2,
+      "quote": "I saw the invoice, and took note of it: “Fifty cases of common earth, to be used for experimental purposes."
+    },
+    {
+      "date": "09-30",
+      "place": "london",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Carriers confirm all fifty boxes went to the old chapel at Carfax",
+      "weight": 3,
+      "quote": "Of one thing I am now satisfied: that all the boxes which arrived at Whitby from Varna in the Demeter were safely deposited in the old chapel at Carfax."
+    },
+    {
+      "date": "09-30",
+      "place": "seward-asylum",
+      "characters": [
+        "john-seward",
+        "jonathan-harker",
+        "mina-murray",
+        "dracula"
+      ],
+      "text": "Seward realises the Count's hiding-place is the house next door",
+      "weight": 3,
+      "quote": "Strange that it never struck me that the very next house might be the Count’s hiding-place!"
+    },
+    {
+      "date": "09-30",
+      "place": "seward-asylum",
+      "characters": [
+        "renfield",
+        "john-seward"
+      ],
+      "text": "Renfield, suddenly placid and sane, asks to be discharged",
+      "weight": 2,
+      "quote": "In fact, he spoke quite confidently of getting his discharge at once."
+    },
+    {
+      "date": "09-30",
+      "place": "seward-asylum",
+      "characters": [
+        "mina-murray",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "Mina comforts grieving Arthur and Quincey, sharing the collated papers",
+      "weight": 2,
+      "quote": "I gave them each a copy to read in the library."
+    }
   ],
   "states": []
 }

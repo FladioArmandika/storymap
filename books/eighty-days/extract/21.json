@@ -202,7 +202,8 @@
         "fix"
       ],
       "text": "Tankadere leaves Hong Kong for Shanghai under full sail",
-      "weight": 2
+      "weight": 2,
+      "quote": "Late in the day they passed through the capricious channels of Hong Kong, and the “Tankadere,” impelled by favourable winds, conducted herself admirably."
     },
     {
       "date": "11-08",
@@ -212,7 +213,8 @@
         "phileas-fogg"
       ],
       "text": "Fix offers to pay his passage; Fogg refuses",
-      "weight": 1
+      "weight": 1,
+      "quote": "No, sir,” repeated Mr. Fogg, in a tone which did not admit of a reply. “This enters into my general expenses."
     },
     {
       "date": "11-08",
@@ -221,7 +223,8 @@
         "john-bunsby"
       ],
       "text": "Boat crosses the rough Straits of Fo-Kien at night",
-      "weight": 1
+      "weight": 1,
+      "quote": "The “Tankadere” entered the Straits of Fo-Kien, which separate the island of Formosa from the Chinese coast, in the small hours of the night, and crossed the Tropic of Cancer."
     },
     {
       "date": "11-09",
@@ -233,7 +236,8 @@
         "fix"
       ],
       "text": "Typhoon strikes; boat scuds north through a terrible night",
-      "weight": 3
+      "weight": 3,
+      "quote": "The night was really terrible; it would be a miracle if the craft did not founder."
     },
     {
       "date": "11-09",
@@ -243,7 +247,8 @@
         "john-bunsby"
       ],
       "text": "Fogg insists the only port to make for is Shanghai",
-      "weight": 2
+      "weight": 2,
+      "quote": "I know of but one,” returned Mr. Fogg tranquilly."
     },
     {
       "date": "11-11",
@@ -253,7 +258,8 @@
         "john-bunsby"
       ],
       "text": "Still miles short, they see the Yokohama steamer leaving",
-      "weight": 3
+      "weight": 3,
+      "quote": "It was the American steamer, leaving for Yokohama at the appointed time."
     },
     {
       "date": "11-11",
@@ -263,7 +269,8 @@
         "john-bunsby"
       ],
       "text": "Fogg hoists distress flag and fires cannon to signal it",
-      "weight": 3
+      "weight": 3,
+      "quote": "Fire!” said Mr. Fogg. And the booming of the little cannon resounded in the air."
     }
   ],
   "states": [],

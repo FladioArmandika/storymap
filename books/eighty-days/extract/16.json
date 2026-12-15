@@ -235,7 +235,8 @@
         "passepartout"
       ],
       "text": "Rangoon sails from Calcutta for Hong Kong",
-      "weight": 1
+      "weight": 1,
+      "quote": "However, the trip from Calcutta to Hong Kong only comprised some three thousand five hundred miles, occupying from ten to twelve days, and the young woman was not difficult to please."
     },
     {
       "date": null,
@@ -246,7 +247,8 @@
         "passepartout"
       ],
       "text": "Aouda grows grateful to Fogg; Passepartout tells her of the wager",
-      "weight": 2
+      "weight": 2,
+      "quote": "Aouda did not quite know what to make of him, though Passepartout had given her some hints of his master’s eccentricity, and made her smile by telling her of the wager which was sending him round the world."
     },
     {
       "date": null,
@@ -257,7 +259,8 @@
         "jametsee-jeejeebhoy"
       ],
       "text": "Aouda hopes to join her cousin Jeejeeh at Hong Kong",
-      "weight": 2
+      "weight": 2,
+      "quote": "Aouda was a relative of this great man, and it was his cousin, Jeejeeh, whom she hoped to join at Hong Kong."
     },
     {
       "date": null,
@@ -269,7 +272,8 @@
         "fix"
       ],
       "text": "Steamer passes the Andaman Islands toward the Straits of Malacca",
-      "weight": 1
+      "weight": 1,
+      "quote": "The varied landscape afforded by the Andaman Islands was soon passed, however, and the “Rangoon” rapidly approached the Straits of Malacca, which gave access to the China seas."
     },
     {
       "date": null,
@@ -278,7 +282,8 @@
         "fix"
       ],
       "text": "Hidden Fix plans to stop Fogg at Hong Kong, suspecting an elopement",
-      "weight": 3
+      "weight": 3,
+      "quote": "He asked himself whether there had not been a wicked elopement; and this idea so impressed itself upon his mind that he determined to make use of the supposed intrigue."
     },
     {
       "date": "10-30",
@@ -288,7 +293,8 @@
         "passepartout"
       ],
       "text": "Fix feigns surprise and reveals himself to Passepartout",
-      "weight": 3
+      "weight": 3,
+      "quote": "The detective rushed forward with every appearance of extreme surprise, and exclaimed, “You here, on the ‘Rangoon’?"
     },
     {
       "date": "10-30",
@@ -298,7 +304,8 @@
         "passepartout"
       ],
       "text": "Passepartout recounts adventures; Fix learns Aouda goes to a relative",
-      "weight": 2
+      "weight": 2,
+      "quote": "Not at all. We are simply going to place her under the protection of one of her relatives, a rich merchant at Hong Kong."
     }
   ],
   "states": [],

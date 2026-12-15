@@ -188,7 +188,8 @@
         "passepartout"
       ],
       "text": "Mongolia passengers land at Bombay; train for Calcutta leaves at eight",
-      "weight": 2
+      "weight": 2,
+      "quote": "The passengers of the “Mongolia” went ashore at half-past four p.m.; at exactly eight the train would start for Calcutta."
     },
     {
       "date": "10-20",
@@ -197,7 +198,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg suspects his 'native rabbit' dinner is cat and rebukes the landlord",
-      "weight": 1
+      "weight": 1,
+      "quote": "And this rabbit did not mew when he was killed?"
     },
     {
       "date": "10-20",
@@ -206,7 +208,8 @@
         "fix"
       ],
       "text": "No warrant has arrived; Bombay police director refuses Fix an arrest order",
-      "weight": 2
+      "weight": 2,
+      "quote": "Fix was sorely disappointed, and tried to obtain an order of arrest from the director of the Bombay police. This the director refused, as the matter concerned the London office, which alone could legally deliver the warrant."
     },
     {
       "date": "10-20",
@@ -215,7 +218,8 @@
         "passepartout"
       ],
       "text": "Passepartout wanders through a Parsee festival carnival",
-      "weight": 1
+      "weight": 1,
+      "quote": "It happened to be the day of a Parsee festival."
     },
     {
       "date": "10-20",
@@ -225,7 +229,8 @@
         "pagoda-priests"
       ],
       "text": "Passepartout enters pagoda shod; priests beat him and take his shoes",
-      "weight": 3
+      "weight": 3,
+      "quote": "He looked up to behold three enraged priests, who forthwith fell upon him; tore off his shoes, and began to beat him with loud, savage exclamations."
     },
     {
       "date": "10-20",
@@ -236,7 +241,8 @@
         "fix"
       ],
       "text": "Shoeless Passepartout reaches station; Fix overhears his story",
-      "weight": 2
+      "weight": 2,
+      "quote": "Passepartout did not observe the detective, who stood in an obscure corner; but Fix heard him relate his adventures in a few words to Mr. Fogg."
     },
     {
       "date": "10-20",
@@ -247,7 +253,8 @@
         "passepartout"
       ],
       "text": "Fogg and Passepartout leave by train; Fix stays, planning an arrest",
-      "weight": 3
+      "weight": 3,
+      "quote": "No, I’ll stay,” muttered he. “An offence has been committed on Indian soil. I’ve got my man."
     }
   ],
   "states": [],

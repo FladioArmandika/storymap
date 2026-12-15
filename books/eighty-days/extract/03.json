@@ -191,7 +191,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg walks to the Reform Club and follows his usual routine",
-      "weight": 1
+      "weight": 1,
+      "quote": "He repaired at once to the dining-room, the nine windows of which open upon a tasteful garden, where the trees were already gilded with an autumn colouring; and took his place at the habitual table, the cover of which had already been laid for him."
     },
     {
       "date": "09-29",
@@ -200,7 +201,8 @@
         "bank-robber"
       ],
       "text": "Gentleman thief steals £55,000 in banknotes from the Bank",
-      "weight": 3
+      "weight": 3,
+      "quote": "A package of banknotes, to the value of fifty-five thousand pounds, had been taken from the principal cashier’s table, that functionary being at the moment engaged in registering the receipt of three shillings and sixpence."
     },
     {
       "date": "10-02",
@@ -212,7 +214,8 @@
         "thomas-flanagan"
       ],
       "text": "Whist players debate whether the robber can escape",
-      "weight": 2
+      "weight": 2,
+      "quote": "I maintain,” said Stuart, “that the chances are in favour of the thief, who must be a shrewd fellow."
     },
     {
       "date": "10-02",
@@ -223,7 +226,8 @@
         "andrew-stuart"
       ],
       "text": "Sullivan reads the Telegraph's eighty-day route round the world",
-      "weight": 2
+      "weight": 2,
+      "quote": "That is true, gentlemen,” added John Sullivan. “Only eighty days, now that the section between Rothal and Allahabad, on the Great Indian Peninsula Railway, has been opened."
     },
     {
       "date": "10-02",
@@ -237,7 +241,8 @@
         "gauthier-ralph"
       ],
       "text": "Fogg bets £20,000 he will circle the world in eighty days",
-      "weight": 3
+      "weight": 3,
+      "quote": "I will bet twenty thousand pounds against anyone who wishes that I will make the tour of the world in eighty days or less; in nineteen hundred and twenty hours, or a hundred and fifteen thousand two hundred minutes."
     },
     {
       "date": "10-02",
@@ -246,7 +251,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg will take the 8:45 Dover train; due back 21 December",
-      "weight": 3
+      "weight": 3,
+      "quote": "Good,” said Mr. Fogg. “The train leaves for Dover at a quarter before nine. I will take it."
     },
     {
       "date": "10-02",
@@ -258,7 +264,8 @@
         "thomas-flanagan"
       ],
       "text": "Fogg calmly continues the whist game",
-      "weight": 1
+      "weight": 1,
+      "quote": "I am quite ready now,” was his tranquil response. “Diamonds are trumps: be so good as to play, gentlemen."
     }
   ],
   "states": [],

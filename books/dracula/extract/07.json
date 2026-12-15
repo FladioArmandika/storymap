@@ -389,7 +389,8 @@
         "demeter-mate"
       ],
       "text": "The Demeter sails from Varna with silver sand and boxes of earth",
-      "weight": 2
+      "weight": 2,
+      "quote": "On 6 July we finished taking in cargo, silver sand and boxes of earth. At noon set sail."
     },
     {
       "date": "07-17",
@@ -400,7 +401,8 @@
         "demeter-stowaway"
       ],
       "text": "A sailor sees a tall, thin stranger aboard; a full search finds nobody",
-      "weight": 2
+      "weight": 2,
+      "quote": "he saw a tall, thin man, who was not like any of the crew, come up the companion-way, and go along the deck forward, and disappear."
     },
     {
       "date": "07-24",
@@ -410,7 +412,8 @@
         "captain-of-demeter"
       ],
       "text": "A second sailor vanishes after his watch; crew panic as losses continue",
-      "weight": 2
+      "weight": 2,
+      "quote": "Like the first, he came off his watch and was not seen again. Men all in a panic of fear; sent a round robin, asking to have double watch, as they fear to be alone."
     },
     {
       "date": "08-03",
@@ -421,7 +424,8 @@
         "demeter-stowaway"
       ],
       "text": "The mate hunts “It” among the boxes, then leaps into the sea",
-      "weight": 2
+      "weight": 2,
+      "quote": "Before I could say a word, or move forward to seize him, he sprang on the bulwark and deliberately threw himself into the sea."
     },
     {
       "date": "08-04",
@@ -431,7 +435,8 @@
         "demeter-stowaway"
       ],
       "text": "Alone, the captain ties his hands to the wheel with a crucifix",
-      "weight": 2
+      "weight": 2,
+      "quote": "I shall tie my hands to the wheel when my strength begins to fail, and along with them I shall tie that which He—It!—dare not touch"
     },
     {
       "date": "08-08",
@@ -441,7 +446,8 @@
         "demeter-stowaway"
       ],
       "text": "Storm drives the Demeter into Whitby, dead captain lashed to the wheel",
-      "weight": 3
+      "weight": 3,
+      "quote": "The searchlight followed her, and a shudder ran through all who saw her, for lashed to the helm was a corpse, with drooping head, which swung horribly to and fro at each motion of the ship."
     },
     {
       "date": "08-08",
@@ -450,7 +456,8 @@
         "whitby-dog"
       ],
       "text": "An immense dog leaps ashore and vanishes toward the churchyard cliff",
-      "weight": 3
+      "weight": 3,
+      "quote": "the very instant the shore was touched, an immense dog sprang up on deck from below, as if shot up by the concussion, and running forward, jumped from the bow on the sand."
     },
     {
       "date": "08-09",
@@ -459,7 +466,8 @@
         "billington"
       ],
       "text": "Billington claims the boxes of earth; a mastiff is found savagely killed",
-      "weight": 2
+      "weight": 2,
+      "quote": "It had been fighting, and manifestly had had a savage opponent, for its throat was torn away, and its belly was slit open as if with a savage claw."
     },
     {
       "date": "08-10",
@@ -470,7 +478,8 @@
         "lucy-westenra"
       ],
       "text": "Mr. Swales found dead on their seat, neck broken, face full of horror",
-      "weight": 3
+      "weight": 3,
+      "quote": "There is an additional cause in that poor old Mr. Swales was found dead this morning on our seat, his neck being broken."
     },
     {
       "date": "08-10",
@@ -481,7 +490,8 @@
         "captain-of-demeter"
       ],
       "text": "At the captain's funeral, a dog cowers in terror on the suicide's tombstone",
-      "weight": 1
+      "weight": 1,
+      "quote": "The moment it touched the stone the poor thing became quiet and fell all into a tremble."
     }
   ],
   "states": [

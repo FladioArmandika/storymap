@@ -1,102 +1,348 @@
 {
   "chapter": 14,
   "title": "Mina Harker's Journal",
-  "narrators": ["mina-murray", "abraham-van-helsing", "jonathan-harker", "john-seward"],
+  "narrators": [
+    "mina-murray",
+    "abraham-van-helsing",
+    "jonathan-harker",
+    "john-seward"
+  ],
   "dateStart": "09-23",
   "dateEnd": "09-26",
   "summary": "Van Helsing visits Mina, confirms Jonathan's journal is true, and joins the Harkers; he then tells Seward the Hampstead wounds were Lucy's.",
   "characters": [
-    { "id": "mina-murray", "name": "Mina Harker",
-      "aliases": ["Mina", "Mrs. Harker", "Madam Mina", "Wilhelmina Harker", "Miss Mina Murray", "Mina Murray"],
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mina",
+        "Mrs. Harker",
+        "Madam Mina",
+        "Wilhelmina Harker",
+        "Miss Mina Murray",
+        "Mina Murray"
+      ],
       "blurb": "Types up the journals; gives Van Helsing Jonathan's diary",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["Van Helsing", "Dr. Van Helsing", "Abraham Van Helsing", "the Professor", "the doctor"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Dr. Van Helsing",
+        "Abraham Van Helsing",
+        "the Professor",
+        "the doctor"
+      ],
       "blurb": "Confirms Jonathan's diary is true; suspects Lucy harms children",
-      "onPage": true },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Jonathan", "Mr. Jonathan", "husband Jonathan", "my husband"],
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan",
+        "Mr. Jonathan",
+        "husband Jonathan",
+        "my husband"
+      ],
       "blurb": "Restored by Van Helsing's word; vows to help hunt the Count",
-      "onPage": true },
-    { "id": "john-seward", "name": "John Seward",
-      "aliases": ["friend John", "my favourite pupil"],
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "John Seward",
+      "aliases": [
+        "friend John",
+        "my favourite pupil"
+      ],
       "blurb": "Reopens his diary; Van Helsing urges him to believe",
-      "onPage": true },
-    { "id": "dracula", "name": "Count Dracula",
-      "aliases": ["the Count", "That fearful Count", "that man, that monster"],
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "That fearful Count",
+        "that man, that monster"
+      ],
       "blurb": "Jonathan now knows the Count reached London",
-      "onPage": false },
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Lucy", "Miss Lucy", "poor Lucy", "that poor lily girl", "Lucy Westenra"],
+      "onPage": false
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "Miss Lucy",
+        "poor Lucy",
+        "that poor lily girl",
+        "Lucy Westenra"
+      ],
       "blurb": "Van Helsing says she made the Hampstead children's wounds",
-      "onPage": false },
-    { "id": "arthur-holmwood", "name": "Arthur Holmwood",
-      "aliases": ["Lord Godalming", "Arthur"],
+      "onPage": false
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Arthur Holmwood",
+      "aliases": [
+        "Lord Godalming",
+        "Arthur"
+      ],
       "blurb": "Bearing up at home with Quincey",
-      "onPage": false },
-    { "id": "quincey-morris", "name": "Quincey Morris",
-      "aliases": ["Quincey Morris"],
+      "onPage": false
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Quincey Morris"
+      ],
       "blurb": "Staying with Arthur, cheering him",
-      "onPage": false },
-    { "id": "renfield", "name": "Renfield",
-      "aliases": ["Renfield"],
+      "onPage": false
+    },
+    {
+      "id": "renfield",
+      "name": "Renfield",
+      "aliases": [
+        "Renfield"
+      ],
       "blurb": "Calm again, collecting flies and now spiders",
-      "onPage": false },
-    { "id": "peter-hawkins", "name": "Peter Hawkins",
-      "aliases": ["Mr. Hawkins"],
+      "onPage": false
+    },
+    {
+      "id": "peter-hawkins",
+      "name": "Peter Hawkins",
+      "aliases": [
+        "Mr. Hawkins"
+      ],
       "blurb": "His death upset Jonathan",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "exeter", "name": "Exeter", "lat": 50.718, "lon": -3.533, "kind": "city" },
-    { "id": "launceston", "name": "Launceston", "lat": 50.637, "lon": -4.360, "kind": "town" },
-    { "id": "seward-asylum", "name": "Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "hampstead-heath", "name": "Hampstead Heath", "lat": 51.560, "lon": -0.163, "kind": "landmark" }
+    {
+      "id": "exeter",
+      "name": "Exeter",
+      "lat": 50.718,
+      "lon": -3.533,
+      "kind": "city"
+    },
+    {
+      "id": "launceston",
+      "name": "Launceston",
+      "lat": 50.637,
+      "lon": -4.36,
+      "kind": "town"
+    },
+    {
+      "id": "seward-asylum",
+      "name": "Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "hampstead-heath",
+      "name": "Hampstead Heath",
+      "lat": 51.56,
+      "lon": -0.163,
+      "kind": "landmark"
+    }
   ],
   "movements": [
-    { "character": "mina-murray", "place": "exeter", "date": "09-23", "order": 1 },
-    { "character": "jonathan-harker", "place": "exeter", "date": "09-23", "order": 2 },
-    { "character": "jonathan-harker", "place": "launceston", "date": "09-25", "order": 3 },
-    { "character": "abraham-van-helsing", "place": "exeter", "date": "09-25", "order": 4 },
-    { "character": "jonathan-harker", "place": "exeter", "date": "09-25", "order": 5 },
-    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "09-26", "order": 6 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "09-26", "order": 7 }
+    {
+      "character": "mina-murray",
+      "place": "exeter",
+      "date": "09-23",
+      "order": 1
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "exeter",
+      "date": "09-23",
+      "order": 2
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "launceston",
+      "date": "09-25",
+      "order": 3
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "exeter",
+      "date": "09-25",
+      "order": 4
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "exeter",
+      "date": "09-25",
+      "order": 5
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "09-26",
+      "order": 6
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "09-26",
+      "order": 7
+    }
   ],
   "relationships": [
-    { "a": "abraham-van-helsing", "b": "mina-murray", "type": "ally",
-      "note": "Pledges to serve her; she trusts him with everything", "status": "new" },
-    { "a": "abraham-van-helsing", "b": "jonathan-harker", "type": "ally",
-      "note": "Friends for life; Jonathan joins against the Count", "status": "new" },
-    { "a": "abraham-van-helsing", "b": "dracula", "type": "enemy",
-      "note": "His great task concerns the Count", "status": "new" },
-    { "a": "jonathan-harker", "b": "dracula", "type": "enemy",
-      "note": "Now sure it was the Count he saw", "status": "changed" },
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "married",
-      "note": "Mina reads his journal to protect him", "status": "ongoing" },
-    { "a": "abraham-van-helsing", "b": "john-seward", "type": "mentor",
-      "note": "'You are my favourite pupil still'", "status": "ongoing" },
-    { "a": "arthur-holmwood", "b": "quincey-morris", "type": "friend",
-      "note": "Quincey keeps Arthur's spirits up", "status": "ongoing" }
+    {
+      "a": "abraham-van-helsing",
+      "b": "mina-murray",
+      "type": "ally",
+      "note": "Pledges to serve her; she trusts him with everything",
+      "status": "new"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "jonathan-harker",
+      "type": "ally",
+      "note": "Friends for life; Jonathan joins against the Count",
+      "status": "new"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "dracula",
+      "type": "enemy",
+      "note": "His great task concerns the Count",
+      "status": "new"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "dracula",
+      "type": "enemy",
+      "note": "Now sure it was the Count he saw",
+      "status": "changed"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "Mina reads his journal to protect him",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "john-seward",
+      "type": "mentor",
+      "note": "'You are my favourite pupil still'",
+      "status": "ongoing"
+    },
+    {
+      "a": "arthur-holmwood",
+      "b": "quincey-morris",
+      "type": "friend",
+      "note": "Quincey keeps Arthur's spirits up",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "09-23", "place": "exeter", "characters": ["mina-murray"],
-      "text": "Mina reads Jonathan's foreign journal and begins typing it out", "weight": 2 },
-    { "date": "09-24", "place": "exeter", "characters": ["abraham-van-helsing", "mina-murray"],
-      "text": "Van Helsing writes asking Mina's help about Lucy", "weight": 1 },
-    { "date": "09-25", "place": "exeter", "characters": ["abraham-van-helsing", "mina-murray"],
-      "text": "Van Helsing visits Mina and reads her typed Whitby diary", "weight": 2 },
-    { "date": "09-25", "place": "exeter", "characters": ["abraham-van-helsing", "mina-murray", "jonathan-harker"],
-      "text": "Van Helsing reads Jonathan's journal and declares it true", "weight": 3 },
-    { "date": "09-26", "place": "exeter", "characters": ["abraham-van-helsing", "jonathan-harker"],
-      "text": "Jonathan meets Van Helsing and pledges to help against the Count", "weight": 3 },
-    { "date": "09-26", "place": "exeter", "characters": ["abraham-van-helsing", "jonathan-harker"],
-      "text": "At the station, Van Helsing reads the Hampstead news: 'So soon!'", "weight": 1 },
-    { "date": "09-26", "place": "seward-asylum", "characters": ["abraham-van-helsing", "john-seward"],
-      "text": "Van Helsing shows Seward the Hampstead report and urges belief", "weight": 2 },
-    { "date": "09-26", "place": "seward-asylum", "characters": ["abraham-van-helsing", "john-seward", "lucy-westenra"],
-      "text": "Van Helsing declares the children's throat wounds were made by Lucy", "weight": 3 }
+    {
+      "date": "09-23",
+      "place": "exeter",
+      "characters": [
+        "mina-murray"
+      ],
+      "text": "Mina reads Jonathan's foreign journal and begins typing it out",
+      "weight": 2,
+      "quote": "I shall be prepared. I shall get my typewriter this very hour and begin transcribing."
+    },
+    {
+      "date": "09-24",
+      "place": "exeter",
+      "characters": [
+        "abraham-van-helsing",
+        "mina-murray"
+      ],
+      "text": "Van Helsing writes asking Mina's help about Lucy",
+      "weight": 1,
+      "quote": "Oh, Madam Mina, by that love, I implore you, help me."
+    },
+    {
+      "date": "09-25",
+      "place": "exeter",
+      "characters": [
+        "abraham-van-helsing",
+        "mina-murray"
+      ],
+      "text": "Van Helsing visits Mina and reads her typed Whitby diary",
+      "weight": 2,
+      "quote": "He bowed and settled himself in a chair with his back to the light, and became absorbed in the papers, whilst I went to see after lunch"
+    },
+    {
+      "date": "09-25",
+      "place": "exeter",
+      "characters": [
+        "abraham-van-helsing",
+        "mina-murray",
+        "jonathan-harker"
+      ],
+      "text": "Van Helsing reads Jonathan's journal and declares it true",
+      "weight": 3,
+      "quote": "I have read your husband’s so wonderful diary. You may sleep without doubt. Strange and terrible as it is, it is true!"
+    },
+    {
+      "date": "09-26",
+      "place": "exeter",
+      "characters": [
+        "abraham-van-helsing",
+        "jonathan-harker"
+      ],
+      "text": "Jonathan meets Van Helsing and pledges to help against the Count",
+      "weight": 3,
+      "quote": "Then I am with you heart and soul. As you go by the 10:30 train, you will not have time to read them; but I shall get the bundle of papers."
+    },
+    {
+      "date": "09-26",
+      "place": "exeter",
+      "characters": [
+        "abraham-van-helsing",
+        "jonathan-harker"
+      ],
+      "text": "At the station, Van Helsing reads the Hampstead news: 'So soon!'",
+      "weight": 1,
+      "quote": "He read something intently, groaning to himself: “Mein Gott! Mein Gott! So soon! so soon!"
+    },
+    {
+      "date": "09-26",
+      "place": "seward-asylum",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "Van Helsing shows Seward the Hampstead report and urges belief",
+      "weight": 2,
+      "quote": "he took it from me and pointed out a paragraph about children being decoyed away at Hampstead."
+    },
+    {
+      "date": "09-26",
+      "place": "seward-asylum",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "lucy-westenra"
+      ],
+      "text": "Van Helsing declares the children's throat wounds were made by Lucy",
+      "weight": 3,
+      "quote": "They were made by Miss Lucy!"
+    }
   ],
   "states": [
-    { "character": "lucy-westenra", "state": "undead", "note": "Van Helsing says she wounded the children" }
+    {
+      "character": "lucy-westenra",
+      "state": "undead",
+      "note": "Van Helsing says she wounded the children"
+    }
   ]
 }

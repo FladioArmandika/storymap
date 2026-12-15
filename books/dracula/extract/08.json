@@ -468,7 +468,8 @@
         "churchyard-figure"
       ],
       "text": "Mina finds sleepwalking Lucy on their seat, a red-eyed figure bent over her",
-      "weight": 3
+      "weight": 3,
+      "quote": "There was undoubtedly something, long and black, bending over the half-reclining white figure. I called in fright, “Lucy! Lucy!” and something raised a head, and from where I was I could see a white face and red, gleaming eyes."
     },
     {
       "date": "08-11",
@@ -478,7 +479,8 @@
         "mina-murray"
       ],
       "text": "Two tiny red punctures on Lucy's throat; Mina blames her safety-pin",
-      "weight": 2
+      "weight": 2,
+      "quote": "I must have pinched up a piece of loose skin and have transfixed it, for there are two little red points like pin-pricks, and on the band of her nightdress was a drop of blood."
     },
     {
       "date": "08-12",
@@ -488,7 +490,8 @@
         "jonathan-harker"
       ],
       "text": "Sister Agatha writes that Jonathan lies in hospital with brain fever",
-      "weight": 3
+      "weight": 3,
+      "quote": "He has been under our care for nearly six weeks, suffering from a violent brain fever."
     },
     {
       "date": "08-14",
@@ -499,7 +502,8 @@
         "mina-murray"
       ],
       "text": "Lucy sleeps at the open window, a large bird-like shape beside her",
-      "weight": 2
+      "weight": 2,
+      "quote": "She was fast asleep, and by her, seated on the window-sill, was something that looked like a good-sized bird."
     },
     {
       "date": "08-15",
@@ -509,7 +513,8 @@
         "mina-murray"
       ],
       "text": "Mrs. Westenra secretly tells Mina her failing heart will soon kill her",
-      "weight": 2
+      "weight": 2,
+      "quote": "She has not told Lucy, and made me promise secrecy; her doctor told her that within a few months, at most, she must die, for her heart is weakening."
     },
     {
       "date": "08-17",
@@ -519,7 +524,8 @@
         "mina-murray"
       ],
       "text": "Lucy fades daily; the throat wounds stay open and grow larger",
-      "weight": 2
+      "weight": 2,
+      "quote": "They are still open, and, if anything, larger than before, and the edges of them are faintly white."
     },
     {
       "date": "08-19",
@@ -530,7 +536,8 @@
         "jonathan-harker"
       ],
       "text": "News of Jonathan reaches Mina; she prepares to go to him",
-      "weight": 2
+      "weight": 2,
+      "quote": "I am to leave in the morning and go over to Jonathan, and to help to nurse him if necessary, and to bring him home."
     },
     {
       "date": "08-19",
@@ -540,7 +547,8 @@
         "john-seward"
       ],
       "text": "Renfield turns haughty, declaring “the Master is at hand”",
-      "weight": 2
+      "weight": 2,
+      "quote": "I don’t want to talk to you: you don’t count now; the Master is at hand."
     },
     {
       "date": "08-19",
@@ -550,7 +558,8 @@
         "john-seward"
       ],
       "text": "Renfield escapes to Carfax's chapel door, pledging himself to his Master",
-      "weight": 3
+      "weight": 3,
+      "quote": "On the far side of the house I found him pressed close against the old ironbound oak door of the chapel."
     },
     {
       "date": "08-21",
@@ -559,7 +568,8 @@
         "billington"
       ],
       "text": "Carter, Paterson confirm fifty boxes of earth delivered to Carfax's chapel",
-      "weight": 3
+      "weight": 3,
+      "quote": "Goods are delivered in exact accordance with instructions, and keys left in parcel in main hall, as directed."
     }
   ],
   "states": [

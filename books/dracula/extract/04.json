@@ -1,86 +1,281 @@
 {
   "chapter": 4,
   "title": "Jonathan Harker's Journal (continued)",
-  "narrators": ["jonathan-harker"],
+  "narrators": [
+    "jonathan-harker"
+  ],
   "dateStart": "05-16",
   "dateEnd": "06-30",
   "summary": "Jonathan's letters are betrayed, wolves kill a grieving mother, he finds the Count in an earth box, and is left alone with the women.",
   "characters": [
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["my friend", "my dear young friend"],
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "my friend",
+        "my dear young friend"
+      ],
       "blurb": "Abandoned in the castle; resolves to escape down the precipice",
-      "onPage": true },
-    { "id": "dracula", "name": "Count Dracula",
-      "aliases": ["the Count", "Count Dracula", "the monster"],
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "Count Dracula",
+        "the monster"
+      ],
       "blurb": "Sleeps in an earth box by day; blood makes him look younger",
-      "onPage": true },
-    { "id": "the-three-women", "name": "The three women",
-      "aliases": ["those awful women", "three ghostly women", "weird sisters", "the three terrible women"],
+      "onPage": true
+    },
+    {
+      "id": "the-three-women",
+      "name": "The three women",
+      "aliases": [
+        "those awful women",
+        "three ghostly women",
+        "weird sisters",
+        "the three terrible women"
+      ],
       "blurb": "Phantom women promised Jonathan once the Count is done",
-      "onPage": true },
-    { "id": "szgany", "name": "The Szgany",
-      "aliases": ["Szgany", "gipsies", "the hetman"],
+      "onPage": true
+    },
+    {
+      "id": "szgany",
+      "name": "The Szgany",
+      "aliases": [
+        "Szgany",
+        "gipsies",
+        "the hetman"
+      ],
       "blurb": "Gipsy band encamped at the castle, serving the Count",
-      "onPage": true },
-    { "id": "slovaks", "name": "The Slovaks",
-      "aliases": ["Slovaks"],
+      "onPage": true
+    },
+    {
+      "id": "slovaks",
+      "name": "The Slovaks",
+      "aliases": [
+        "Slovaks"
+      ],
       "blurb": "Wagoners who bring great empty boxes to the castle",
-      "onPage": true },
-    { "id": "peasant-mother", "name": "Grieving mother",
-      "aliases": ["a woman with dishevelled hair"],
+      "onPage": true
+    },
+    {
+      "id": "peasant-mother",
+      "name": "Grieving mother",
+      "aliases": [
+        "a woman with dishevelled hair"
+      ],
       "blurb": "Village woman begging for her child; killed by the Count's wolves",
-      "onPage": true },
-    { "id": "peter-hawkins", "name": "Peter Hawkins",
-      "aliases": ["Mr. Hawkins", "Peter Hawkins"],
+      "onPage": true
+    },
+    {
+      "id": "peter-hawkins",
+      "name": "Peter Hawkins",
+      "aliases": [
+        "Mr. Hawkins",
+        "Peter Hawkins"
+      ],
       "blurb": "Jonathan's employer; the Count forwards Jonathan's letter to him",
-      "onPage": false },
-    { "id": "mina-murray", "name": "Mina",
-      "aliases": ["Mina"],
+      "onPage": false
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina",
+      "aliases": [
+        "Mina"
+      ],
       "blurb": "Jonathan's shorthand letter to her is burned by the Count",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "castle-dracula", "name": "Castle Dracula", "lat": 47.30, "lon": 25.10, "kind": "building" }
+    {
+      "id": "castle-dracula",
+      "name": "Castle Dracula",
+      "lat": 47.3,
+      "lon": 25.1,
+      "kind": "building"
+    }
   ],
   "movements": [
-    { "character": "jonathan-harker", "place": "castle-dracula", "date": "05-16", "order": 1 },
-    { "character": "dracula", "place": "castle-dracula", "date": "05-19", "order": 2 },
-    { "character": "szgany", "place": "castle-dracula", "date": "05-28", "order": 3 },
-    { "character": "slovaks", "place": "castle-dracula", "date": "06-17", "order": 4 },
-    { "character": "the-three-women", "place": "castle-dracula", "date": "06-24", "order": 5 },
-    { "character": "peasant-mother", "place": "castle-dracula", "date": "06-24", "order": 6 }
+    {
+      "character": "jonathan-harker",
+      "place": "castle-dracula",
+      "date": "05-16",
+      "order": 1
+    },
+    {
+      "character": "dracula",
+      "place": "castle-dracula",
+      "date": "05-19",
+      "order": 2
+    },
+    {
+      "character": "szgany",
+      "place": "castle-dracula",
+      "date": "05-28",
+      "order": 3
+    },
+    {
+      "character": "slovaks",
+      "place": "castle-dracula",
+      "date": "06-17",
+      "order": 4
+    },
+    {
+      "character": "the-three-women",
+      "place": "castle-dracula",
+      "date": "06-24",
+      "order": 5
+    },
+    {
+      "character": "peasant-mother",
+      "place": "castle-dracula",
+      "date": "06-24",
+      "order": 6
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "dracula", "type": "prey",
-      "note": "Count plots his death; Jonathan strikes him with a shovel", "status": "ongoing" },
-    { "a": "jonathan-harker", "b": "the-three-women", "type": "prey",
-      "note": "Count tells them: 'To-morrow night is yours!'", "status": "ongoing" },
-    { "a": "szgany", "b": "dracula", "type": "servant",
-      "note": "Gipsies serve the Count and betray Jonathan's letters", "status": "new" },
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "friend",
-      "note": "His last written words are for Mina", "status": "ongoing" }
+    {
+      "a": "jonathan-harker",
+      "b": "dracula",
+      "type": "prey",
+      "note": "Count plots his death; Jonathan strikes him with a shovel",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "the-three-women",
+      "type": "prey",
+      "note": "Count tells them: 'To-morrow night is yours!'",
+      "status": "ongoing"
+    },
+    {
+      "a": "szgany",
+      "b": "dracula",
+      "type": "servant",
+      "note": "Gipsies serve the Count and betray Jonathan's letters",
+      "status": "new"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "friend",
+      "note": "His last written words are for Mina",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "05-19", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "The Count makes Jonathan write letters post-dated June 12, 19 and 29", "weight": 3 },
-    { "date": "05-28", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula", "szgany"],
-      "text": "Szgany hand Jonathan's secret letters to the Count, who burns the shorthand one", "weight": 2 },
-    { "date": "06-17", "place": "castle-dracula", "characters": ["slovaks", "szgany"],
-      "text": "Slovaks deliver great empty wooden boxes into the castle courtyard", "weight": 2 },
-    { "date": "06-24", "place": "castle-dracula", "characters": ["dracula", "jonathan-harker"],
-      "text": "The Count climbs out wearing Jonathan's stolen travelling clothes", "weight": 2 },
-    { "date": "06-24", "place": "castle-dracula", "characters": ["dracula", "peasant-mother"],
-      "text": "Wolves summoned by the Count kill a mother pleading for her child", "weight": 3 },
-    { "date": "06-25", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "Jonathan scales the wall and finds the Count lying in an earth-filled box", "weight": 3 },
-    { "date": "06-29", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula", "the-three-women"],
-      "text": "Count opens the door onto wolves, then promises Jonathan to the women", "weight": 2 },
-    { "date": "06-30", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "Jonathan strikes the blood-gorged, younger-looking Count with a shovel, gashing his forehead", "weight": 3 },
-    { "date": "06-30", "place": "castle-dracula", "characters": ["jonathan-harker", "szgany", "slovaks"],
-      "text": "Szgany and Slovaks cart off the nailed boxes; Jonathan is left alone", "weight": 3 }
+    {
+      "date": "05-19",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "The Count makes Jonathan write letters post-dated June 12, 19 and 29",
+      "weight": 3,
+      "quote": "The first should be June 12, the second June 19, and the third June 29."
+    },
+    {
+      "date": "05-28",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula",
+        "szgany"
+      ],
+      "text": "Szgany hand Jonathan's secret letters to the Count, who burns the shorthand one",
+      "weight": 2,
+      "quote": "And he calmly held letter and envelope in the flame of the lamp till they were consumed."
+    },
+    {
+      "date": "06-17",
+      "place": "castle-dracula",
+      "characters": [
+        "slovaks",
+        "szgany"
+      ],
+      "text": "Slovaks deliver great empty wooden boxes into the castle courtyard",
+      "weight": 2,
+      "quote": "The leiter-wagons contained great, square boxes, with handles of thick rope; these were evidently empty by the ease with which the Slovaks handled them, and by their resonance as they were roughly moved."
+    },
+    {
+      "date": "06-24",
+      "place": "castle-dracula",
+      "characters": [
+        "dracula",
+        "jonathan-harker"
+      ],
+      "text": "The Count climbs out wearing Jonathan's stolen travelling clothes",
+      "weight": 2,
+      "quote": "It was a new shock to me to find that he had on the suit of clothes which I had worn whilst travelling here"
+    },
+    {
+      "date": "06-24",
+      "place": "castle-dracula",
+      "characters": [
+        "dracula",
+        "peasant-mother"
+      ],
+      "text": "Wolves summoned by the Count kill a mother pleading for her child",
+      "weight": 3,
+      "quote": "There was no cry from the woman, and the howling of the wolves was but short. Before long they streamed away singly, licking their lips."
+    },
+    {
+      "date": "06-25",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Jonathan scales the wall and finds the Count lying in an earth-filled box",
+      "weight": 3,
+      "quote": "There, in one of the great boxes, of which there were fifty in all, on a pile of newly dug earth, lay the Count!"
+    },
+    {
+      "date": "06-29",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula",
+        "the-three-women"
+      ],
+      "text": "Count opens the door onto wolves, then promises Jonathan to the women",
+      "weight": 2,
+      "quote": "Back, back, to your own place! Your time is not yet come. Wait! Have patience! To-night is mine. To-morrow night is yours!"
+    },
+    {
+      "date": "06-30",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Jonathan strikes the blood-gorged, younger-looking Count with a shovel, gashing his forehead",
+      "weight": 3,
+      "quote": "The sight seemed to paralyse me, and the shovel turned in my hand and glanced from the face, merely making a deep gash above the forehead."
+    },
+    {
+      "date": "06-30",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "szgany",
+        "slovaks"
+      ],
+      "text": "Szgany and Slovaks cart off the nailed boxes; Jonathan is left alone",
+      "weight": 3,
+      "quote": "I am alone in the castle with those awful women."
+    }
   ],
   "states": [
-    { "character": "peasant-mother", "state": "dead", "note": "Killed by wolves the Count summoned" }
+    {
+      "character": "peasant-mother",
+      "state": "dead",
+      "note": "Killed by wolves the Count summoned"
+    }
   ]
 }

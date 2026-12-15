@@ -1,106 +1,427 @@
 {
   "chapter": 25,
   "title": "Dr. Seward's Diary",
-  "narrators": ["john-seward", "jonathan-harker"],
+  "narrators": [
+    "john-seward",
+    "jonathan-harker"
+  ],
   "dateStart": "10-11",
   "dateEnd": "10-28",
   "summary": "The men swear to kill Mina if she turns; they wait at Varna, but the Count's ship slips past to Galatz.",
   "characters": [
-    { "id": "mina-murray", "name": "Mina Harker",
-      "aliases": ["Mrs. Harker", "Madam Mina", "Mina", "my wife", "Wonderful woman"],
+    {
+      "id": "mina-murray",
+      "name": "Mina Harker",
+      "aliases": [
+        "Mrs. Harker",
+        "Madam Mina",
+        "Mina",
+        "my wife",
+        "Wonderful woman"
+      ],
       "blurb": "Makes the men vow to kill her if she turns",
-      "onPage": true },
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["Jonathan Harker", "Jonathan", "Harker", "her husband", "my husband"],
+      "onPage": true
+    },
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "Jonathan Harker",
+        "Jonathan",
+        "Harker",
+        "her husband",
+        "my husband"
+      ],
       "blurb": "Reads the Burial Service over Mina; carries a Kukri knife",
-      "onPage": true },
-    { "id": "abraham-van-helsing", "name": "Abraham Van Helsing",
-      "aliases": ["Van Helsing", "Dr. Van Helsing", "the Professor"],
+      "onPage": true
+    },
+    {
+      "id": "abraham-van-helsing",
+      "name": "Abraham Van Helsing",
+      "aliases": [
+        "Van Helsing",
+        "Dr. Van Helsing",
+        "the Professor"
+      ],
       "blurb": "Hypnotises Mina at sunrise and sunset to track the Count",
-      "onPage": true },
-    { "id": "john-seward", "name": "Dr. John Seward",
-      "aliases": ["Seward", "Friend John", "John"],
+      "onPage": true
+    },
+    {
+      "id": "john-seward",
+      "name": "Dr. John Seward",
+      "aliases": [
+        "Seward",
+        "Friend John",
+        "John"
+      ],
       "blurb": "Records events; secretly watches Mina with Van Helsing",
-      "onPage": true },
-    { "id": "arthur-holmwood", "name": "Lord Godalming",
-      "aliases": ["Lord Godalming", "Godalming", "Art", "friend Arthur"],
+      "onPage": true
+    },
+    {
+      "id": "arthur-holmwood",
+      "name": "Lord Godalming",
+      "aliases": [
+        "Lord Godalming",
+        "Godalming",
+        "Art",
+        "friend Arthur"
+      ],
       "blurb": "Receives daily Lloyd's telegrams on the Czarina Catherine",
-      "onPage": true },
-    { "id": "quincey-morris", "name": "Quincey Morris",
-      "aliases": ["Quincey", "Quincey Morris", "Morris", "Mr. Morris", "Morris Quincey"],
+      "onPage": true
+    },
+    {
+      "id": "quincey-morris",
+      "name": "Quincey Morris",
+      "aliases": [
+        "Quincey",
+        "Quincey Morris",
+        "Morris",
+        "Mr. Morris",
+        "Morris Quincey"
+      ],
       "blurb": "First to swear he will kill Mina if she turns",
-      "onPage": true },
-    { "id": "dracula", "name": "Count Dracula",
-      "aliases": ["the Count", "this criminal of ours", "the evil-doer"],
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "this criminal of ours",
+        "the evil-doer"
+      ],
       "blurb": "Fleeing home by ship; used Mina's mind, then cut her off",
-      "onPage": false },
-    { "id": "lucy-westenra", "name": "Lucy Westenra",
-      "aliases": ["Lucy", "poor Lucy"],
+      "onPage": false
+    },
+    {
+      "id": "lucy-westenra",
+      "name": "Lucy Westenra",
+      "aliases": [
+        "Lucy",
+        "poor Lucy"
+      ],
       "blurb": "Mina's late friend, set free by the hunters",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "seward-asylum", "name": "Dr. Seward's Asylum", "lat": 51.486, "lon": 0.236, "kind": "building" },
-    { "id": "london", "name": "London", "lat": 51.507, "lon": -0.128, "kind": "city" },
-    { "id": "paris", "name": "Paris", "lat": 48.857, "lon": 2.352, "kind": "city" },
-    { "id": "varna", "name": "Varna", "lat": 43.214, "lon": 27.914, "kind": "city" },
-    { "id": "dardanelles", "name": "Dardanelles", "lat": 40.20, "lon": 26.40, "kind": "landmark" },
-    { "id": "galatz", "name": "Galatz", "lat": 45.435, "lon": 28.008, "kind": "city" },
-    { "id": "czarina-catherine", "name": "Czarina Catherine", "lat": 45.435, "lon": 28.008, "kind": "ship" }
+    {
+      "id": "seward-asylum",
+      "name": "Dr. Seward's Asylum",
+      "lat": 51.486,
+      "lon": 0.236,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.857,
+      "lon": 2.352,
+      "kind": "city"
+    },
+    {
+      "id": "varna",
+      "name": "Varna",
+      "lat": 43.214,
+      "lon": 27.914,
+      "kind": "city"
+    },
+    {
+      "id": "dardanelles",
+      "name": "Dardanelles",
+      "lat": 40.2,
+      "lon": 26.4,
+      "kind": "landmark"
+    },
+    {
+      "id": "galatz",
+      "name": "Galatz",
+      "lat": 45.435,
+      "lon": 28.008,
+      "kind": "city"
+    },
+    {
+      "id": "czarina-catherine",
+      "name": "Czarina Catherine",
+      "lat": 45.435,
+      "lon": 28.008,
+      "kind": "ship"
+    }
   ],
   "movements": [
-    { "character": "mina-murray", "place": "seward-asylum", "date": "10-11", "order": 1 },
-    { "character": "jonathan-harker", "place": "seward-asylum", "date": "10-11", "order": 2 },
-    { "character": "abraham-van-helsing", "place": "seward-asylum", "date": "10-11", "order": 3 },
-    { "character": "john-seward", "place": "seward-asylum", "date": "10-11", "order": 4 },
-    { "character": "arthur-holmwood", "place": "seward-asylum", "date": "10-11", "order": 5 },
-    { "character": "quincey-morris", "place": "seward-asylum", "date": "10-11", "order": 6 },
-    { "character": "mina-murray", "place": "paris", "date": "10-12", "order": 7 },
-    { "character": "jonathan-harker", "place": "paris", "date": "10-12", "order": 8 },
-    { "character": "abraham-van-helsing", "place": "paris", "date": "10-12", "order": 9 },
-    { "character": "john-seward", "place": "paris", "date": "10-12", "order": 10 },
-    { "character": "arthur-holmwood", "place": "paris", "date": "10-12", "order": 11 },
-    { "character": "quincey-morris", "place": "paris", "date": "10-12", "order": 12 },
-    { "character": "mina-murray", "place": "varna", "date": "10-15", "order": 13 },
-    { "character": "jonathan-harker", "place": "varna", "date": "10-15", "order": 14 },
-    { "character": "abraham-van-helsing", "place": "varna", "date": "10-15", "order": 15 },
-    { "character": "john-seward", "place": "varna", "date": "10-15", "order": 16 },
-    { "character": "arthur-holmwood", "place": "varna", "date": "10-15", "order": 17 },
-    { "character": "quincey-morris", "place": "varna", "date": "10-15", "order": 18 },
-    { "character": "dracula", "place": "dardanelles", "date": "10-24", "order": 19 },
-    { "character": "dracula", "place": "czarina-catherine", "date": "10-28", "order": 20 }
+    {
+      "character": "mina-murray",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 1
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 2
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 3
+    },
+    {
+      "character": "john-seward",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 4
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 5
+    },
+    {
+      "character": "quincey-morris",
+      "place": "seward-asylum",
+      "date": "10-11",
+      "order": 6
+    },
+    {
+      "character": "mina-murray",
+      "place": "paris",
+      "date": "10-12",
+      "order": 7
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "paris",
+      "date": "10-12",
+      "order": 8
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "paris",
+      "date": "10-12",
+      "order": 9
+    },
+    {
+      "character": "john-seward",
+      "place": "paris",
+      "date": "10-12",
+      "order": 10
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "paris",
+      "date": "10-12",
+      "order": 11
+    },
+    {
+      "character": "quincey-morris",
+      "place": "paris",
+      "date": "10-12",
+      "order": 12
+    },
+    {
+      "character": "mina-murray",
+      "place": "varna",
+      "date": "10-15",
+      "order": 13
+    },
+    {
+      "character": "jonathan-harker",
+      "place": "varna",
+      "date": "10-15",
+      "order": 14
+    },
+    {
+      "character": "abraham-van-helsing",
+      "place": "varna",
+      "date": "10-15",
+      "order": 15
+    },
+    {
+      "character": "john-seward",
+      "place": "varna",
+      "date": "10-15",
+      "order": 16
+    },
+    {
+      "character": "arthur-holmwood",
+      "place": "varna",
+      "date": "10-15",
+      "order": 17
+    },
+    {
+      "character": "quincey-morris",
+      "place": "varna",
+      "date": "10-15",
+      "order": 18
+    },
+    {
+      "character": "dracula",
+      "place": "dardanelles",
+      "date": "10-24",
+      "order": 19
+    },
+    {
+      "character": "dracula",
+      "place": "czarina-catherine",
+      "date": "10-28",
+      "order": 20
+    }
   ],
   "relationships": [
-    { "a": "quincey-morris", "b": "mina-murray", "type": "friend",
-      "note": "First to swear he will kill her if needed", "status": "changed" },
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "married",
-      "note": "She wants his hand to be the one freeing her", "status": "ongoing" },
-    { "a": "dracula", "b": "mina-murray", "type": "prey",
-      "note": "He used her mind, then cut her off", "status": "changed" },
-    { "a": "abraham-van-helsing", "b": "john-seward", "type": "ally",
-      "note": "Secretly watch Mina's teeth for signs of change", "status": "ongoing" },
-    { "a": "abraham-van-helsing", "b": "dracula", "type": "enemy",
-      "note": "Outwitted at Varna; vows to follow him", "status": "ongoing" }
+    {
+      "a": "quincey-morris",
+      "b": "mina-murray",
+      "type": "friend",
+      "note": "First to swear he will kill her if needed",
+      "status": "changed"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "married",
+      "note": "She wants his hand to be the one freeing her",
+      "status": "ongoing"
+    },
+    {
+      "a": "dracula",
+      "b": "mina-murray",
+      "type": "prey",
+      "note": "He used her mind, then cut her off",
+      "status": "changed"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "john-seward",
+      "type": "ally",
+      "note": "Secretly watch Mina's teeth for signs of change",
+      "status": "ongoing"
+    },
+    {
+      "a": "abraham-van-helsing",
+      "b": "dracula",
+      "type": "enemy",
+      "note": "Outwitted at Varna; vows to follow him",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "10-11", "place": "seward-asylum", "characters": ["mina-murray", "quincey-morris", "abraham-van-helsing", "arthur-holmwood", "john-seward", "jonathan-harker"],
-      "text": "Mina makes every man swear to kill her if she turns", "weight": 3 },
-    { "date": "10-11", "place": "seward-asylum", "characters": ["jonathan-harker", "mina-murray"],
-      "text": "At Mina's request, Jonathan reads the Burial Service over her", "weight": 2 },
-    { "date": "10-15", "place": "varna", "characters": ["jonathan-harker", "mina-murray", "abraham-van-helsing", "john-seward", "arthur-holmwood", "quincey-morris"],
-      "text": "Via Paris and the Orient Express, the party reaches Varna to await the ship", "weight": 2 },
-    { "date": "10-17", "place": "varna", "characters": ["arthur-holmwood"],
-      "text": "Godalming wins permission to open the box when the ship arrives", "weight": 1 },
-    { "date": "10-24", "place": "dardanelles", "characters": ["dracula"],
-      "text": "Lloyd's telegram: Czarina Catherine reported passing the Dardanelles", "weight": 2 },
-    { "date": "10-25", "place": "varna", "characters": ["abraham-van-helsing", "john-seward", "mina-murray"],
-      "text": "Van Helsing and Seward secretly fear Mina's growing lethargy", "weight": 1 },
-    { "date": "10-28", "place": "galatz", "characters": ["dracula"],
-      "text": "The ship bypasses Varna and enters Galatz; the hunters were deceived", "weight": 3 },
-    { "date": "10-28", "place": "varna", "characters": ["abraham-van-helsing", "john-seward", "mina-murray"],
-      "text": "Van Helsing realises the Count used Mina's mind, then cut her off", "weight": 2 },
-    { "date": "10-28", "place": "varna", "characters": ["mina-murray", "abraham-van-helsing", "john-seward"],
-      "text": "Mina reasons the criminal-minded Count is fleeing home, as he once did", "weight": 3 }
+    {
+      "date": "10-11",
+      "place": "seward-asylum",
+      "characters": [
+        "mina-murray",
+        "quincey-morris",
+        "abraham-van-helsing",
+        "arthur-holmwood",
+        "john-seward",
+        "jonathan-harker"
+      ],
+      "text": "Mina makes every man swear to kill her if she turns",
+      "weight": 3,
+      "quote": "You must promise me, one and all—even you, my beloved husband—that, should the time come, you will kill me."
+    },
+    {
+      "date": "10-11",
+      "place": "seward-asylum",
+      "characters": [
+        "jonathan-harker",
+        "mina-murray"
+      ],
+      "text": "At Mina's request, Jonathan reads the Burial Service over her",
+      "weight": 2,
+      "quote": "It would comfort me, my husband!” was all she said; and he began to read when she had got the book ready."
+    },
+    {
+      "date": "10-15",
+      "place": "varna",
+      "characters": [
+        "jonathan-harker",
+        "mina-murray",
+        "abraham-van-helsing",
+        "john-seward",
+        "arthur-holmwood",
+        "quincey-morris"
+      ],
+      "text": "Via Paris and the Orient Express, the party reaches Varna to await the ship",
+      "weight": 2,
+      "quote": "We left Charing Cross on the morning of the 12th, got to Paris the same night, and took the places secured for us in the Orient Express."
+    },
+    {
+      "date": "10-17",
+      "place": "varna",
+      "characters": [
+        "arthur-holmwood"
+      ],
+      "text": "Godalming wins permission to open the box when the ship arrives",
+      "weight": 1,
+      "quote": "Godalming told the shippers that he fancied that the box sent aboard might contain something stolen from a friend of his, and got a half consent that he might open it at his own risk."
+    },
+    {
+      "date": "10-24",
+      "place": "dardanelles",
+      "characters": [
+        "dracula"
+      ],
+      "text": "Lloyd's telegram: Czarina Catherine reported passing the Dardanelles",
+      "weight": 2,
+      "quote": "Czarina Catherine reported this morning from Dardanelles."
+    },
+    {
+      "date": "10-25",
+      "place": "varna",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "mina-murray"
+      ],
+      "text": "Van Helsing and Seward secretly fear Mina's growing lethargy",
+      "weight": 1,
+      "quote": "The lethargy grows upon her, and though she seems strong and well, and is getting back some of her colour, Van Helsing and I are not satisfied."
+    },
+    {
+      "date": "10-28",
+      "place": "galatz",
+      "characters": [
+        "dracula"
+      ],
+      "text": "The ship bypasses Varna and enters Galatz; the hunters were deceived",
+      "weight": 3,
+      "quote": "Czarina Catherine reported entering Galatz at one o’clock to-day."
+    },
+    {
+      "date": "10-28",
+      "place": "varna",
+      "characters": [
+        "abraham-van-helsing",
+        "john-seward",
+        "mina-murray"
+      ],
+      "text": "Van Helsing realises the Count used Mina's mind, then cut her off",
+      "weight": 2,
+      "quote": "In the trance of three days ago the Count sent her his spirit to read her mind; or more like he took her to see him in his earth-box in the ship with water rushing, just as it go free at rise and set of sun."
+    },
+    {
+      "date": "10-28",
+      "place": "varna",
+      "characters": [
+        "mina-murray",
+        "abraham-van-helsing",
+        "john-seward"
+      ],
+      "text": "Mina reasons the criminal-minded Count is fleeing home, as he once did",
+      "weight": 3,
+      "quote": "He was beaten, and when all hope of success was lost, and his existence in danger, he fled back over the sea to his home; just as formerly he had fled back over the Danube from Turkey Land."
+    }
   ],
   "states": []
 }

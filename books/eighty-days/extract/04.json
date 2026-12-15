@@ -208,7 +208,8 @@
         "passepartout"
       ],
       "text": "Fogg returns early and announces a trip round the world",
-      "weight": 3
+      "weight": 3,
+      "quote": "Yes,” returned Phileas Fogg. “We are going round the world."
     },
     {
       "date": "10-02",
@@ -218,7 +219,8 @@
         "passepartout"
       ],
       "text": "Fogg packs £20,000 in notes into the carpet-bag",
-      "weight": 2
+      "weight": 2,
+      "quote": "He took the carpet-bag, opened it, and slipped into it a goodly roll of Bank of England notes, which would pass wherever he might go."
     },
     {
       "date": "10-02",
@@ -228,7 +230,8 @@
         "passepartout"
       ],
       "text": "Fogg gives his twenty guineas' winnings to a beggar-woman",
-      "weight": 2
+      "weight": 2,
+      "quote": "Mr. Fogg took out the twenty guineas he had just won at whist, and handed them to the beggar, saying, “Here, my good woman. I’m glad that I met you;” and passed on."
     },
     {
       "date": "10-02",
@@ -242,7 +245,8 @@
         "thomas-flanagan"
       ],
       "text": "Friends see Fogg off; due back 21 December, 8:45 p.m.",
-      "weight": 3
+      "weight": 3,
+      "quote": "In eighty days; on Saturday, the 21st of December, 1872, at a quarter before nine p.m. Good-bye, gentlemen."
     },
     {
       "date": "10-02",
@@ -252,7 +256,8 @@
         "passepartout"
       ],
       "text": "Train departs; Passepartout realises he left his gas burning",
-      "weight": 1
+      "weight": 1,
+      "quote": "To turn off the gas in my room!"
     }
   ],
   "states": [],

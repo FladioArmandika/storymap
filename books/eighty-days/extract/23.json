@@ -171,7 +171,8 @@
         "passepartout"
       ],
       "text": "Passepartout trades his clothes for Japanese garb and a little silver",
-      "weight": 1
+      "weight": 1,
+      "quote": "The man liked the European costume, and ere long Passepartout issued from his shop accoutred in an old Japanese coat, and a sort of one-sided turban, faded with long use."
     },
     {
       "date": "11-14",
@@ -180,7 +181,8 @@
         "passepartout"
       ],
       "text": "Heading for the docks, he sees a placard for Batulcar's troupe",
-      "weight": 1
+      "weight": 1,
+      "quote": "As he was reflecting in this wise, his eyes fell upon an immense placard which a sort of clown was carrying through the streets."
     },
     {
       "date": "11-14",
@@ -190,7 +192,8 @@
         "william-batulcar"
       ],
       "text": "Batulcar hires Passepartout as a clown bound for the United States",
-      "weight": 2
+      "weight": 2,
+      "quote": "True. Well, if I can’t take you as a servant, I can as a clown."
     },
     {
       "date": "11-14",
@@ -200,7 +203,8 @@
         "long-noses"
       ],
       "text": "Passepartout forms the base of the Long Noses' human pyramid",
-      "weight": 1
+      "weight": 1,
+      "quote": "He went upon the stage, and took his place beside the rest who were to compose the base of the Car of Juggernaut."
     },
     {
       "date": "11-14",
@@ -211,7 +215,8 @@
         "long-noses"
       ],
       "text": "Spotting Fogg in the audience, Passepartout topples the pyramid",
-      "weight": 3
+      "weight": 3,
+      "quote": "It was Passepartout’s fault. Abandoning his position, clearing the footlights without the aid of his wings, and, clambering up to the right-hand gallery, he fell at the feet of one of the spectators, crying, “Ah, my master! my master!"
     },
     {
       "date": "11-14",
@@ -221,7 +226,8 @@
         "william-batulcar"
       ],
       "text": "Fogg pays the furious Batulcar for the damage",
-      "weight": 1
+      "weight": 1,
+      "quote": "He demanded damages for the “breakage” of the pyramid; and Phileas Fogg appeased him by giving him a handful of banknotes."
     },
     {
       "date": "11-14",
@@ -232,7 +238,8 @@
         "passepartout"
       ],
       "text": "The three board the American steamer, Passepartout still in wings and nose",
-      "weight": 3
+      "weight": 3,
+      "quote": "At half-past six, the very hour of departure, Mr. Fogg and Aouda, followed by Passepartout, who in his hurry had retained his wings, and nose six feet long, stepped upon the American steamer."
     }
   ],
   "states": [],

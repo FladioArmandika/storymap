@@ -123,7 +123,8 @@
         "suttee-widow"
       ],
       "text": "Ruined Fogg quietly returns home with Aouda and Passepartout",
-      "weight": 2
+      "weight": 2,
+      "quote": "After leaving the station, Mr. Fogg gave Passepartout instructions to purchase some provisions, and quietly went to his domicile."
     },
     {
       "date": "12-21",
@@ -132,7 +133,8 @@
         "passepartout"
       ],
       "text": "Passepartout turns off gas burner left burning eighty days",
-      "weight": 1
+      "weight": 1,
+      "quote": "First of all, the worthy fellow had gone up to his room, and had extinguished the gas burner, which had been burning for eighty days."
     },
     {
       "date": "12-22",
@@ -142,7 +144,8 @@
         "phileas-fogg"
       ],
       "text": "Passepartout begs blame; Fogg says he blames no one",
-      "weight": 2
+      "weight": 2,
+      "quote": "I blame no one,” returned Phileas Fogg, with perfect calmness. “Go!"
     },
     {
       "date": "12-22",
@@ -151,7 +154,8 @@
         "phileas-fogg"
       ],
       "text": "Fogg skips the Reform Club and settles his affairs",
-      "weight": 1
+      "weight": 1,
+      "quote": "He shut himself up in his room, and busied himself putting his affairs in order."
     },
     {
       "date": "12-22",
@@ -161,7 +165,8 @@
         "suttee-widow"
       ],
       "text": "Aouda proposes marriage; Fogg declares he loves her",
-      "weight": 3
+      "weight": 3,
+      "quote": "When he opened them again, “I love you!” he said, simply. “Yes, by all that is holiest, I love you, and I am entirely yours!"
     },
     {
       "date": "12-22",
@@ -172,7 +177,8 @@
         "samuel-wilson"
       ],
       "text": "Passepartout runs to notify Rev. Samuel Wilson for Monday wedding",
-      "weight": 2
+      "weight": 2,
+      "quote": "Passepartout hurried off as fast as his legs could carry him."
     }
   ],
   "states": [],

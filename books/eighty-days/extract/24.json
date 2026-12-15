@@ -320,7 +320,8 @@
         "fix"
       ],
       "text": "Yokohama steamer picks up the party; Fogg richly rewards Bunsby",
-      "weight": 2
+      "weight": 2,
+      "quote": "Phileas Fogg, after paying the stipulated price of his passage to John Busby, and rewarding that worthy with the additional sum of five hundred and fifty pounds, ascended the steamer with Aouda and Fix"
     },
     {
       "date": "11-14",
@@ -330,7 +331,8 @@
         "passepartout"
       ],
       "text": "Fogg searches Yokohama and finds Passepartout at Batulcar's theatre",
-      "weight": 2
+      "weight": 2,
+      "quote": "Chance, or perhaps a kind of presentiment, at last led him into the Honourable Mr. Batulcar’s theatre."
     },
     {
       "date": "11-14",
@@ -339,7 +341,8 @@
         "fix"
       ],
       "text": "Fix finally gets his warrant, now useless outside British soil",
-      "weight": 3
+      "weight": 3,
+      "quote": "Fix’s disappointment may be imagined when he reflected that the warrant was now useless. Mr. Fogg had left English ground, and it was now necessary to procure his extradition!"
     },
     {
       "date": "11-14",
@@ -351,7 +354,8 @@
         "fix"
       ],
       "text": "Party sails on the General Grant; Fix hides aboard",
-      "weight": 2
+      "weight": 2,
+      "quote": "He quickly concealed himself in his cabin, to avoid an awkward explanation, and hoped—thanks to the number of passengers—to remain unperceived by Mr. Fogg’s servant."
     },
     {
       "date": "11-23",
@@ -360,7 +364,8 @@
         "passepartout"
       ],
       "text": "Ship crosses 180th meridian; Passepartout's watch matches ship's time",
-      "weight": 1
+      "weight": 1,
+      "quote": "Now, on this day, though he had not changed the hands, he found that his watch exactly agreed with the ship’s chronometers."
     },
     {
       "date": null,
@@ -370,7 +375,8 @@
         "fix"
       ],
       "text": "Passepartout spots Fix on deck and gives him a thrashing",
-      "weight": 3
+      "weight": 3,
+      "quote": "On that very day, however, he met Passepartout face to face on the forward deck. The latter, without a word, made a rush for him, grasped him by the throat"
     },
     {
       "date": null,
@@ -380,7 +386,8 @@
         "fix"
       ],
       "text": "Fix confesses his schemes, promises to help Fogg reach England",
-      "weight": 3
+      "weight": 3,
+      "quote": "But hereafter I will do as much to keep obstacles out of his way as I have done up to this time to put them in his path."
     },
     {
       "date": "12-03",
@@ -392,7 +399,8 @@
         "fix"
       ],
       "text": "General Grant reaches San Francisco, neither gaining nor losing a day",
-      "weight": 2
+      "weight": 2,
+      "quote": "Eleven days later, on the 3rd of December, the “General Grant” entered the bay of the Golden Gate, and reached San Francisco."
     }
   ],
   "states": [],

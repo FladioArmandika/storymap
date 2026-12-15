@@ -214,7 +214,8 @@
         "renfield"
       ],
       "text": "Van Helsing trephines the dying Renfield's skull to revive him",
-      "weight": 2
+      "weight": 2,
+      "quote": "Without another word he made the operation. For a few moments the breathing continued to be stertorous."
     },
     {
       "date": "10-03",
@@ -224,7 +225,8 @@
         "dracula"
       ],
       "text": "Renfield confesses he invited the Count in, lured by promised rats",
-      "weight": 3
+      "weight": 3,
+      "quote": "And then a red cloud, like the colour of blood, seemed to close over my eyes; and before I knew what I was doing, I found myself opening the sash and saying to Him: ‘Come in, Lord and Master!’"
     },
     {
       "date": "10-03",
@@ -235,7 +237,8 @@
         "mina-murray"
       ],
       "text": "Renfield fought the Count to save Mina and was hurled down",
-      "weight": 3
+      "weight": 3,
+      "quote": "He slipped through it, and when I tried to cling to Him, He raised me up and flung me down."
     },
     {
       "date": "10-03",
@@ -250,7 +253,8 @@
         "quincey-morris"
       ],
       "text": "The men burst in on the Count forcing Mina to drink his blood",
-      "weight": 3
+      "weight": 3,
+      "quote": "With his left hand he held both Mrs. Harker’s hands, keeping them away with her arms at full tension; his right hand gripped her by the back of the neck, forcing her face down on his bosom."
     },
     {
       "date": "10-03",
@@ -260,7 +264,8 @@
         "abraham-van-helsing"
       ],
       "text": "Repelled by Wafer and crucifixes, the Count vanishes as vapour",
-      "weight": 2
+      "weight": 2,
+      "quote": "The moonlight suddenly failed, as a great black cloud sailed across the sky; and when the gaslight sprang up under Quincey’s match, we saw nothing but a faint vapour."
     },
     {
       "date": "10-03",
@@ -270,7 +275,8 @@
         "arthur-holmwood"
       ],
       "text": "The Count burns the manuscripts and phonograph cylinders in the study",
-      "weight": 2
+      "weight": 2,
+      "quote": "All the manuscript had been burned, and the blue flames were flickering amongst the white ashes; the cylinders of your phonograph too were thrown on the fire, and the wax had helped the flames."
     },
     {
       "date": "10-03",
@@ -280,7 +286,8 @@
         "arthur-holmwood"
       ],
       "text": "Renfield is found dead",
-      "weight": 3
+      "weight": 3,
+      "quote": "except that the poor fellow is dead."
     },
     {
       "date": "10-03",
@@ -290,7 +297,8 @@
         "dracula"
       ],
       "text": "A bat rises from Renfield's window and flies westward",
-      "weight": 1
+      "weight": 1,
+      "quote": "I did not see him; but I saw a bat rise from Renfield’s window, and flap westward."
     },
     {
       "date": "10-03",
@@ -300,7 +308,8 @@
         "dracula"
       ],
       "text": "Mina tells how the Count bound her to come at his call",
-      "weight": 3
+      "weight": 3,
+      "quote": "When my brain says “Come!” to you, you shall cross land or sea to do my bidding; and to that end this!’"
     }
   ],
   "states": [

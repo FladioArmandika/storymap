@@ -1,73 +1,255 @@
 {
   "chapter": 3,
   "title": "Jonathan Harker's Journal (continued)",
-  "narrators": ["jonathan-harker"],
+  "narrators": [
+    "jonathan-harker"
+  ],
   "dateStart": "05-08",
   "dateEnd": "05-16",
   "summary": "Imprisoned Jonathan sees the Count crawl down the castle wall and is nearly bitten by three women, whom the Count drives off.",
   "characters": [
-    { "id": "jonathan-harker", "name": "Jonathan Harker",
-      "aliases": ["my young friend", "my good young friend", "my dear young friend", "young sir"],
+    {
+      "id": "jonathan-harker",
+      "name": "Jonathan Harker",
+      "aliases": [
+        "my young friend",
+        "my good young friend",
+        "my dear young friend",
+        "young sir"
+      ],
       "blurb": "Prisoner at Castle Dracula, nearly fed upon by three women",
-      "onPage": true },
-    { "id": "dracula", "name": "Count Dracula",
-      "aliases": ["the Count", "Count Dracula", "the driver of the coach"],
+      "onPage": true
+    },
+    {
+      "id": "dracula",
+      "name": "Count Dracula",
+      "aliases": [
+        "the Count",
+        "Count Dracula",
+        "the driver of the coach"
+      ],
       "blurb": "Szekely noble who crawls down walls and commands the women",
-      "onPage": true },
-    { "id": "the-three-women", "name": "The three women",
-      "aliases": ["three young women", "the fair girl", "the fair woman", "the women"],
+      "onPage": true
+    },
+    {
+      "id": "the-three-women",
+      "name": "The three women",
+      "aliases": [
+        "three young women",
+        "the fair girl",
+        "the fair woman",
+        "the women"
+      ],
       "blurb": "Three shadowless women who hunger for Jonathan's blood",
-      "onPage": true },
-    { "id": "peter-hawkins", "name": "Peter Hawkins",
-      "aliases": ["Mr. Peter Hawkins", "Mr. Hawkins"],
+      "onPage": true
+    },
+    {
+      "id": "peter-hawkins",
+      "name": "Peter Hawkins",
+      "aliases": [
+        "Mr. Peter Hawkins",
+        "Mr. Hawkins"
+      ],
       "blurb": "Jonathan's Exeter employer; the Count's agent for the London purchase",
-      "onPage": false },
-    { "id": "mina-murray", "name": "Mina",
-      "aliases": ["Mina"],
+      "onPage": false
+    },
+    {
+      "id": "mina-murray",
+      "name": "Mina",
+      "aliases": [
+        "Mina"
+      ],
       "blurb": "Jonathan writes to her secretly in shorthand",
-      "onPage": false }
+      "onPage": false
+    }
   ],
   "places": [
-    { "id": "castle-dracula", "name": "Castle Dracula", "lat": 47.30, "lon": 25.10, "kind": "building" },
-    { "id": "whitby", "name": "Whitby", "lat": 54.486, "lon": -0.615, "kind": "town" },
-    { "id": "varna", "name": "Varna", "lat": 43.214, "lon": 27.914, "kind": "city" },
-    { "id": "london", "name": "London", "lat": 51.507, "lon": -0.128, "kind": "city" },
-    { "id": "budapest", "name": "Buda-Pesth", "lat": 47.498, "lon": 19.040, "kind": "city" }
+    {
+      "id": "castle-dracula",
+      "name": "Castle Dracula",
+      "lat": 47.3,
+      "lon": 25.1,
+      "kind": "building"
+    },
+    {
+      "id": "whitby",
+      "name": "Whitby",
+      "lat": 54.486,
+      "lon": -0.615,
+      "kind": "town"
+    },
+    {
+      "id": "varna",
+      "name": "Varna",
+      "lat": 43.214,
+      "lon": 27.914,
+      "kind": "city"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.507,
+      "lon": -0.128,
+      "kind": "city"
+    },
+    {
+      "id": "budapest",
+      "name": "Buda-Pesth",
+      "lat": 47.498,
+      "lon": 19.04,
+      "kind": "city"
+    }
   ],
   "movements": [
-    { "character": "jonathan-harker", "place": "castle-dracula", "date": "05-08", "order": 1 },
-    { "character": "dracula", "place": "castle-dracula", "date": "05-08", "order": 2 },
-    { "character": "the-three-women", "place": "castle-dracula", "date": "05-16", "order": 3 }
+    {
+      "character": "jonathan-harker",
+      "place": "castle-dracula",
+      "date": "05-08",
+      "order": 1
+    },
+    {
+      "character": "dracula",
+      "place": "castle-dracula",
+      "date": "05-08",
+      "order": 2
+    },
+    {
+      "character": "the-three-women",
+      "place": "castle-dracula",
+      "date": "05-16",
+      "order": 3
+    }
   ],
   "relationships": [
-    { "a": "jonathan-harker", "b": "dracula", "type": "prey",
-      "note": "Count claims him: 'This man belongs to me!'", "status": "ongoing" },
-    { "a": "jonathan-harker", "b": "the-three-women", "type": "prey",
-      "note": "They hunger for him; Count promises him later", "status": "new" },
-    { "a": "the-three-women", "b": "dracula", "type": "servant",
-      "note": "He commands and feeds them; hints of past love", "status": "new" },
-    { "a": "jonathan-harker", "b": "mina-murray", "type": "friend",
-      "note": "He writes her secretly; fears his diary would pain her", "status": "ongoing" }
+    {
+      "a": "jonathan-harker",
+      "b": "dracula",
+      "type": "prey",
+      "note": "Count claims him: 'This man belongs to me!'",
+      "status": "ongoing"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "the-three-women",
+      "type": "prey",
+      "note": "They hunger for him; Count promises him later",
+      "status": "new"
+    },
+    {
+      "a": "the-three-women",
+      "b": "dracula",
+      "type": "servant",
+      "note": "He commands and feeds them; hints of past love",
+      "status": "new"
+    },
+    {
+      "a": "jonathan-harker",
+      "b": "mina-murray",
+      "type": "friend",
+      "note": "He writes her secretly; fears his diary would pain her",
+      "status": "ongoing"
+    }
   ],
   "events": [
-    { "date": "05-08", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "Finding no servants, Jonathan realises the Count himself drove the calèche", "weight": 2 },
-    { "date": "05-08", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "The Count proudly recounts Szekely history and his warrior Dracula ancestors", "weight": 1 },
-    { "date": "05-12", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "The Count makes Jonathan write home that he will stay a month", "weight": 2 },
-    { "date": "05-12", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "Jonathan glimpses the Count's letters to Whitby, Varna, London and Buda-Pesth", "weight": 2 },
-    { "date": "05-12", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "The Count warns Jonathan never to sleep elsewhere in the castle", "weight": 2 },
-    { "date": "05-12", "place": "castle-dracula", "characters": ["jonathan-harker", "dracula"],
-      "text": "Jonathan sees the Count crawl face down the castle wall like a lizard", "weight": 3 },
-    { "date": "05-15", "place": "castle-dracula", "characters": ["jonathan-harker"],
-      "text": "Jonathan forces a door into the old ladies' wing and sleeps there", "weight": 1 },
-    { "date": "05-16", "place": "castle-dracula", "characters": ["jonathan-harker", "the-three-women", "dracula"],
-      "text": "Three women nearly bite sleeping Jonathan; the furious Count drives them off", "weight": 3 },
-    { "date": "05-16", "place": "castle-dracula", "characters": ["dracula", "the-three-women"],
-      "text": "The Count gives the women a bag holding what sounds like a child", "weight": 3 }
+    {
+      "date": "05-08",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Finding no servants, Jonathan realises the Count himself drove the calèche",
+      "weight": 2,
+      "quote": "This gave me a fright, for if there is no one else in the castle, it must have been the Count himself who was the driver of the coach that brought me here."
+    },
+    {
+      "date": "05-08",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "The Count proudly recounts Szekely history and his warrior Dracula ancestors",
+      "weight": 1,
+      "quote": "We Szekelys have a right to be proud, for in our veins flows the blood of many brave races who fought as the lion fights, for lordship."
+    },
+    {
+      "date": "05-12",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "The Count makes Jonathan write home that he will stay a month",
+      "weight": 2,
+      "quote": "write to our friend and to any other; and say, if it will please you, that you shall stay with me until a month from now."
+    },
+    {
+      "date": "05-12",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Jonathan glimpses the Count's letters to Whitby, Varna, London and Buda-Pesth",
+      "weight": 2,
+      "quote": "One of the letters was directed to Samuel F. Billington, No. 7, The Crescent, Whitby, another to Herr Leutner, Varna; the third was to Coutts & Co., London, and the fourth to Herren Klopstock & Billreuth, bankers, Buda-Pesth."
+    },
+    {
+      "date": "05-12",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "The Count warns Jonathan never to sleep elsewhere in the castle",
+      "weight": 2,
+      "quote": "that should you leave these rooms you will not by any chance go to sleep in any other part of the castle."
+    },
+    {
+      "date": "05-12",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "dracula"
+      ],
+      "text": "Jonathan sees the Count crawl face down the castle wall like a lizard",
+      "weight": 3,
+      "quote": "I saw the whole man slowly emerge from the window and begin to crawl down the castle wall over that dreadful abyss, face down with his cloak spreading out around him like great wings."
+    },
+    {
+      "date": "05-15",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker"
+      ],
+      "text": "Jonathan forces a door into the old ladies' wing and sleeps there",
+      "weight": 1,
+      "quote": "I determined not to return to-night to the gloom-haunted rooms, but to sleep here, where, of old, ladies had sat and sung and lived sweet lives"
+    },
+    {
+      "date": "05-16",
+      "place": "castle-dracula",
+      "characters": [
+        "jonathan-harker",
+        "the-three-women",
+        "dracula"
+      ],
+      "text": "Three women nearly bite sleeping Jonathan; the furious Count drives them off",
+      "weight": 3,
+      "quote": "With a fierce sweep of his arm, he hurled the woman from him, and then motioned to the others, as though he were beating them back"
+    },
+    {
+      "date": "05-16",
+      "place": "castle-dracula",
+      "characters": [
+        "dracula",
+        "the-three-women"
+      ],
+      "text": "The Count gives the women a bag holding what sounds like a child",
+      "weight": 3,
+      "quote": "One of the women jumped forward and opened it. If my ears did not deceive me there was a gasp and a low wail, as of a half-smothered child."
+    }
   ],
   "states": []
 }
