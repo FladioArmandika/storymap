@@ -54,6 +54,11 @@ async function main() {
   // Principal cast gets its own colour; everyone else is ink.
   const CAST = Object.fromEntries((story.cast || []).map((c) => [c.id, c.color]));
   const CAST_SHORT = Object.fromEntries((story.cast || []).filter((c) => c.short).map((c) => [c.id, c.short]));
+  // a cast member's short label, once the name it shortens is known: Becky stays "The new girl" until the book names her
+  const castShort = (id, name) => {
+    const s = CAST_SHORT[id];
+    return s && String(name).toLowerCase().includes(s.toLowerCase()) ? s : null;
+  };
   // each book names its own conditions (bitten, captive...) and says how each one is drawn
   const STATE_STYLE = story.states || { alive: "normal", dead: "gone" };
   const styleOf = (state) => STATE_STYLE[state] || "normal";
@@ -516,8 +521,7 @@ async function main() {
   }
 
   const shortName = (n, id) => {
-    if (CAST_SHORT[id]) return CAST_SHORT[id];
-    return n.length > 22 ? n.slice(0, 21) + "…" : n;
+    return castShort(id, n) || (n.length > 22 ? n.slice(0, 21) + "…" : n);
   };
 
   function renderLegend() {
@@ -539,7 +543,7 @@ async function main() {
     const narrIds = (ch.narrators || []).map(S.canon);
     const fullName = (id) => S.chars.get(id)?.name || id;
     // a long list of narrators reads better with the principal cast's short names
-    const narr = narrIds.map((id) => (narrIds.length > 2 && CAST_SHORT[id]) || fullName(id)).join(", ");
+    const narr = narrIds.map((id) => (narrIds.length > 2 && castShort(id, fullName(id))) || fullName(id)).join(", ");
     const dates = ch.dateStart ? (ch.dateEnd && ch.dateEnd !== ch.dateStart ? `${fmtDate(ch.dateStart)} – ${fmtDate(ch.dateEnd)}` : fmtDate(ch.dateStart)) : "";
     // dates first: when space runs out, the ellipsis eats the narrator list, not the dates
     $("chMeta").textContent = [dates, narr && `told by ${narr}`].filter(Boolean).join("  ·  ");

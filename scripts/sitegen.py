@@ -121,7 +121,9 @@ def chapter_meta(story: dict, ch: dict) -> str:
             names[x["id"]] = x["name"]
     short = {c["id"]: c["short"] for c in story.get("cast", []) if c.get("short")}
     narr = ch.get("narrators", [])
-    told = ", ".join((len(narr) > 2 and short.get(i)) or names.get(i, i) for i in narr)
+    # the viewer's rule: a short label only once the name it shortens is known
+    shorten = lambda i: short.get(i) if short.get(i, "").lower() in names.get(i, "").lower() else None
+    told = ", ".join((len(narr) > 2 and shorten(i)) or names.get(i, i) for i in narr)
     start, end = ch.get("dateStart"), ch.get("dateEnd")
     dates = f"{fmt_date(start)} – {fmt_date(end)}" if start and end and end != start else fmt_date(start)
     return "  ·  ".join(x for x in (dates, told and f"told by {told}") if x)

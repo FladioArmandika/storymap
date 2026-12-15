@@ -92,9 +92,13 @@ for (const { slug, chapters: count } of books) {
       // everyone met so far, under the names the reader knows them by now
       const known = new Map(reveals.filter((r) => r.chapter <= n).map((r) => [r.from, r.into]));
       const met = new Set(story.chapters.slice(0, n).flatMap((c) => (c.characters || []).map((x) => known.get(x.id) || x.id)));
+      // every name and alias the text has used so far
+      const said = story.chapters.slice(0, n).flatMap((c) => (c.characters || []).flatMap((x) => [x.name, ...(x.aliases || [])]))
+        .map((x) => x.toLowerCase());
 
       const seen = await page.evaluate(() => ({
         nodes: [...document.querySelectorAll("#graph g.node")].map((g) => g.__data__.id),
+        labels: [...document.querySelectorAll("#graph g.node text")].map((t) => t.textContent.replace(/ †$/, "").replace(/…$/, "")),
         tokens: [...document.querySelectorAll("#map g.token")].map((g) => g.__data__.id),
         events: document.querySelectorAll("#events li").length,
         future: document.querySelectorAll(".tick.future").length,
@@ -106,6 +110,9 @@ for (const { slug, chapters: count } of books) {
       for (const id of [...seen.nodes, ...seen.tokens]) {
         assert.ok(!known.has(id), `ch${n}: ${id} is still shown apart from ${known.get(id)}, though the text has revealed them`);
         assert.ok(met.has(id), `ch${n}: ${id} is on screen but hasn't been met yet`);
+      }
+      for (const label of seen.labels) {
+        assert.ok(said.some((x) => x.includes(label.toLowerCase())), `ch${n}: the graph says "${label}", a name the book hasn't used yet`);
       }
       assert.equal(seen.events, (ch.events || []).length, `ch${n}: event list`);
       assert.equal(seen.future, count - n, `ch${n}: future ticks`);
