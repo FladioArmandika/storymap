@@ -280,6 +280,13 @@ a:focus-visible, .button:focus-visible { outline: 1px solid var(--gold); outline
 .lede { margin: 0 0 28px; max-width: 34em; font-size: 20px; line-height: 1.5; color: var(--ink-2); }
 
 .hero { margin-bottom: 88px; }
+.shot { margin: 8px 0 0; }
+.shot a { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--bg-2);
+  box-shadow: 0 30px 80px -30px rgba(0,0,0,.9), 0 0 0 6px rgba(233,225,211,.025); transition: border-color .2s; }
+.shot a:hover { border-color: var(--land-edge); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { margin-top: 14px; font-size: 15px; color: var(--ink-3); }
+.shot figcaption a { display: inline; border: 0; border-radius: 0; box-shadow: none; background: none; color: var(--ink-2); text-underline-offset: 3px; }
 .how { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .how li { padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 16px; }
 .how strong { display: block; margin-bottom: 4px; color: var(--ink); font-weight: 500; }

@@ -131,6 +131,9 @@ def chapter_meta(story: dict, ch: dict) -> str:
 
 # ---------- pieces ----------
 
+SHOWCASE = "call-of-the-wild/1/"
+
+
 def card(slug: str) -> str:
     """The link-preview picture for a book's pages: its own once scripts/social-card.mjs has drawn it."""
     return f"{slug}/social.png" if (WEB / slug / "social.png").exists() else "social.png"
@@ -265,6 +268,23 @@ def book_page(site: dict, story: dict) -> str:
                     root=root, main=main, footer=footer(root, site))
 
 
+def hero_shot() -> str:
+    """The front page's picture of the viewer, once scripts/preview.mjs has taken it. It shows chapter I only."""
+    if not (WEB / "preview" / "viewer-1440.jpg").exists():
+        return ""
+    return f"""<figure class="shot">
+    <a href="{SHOWCASE}" aria-label="Open The Call of the Wild at chapter I">
+      <picture>
+        <source media="(max-width: 600px)" srcset="preview/viewer-phone.jpg" width="390" height="600">
+        <img src="preview/viewer-1440.jpg" srcset="preview/viewer-1440.jpg 1440w, preview/viewer-2880.jpg 2880w"
+             sizes="(max-width: 1080px) 100vw, 1016px" width="1440" height="900" fetchpriority="high"
+             alt="Storymap open at chapter I of The Call of the Wild: a map tracing Buck from California to the north, a graph of everyone he has met, and the chapter's events.">
+      </picture>
+    </a>
+    <figcaption>The Call of the Wild at chapter I. Everything on screen comes from chapter I; nothing after it. <a href="{SHOWCASE}">Open it</a></figcaption>
+  </figure>"""
+
+
 def home_page(site: dict, stories: list) -> str:
     root = ""
     shelf = "".join(f"""<li class="shelf-book">
@@ -276,6 +296,7 @@ def home_page(site: dict, stories: list) -> str:
     main = f"""<section class="hero">
   <h1 class="display">The story so far, on a map.</h1>
   <p class="lede">Tell Storymap where you are in a classic novel. It shows where everyone is, who knows whom and what has happened, and stops exactly there.</p>
+  {hero_shot()}
   <ol class="how">
     <li><span class="how-n">1</span><strong>Pick your chapter.</strong> Nothing after it is shown.</li>
     <li><span class="how-n">2</span><strong>See the story.</strong> A map of where everyone is and a graph of who knows whom.</li>
