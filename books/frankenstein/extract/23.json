@@ -1,0 +1,411 @@
+{
+  "chapter": 23,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor and Clerval tour England to Perth; Victor leaves Clerval and goes alone to a remote Orkney island to build the female creature.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "my dear friend"
+      ],
+      "blurb": "Creator secretly building the female creature on an Orkney island",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Henry",
+        "my companion",
+        "my friend"
+      ],
+      "blurb": "Victor's friend, planning to go to India, left at Perth",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my persecutor",
+        "the dæmon",
+        "the fiend",
+        "the monster"
+      ],
+      "blurb": "Victor's creation, feared to be following him",
+      "onPage": false
+    },
+    {
+      "id": "scotch-friend",
+      "name": "The Scottish friend",
+      "aliases": [
+        "a person in Scotland",
+        "our Scotch friend"
+      ],
+      "blurb": "Former visitor at Geneva who invites them to Perth",
+      "onPage": false
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "blurb": "Victor's cousin and betrothed, writing letters from home",
+      "onPage": false
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, writing letters from Geneva",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "windsor",
+      "name": "Windsor",
+      "lat": 51.4839,
+      "lon": -0.6044,
+      "kind": "town"
+    },
+    {
+      "id": "oxford",
+      "name": "Oxford",
+      "lat": 51.752,
+      "lon": -1.2577,
+      "kind": "city"
+    },
+    {
+      "id": "matlock",
+      "name": "Matlock",
+      "lat": 53.1384,
+      "lon": -1.5556,
+      "kind": "town"
+    },
+    {
+      "id": "derby",
+      "name": "Derby",
+      "lat": 52.9225,
+      "lon": -1.4746,
+      "kind": "town"
+    },
+    {
+      "id": "cumberland-lakes",
+      "name": "Cumberland and Westmorland lakes",
+      "lat": 54.46,
+      "lon": -3.09,
+      "kind": "region"
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "lat": 55.9533,
+      "lon": -3.1883,
+      "kind": "city"
+    },
+    {
+      "id": "coupar",
+      "name": "Coupar",
+      "lat": 56.3201,
+      "lon": -3.0107,
+      "kind": "town"
+    },
+    {
+      "id": "st-andrews",
+      "name": "St. Andrew's",
+      "lat": 56.3398,
+      "lon": -2.7967,
+      "kind": "town"
+    },
+    {
+      "id": "perth",
+      "name": "Perth",
+      "lat": 56.395,
+      "lon": -3.4308,
+      "kind": "town"
+    },
+    {
+      "id": "scottish-highlands",
+      "name": "Northern highlands of Scotland",
+      "lat": 57.6,
+      "lon": -4.5,
+      "kind": "region"
+    },
+    {
+      "id": "orkney-hut",
+      "name": "Hut on a remote Orkney island",
+      "lat": 59.1,
+      "lon": -3.3,
+      "kind": "building"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "london",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "henry-clerval",
+      "place": "london",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-stranger",
+      "place": "windsor",
+      "date": "03-27",
+      "order": 3
+    },
+    {
+      "character": "henry-clerval",
+      "place": "windsor",
+      "date": "03-27",
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "oxford",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "henry-clerval",
+      "place": "oxford",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "matlock",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "henry-clerval",
+      "place": "matlock",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "derby",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "henry-clerval",
+      "place": "derby",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "the-stranger",
+      "place": "cumberland-lakes",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "henry-clerval",
+      "place": "cumberland-lakes",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-stranger",
+      "place": "edinburgh",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "henry-clerval",
+      "place": "edinburgh",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "the-stranger",
+      "place": "coupar",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "henry-clerval",
+      "place": "coupar",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "the-stranger",
+      "place": "st-andrews",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "henry-clerval",
+      "place": "st-andrews",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "the-stranger",
+      "place": "perth",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "henry-clerval",
+      "place": "perth",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "the-stranger",
+      "place": "scottish-highlands",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "the-stranger",
+      "place": "orkney-hut",
+      "date": null,
+      "order": 22
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Travel together; Victor leaves him at Perth",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor dreads his persecutor while building the mate",
+      "status": "ongoing"
+    },
+    {
+      "a": "scotch-friend",
+      "b": "the-stranger",
+      "type": "friend",
+      "note": "Invites Victor and Clerval to Perth",
+      "status": "new"
+    },
+    {
+      "a": "scotch-friend",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Hosts Clerval at Perth",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "In London Victor consults philosophers and gathers materials for the new creation",
+      "weight": 2,
+      "quote": "I now also began to collect the materials necessary for my new creation, and this was to me like the torture of single drops of water continually falling on the head."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "the-stranger",
+        "henry-clerval",
+        "scotch-friend"
+      ],
+      "text": "A Scottish friend invites them north to Perth",
+      "weight": 1,
+      "quote": "After passing some months in London, we received a letter from a person in Scotland who had formerly been our visitor at Geneva."
+    },
+    {
+      "date": "03-27",
+      "place": "windsor",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "They leave London and tour Windsor, Oxford and Matlock",
+      "weight": 2,
+      "quote": "We quitted London on the 27th of March and remained a few days at Windsor, rambling in its beautiful forest."
+    },
+    {
+      "date": null,
+      "place": "cumberland-lakes",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Two months in the Lakes; Victor fears the creature will harm his family",
+      "weight": 2,
+      "quote": "I had now neglected my promise for some time, and I feared the effects of the dæmon’s disappointment. He might remain in Switzerland and wreak his vengeance on my relatives."
+    },
+    {
+      "date": null,
+      "place": "perth",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "At Perth Victor leaves Clerval to tour Scotland alone",
+      "weight": 3,
+      "quote": "Having parted from my friend, I determined to visit some remote spot of Scotland and finish my work in solitude."
+    },
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor hires a hut on a remote Orkney island as laboratory",
+      "weight": 3,
+      "quote": "With this resolution I traversed the northern highlands and fixed on one of the remotest of the Orkneys as the scene of my labours."
+    },
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "The work advances while Victor dreads the creature's arrival",
+      "weight": 2,
+      "quote": "In the mean time I worked on, and my labour was already considerably advanced."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,111 @@
+{
+  "chapter": 3,
+  "title": "Letter 3",
+  "narrators": [
+    "robert-walton"
+  ],
+  "dateStart": "07-07",
+  "dateEnd": "07-07",
+  "summary": "At sea in high northern latitudes, Walton writes briefly to Margaret that he is safe, his crew firm, and success certain.",
+  "characters": [
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "R. Walton",
+        "R.W.",
+        "Walton"
+      ],
+      "blurb": "English explorer sailing north toward the pole",
+      "onPage": true
+    },
+    {
+      "id": "margaret-saville",
+      "name": "Mrs. Margaret Saville",
+      "aliases": [
+        "Margaret",
+        "Mrs. Saville"
+      ],
+      "blurb": "Walton's sister in England, who receives his letters",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "walton-ship",
+      "name": "Walton's ship",
+      "lat": 74,
+      "lon": 38,
+      "kind": "ship"
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "lat": 52.3555,
+      "lon": -1.1743,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "robert-walton",
+      "place": "walton-ship",
+      "date": "07-07",
+      "order": 1
+    }
+  ],
+  "relationships": [
+    {
+      "a": "robert-walton",
+      "b": "margaret-saville",
+      "type": "family",
+      "note": "Brother writes to beloved sister",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "07-07",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Walton reports he is safe and well advanced into high latitudes",
+      "weight": 2,
+      "quote": "I write a few lines in haste to say that I am safe—and well advanced on my voyage."
+    },
+    {
+      "date": "07-07",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Floating ice passes the ship, but the crew stays undismayed",
+      "weight": 1,
+      "quote": "my men are bold and apparently firm of purpose, nor do the floating sheets of ice that continually pass us, indicating the dangers of the region towards which we are advancing, appear to dismay them."
+    },
+    {
+      "date": null,
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Ship weathers stiff gales and springs a leak",
+      "weight": 1,
+      "quote": "One or two stiff gales and the springing of a leak are accidents which experienced navigators scarcely remember to record"
+    },
+    {
+      "date": "07-07",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton",
+        "margaret-saville"
+      ],
+      "text": "Walton promises prudence yet declares success shall crown his efforts",
+      "weight": 2,
+      "quote": "But success shall crown my endeavours. Wherefore not?"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

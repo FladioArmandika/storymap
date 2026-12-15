@@ -1,0 +1,212 @@
+{
+  "chapter": 14,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor climbs Montanvert and crosses the sea of ice, where the creature confronts him and persuades him to hear its tale.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "my creator",
+        "natural lord and king"
+      ],
+      "blurb": "Creator who agrees to hear his creature's tale on the glacier",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "Abhorred monster",
+        "Devil",
+        "my odious companion",
+        "the dæmon",
+        "the fiend",
+        "the wretch",
+        "thy creature"
+      ],
+      "blurb": "Victor's creation, demanding justice and a hearing from his maker",
+      "onPage": true
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "my brother"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "chamounix",
+      "name": "Chamounix",
+      "lat": 45.9237,
+      "lon": 6.8694,
+      "kind": "town"
+    },
+    {
+      "id": "arveiron-source",
+      "name": "Sources of the Arveiron",
+      "lat": 45.932,
+      "lon": 6.895,
+      "kind": "landmark"
+    },
+    {
+      "id": "montanvert",
+      "name": "Montanvert",
+      "lat": 45.9306,
+      "lon": 6.9183,
+      "kind": "landmark"
+    },
+    {
+      "id": "mer-de-glace",
+      "name": "Sea of ice",
+      "lat": 45.922,
+      "lon": 6.928,
+      "kind": "landmark"
+    },
+    {
+      "id": "mountain-hut",
+      "name": "Hut upon the mountain",
+      "lat": 45.926,
+      "lon": 6.94,
+      "kind": "building"
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Mont Blanc",
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "chamounix",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-stranger",
+      "place": "arveiron-source",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-stranger",
+      "place": "montanvert",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "mer-de-glace",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-creature",
+      "place": "mer-de-glace",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-creature",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor hates him but agrees to hear him",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "arveiron-source",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor roams the valley, consoled by the sublime glacier scenery",
+      "weight": 1,
+      "quote": "These sublime and magnificent scenes afforded me the greatest consolation that I was capable of receiving."
+    },
+    {
+      "date": null,
+      "place": "montanvert",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "In rain, Victor climbs Montanvert alone and crosses the sea of ice",
+      "weight": 2,
+      "quote": "My mule was brought to the door, and I resolved to ascend to the summit of Montanvert."
+    },
+    {
+      "date": null,
+      "place": "mer-de-glace",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "The creature bounds across the ice towards Victor",
+      "weight": 3,
+      "quote": "I perceived, as the shape came nearer (sight tremendous and abhorred!) that it was the wretch whom I had created."
+    },
+    {
+      "date": null,
+      "place": "mer-de-glace",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor attacks; the creature easily eludes him and pleads",
+      "weight": 2,
+      "quote": "My rage was without bounds; I sprang on him, impelled by all the feelings which can arm one being against the existence of another."
+    },
+    {
+      "date": null,
+      "place": "mer-de-glace",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Creature threatens Victor's friends unless his conditions are met",
+      "weight": 3,
+      "quote": "If you will comply with my conditions, I will leave them and you at peace; but if you refuse, I will glut the maw of death, until it be satiated with the blood of your remaining friends."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor follows him to a mountain hut to hear his tale",
+      "weight": 3,
+      "quote": "But I consented to listen, and seating myself by the fire which my odious companion had lighted, he thus began his tale."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

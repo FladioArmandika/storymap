@@ -1,0 +1,240 @@
+{
+  "chapter": 8,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Over two years at Ingolstadt, Victor discovers the secret of life and secretly starts building a gigantic human being, neglecting his family and health.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "Victor",
+        "the stranger"
+      ],
+      "blurb": "Ingolstadt student who found the secret of life; building a being",
+      "onPage": true
+    },
+    {
+      "id": "waldman",
+      "name": "M. Waldman",
+      "aliases": [
+        "Waldman"
+      ],
+      "blurb": "Gentle chemistry professor, Victor's true friend and guide",
+      "onPage": true
+    },
+    {
+      "id": "krempe",
+      "name": "M. Krempe",
+      "aliases": [
+        "Krempe",
+        "Professor Krempe"
+      ],
+      "blurb": "Uncouth but knowledgeable professor who teases Victor about Agrippa",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Victor's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father in Geneva, worried by his son's silence",
+      "onPage": false
+    },
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "my friend"
+      ],
+      "blurb": "English explorer listening eagerly to Victor's story aboard ship",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "walton-ship",
+      "name": "Walton's ship",
+      "lat": 76,
+      "lon": 40,
+      "kind": "ship"
+    },
+    {
+      "id": "ingolstadt-university",
+      "name": "University of Ingolstadt",
+      "lat": 48.7633,
+      "lon": 11.425,
+      "kind": "building"
+    },
+    {
+      "id": "victor-workshop",
+      "name": "Victor's workshop",
+      "lat": 48.765,
+      "lon": 11.4235,
+      "kind": "building"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "robert-walton",
+      "place": "walton-ship",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "waldman",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "krempe",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "waldman",
+      "b": "the-stranger",
+      "type": "mentor",
+      "note": "Waldman becomes Victor's true friend and guide",
+      "status": "changed"
+    },
+    {
+      "a": "krempe",
+      "b": "the-stranger",
+      "type": "mentor",
+      "note": "Krempe teaches Victor, teasing him slyly",
+      "status": "ongoing"
+    },
+    {
+      "a": "victor-father",
+      "b": "the-stranger",
+      "type": "family",
+      "note": "Victor neglects letters; father grows anxious",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "robert-walton",
+      "type": "friend",
+      "note": "Victor warns Walton, refuses to share secret",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger",
+        "waldman",
+        "krempe"
+      ],
+      "text": "Victor devotes himself to science; Waldman becomes his true friend",
+      "weight": 1,
+      "quote": "In M. Waldman I found a true friend."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Two years of study win Victor esteem for improving chemical instruments",
+      "weight": 2,
+      "quote": "Two years passed in this manner, during which I paid no visit to Geneva, but was engaged, heart and soul, in the pursuit of some discoveries which I hoped to make."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor studies bodily decay in vaults and charnel-houses",
+      "weight": 2,
+      "quote": "Now I was led to examine the cause and progress of this decay and forced to spend days and nights in vaults and charnel-houses."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor discovers the cause of life and how to animate matter",
+      "weight": 3,
+      "quote": "After days and nights of incredible labour and fatigue, I succeeded in discovering the cause of generation and life; nay, more, I became myself capable of bestowing animation upon lifeless matter."
+    },
+    {
+      "date": null,
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "robert-walton"
+      ],
+      "text": "Victor refuses to tell Walton the secret, warning of knowledge",
+      "weight": 2,
+      "quote": "listen patiently until the end of my story, and you will easily perceive why I am reserved upon that subject."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor begins building a gigantic eight-foot human being",
+      "weight": 3,
+      "quote": "I resolved, contrary to my first intention, to make the being of a gigantic stature, that is to say, about eight feet in height, and proportionably large."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "In a secret top-floor cell he works with bones and corpses",
+      "weight": 2,
+      "quote": "In a solitary chamber, or rather cell, at the top of the house, and separated from all the other apartments by a gallery and staircase, I kept my workshop of filthy creation"
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "victor-father"
+      ],
+      "text": "Neglecting family letters, Victor grows feverish and nervous as work nears completion",
+      "weight": 2,
+      "quote": "Every night I was oppressed by a slow fever, and I became nervous to a most painful degree; the fall of a leaf startled me, and I shunned my fellow creatures as if I had been guilty of a crime."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,375 @@
+{
+  "chapter": 22,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor agrees to marry Elizabeth on his return, then leaves for England, meeting Clerval at Strasburgh and travelling down the Rhine to London.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "Victor",
+        "my dear Frankenstein",
+        "my dear son",
+        "my son"
+      ],
+      "blurb": "Creator travelling to England to make the creature's mate",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, eager for Victor's marriage to Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my Elizabeth",
+        "my cousin",
+        "our dear Elizabeth"
+      ],
+      "blurb": "Victor's cousin, to marry him on his return",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Beloved friend",
+        "Clerval",
+        "Henry",
+        "my friend"
+      ],
+      "blurb": "Victor's joyful friend and travel companion to England",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my creature",
+        "my foe",
+        "the fiend",
+        "the monster",
+        "their enemy"
+      ],
+      "blurb": "Victor's creation, awaiting the promised mate",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "lake-geneva",
+      "name": "Lake of Geneva",
+      "lat": 46.3,
+      "lon": 6.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "strasburgh",
+      "name": "Strasburgh",
+      "lat": 48.5734,
+      "lon": 7.7521,
+      "kind": "city"
+    },
+    {
+      "id": "mannheim",
+      "name": "Mannheim",
+      "lat": 49.4875,
+      "lon": 8.466,
+      "kind": "city"
+    },
+    {
+      "id": "mainz",
+      "name": "Mainz",
+      "lat": 49.9929,
+      "lon": 8.2473,
+      "kind": "city"
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "lat": 50.9375,
+      "lon": 6.9603,
+      "kind": "city"
+    },
+    {
+      "id": "rotterdam",
+      "name": "Rotterdam",
+      "lat": 51.9244,
+      "lon": 4.4777,
+      "kind": "city"
+    },
+    {
+      "id": "tilbury-fort",
+      "name": "Tilbury Fort",
+      "lat": 51.4536,
+      "lon": 0.3707,
+      "kind": "landmark"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "geneva",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "victor-father",
+      "place": "geneva",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "geneva",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-stranger",
+      "place": "strasburgh",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "henry-clerval",
+      "place": "strasburgh",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "mannheim",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "henry-clerval",
+      "place": "mannheim",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "the-stranger",
+      "place": "mainz",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "henry-clerval",
+      "place": "mainz",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "the-stranger",
+      "place": "cologne",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "henry-clerval",
+      "place": "cologne",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "the-stranger",
+      "place": "rotterdam",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "henry-clerval",
+      "place": "rotterdam",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "the-stranger",
+      "place": "tilbury-fort",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "henry-clerval",
+      "place": "tilbury-fort",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "the-stranger",
+      "place": "london",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "henry-clerval",
+      "place": "london",
+      "date": null,
+      "order": 19
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "engaged",
+      "note": "Marriage set for Victor's return from England",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father urges marriage, consents to England journey",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Clerval joins Victor as travel companion",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor feels enslaved by his promise",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lake-geneva",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor delays his task, spending solitary days boating on the lake",
+      "weight": 1,
+      "quote": "I passed whole days on the lake alone in a little boat, watching the clouds and listening to the rippling of the waves, silent and listless."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "victor-father",
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Father proposes immediate marriage; Victor declares his love for Elizabeth",
+      "weight": 2,
+      "quote": "Tell me, therefore, whether you object to an immediate solemnisation of the marriage."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger",
+        "victor-father",
+        "elizabeth-lavenza"
+      ],
+      "text": "Victor wins leave to visit England; wedding set for his return",
+      "weight": 3,
+      "quote": "To England, therefore, I was bound, and it was understood that my union with Elizabeth should take place immediately on my return."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Victor leaves Geneva in late September after Elizabeth's tearful farewell",
+      "weight": 2,
+      "quote": "It was in the latter end of September that I again quitted my native country."
+    },
+    {
+      "date": null,
+      "place": "strasburgh",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Clerval joins Victor at Strasburgh",
+      "weight": 2,
+      "quote": "After some days spent in listless indolence, during which I traversed many leagues, I arrived at Strasburgh, where I waited two days for Clerval."
+    },
+    {
+      "date": null,
+      "place": "mainz",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "They sail down the Rhine; Clerval delights in the scenery",
+      "weight": 1,
+      "quote": "We stayed a day at Mannheim, and on the fifth from our departure from Strasburgh, arrived at Mainz."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Victor's lament hints that Clerval has since died",
+      "weight": 2,
+      "quote": "your form so divinely wrought, and beaming with beauty, has decayed, but your spirit still visits and consoles your unhappy friend."
+    },
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "From Rotterdam they sail to England, reaching London in late December",
+      "weight": 2,
+      "quote": "It was on a clear morning, in the latter days of December, that I first saw the white cliffs of Britain."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

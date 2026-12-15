@@ -1,0 +1,281 @@
+{
+  "chapter": 6,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor recalls a happy childhood with Elizabeth and Clerval, his love of the alchemists, and a lightning storm that turned him away from them.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor",
+      "aliases": [
+        "My dear Victor",
+        "my guest",
+        "the stranger"
+      ],
+      "blurb": "Walton's rescued guest; as a boy, obsessed with nature's secrets",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my companion"
+      ],
+      "blurb": "Victor's adopted cousin; gentle, poetic, softens those around her",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval"
+      ],
+      "blurb": "Geneva merchant's son, Victor's closest friend, loves chivalry and adventure",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Victor's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Kind Genevese father who dismissed Agrippa as trash",
+      "onPage": true
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "my mother"
+      ],
+      "blurb": "Victor's kind and indulgent mother",
+      "onPage": false
+    },
+    {
+      "id": "victor-brother",
+      "name": "Victor's younger brother",
+      "aliases": [
+        "a second son"
+      ],
+      "blurb": "Victor's brother, seven years younger",
+      "onPage": false
+    },
+    {
+      "id": "natural-philosopher",
+      "name": "The natural philosopher",
+      "aliases": [
+        "a man of great research in natural philosophy"
+      ],
+      "blurb": "Visitor who explained electricity and galvanism to young Victor",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "belrive",
+      "name": "Belrive",
+      "lat": 46.245,
+      "lon": 6.2,
+      "kind": "building"
+    },
+    {
+      "id": "thonon",
+      "name": "Thonon",
+      "lat": 46.3705,
+      "lon": 6.4794,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "belrive",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "belrive",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "victor-father",
+      "place": "belrive",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-clerval",
+      "place": "geneva",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "thonon",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "victor-father",
+      "place": "thonon",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "belrive",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "victor-father",
+      "place": "belrive",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "natural-philosopher",
+      "place": "belrive",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Raised together in perfect harmony",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Closest school friend",
+      "status": "new"
+    },
+    {
+      "a": "elizabeth-lavenza",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "She inspired his kindness and beneficence",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Loving father who scorned Agrippa",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-brother",
+      "type": "family",
+      "note": "Younger brother",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "natural-philosopher",
+      "type": "mentor",
+      "note": "Explained electricity, overthrowing the alchemists",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Victor and Elizabeth grow up together in harmony",
+      "weight": 1,
+      "quote": "We were brought up together; there was not quite a year difference in our ages."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "victor-father",
+        "caroline-beaufort",
+        "victor-brother"
+      ],
+      "text": "After a second son's birth, the family settles near Geneva",
+      "weight": 1,
+      "quote": "On the birth of a second son, my junior by seven years, my parents gave up entirely their wandering life and fixed themselves in their native country."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Victor forms a close friendship with Henry Clerval",
+      "weight": 2,
+      "quote": "Henry Clerval was the son of a merchant of Geneva. He was a boy of singular talent and fancy."
+    },
+    {
+      "date": null,
+      "place": "thonon",
+      "characters": [
+        "the-stranger",
+        "victor-father"
+      ],
+      "text": "At Thonon, Victor finds Agrippa; his father calls it trash",
+      "weight": 3,
+      "quote": "In this house I chanced to find a volume of the works of Cornelius Agrippa."
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor studies alchemists, seeking the elixir of life",
+      "weight": 2,
+      "quote": "Under the guidance of my new preceptors I entered with the greatest diligence into the search of the philosopher’s stone and the elixir of life; but the latter soon obtained my undivided attention."
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Lightning destroys an old oak near the house",
+      "weight": 2,
+      "quote": "I never beheld anything so utterly destroyed."
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger",
+        "natural-philosopher"
+      ],
+      "text": "Philosopher explains electricity; Victor abandons alchemy for mathematics",
+      "weight": 3,
+      "quote": "In this mood of mind I betook myself to the mathematics and the branches of study appertaining to that science as being built upon secure foundations, and so worthy of my consideration."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Frankenstein",
+  "author": "Mary Shelley",
+  "year": 1818,
+  "gutenberg": 84,
+  "blurb": "Writing to his sister from Russia, Robert Walton prepares a voyage to the North Pole. He dreams of glory and discovery, but aches for a friend to share them.",
+  "chapterLabels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+  ],
+  "cast": {
+    "the-stranger": {
+      "color": "#d4a55a",
+      "short": "Victor"
+    },
+    "the-creature": {
+      "color": "#c8323c",
+      "short": "Creature"
+    },
+    "robert-walton": {
+      "color": "#8fa8d8",
+      "short": "Walton"
+    },
+    "elizabeth-lavenza": {
+      "color": "#e7a1b0",
+      "short": "Elizabeth"
+    },
+    "henry-clerval": {
+      "color": "#7fb8a4",
+      "short": "Clerval"
+    },
+    "victor-father": {
+      "color": "#a39684",
+      "short": "Alphonse"
+    },
+    "justine-moritz": {
+      "color": "#b48ad6",
+      "short": "Justine"
+    },
+    "cottage-youth": {
+      "color": "#e0884a",
+      "short": "Felix"
+    },
+    "cottage-girl": {
+      "color": "#e05a8a",
+      "short": "Agatha"
+    },
+    "old-cottager": {
+      "color": "#a9c46c",
+      "short": "De Lacey"
+    }
+  }
+}

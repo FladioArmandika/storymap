@@ -1,0 +1,338 @@
+{
+  "chapter": 7,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor's mother dies nursing Elizabeth; Victor leaves for Ingolstadt, where Krempe scorns his alchemy and Waldman's lecture sets his destiny.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "Victor",
+        "my guest",
+        "the stranger"
+      ],
+      "blurb": "Genevese student at Ingolstadt, resolved to unfold creation's mysteries",
+      "onPage": true
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "my mother",
+        "this best of women"
+      ],
+      "blurb": "Victor's mother; died of scarlet fever after nursing Elizabeth",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my Elizabeth",
+        "my sweet Elizabeth"
+      ],
+      "blurb": "Victor's adopted cousin; survives fever, now comforts the family",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Victor's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, who sends him to Ingolstadt university",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Henry"
+      ],
+      "blurb": "Victor's friend, barred by his father from university",
+      "onPage": true
+    },
+    {
+      "id": "clerval-father",
+      "name": "Clerval's father",
+      "aliases": [
+        "his father"
+      ],
+      "blurb": "Narrow-minded trader who keeps Henry in commerce",
+      "onPage": false
+    },
+    {
+      "id": "victor-brother",
+      "name": "Victor's younger brother",
+      "aliases": [
+        "my brothers",
+        "my younger children"
+      ],
+      "blurb": "Victor's younger brother, left in Elizabeth's care",
+      "onPage": false
+    },
+    {
+      "id": "krempe",
+      "name": "M. Krempe",
+      "aliases": [
+        "Krempe",
+        "professor of natural philosophy",
+        "that little conceited fellow"
+      ],
+      "blurb": "Uncouth Ingolstadt professor who scorns Victor's alchemists",
+      "onPage": true
+    },
+    {
+      "id": "waldman",
+      "name": "M. Waldman",
+      "aliases": [
+        "Waldman",
+        "the professor"
+      ],
+      "blurb": "Benevolent Ingolstadt chemistry professor who takes Victor as disciple",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "ingolstadt",
+      "name": "Ingolstadt",
+      "lat": 48.7665,
+      "lon": 11.4258,
+      "kind": "town"
+    },
+    {
+      "id": "ingolstadt-university",
+      "name": "University of Ingolstadt",
+      "lat": 48.7633,
+      "lon": 11.425,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "geneva",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "caroline-beaufort",
+      "place": "geneva",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "victor-father",
+      "place": "geneva",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "henry-clerval",
+      "place": "geneva",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "krempe",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "waldman",
+      "place": "ingolstadt-university",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "engaged",
+      "note": "Mother's dying wish for their union",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "caroline-beaufort",
+      "type": "family",
+      "note": "Mother dies blessing him",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Tearful farewell before Ingolstadt",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-clerval",
+      "b": "clerval-father",
+      "type": "family",
+      "note": "Father forbids him university",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "krempe",
+      "type": "mentor",
+      "note": "Professor who scorns his alchemy",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "waldman",
+      "type": "mentor",
+      "note": "Waldman gains Victor as disciple",
+      "status": "new"
+    },
+    {
+      "a": "krempe",
+      "b": "waldman",
+      "type": "colleague",
+      "note": "Fellow Ingolstadt professors",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "elizabeth-lavenza",
+        "caroline-beaufort"
+      ],
+      "text": "Elizabeth catches scarlet fever; Caroline nurses her back to health",
+      "weight": 2,
+      "quote": "She attended her sickbed; her watchful attentions triumphed over the malignity of the distemper—Elizabeth was saved, but the consequences of this imprudence were fatal to her preserver."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "caroline-beaufort",
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Dying Caroline joins Victor's and Elizabeth's hands, hoping for their union",
+      "weight": 3,
+      "quote": "She joined the hands of Elizabeth and myself."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "caroline-beaufort"
+      ],
+      "text": "Caroline dies calmly",
+      "weight": 3,
+      "quote": "She died calmly, and her countenance expressed affection even in death."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger",
+        "henry-clerval",
+        "elizabeth-lavenza",
+        "victor-father"
+      ],
+      "text": "Family and Clerval bid Victor farewell at dawn",
+      "weight": 2,
+      "quote": "He had endeavoured to persuade his father to permit him to accompany me and to become my fellow student, but in vain."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor reaches Ingolstadt after a long journey",
+      "weight": 2,
+      "quote": "At length the high white steeple of the town met my eyes."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger",
+        "krempe"
+      ],
+      "text": "Krempe scorns Victor's alchemists and orders him to start anew",
+      "weight": 2,
+      "quote": "You have burdened your memory with exploded systems and useless names."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger",
+        "waldman"
+      ],
+      "text": "Waldman's chemistry lecture fires Victor to explore creation's mysteries",
+      "weight": 3,
+      "quote": "I will pioneer a new way, explore unknown powers, and unfold to the world the deepest mysteries of creation."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-university",
+      "characters": [
+        "the-stranger",
+        "waldman"
+      ],
+      "text": "Victor visits Waldman, who takes him as disciple",
+      "weight": 2,
+      "quote": "Thus ended a day memorable to me; it decided my future destiny."
+    }
+  ],
+  "states": [
+    {
+      "character": "elizabeth-lavenza",
+      "state": "alive",
+      "note": "Recovered from scarlet fever"
+    },
+    {
+      "character": "caroline-beaufort",
+      "state": "dead",
+      "note": "Died of fever caught nursing Elizabeth"
+    }
+  ],
+  "reveals": []
+}

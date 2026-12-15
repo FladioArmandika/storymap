@@ -1,0 +1,229 @@
+{
+  "chapter": 21,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The creature demands a female companion; after refusing, Victor reluctantly consents, and the creature vanishes. Victor returns, haunted, to Geneva.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "my arch-enemy",
+        "my creator",
+        "my maker"
+      ],
+      "blurb": "Creator who reluctantly promises to make the creature a mate",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "The being",
+        "the fiend",
+        "the filthy mass"
+      ],
+      "blurb": "Victor's creation, promised a mate if he leaves Europe forever",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "the family"
+      ],
+      "blurb": "Victor's father, alarmed by his haggard return",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "the family"
+      ],
+      "blurb": "Victor's beloved cousin, alarmed by his wild appearance",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "mountain-hut",
+      "name": "Hut upon the mountain",
+      "lat": 45.926,
+      "lon": 6.94,
+      "kind": "building"
+    },
+    {
+      "id": "mer-de-glace",
+      "name": "Sea of ice",
+      "lat": 45.922,
+      "lon": 6.928,
+      "kind": "landmark"
+    },
+    {
+      "id": "montanvert-fountain",
+      "name": "Halfway resting-place fountain",
+      "lat": 45.927,
+      "lon": 6.895,
+      "kind": "landmark"
+    },
+    {
+      "id": "chamounix",
+      "name": "Chamounix",
+      "lat": 45.9237,
+      "lon": 6.8694,
+      "kind": "town"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-creature",
+      "place": "mer-de-glace",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "montanvert-fountain",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "chamounix",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-stranger",
+      "place": "geneva",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "victor-father",
+      "place": "geneva",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-creature",
+      "b": "the-stranger",
+      "type": "enemy",
+      "note": "Swears hatred, then wins promise of a mate",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "The creature demands Victor create a female companion for him",
+      "weight": 3,
+      "quote": "You must create a female for me with whom I can live in the interchange of those sympathies necessary for my being."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor angrily refuses; the creature swears vengeance on him",
+      "weight": 2,
+      "quote": "I will revenge my injuries; if I cannot inspire love, I will cause fear, and chiefly towards you my arch-enemy, because my creator, do I swear inextinguishable hatred."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "The creature promises to flee to South America with his mate",
+      "weight": 2,
+      "quote": "If you consent, neither you nor any other human being shall ever see us again; I will go to the vast wilds of South America."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor consents if the creature quits Europe forever",
+      "weight": 3,
+      "quote": "I consent to your demand, on your solemn oath to quit Europe for ever, and every other place in the neighbourhood of man, as soon as I shall deliver into your hands a female who will accompany you in your exile."
+    },
+    {
+      "date": null,
+      "place": "mer-de-glace",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "The creature swears his oath and vanishes across the ice",
+      "weight": 2,
+      "quote": "I saw him descend the mountain with greater speed than the flight of an eagle, and quickly lost among the undulations of the sea of ice."
+    },
+    {
+      "date": null,
+      "place": "montanvert-fountain",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor weeps in despair by the fountain at night",
+      "weight": 1,
+      "quote": "I wept bitterly, and clasping my hands in agony, I exclaimed, “Oh! stars and clouds and winds, ye are all about to mock me; if ye really pity me, crush sensation and memory; let me become as nought; but if not, depart, depart, and leave me in darkness."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger",
+        "victor-father",
+        "elizabeth-lavenza"
+      ],
+      "text": "Victor returns home haggard, resolved to undertake his abhorred task",
+      "weight": 2,
+      "quote": "Yet even thus I loved them to adoration; and to save them, I resolved to dedicate myself to my most abhorred task."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

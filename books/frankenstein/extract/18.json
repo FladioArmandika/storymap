@@ -1,0 +1,468 @@
+{
+  "chapter": 18,
+  "title": null,
+  "narrators": [
+    "the-creature"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The creature tells how the De Laceys were ruined and exiled after Felix freed Safie's treacherous Turkish father, and how Safie fled to Felix.",
+  "characters": [
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "I"
+      ],
+      "blurb": "Victor's creation, recounting the cottagers' history to Victor",
+      "onPage": true
+    },
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "you"
+      ],
+      "blurb": "Creator listening to his creature's tale in the mountain hut",
+      "onPage": true
+    },
+    {
+      "id": "old-cottager",
+      "name": "De Lacey",
+      "aliases": [
+        "blind and aged father",
+        "his father",
+        "the old man"
+      ],
+      "blurb": "Blind French gentleman, ruined and exiled for his son's deed",
+      "onPage": true
+    },
+    {
+      "id": "cottage-youth",
+      "name": "Felix De Lacey",
+      "aliases": [
+        "Felix",
+        "her lover",
+        "his deliverer",
+        "his son",
+        "the youth"
+      ],
+      "blurb": "De Lacey's son who freed Safie's father and lost everything",
+      "onPage": true
+    },
+    {
+      "id": "cottage-girl",
+      "name": "Agatha De Lacey",
+      "aliases": [
+        "Agatha",
+        "his daughter",
+        "his gentle sister"
+      ],
+      "blurb": "Felix's sister, imprisoned and exiled with her father",
+      "onPage": true
+    },
+    {
+      "id": "safie",
+      "name": "Safie",
+      "aliases": [
+        "lovely Arabian",
+        "the Arabian",
+        "the lovely Safie",
+        "this lovely girl"
+      ],
+      "blurb": "Turkish merchant's daughter who fled her father to reach Felix",
+      "onPage": true
+    },
+    {
+      "id": "safie-father",
+      "name": "Safie's father",
+      "aliases": [
+        "Turkish merchant",
+        "the Turk",
+        "the merchant",
+        "the treacherous Turk",
+        "the unfortunate Muhammadan"
+      ],
+      "blurb": "Turkish merchant freed by Felix, then betrayed him",
+      "onPage": true
+    },
+    {
+      "id": "safie-mother",
+      "name": "Safie's mother",
+      "aliases": [
+        "Christian Arab",
+        "This lady",
+        "her mother"
+      ],
+      "blurb": "Dead Christian Arab who taught Safie independence of spirit",
+      "onPage": false
+    },
+    {
+      "id": "safie-attendant",
+      "name": "Safie's attendant",
+      "aliases": [
+        "a native of Leghorn",
+        "the Italian",
+        "the poor girl"
+      ],
+      "blurb": "Leghorn girl who travelled with Safie and died en route",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "mountain-hut",
+      "name": "Hut upon the mountain",
+      "lat": 45.926,
+      "lon": 6.94,
+      "kind": "building"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    },
+    {
+      "id": "paris-prison",
+      "name": "Paris prison",
+      "lat": 48.8556,
+      "lon": 2.3458,
+      "kind": "building"
+    },
+    {
+      "id": "constantinople",
+      "name": "Constantinople",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "kind": "city"
+    },
+    {
+      "id": "lyons",
+      "name": "Lyons",
+      "lat": 45.764,
+      "lon": 4.8357,
+      "kind": "city"
+    },
+    {
+      "id": "mont-cenis",
+      "name": "Mont Cenis",
+      "lat": 45.25,
+      "lon": 6.9,
+      "kind": "landmark"
+    },
+    {
+      "id": "leghorn",
+      "name": "Leghorn",
+      "lat": 43.5485,
+      "lon": 10.3106,
+      "kind": "city"
+    },
+    {
+      "id": "german-town",
+      "name": "Town twenty leagues from the cottage",
+      "lat": 48.4,
+      "lon": 11.4,
+      "kind": "town"
+    },
+    {
+      "id": "cottagers-cottage",
+      "name": "The cottage",
+      "lat": 48.7052,
+      "lon": 10.8602,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-creature",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-stranger",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "safie",
+      "place": "paris",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "safie-father",
+      "place": "paris-prison",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "cottage-youth",
+      "place": "paris",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "cottage-youth",
+      "place": "lyons",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "safie-father",
+      "place": "lyons",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "safie",
+      "place": "lyons",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "cottage-youth",
+      "place": "mont-cenis",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "cottage-youth",
+      "place": "leghorn",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "safie-father",
+      "place": "leghorn",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "safie",
+      "place": "leghorn",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "old-cottager",
+      "place": "paris-prison",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "cottage-girl",
+      "place": "paris-prison",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "cottage-youth",
+      "place": "paris",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "old-cottager",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "cottage-girl",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "cottage-youth",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "safie-father",
+      "place": "constantinople",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "safie",
+      "place": "german-town",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "safie-attendant",
+      "place": "german-town",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "safie",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 22
+    }
+  ],
+  "relationships": [
+    {
+      "a": "old-cottager",
+      "b": "cottage-youth",
+      "type": "family",
+      "note": "De Lacey and his son Felix",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-cottager",
+      "b": "cottage-girl",
+      "type": "family",
+      "note": "De Lacey and his daughter Agatha",
+      "status": "ongoing"
+    },
+    {
+      "a": "cottage-youth",
+      "b": "safie",
+      "type": "suitor",
+      "note": "Felix loves Safie; her hand was promised him",
+      "status": "ongoing"
+    },
+    {
+      "a": "safie",
+      "b": "safie-father",
+      "type": "family",
+      "note": "Daughter defies tyrannical father",
+      "status": "new"
+    },
+    {
+      "a": "safie",
+      "b": "safie-mother",
+      "type": "family",
+      "note": "Mother taught her freedom and faith",
+      "status": "new"
+    },
+    {
+      "a": "safie-father",
+      "b": "cottage-youth",
+      "type": "enemy",
+      "note": "Turk betrayed the man who saved him",
+      "status": "new"
+    },
+    {
+      "a": "safie-attendant",
+      "b": "safie",
+      "type": "servant",
+      "note": "Attendant on Safie's flight; nursed by her",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "safie-father",
+        "cottage-youth"
+      ],
+      "text": "Turkish merchant unjustly condemned; Felix vows to free him",
+      "weight": 2,
+      "quote": "He made, at that moment, a solemn vow to deliver him and then looked around for the means."
+    },
+    {
+      "date": null,
+      "place": "paris-prison",
+      "characters": [
+        "safie-father",
+        "cottage-youth",
+        "safie"
+      ],
+      "text": "The Turk promises Safie's hand to Felix for his rescue",
+      "weight": 2,
+      "quote": "endeavoured to secure him more entirely in his interests by the promise of her hand in marriage so soon as he should be conveyed to a place of safety."
+    },
+    {
+      "date": null,
+      "place": "leghorn",
+      "characters": [
+        "cottage-youth",
+        "safie-father",
+        "safie"
+      ],
+      "text": "Felix frees the Turk and leads the fugitives to Leghorn",
+      "weight": 2,
+      "quote": "Felix conducted the fugitives through France to Lyons and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions."
+    },
+    {
+      "date": null,
+      "place": "paris-prison",
+      "characters": [
+        "old-cottager",
+        "cottage-girl",
+        "cottage-youth"
+      ],
+      "text": "De Lacey and Agatha jailed; Felix surrenders; family stripped and exiled",
+      "weight": 3,
+      "quote": "They remained confined for five months before the trial took place, the result of which deprived them of their fortune and condemned them to a perpetual exile from their native country."
+    },
+    {
+      "date": null,
+      "place": "leghorn",
+      "characters": [
+        "safie-father",
+        "safie"
+      ],
+      "text": "The Turk forbids Safie her lover and sails for Constantinople",
+      "weight": 2,
+      "quote": "he had consequently hired a vessel to convey him to Constantinople, for which city he should sail in a few hours."
+    },
+    {
+      "date": null,
+      "place": "leghorn",
+      "characters": [
+        "safie",
+        "safie-attendant"
+      ],
+      "text": "Safie flees Italy for Germany to find Felix",
+      "weight": 3,
+      "quote": "Taking with her some jewels that belonged to her and a sum of money, she quitted Italy with an attendant, a native of Leghorn, but who understood the common language of Turkey, and departed for Germany."
+    },
+    {
+      "date": null,
+      "place": "german-town",
+      "characters": [
+        "safie",
+        "safie-attendant"
+      ],
+      "text": "Safie's attendant dies; Safie is guided safely to the cottage",
+      "weight": 2,
+      "quote": "Safie nursed her with the most devoted affection, but the poor girl died, and the Arabian was left alone, unacquainted with the language of the country and utterly ignorant of the customs of the world."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Creature says he copied Safie's letters as proof of his tale",
+      "weight": 1,
+      "quote": "I have copies of these letters, for I found means, during my residence in the hovel, to procure the implements of writing; and the letters were often in the hands of Felix or Agatha."
+    }
+  ],
+  "states": [
+    {
+      "character": "safie-attendant",
+      "state": "dead",
+      "note": "Died of illness on the way to Germany"
+    },
+    {
+      "character": "safie-mother",
+      "state": "dead",
+      "note": "Died before Safie came to Paris"
+    }
+  ],
+  "reveals": []
+}

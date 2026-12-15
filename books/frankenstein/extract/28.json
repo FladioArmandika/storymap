@@ -1,0 +1,509 @@
+{
+  "chapter": 28,
+  "title": null,
+  "narrators": [
+    "the-stranger",
+    "robert-walton"
+  ],
+  "dateStart": "08-26",
+  "dateEnd": "09-12",
+  "summary": "Victor chases the creature to the Arctic and dies aboard Walton's ship; the creature mourns him and leaves to destroy himself.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "Victor",
+        "my friend",
+        "my guest",
+        "my unfortunate guest",
+        "the wretched Victor"
+      ],
+      "blurb": "Creator of the creature; died aboard Walton's ship",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my adversary",
+        "my enemy",
+        "the being",
+        "the devil",
+        "the dæmon",
+        "the fiend",
+        "the monster"
+      ],
+      "blurb": "Victor's creation; mourns his maker, vows to burn himself",
+      "onPage": true
+    },
+    {
+      "id": "sledge-giant",
+      "name": "The gigantic traveller",
+      "aliases": [
+        "the apparition of the monster"
+      ],
+      "blurb": "Giant seen on a sledge, now known as the creature",
+      "onPage": false
+    },
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "Walton",
+        "your captain"
+      ],
+      "blurb": "Explorer who hears Victor's tale and turns home for England",
+      "onPage": true
+    },
+    {
+      "id": "walton-crew",
+      "name": "Walton's sailors",
+      "aliases": [
+        "brave fellows",
+        "the men",
+        "the sailors"
+      ],
+      "blurb": "Ice-bound crew who demand to return south",
+      "onPage": true
+    },
+    {
+      "id": "margaret-saville",
+      "name": "Mrs. Margaret Saville",
+      "aliases": [
+        "Margaret",
+        "my beloved sister"
+      ],
+      "blurb": "Walton's sister in England, recipient of his letters",
+      "onPage": false
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my Elizabeth",
+        "my wife"
+      ],
+      "blurb": "Victor's murdered wife, buried at Geneva",
+      "onPage": false
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, buried at Geneva",
+      "onPage": false
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "William"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval"
+      ],
+      "blurb": "Victor's friend, murdered by the creature",
+      "onPage": false
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "Justine"
+      ],
+      "blurb": "Executed innocent, among the creature's victims",
+      "onPage": false
+    },
+    {
+      "id": "cottage-youth",
+      "name": "Felix De Lacey",
+      "aliases": [
+        "Felix"
+      ],
+      "blurb": "Drove the creature away; his letters convince Walton",
+      "onPage": false
+    },
+    {
+      "id": "safie",
+      "name": "Safie",
+      "aliases": [],
+      "blurb": "Felix's beloved; her letters shown to Walton",
+      "onPage": false
+    },
+    {
+      "id": "rustic",
+      "name": "The rustic",
+      "aliases": [],
+      "blurb": "Man who shot the creature after it saved his child",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "geneva-cemetery",
+      "name": "Cemetery at Geneva",
+      "lat": 46.198,
+      "lon": 6.137,
+      "kind": "landmark"
+    },
+    {
+      "id": "rhone-valley",
+      "name": "Windings of the Rhone",
+      "lat": 45.5,
+      "lon": 4.8,
+      "kind": "region"
+    },
+    {
+      "id": "mediterranean-shore",
+      "name": "Mediterranean shore",
+      "lat": 43.3,
+      "lon": 5,
+      "kind": "region"
+    },
+    {
+      "id": "black-sea-vessel",
+      "name": "Vessel bound for the Black Sea",
+      "lat": 43,
+      "lon": 34,
+      "kind": "ship"
+    },
+    {
+      "id": "tartary",
+      "name": "Wilds of Tartary",
+      "lat": 47,
+      "lon": 60,
+      "kind": "region"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "lat": 60,
+      "lon": 50,
+      "kind": "region"
+    },
+    {
+      "id": "arctic-hamlet",
+      "name": "Wretched hamlet on the seashore",
+      "lat": 68.9,
+      "lon": 59,
+      "kind": "town"
+    },
+    {
+      "id": "polar-ice",
+      "name": "Plains of polar ice",
+      "lat": 76.5,
+      "lon": 40,
+      "kind": "region"
+    },
+    {
+      "id": "walton-ship",
+      "name": "Walton's ship",
+      "lat": 76,
+      "lon": 40,
+      "kind": "ship"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "geneva",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-stranger",
+      "place": "geneva-cemetery",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-creature",
+      "place": "geneva-cemetery",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "rhone-valley",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "mediterranean-shore",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-creature",
+      "place": "black-sea-vessel",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "black-sea-vessel",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "tartary",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "russia",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "the-creature",
+      "place": "arctic-hamlet",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "the-creature",
+      "place": "polar-ice",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "the-stranger",
+      "place": "arctic-hamlet",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-stranger",
+      "place": "polar-ice",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "the-stranger",
+      "place": "walton-ship",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "robert-walton",
+      "place": "walton-ship",
+      "date": "08-26",
+      "order": 15
+    },
+    {
+      "character": "walton-crew",
+      "place": "walton-ship",
+      "date": "09-05",
+      "order": 16
+    },
+    {
+      "character": "the-creature",
+      "place": "walton-ship",
+      "date": "09-12",
+      "order": 17
+    },
+    {
+      "character": "the-creature",
+      "place": "polar-ice",
+      "date": "09-12",
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor hunts the creature to the Arctic",
+      "status": "ongoing"
+    },
+    {
+      "a": "robert-walton",
+      "b": "the-stranger",
+      "type": "friend",
+      "note": "Walton loves him as the friend he sought",
+      "status": "ongoing"
+    },
+    {
+      "a": "robert-walton",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Walton confronts the creature over Victor's body",
+      "status": "new"
+    },
+    {
+      "a": "robert-walton",
+      "b": "walton-crew",
+      "type": "servant",
+      "note": "Crew forces Walton to turn back",
+      "status": "changed"
+    },
+    {
+      "a": "robert-walton",
+      "b": "margaret-saville",
+      "type": "family",
+      "note": "Walton writes his sister of Victor's end",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "married",
+      "note": "Victor dreams of his dead wife",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "geneva-cemetery",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "At family graves Victor vows revenge; the creature laughs and flees",
+      "weight": 3,
+      "quote": "I was answered through the stillness of night by a loud and fiendish laugh."
+    },
+    {
+      "date": null,
+      "place": "black-sea-vessel",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor pursues the creature by the Rhone and onto a Black Sea ship",
+      "weight": 2,
+      "quote": "I saw the fiend enter by night and hide himself in a vessel bound for the Black Sea. I took my passage in the same ship, but he escaped, I know not how."
+    },
+    {
+      "date": null,
+      "place": "russia",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "The creature leaves taunting messages guiding Victor northward",
+      "weight": 2,
+      "quote": "Sometimes, indeed, he left marks in writing on the barks of the trees or cut in stone that guided me and instigated my fury."
+    },
+    {
+      "date": null,
+      "place": "arctic-hamlet",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Creature seizes food and dog sledge, sets out across the frozen sea",
+      "weight": 2,
+      "quote": "He had carried off their store of winter food, and placing it in a sledge, to draw which he had seized on a numerous drove of trained dogs, he had harnessed them"
+    },
+    {
+      "date": null,
+      "place": "polar-ice",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Ice breaks within a mile of the creature; Victor drifts to Walton's ship",
+      "weight": 3,
+      "quote": "in a few minutes a tumultuous sea rolled between me and my enemy, and I was left drifting on a scattered piece of ice that was continually lessening and thus preparing for me a hideous death."
+    },
+    {
+      "date": "09-05",
+      "place": "walton-ship",
+      "characters": [
+        "walton-crew",
+        "robert-walton",
+        "the-stranger"
+      ],
+      "text": "Sailors demand return south; Victor's speech shames them",
+      "weight": 2,
+      "quote": "They insisted, therefore, that I should engage with a solemn promise that if the vessel should be freed I would instantly direct my course southwards."
+    },
+    {
+      "date": "09-07",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Walton consents to turn back for England",
+      "weight": 2,
+      "quote": "The die is cast; I have consented to return if we are not destroyed."
+    },
+    {
+      "date": "09-11",
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "robert-walton"
+      ],
+      "text": "Victor dies, urging Walton to shun ambition",
+      "weight": 3,
+      "quote": "he pressed my hand feebly, and his eyes closed for ever, while the irradiation of a gentle smile passed away from his lips."
+    },
+    {
+      "date": "09-12",
+      "place": "walton-ship",
+      "characters": [
+        "the-creature",
+        "robert-walton",
+        "the-stranger"
+      ],
+      "text": "Creature mourns over Victor's body and confesses his remorse to Walton",
+      "weight": 3,
+      "quote": "That is also my victim!” he exclaimed. “In his murder my crimes are consummated; the miserable series of my being is wound to its close!"
+    },
+    {
+      "date": "09-12",
+      "place": "polar-ice",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature leaps onto ice raft, vowing to burn himself at the pole",
+      "weight": 3,
+      "quote": "He sprang from the cabin-window as he said this, upon the ice raft which lay close to the vessel. He was soon borne away by the waves and lost in darkness and distance."
+    }
+  ],
+  "states": [
+    {
+      "character": "the-stranger",
+      "state": "dead",
+      "note": "Died of exhaustion aboard Walton's ship"
+    },
+    {
+      "character": "the-creature",
+      "state": "missing",
+      "note": "Lost in darkness on ice raft, bent on dying"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "sledge-giant",
+      "into": "the-creature",
+      "text": "The giant on the sledge was Victor's creature, fleeing north."
+    }
+  ]
+}

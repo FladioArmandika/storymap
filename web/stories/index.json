@@ -28,6 +28,13 @@
     "chapters": 27
   },
   {
+    "slug": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "year": 1818,
+    "chapters": 28
+  },
+  {
     "slug": "great-gatsby",
     "title": "The Great Gatsby",
     "author": "F. Scott Fitzgerald",

@@ -1,0 +1,393 @@
+{
+  "chapter": 25,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The murdered man is Clerval; Victor falls into fever in an Irish prison, his father arrives, he is cleared, and they sail for France.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "a murderer",
+        "my son",
+        "young man"
+      ],
+      "blurb": "Creator, cleared of Clerval's murder, sailing home to Geneva",
+      "onPage": true
+    },
+    {
+      "id": "kirwin",
+      "name": "Mr. Kirwin",
+      "aliases": [
+        "Kirwin",
+        "the magistrate"
+      ],
+      "blurb": "Kind Irish magistrate who cares for Victor and arranges his defence",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Henry",
+        "my benefactor",
+        "my dearest Henry",
+        "my friend"
+      ],
+      "blurb": "Victor's friend, found strangled on the Irish shore",
+      "onPage": true
+    },
+    {
+      "id": "murdered-gentleman",
+      "name": "The murdered gentleman",
+      "aliases": [
+        "a handsome young man",
+        "the body of a man"
+      ],
+      "blurb": "Strangled young man found on the Irish beach",
+      "onPage": false
+    },
+    {
+      "id": "daniel-nugent",
+      "name": "Daniel Nugent",
+      "aliases": [
+        "Daniel"
+      ],
+      "blurb": "Fisherman who saw a lone boat near the body",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, who comes to Ireland to bring him home",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my destroyer",
+        "my hideous enemy",
+        "the fiend",
+        "the monster",
+        "the murderer"
+      ],
+      "blurb": "Victor's creation, who strangled Clerval",
+      "onPage": false
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my beloved cousin"
+      ],
+      "blurb": "Victor's cousin and betrothed, safe in Geneva",
+      "onPage": false
+    },
+    {
+      "id": "victor-brother",
+      "name": "Ernest Frankenstein",
+      "aliases": [
+        "Ernest"
+      ],
+      "blurb": "Victor's younger brother, safe in Geneva",
+      "onPage": false
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "William",
+        "my brother"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "poor Justine"
+      ],
+      "blurb": "Executed innocent for William's murder",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "kirwin-house",
+      "name": "Mr. Kirwin's house",
+      "lat": 55.201,
+      "lon": -7.302,
+      "kind": "building"
+    },
+    {
+      "id": "irish-town",
+      "name": "Small Irish harbour town",
+      "lat": 55.2,
+      "lon": -7.3,
+      "kind": "town"
+    },
+    {
+      "id": "irish-inn",
+      "name": "Inn where the body lay",
+      "lat": 55.2005,
+      "lon": -7.299,
+      "kind": "building"
+    },
+    {
+      "id": "irish-prison",
+      "name": "Prison in the Irish town",
+      "lat": 55.1995,
+      "lon": -7.303,
+      "kind": "building"
+    },
+    {
+      "id": "assize-town",
+      "name": "Country town of the assizes",
+      "lat": 54.35,
+      "lon": -6.65,
+      "kind": "town"
+    },
+    {
+      "id": "havre-vessel",
+      "name": "Vessel bound for Havre-de-Grace",
+      "lat": 53.5,
+      "lon": -5.8,
+      "kind": "ship"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "kirwin-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "kirwin",
+      "place": "kirwin-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "daniel-nugent",
+      "place": "kirwin-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-clerval",
+      "place": "irish-inn",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "irish-inn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "kirwin",
+      "place": "irish-inn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "irish-prison",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "kirwin",
+      "place": "irish-prison",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "victor-father",
+      "place": "irish-prison",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "the-stranger",
+      "place": "assize-town",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "kirwin",
+      "place": "assize-town",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "victor-father",
+      "place": "assize-town",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-stranger",
+      "place": "havre-vessel",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "victor-father",
+      "place": "havre-vessel",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Victor finds his dearest friend murdered",
+      "status": "changed"
+    },
+    {
+      "a": "the-creature",
+      "b": "henry-clerval",
+      "type": "prey",
+      "note": "Strangled by the creature in revenge",
+      "status": "new"
+    },
+    {
+      "a": "kirwin",
+      "b": "the-stranger",
+      "type": "ally",
+      "note": "Magistrate nurses him and arranges his defence",
+      "status": "new"
+    },
+    {
+      "a": "victor-father",
+      "b": "the-stranger",
+      "type": "family",
+      "note": "Father comes to Ireland and takes him home",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor vows to lie in wait and kill him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "kirwin-house",
+      "characters": [
+        "daniel-nugent",
+        "kirwin",
+        "the-stranger"
+      ],
+      "text": "Fishermen testify to finding a strangled man; Nugent saw a lone boat",
+      "weight": 2,
+      "quote": "He had apparently been strangled, for there was no sign of any violence except the black mark of fingers on his neck."
+    },
+    {
+      "date": null,
+      "place": "irish-inn",
+      "characters": [
+        "the-stranger",
+        "henry-clerval",
+        "kirwin"
+      ],
+      "text": "Shown the corpse, Victor finds it is Henry Clerval",
+      "weight": 3,
+      "quote": "The examination, the presence of the magistrate and witnesses, passed like a dream from my memory when I saw the lifeless form of Henry Clerval stretched before me."
+    },
+    {
+      "date": null,
+      "place": "irish-prison",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor lies two months in prison raving with fever",
+      "weight": 2,
+      "quote": "A fever succeeded to this. I lay for two months on the point of death; my ravings, as I afterwards heard, were frightful; I called myself the murderer of William, of Justine, and of Clerval."
+    },
+    {
+      "date": null,
+      "place": "irish-prison",
+      "characters": [
+        "kirwin",
+        "victor-father",
+        "the-stranger"
+      ],
+      "text": "Kirwin, having written to Geneva, brings Victor's father to him",
+      "weight": 2,
+      "quote": "He rose and quitted the room with my nurse, and in a moment my father entered it."
+    },
+    {
+      "date": null,
+      "place": "assize-town",
+      "characters": [
+        "the-stranger",
+        "kirwin"
+      ],
+      "text": "Grand jury rejects the bill; Victor is freed",
+      "weight": 3,
+      "quote": "The grand jury rejected the bill, on its being proved that I was on the Orkney Islands at the hour the body of my friend was found; and a fortnight after my removal I was liberated from prison."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor resolves to return to Geneva to guard family and kill creature",
+      "weight": 2,
+      "quote": "Yet one duty remained to me, the recollection of which finally triumphed over my selfish despair."
+    },
+    {
+      "date": null,
+      "place": "havre-vessel",
+      "characters": [
+        "the-stranger",
+        "victor-father"
+      ],
+      "text": "Victor and his father sail for Havre; laudanum nightmares",
+      "weight": 2,
+      "quote": "We took our passage on board a vessel bound for Havre-de-Grace and sailed with a fair wind from the Irish shores."
+    }
+  ],
+  "states": [
+    {
+      "character": "henry-clerval",
+      "state": "dead",
+      "note": "Strangled on the Irish shore by the creature"
+    },
+    {
+      "character": "the-stranger",
+      "state": "alive",
+      "note": "Freed from prison, still weak and feverish"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "murdered-gentleman",
+      "into": "henry-clerval",
+      "text": "The murdered gentleman was Henry Clerval."
+    }
+  ]
+}

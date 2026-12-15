@@ -1,0 +1,327 @@
+{
+  "chapter": 13,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": "08-15",
+  "summary": "Racked by guilt after Justine's death, Victor broods at Belrive, hears Elizabeth's grief, then rides into the Alps to Chamounix.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Dear Victor",
+        "My dearest friend",
+        "Victor",
+        "my dear cousin"
+      ],
+      "blurb": "Guilt-ridden creator, seeking relief in the Alps at Chamounix",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father, health shaken, urging him to restrain his grief",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "heroic and suffering Elizabeth"
+      ],
+      "blurb": "Victor's beloved cousin, saddened by Justine's unjust death",
+      "onPage": true
+    },
+    {
+      "id": "victor-brother",
+      "name": "Ernest Frankenstein",
+      "aliases": [
+        "surviving brother"
+      ],
+      "blurb": "Victor's surviving younger brother",
+      "onPage": false
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "the destroyer",
+        "the fiend",
+        "the monster"
+      ],
+      "blurb": "Victor's creation, whom he hates and longs to destroy",
+      "onPage": false
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "William",
+        "your brother"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "Justine",
+        "poor girl"
+      ],
+      "blurb": "Executed servant whom Elizabeth knows was innocent",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "frankenstein-house",
+      "name": "Frankenstein house, Geneva",
+      "lat": 46.2,
+      "lon": 6.148,
+      "kind": "building"
+    },
+    {
+      "id": "belrive",
+      "name": "Belrive",
+      "lat": 46.245,
+      "lon": 6.2,
+      "kind": "building"
+    },
+    {
+      "id": "lake-geneva",
+      "name": "Lake of Geneva",
+      "lat": 46.3,
+      "lon": 6.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "arve-ravine",
+      "name": "Ravine of Arve",
+      "lat": 46.02,
+      "lon": 6.65,
+      "kind": "landmark"
+    },
+    {
+      "id": "servox",
+      "name": "Valley of Servox",
+      "lat": 45.931,
+      "lon": 6.761,
+      "kind": "region"
+    },
+    {
+      "id": "pont-pelissier",
+      "name": "Bridge of Pélissier",
+      "lat": 45.905,
+      "lon": 6.79,
+      "kind": "landmark"
+    },
+    {
+      "id": "chamounix",
+      "name": "Chamounix",
+      "lat": 45.9237,
+      "lon": 6.8694,
+      "kind": "town"
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Mont Blanc",
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "victor-father",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "belrive",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "victor-father",
+      "place": "belrive",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "belrive",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "belrive",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "arve-ravine",
+      "date": "08-15",
+      "order": 9
+    },
+    {
+      "character": "the-stranger",
+      "place": "servox",
+      "date": "08-15",
+      "order": 10
+    },
+    {
+      "character": "the-stranger",
+      "place": "pont-pelissier",
+      "date": "08-15",
+      "order": 11
+    },
+    {
+      "character": "the-stranger",
+      "place": "chamounix",
+      "date": "08-15",
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father urges grieving son toward fortitude",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Cousin he tenderly loves; she tries to console him",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor burns to destroy his creation",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor sinks into remorse and despair after Justine's execution",
+      "weight": 2,
+      "quote": "Justine died, she rested, and I was alive. The blood flowed freely in my veins, but a weight of despair and remorse pressed on my heart which nothing could remove."
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "victor-father",
+        "the-stranger"
+      ],
+      "text": "Father urges Victor not to indulge immoderate grief",
+      "weight": 1,
+      "quote": "Do you think, Victor,” said he, “that I do not suffer also? No one could love a child more than I loved your brother”—tears came into his eyes as he spoke—“but is it not a duty to the survivors"
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger",
+        "victor-father",
+        "elizabeth-lavenza"
+      ],
+      "text": "The family retires to their house at Belrive",
+      "weight": 1,
+      "quote": "About this time we retired to our house at Belrive."
+    },
+    {
+      "date": null,
+      "place": "lake-geneva",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Boating at night, Victor is tempted to drown himself",
+      "weight": 2,
+      "quote": "I was tempted to plunge into the silent lake, that the waters might close over me and my calamities for ever."
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor vows hatred and longs to kill his creature",
+      "weight": 2,
+      "quote": "When I thought of him I gnashed my teeth, my eyes became inflamed, and I ardently wished to extinguish that life which I had so thoughtlessly bestowed."
+    },
+    {
+      "date": null,
+      "place": "belrive",
+      "characters": [
+        "elizabeth-lavenza",
+        "the-stranger"
+      ],
+      "text": "Elizabeth mourns Justine's innocence and begs Victor to calm himself",
+      "weight": 2,
+      "quote": "But she was innocent. I know, I feel she was innocent; you are of the same opinion, and that confirms me."
+    },
+    {
+      "date": "08-15",
+      "place": "arve-ravine",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor suddenly leaves home for the Alpine valley of Chamounix",
+      "weight": 2,
+      "quote": "It was during an access of this kind that I suddenly left my home, and bending my steps towards the near Alpine valleys, sought in the magnificence, the eternity of such scenes, to forget myself"
+    },
+    {
+      "date": "08-15",
+      "place": "chamounix",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Exhausted, Victor reaches Chamounix village and sleeps",
+      "weight": 1,
+      "quote": "At length I arrived at the village of Chamounix. Exhaustion succeeded to the extreme fatigue both of body and of mind which I had endured."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,270 @@
+{
+  "chapter": 24,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor destroys the half-made female; the creature vows to be with him on his wedding-night. Victor drifts to Ireland and is accused of murder.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "Man",
+        "Slave",
+        "Victor",
+        "creator",
+        "my tyrant and tormentor"
+      ],
+      "blurb": "Creator who destroyed the female; now held over a murder in Ireland",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "Devil",
+        "Villain",
+        "the dæmon",
+        "the fiend",
+        "the monster",
+        "the murderer of my peace",
+        "the wretch"
+      ],
+      "blurb": "Victor's creation, vowing revenge after the female is destroyed",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "my beloved Elizabeth"
+      ],
+      "blurb": "Victor's cousin and betrothed in Geneva",
+      "onPage": false
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval"
+      ],
+      "blurb": "Victor's friend, waiting at Perth, asks Victor to join him",
+      "onPage": false
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's father in Geneva",
+      "onPage": false
+    },
+    {
+      "id": "kirwin",
+      "name": "Mr. Kirwin",
+      "aliases": [
+        "Kirwin",
+        "a magistrate"
+      ],
+      "blurb": "Magistrate of the Irish town",
+      "onPage": false
+    },
+    {
+      "id": "murdered-gentleman",
+      "name": "The murdered gentleman",
+      "aliases": [
+        "a gentleman who was found murdered here last night"
+      ],
+      "blurb": "Gentleman found murdered in the Irish town",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "orkney-hut",
+      "name": "Hut on a remote Orkney island",
+      "lat": 59.1,
+      "lon": -3.3,
+      "kind": "building"
+    },
+    {
+      "id": "victor-skiff",
+      "name": "Victor's skiff",
+      "lat": 57.5,
+      "lon": -6.8,
+      "kind": "vehicle"
+    },
+    {
+      "id": "irish-town",
+      "name": "Small Irish harbour town",
+      "lat": 55.2,
+      "lon": -7.3,
+      "kind": "town"
+    },
+    {
+      "id": "kirwin-house",
+      "name": "Mr. Kirwin's house",
+      "lat": 55.201,
+      "lon": -7.302,
+      "kind": "building"
+    },
+    {
+      "id": "perth",
+      "name": "Perth",
+      "lat": 56.395,
+      "lon": -3.4308,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "orkney-hut",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "orkney-hut",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-stranger",
+      "place": "victor-skiff",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "irish-town",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "kirwin-house",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor breaks his promise; creature swears revenge",
+      "status": "changed"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "engaged",
+      "note": "Victor fears for her on wedding-night",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Clerval asks Victor to rejoin him at Perth",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor fears the female may breed a race of devils",
+      "weight": 2,
+      "quote": "Had I right, for my own benefit, to inflict this curse upon everlasting generations?"
+    },
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Seeing the creature at the window, Victor tears the female apart",
+      "weight": 3,
+      "quote": "I thought with a sensation of madness on my promise of creating another like to him, and trembling with passion, tore to pieces the thing on which I was engaged."
+    },
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Creature threatens Victor, vowing to be with him on his wedding-night",
+      "weight": 3,
+      "quote": "It is well. I go; but remember, I shall be with you on your wedding-night."
+    },
+    {
+      "date": null,
+      "place": "orkney-hut",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Clerval's letter asks Victor to meet him at Perth",
+      "weight": 1,
+      "quote": "He besought me, therefore, to leave my solitary isle and to meet him at Perth, that we might proceed southwards together."
+    },
+    {
+      "date": null,
+      "place": "victor-skiff",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor sinks the female's remains at sea, then drifts in a storm",
+      "weight": 2,
+      "quote": "I took advantage of the moment of darkness and cast my basket into the sea; I listened to the gurgling sound as it sank and then sailed away from the spot."
+    },
+    {
+      "date": null,
+      "place": "irish-town",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor lands at an Irish town and meets a hostile crowd",
+      "weight": 2,
+      "quote": "but it is the custom of the Irish to hate villains."
+    },
+    {
+      "date": null,
+      "place": "kirwin-house",
+      "characters": [
+        "the-stranger",
+        "kirwin",
+        "murdered-gentleman"
+      ],
+      "text": "Victor taken to magistrate Kirwin to answer for a murder",
+      "weight": 3,
+      "quote": "Mr. Kirwin is a magistrate, and you are to give an account of the death of a gentleman who was found murdered here last night."
+    }
+  ],
+  "states": [
+    {
+      "character": "murdered-gentleman",
+      "state": "dead",
+      "note": "Found murdered in the town last night"
+    },
+    {
+      "character": "the-stranger",
+      "state": "captive",
+      "note": "Led to magistrate under suspicion of murder"
+    }
+  ],
+  "reveals": []
+}

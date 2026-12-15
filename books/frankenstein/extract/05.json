@@ -1,0 +1,332 @@
+{
+  "chapter": 5,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The stranger, Victor, tells of his Genevese family, his parents' marriage after Beaufort's death, and adopting the orphan Elizabeth Lavenza.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor",
+      "aliases": [
+        "my Victor",
+        "the stranger"
+      ],
+      "blurb": "Walton's rescued guest, a Genevese telling his life story",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Victor's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Respected Genevese public man who married late",
+      "onPage": true
+    },
+    {
+      "id": "beaufort",
+      "name": "Beaufort",
+      "aliases": [],
+      "blurb": "Proud ruined merchant, friend of Victor's father; died in Lucerne",
+      "onPage": true
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "Caroline",
+        "my mother"
+      ],
+      "blurb": "Beaufort's devoted daughter, later Victor's mother",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "cousin"
+      ],
+      "blurb": "Orphaned Milanese nobleman's daughter adopted by Victor's family",
+      "onPage": true
+    },
+    {
+      "id": "foster-peasants",
+      "name": "The peasant couple",
+      "aliases": [
+        "foster parents",
+        "rustic guardians"
+      ],
+      "blurb": "Poor Lake Como peasants who raised Elizabeth",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "walton-ship",
+      "name": "Walton's ship",
+      "lat": 76,
+      "lon": 40,
+      "kind": "ship"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "lucerne",
+      "name": "Lucerne",
+      "lat": 47.0502,
+      "lon": 8.3093,
+      "kind": "town"
+    },
+    {
+      "id": "naples",
+      "name": "Naples",
+      "lat": 40.8518,
+      "lon": 14.2681,
+      "kind": "city"
+    },
+    {
+      "id": "lake-como",
+      "name": "Lake of Como",
+      "lat": 46.016,
+      "lon": 9.2572,
+      "kind": "landmark"
+    },
+    {
+      "id": "milan",
+      "name": "Milan",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "walton-ship",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "beaufort",
+      "place": "lucerne",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "caroline-beaufort",
+      "place": "lucerne",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "victor-father",
+      "place": "lucerne",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "victor-father",
+      "place": "geneva",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "caroline-beaufort",
+      "place": "geneva",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "victor-father",
+      "place": "naples",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "caroline-beaufort",
+      "place": "naples",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "caroline-beaufort",
+      "place": "lake-como",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "victor-father",
+      "place": "milan",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "lake-como",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "foster-peasants",
+      "place": "lake-como",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "victor-father",
+      "place": "lake-como",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "victor-father",
+      "b": "beaufort",
+      "type": "friend",
+      "note": "Intimate friends; father sought him out",
+      "status": "new"
+    },
+    {
+      "a": "caroline-beaufort",
+      "b": "beaufort",
+      "type": "family",
+      "note": "Daughter nursed him until death",
+      "status": "new"
+    },
+    {
+      "a": "victor-father",
+      "b": "caroline-beaufort",
+      "type": "married",
+      "note": "Married two years after Beaufort's death",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father and eldest son",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "caroline-beaufort",
+      "type": "family",
+      "note": "Mother and eldest son",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Adopted 'cousin', his more than sister",
+      "status": "new"
+    },
+    {
+      "a": "caroline-beaufort",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Adopted her from peasant foster parents",
+      "status": "new"
+    },
+    {
+      "a": "foster-peasants",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Foster parents who nursed the orphan",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lucerne",
+      "characters": [
+        "beaufort",
+        "caroline-beaufort"
+      ],
+      "text": "Ruined merchant Beaufort hides in Lucerne with his daughter",
+      "weight": 1,
+      "quote": "Having paid his debts, therefore, in the most honourable manner, he retreated with his daughter to the town of Lucerne, where he lived unknown and in wretchedness."
+    },
+    {
+      "date": null,
+      "place": "lucerne",
+      "characters": [
+        "beaufort",
+        "caroline-beaufort",
+        "victor-father"
+      ],
+      "text": "Beaufort dies; Victor's father finds Caroline weeping by the coffin",
+      "weight": 2,
+      "quote": "This last blow overcame her, and she knelt by Beaufort’s coffin weeping bitterly, when my father entered the chamber."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "victor-father",
+        "caroline-beaufort"
+      ],
+      "text": "Victor's father takes Caroline to Geneva and marries her",
+      "weight": 2,
+      "quote": "He came like a protecting spirit to the poor girl, who committed herself to his care; and after the interment of his friend he conducted her to Geneva and placed her under the protection of a relation."
+    },
+    {
+      "date": null,
+      "place": "naples",
+      "characters": [
+        "the-stranger",
+        "victor-father",
+        "caroline-beaufort"
+      ],
+      "text": "Victor born at Naples during parents' travels",
+      "weight": 2,
+      "quote": "I, their eldest child, was born at Naples, and as an infant accompanied them in their rambles."
+    },
+    {
+      "date": null,
+      "place": "lake-como",
+      "characters": [
+        "caroline-beaufort",
+        "the-stranger",
+        "elizabeth-lavenza",
+        "foster-peasants"
+      ],
+      "text": "Caroline finds fair orphan Elizabeth among Lake Como peasants",
+      "weight": 2,
+      "quote": "She was not her child, but the daughter of a Milanese nobleman. Her mother was a German and had died on giving her birth."
+    },
+    {
+      "date": null,
+      "place": "lake-como",
+      "characters": [
+        "caroline-beaufort",
+        "elizabeth-lavenza",
+        "the-stranger",
+        "victor-father"
+      ],
+      "text": "Elizabeth adopted and given to Victor as his 'present'",
+      "weight": 3,
+      "quote": "And when, on the morrow, she presented Elizabeth to me as her promised gift, I, with childish seriousness, interpreted her words literally and looked upon Elizabeth as mine—mine to protect, love, and cherish."
+    }
+  ],
+  "states": [
+    {
+      "character": "beaufort",
+      "state": "dead",
+      "note": "Died of grief and illness in Lucerne"
+    }
+  ],
+  "reveals": []
+}

@@ -1,0 +1,308 @@
+{
+  "chapter": 9,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Victor brings his creature to life, flees in horror, meets Clerval, collapses into months of fever, and recovers under Clerval's care.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "My dear Frankenstein",
+        "My dear Victor",
+        "Victor"
+      ],
+      "blurb": "Creator horrified by his living creature; recovering from nervous fever",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "hideous guest",
+        "my enemy",
+        "the demoniacal corpse",
+        "the dreaded spectre",
+        "the miserable monster",
+        "the monster",
+        "the wretch"
+      ],
+      "blurb": "Hideous being Victor brought to life; fled his apartment",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Dearest Clerval",
+        "Henry",
+        "my dear Henry"
+      ],
+      "blurb": "Victor's friend, now at Ingolstadt; nursed him through fever",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "your cousin"
+      ],
+      "blurb": "Victor's cousin; in his nightmare and has sent a letter",
+      "onPage": false
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "my dead mother"
+      ],
+      "blurb": "Victor's dead mother, seen as a corpse in his nightmare",
+      "onPage": false
+    },
+    {
+      "id": "victor-father",
+      "name": "Victor's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's aged father, spared news of his illness",
+      "onPage": false
+    },
+    {
+      "id": "clerval-father",
+      "name": "Clerval's father",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Trader who finally let Henry study at Ingolstadt",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "victor-workshop",
+      "name": "Victor's workshop",
+      "lat": 48.765,
+      "lon": 11.4235,
+      "kind": "building"
+    },
+    {
+      "id": "ingolstadt",
+      "name": "Ingolstadt",
+      "lat": 48.7665,
+      "lon": 11.4258,
+      "kind": "town"
+    },
+    {
+      "id": "ingolstadt-inn",
+      "name": "Inn of the diligences",
+      "lat": 48.7645,
+      "lon": 11.4245,
+      "kind": "building"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-clerval",
+      "place": "geneva",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt-inn",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "henry-clerval",
+      "place": "ingolstadt-inn",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "henry-clerval",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Creator recoils from creation, calls him enemy",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Clerval nurses Victor through months of fever",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-clerval",
+      "b": "clerval-father",
+      "type": "family",
+      "note": "Father finally permits Henry's studies",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "She writes, uneasy at his silence",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "On a November night Victor brings the creature to life",
+      "weight": 3,
+      "quote": "by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza",
+        "caroline-beaufort"
+      ],
+      "text": "Horrified, Victor flees and dreams Elizabeth becomes his mother's corpse",
+      "weight": 2,
+      "quote": "Delighted and surprised, I embraced her, but as I imprinted the first kiss on her lips, they became livid with the hue of death"
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "The creature appears at his bedside; Victor escapes to the courtyard",
+      "weight": 3,
+      "quote": "He held up the curtain of the bed; and his eyes, if eyes they may be called, were fixed on me."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-inn",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Wandering at dawn, Victor meets Clerval arriving by Swiss diligence",
+      "weight": 2,
+      "quote": "it stopped just where I was standing, and on the door being opened, I perceived Henry Clerval, who, on seeing me, instantly sprung out."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Victor finds his apartment empty; the creature has fled",
+      "weight": 3,
+      "quote": "I stepped fearfully in: the apartment was empty, and my bedroom was also freed from its hideous guest."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Victor collapses in a fit before Clerval",
+      "weight": 2,
+      "quote": "I imagined that the monster seized me; I struggled furiously and fell down in a fit."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Clerval secretly nurses Victor through months of nervous fever",
+      "weight": 2,
+      "quote": "This was the commencement of a nervous fever which confined me for several months. During all that time Henry was my only nurse."
+    },
+    {
+      "date": null,
+      "place": "victor-workshop",
+      "characters": [
+        "the-stranger",
+        "henry-clerval",
+        "elizabeth-lavenza"
+      ],
+      "text": "Recovered in spring, Victor is given a letter from Elizabeth",
+      "weight": 1,
+      "quote": "If this is your present temper, my friend, you will perhaps be glad to see a letter that has been lying here some days for you; it is from your cousin, I believe."
+    }
+  ],
+  "states": [
+    {
+      "character": "the-creature",
+      "state": "missing",
+      "note": "Brought to life, then fled Victor's apartment"
+    },
+    {
+      "character": "the-stranger",
+      "state": "injured",
+      "note": "Struck by months-long nervous fever"
+    },
+    {
+      "character": "the-stranger",
+      "state": "alive",
+      "note": "Recovered by spring under Clerval's care"
+    }
+  ],
+  "reveals": []
+}

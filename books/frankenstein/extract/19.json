@@ -1,0 +1,284 @@
+{
+  "chapter": 19,
+  "title": null,
+  "narrators": [
+    "the-creature"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The creature learns from found books and Victor's journal, approaches blind De Lacey, but is beaten and driven out by Felix.",
+  "characters": [
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "I",
+        "a detestable monster",
+        "a traveller",
+        "stranger",
+        "unfortunate and deserted creature"
+      ],
+      "blurb": "Victor's creation, rejected by the cottagers he loved",
+      "onPage": true
+    },
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Accursed creator",
+        "creator",
+        "you"
+      ],
+      "blurb": "Creator hearing his creature's tale in the mountain hut",
+      "onPage": true
+    },
+    {
+      "id": "old-cottager",
+      "name": "De Lacey",
+      "aliases": [
+        "my best and only benefactor",
+        "my kind host",
+        "old De Lacey",
+        "the blind old man",
+        "the old man"
+      ],
+      "blurb": "Blind exile who showed the creature kindness",
+      "onPage": true
+    },
+    {
+      "id": "cottage-youth",
+      "name": "Felix De Lacey",
+      "aliases": [
+        "Felix"
+      ],
+      "blurb": "De Lacey's son who beat the creature away",
+      "onPage": true
+    },
+    {
+      "id": "cottage-girl",
+      "name": "Agatha De Lacey",
+      "aliases": [
+        "Agatha"
+      ],
+      "blurb": "Felix's sister, fainted at the sight of the creature",
+      "onPage": true
+    },
+    {
+      "id": "safie",
+      "name": "Safie",
+      "aliases": [],
+      "blurb": "Felix's Arabian beloved, fled in terror from the creature",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "neighbouring-wood",
+      "name": "Wood near the cottage",
+      "lat": 48.71,
+      "lon": 10.855,
+      "kind": "region"
+    },
+    {
+      "id": "creature-hovel",
+      "name": "Hovel beside the cottage",
+      "lat": 48.705,
+      "lon": 10.86,
+      "kind": "building"
+    },
+    {
+      "id": "cottagers-cottage",
+      "name": "The cottage",
+      "lat": 48.7052,
+      "lon": 10.8602,
+      "kind": "building"
+    },
+    {
+      "id": "mountain-hut",
+      "name": "Hut upon the mountain",
+      "lat": 45.926,
+      "lon": 6.94,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "neighbouring-wood",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-creature",
+      "place": "creature-hovel",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "old-cottager",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-creature",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "cottage-youth",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "cottage-girl",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "safie",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-creature",
+      "place": "creature-hovel",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-creature",
+      "b": "old-cottager",
+      "type": "ally",
+      "note": "Blind De Lacey offers the stranger help",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "cottage-youth",
+      "type": "enemy",
+      "note": "Felix beats the creature from the cottage",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "the-stranger",
+      "type": "enemy",
+      "note": "Creature curses his creator for abandoning him",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-cottager",
+      "b": "cottage-youth",
+      "type": "family",
+      "note": "Father and son",
+      "status": "ongoing"
+    },
+    {
+      "a": "safie",
+      "b": "cottage-girl",
+      "type": "friend",
+      "note": "Safie and Agatha live as friends",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "neighbouring-wood",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature finds a portmanteau of clothes and three books",
+      "weight": 2,
+      "quote": "I found on the ground a leathern portmanteau containing several articles of dress and some books."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Reading Paradise Lost, creature likens himself to Adam and Satan",
+      "weight": 2,
+      "quote": "Many times I considered Satan as the fitter emblem of my condition, for often, like him, when I viewed the bliss of my protectors, the bitter gall of envy rose within me."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Creature reads Victor's journal of his creation and curses him",
+      "weight": 3,
+      "quote": "It was your journal of the four months that preceded my creation."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature",
+        "old-cottager"
+      ],
+      "text": "Creature plans to approach blind De Lacey while alone",
+      "weight": 2,
+      "quote": "I revolved many projects, but that on which I finally fixed was to enter the dwelling when the blind old man should be alone."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "old-cottager"
+      ],
+      "text": "Creature talks with De Lacey, who promises to help him",
+      "weight": 3,
+      "quote": "I am blind and cannot judge of your countenance, but there is something in your words which persuades me that you are sincere."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "cottage-youth",
+        "cottage-girl",
+        "safie",
+        "old-cottager"
+      ],
+      "text": "Family returns; Agatha faints, Safie flees, Felix beats creature",
+      "weight": 3,
+      "quote": "Agatha fainted, and Safie, unable to attend to her friend, rushed out of the cottage."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature holds back his strength and escapes to his hovel",
+      "weight": 2,
+      "quote": "I saw him on the point of repeating his blow, when, overcome by pain and anguish, I quitted the cottage, and in the general tumult escaped unperceived to my hovel."
+    }
+  ],
+  "states": [
+    {
+      "character": "the-creature",
+      "state": "injured",
+      "note": "Struck violently with a stick by Felix"
+    }
+  ],
+  "reveals": []
+}

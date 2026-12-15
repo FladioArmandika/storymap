@@ -1,0 +1,394 @@
+{
+  "chapter": 20,
+  "title": null,
+  "narrators": [
+    "the-creature"
+  ],
+  "dateStart": null,
+  "dateEnd": "05-07",
+  "summary": "Abandoned by the De Laceys, the creature burns their cottage, travels to Geneva, is shot after saving a girl, kills William and frames Justine.",
+  "characters": [
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "Hideous monster",
+        "I",
+        "Ugly wretch",
+        "monster",
+        "ogre",
+        "the arch-fiend"
+      ],
+      "blurb": "Victor's creation, now William's murderer, demanding a female companion",
+      "onPage": true
+    },
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Unfeeling, heartless creator",
+        "creator",
+        "my enemy",
+        "my father",
+        "you"
+      ],
+      "blurb": "Creator hearing the creature confess William's murder",
+      "onPage": false
+    },
+    {
+      "id": "cottage-youth",
+      "name": "Felix De Lacey",
+      "aliases": [
+        "Felix",
+        "the enraged Felix"
+      ],
+      "blurb": "De Lacey's son, gave up the cottage and fled with family",
+      "onPage": true
+    },
+    {
+      "id": "old-cottager",
+      "name": "De Lacey",
+      "aliases": [
+        "his father",
+        "the old De Lacey",
+        "the old man"
+      ],
+      "blurb": "Blind exile, now departed with his family",
+      "onPage": false
+    },
+    {
+      "id": "cottage-girl",
+      "name": "Agatha De Lacey",
+      "aliases": [
+        "Agatha",
+        "my sister"
+      ],
+      "blurb": "Felix's sister, departed from the cottage",
+      "onPage": false
+    },
+    {
+      "id": "safie",
+      "name": "Safie",
+      "aliases": [
+        "my wife",
+        "the Arabian"
+      ],
+      "blurb": "Felix's Arabian beloved, departed from the cottage",
+      "onPage": false
+    },
+    {
+      "id": "river-girl",
+      "name": "The young girl",
+      "aliases": [
+        "a young girl"
+      ],
+      "blurb": "Girl the creature saved from drowning",
+      "onPage": true
+    },
+    {
+      "id": "rustic",
+      "name": "The rustic",
+      "aliases": [
+        "a rustic",
+        "my injurer"
+      ],
+      "blurb": "Countryman who shot the creature after it saved the girl",
+      "onPage": true
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "Child",
+        "a beautiful child",
+        "my first victim",
+        "my victim",
+        "the boy"
+      ],
+      "blurb": "Victor's little brother, strangled by the creature",
+      "onPage": true
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "A woman",
+        "fairest",
+        "the sleeper"
+      ],
+      "blurb": "Sleeping woman in a barn on whom the creature planted the portrait",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "neighbouring-wood",
+      "name": "Wood near the cottage",
+      "lat": 48.71,
+      "lon": 10.855,
+      "kind": "region"
+    },
+    {
+      "id": "creature-hovel",
+      "name": "Hovel beside the cottage",
+      "lat": 48.705,
+      "lon": 10.86,
+      "kind": "building"
+    },
+    {
+      "id": "cottagers-cottage",
+      "name": "The cottage",
+      "lat": 48.7052,
+      "lon": 10.8602,
+      "kind": "building"
+    },
+    {
+      "id": "swiss-border-river",
+      "name": "River wood on the Swiss border",
+      "lat": 47.68,
+      "lon": 8.6,
+      "kind": "landmark"
+    },
+    {
+      "id": "plainpalais",
+      "name": "Plainpalais",
+      "lat": 46.198,
+      "lon": 6.14,
+      "kind": "region"
+    },
+    {
+      "id": "geneva-barn",
+      "name": "Barn near Geneva",
+      "lat": 46.195,
+      "lon": 6.135,
+      "kind": "building"
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Mont Blanc",
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "kind": "landmark"
+    },
+    {
+      "id": "mountain-hut",
+      "name": "Hut upon the mountain",
+      "lat": 45.926,
+      "lon": 6.94,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-creature",
+      "place": "neighbouring-wood",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "creature-hovel",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "cottage-youth",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-creature",
+      "place": "neighbouring-wood",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-creature",
+      "place": "swiss-border-river",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "river-girl",
+      "place": "swiss-border-river",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "rustic",
+      "place": "swiss-border-river",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-creature",
+      "place": "plainpalais",
+      "date": "05-07",
+      "order": 8
+    },
+    {
+      "character": "william",
+      "place": "plainpalais",
+      "date": "05-07",
+      "order": 9
+    },
+    {
+      "character": "the-creature",
+      "place": "geneva-barn",
+      "date": "05-07",
+      "order": 10
+    },
+    {
+      "character": "justine-moritz",
+      "place": "geneva-barn",
+      "date": "05-07",
+      "order": 11
+    },
+    {
+      "character": "the-creature",
+      "place": "mont-blanc",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-creature",
+      "place": "mountain-hut",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-creature",
+      "b": "the-stranger",
+      "type": "enemy",
+      "note": "Creature swore eternal revenge on his creator",
+      "status": "changed"
+    },
+    {
+      "a": "the-creature",
+      "b": "william",
+      "type": "prey",
+      "note": "Creature strangled him as Frankenstein's kin",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "justine-moritz",
+      "type": "enemy",
+      "note": "Creature framed her with the portrait",
+      "status": "new"
+    },
+    {
+      "a": "rustic",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Shot the creature after it saved the girl",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "cottage-youth",
+      "type": "enemy",
+      "note": "Felix drove him off; family abandoned cottage",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "neighbouring-wood",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Raging in the wood, the creature declares war on humankind",
+      "weight": 2,
+      "quote": "No; from that moment I declared everlasting war against the species, and more than all, against him who had formed me and sent me forth to this insupportable misery."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "cottage-youth",
+        "the-creature"
+      ],
+      "text": "Felix gives up the cottage; the De Laceys leave forever",
+      "weight": 2,
+      "quote": "He and his companion entered the cottage, in which they remained for a few minutes, and then departed. I never saw any of the family of De Lacey more."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "The creature burns the empty cottage to the ground",
+      "weight": 2,
+      "quote": "The wind fanned the fire, and the cottage was quickly enveloped by the flames, which clung to it and licked it with their forked and destroying tongues."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "He sets out southwest toward Geneva to seek his creator",
+      "weight": 2,
+      "quote": "You had mentioned Geneva as the name of your native town, and towards this place I resolved to proceed."
+    },
+    {
+      "date": null,
+      "place": "swiss-border-river",
+      "characters": [
+        "the-creature",
+        "river-girl",
+        "rustic"
+      ],
+      "text": "He saves a drowning girl and is shot by a rustic",
+      "weight": 2,
+      "quote": "I followed speedily, I hardly knew why; but when the man saw me draw near, he aimed a gun, which he carried, at my body and fired."
+    },
+    {
+      "date": "05-07",
+      "place": "plainpalais",
+      "characters": [
+        "the-creature",
+        "william"
+      ],
+      "text": "Learning the boy is a Frankenstein, the creature strangles William",
+      "weight": 3,
+      "quote": "The child still struggled and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet."
+    },
+    {
+      "date": "05-07",
+      "place": "geneva-barn",
+      "characters": [
+        "the-creature",
+        "justine-moritz"
+      ],
+      "text": "He plants the stolen portrait on a sleeping woman in a barn",
+      "weight": 3,
+      "quote": "I bent over her and placed the portrait securely in one of the folds of her dress. She moved again, and I fled."
+    },
+    {
+      "date": null,
+      "place": "mountain-hut",
+      "characters": [
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "The creature demands Victor create a female companion for him",
+      "weight": 3,
+      "quote": "My companion must be of the same species and have the same defects. This being you must create."
+    }
+  ],
+  "states": [
+    {
+      "character": "the-creature",
+      "state": "alive",
+      "note": "Shoulder wound from gunshot healed after weeks"
+    }
+  ],
+  "reveals": []
+}

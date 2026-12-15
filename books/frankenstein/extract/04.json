@@ -1,0 +1,252 @@
+{
+  "chapter": 4,
+  "title": "Letter 4",
+  "narrators": [
+    "robert-walton"
+  ],
+  "dateStart": "07-31",
+  "dateEnd": "08-19",
+  "summary": "Trapped in ice, Walton's crew sees a giant on a sledge, then rescues a dying European pursuer who agrees to tell his story.",
+  "characters": [
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "Captain Walton",
+        "R.W.",
+        "Walton"
+      ],
+      "blurb": "English explorer whose ship rescues a stranger from the ice",
+      "onPage": true
+    },
+    {
+      "id": "the-stranger",
+      "name": "The stranger",
+      "aliases": [
+        "divine wanderer",
+        "my guest",
+        "the European"
+      ],
+      "blurb": "Wretched, eloquent European rescued from the ice, pursuing a 'dæmon'",
+      "onPage": true
+    },
+    {
+      "id": "sledge-giant",
+      "name": "The gigantic traveller",
+      "aliases": [
+        "one who fled from me",
+        "the dæmon",
+        "the other traveller"
+      ],
+      "blurb": "Gigantic manlike being seen driving a dog sledge north",
+      "onPage": true
+    },
+    {
+      "id": "walton-lieutenant",
+      "name": "The lieutenant",
+      "aliases": [
+        "the lieutenant"
+      ],
+      "blurb": "Walton's lieutenant, who questions the stranger",
+      "onPage": true
+    },
+    {
+      "id": "ship-master",
+      "name": "The master",
+      "aliases": [
+        "the master"
+      ],
+      "blurb": "Ship's master who greets the stranger on the ice",
+      "onPage": true
+    },
+    {
+      "id": "margaret-saville",
+      "name": "Mrs. Margaret Saville",
+      "aliases": [
+        "Margaret",
+        "Mrs. Saville"
+      ],
+      "blurb": "Walton's sister in England, recipient of his letters",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "walton-ship",
+      "name": "Walton's ship",
+      "lat": 76,
+      "lon": 40,
+      "kind": "ship"
+    },
+    {
+      "id": "polar-ice",
+      "name": "Plains of polar ice",
+      "lat": 76.5,
+      "lon": 40,
+      "kind": "region"
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "lat": 52.3555,
+      "lon": -1.1743,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "robert-walton",
+      "place": "walton-ship",
+      "date": "07-31",
+      "order": 1
+    },
+    {
+      "character": "walton-lieutenant",
+      "place": "walton-ship",
+      "date": "07-31",
+      "order": 2
+    },
+    {
+      "character": "ship-master",
+      "place": "walton-ship",
+      "date": "07-31",
+      "order": 3
+    },
+    {
+      "character": "sledge-giant",
+      "place": "polar-ice",
+      "date": "07-31",
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "polar-ice",
+      "date": "08-01",
+      "order": 5
+    },
+    {
+      "character": "the-stranger",
+      "place": "walton-ship",
+      "date": "08-01",
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "robert-walton",
+      "b": "the-stranger",
+      "type": "friend",
+      "note": "Walton nurses him and loves him as a brother",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "sledge-giant",
+      "type": "prey",
+      "note": "Stranger pursues the fleeing dæmon across the ice",
+      "status": "new"
+    },
+    {
+      "a": "robert-walton",
+      "b": "margaret-saville",
+      "type": "family",
+      "note": "Brother writes journal letters to his sister",
+      "status": "ongoing"
+    },
+    {
+      "a": "walton-lieutenant",
+      "b": "robert-walton",
+      "type": "servant",
+      "note": "Lieutenant serving under Captain Walton",
+      "status": "ongoing"
+    },
+    {
+      "a": "ship-master",
+      "b": "robert-walton",
+      "type": "servant",
+      "note": "Master serving on Walton's ship",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "07-31",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Ship trapped by ice and thick fog",
+      "weight": 1,
+      "quote": "Last Monday (July 31st) we were nearly surrounded by ice, which closed in the ship on all sides, scarcely leaving her the sea-room in which she floated."
+    },
+    {
+      "date": "07-31",
+      "place": "polar-ice",
+      "characters": [
+        "sledge-giant",
+        "robert-walton"
+      ],
+      "text": "Crew sees a gigantic manlike being driving a dog sledge north",
+      "weight": 3,
+      "quote": "a being which had the shape of a man, but apparently of gigantic stature, sat in the sledge and guided the dogs."
+    },
+    {
+      "date": "08-01",
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "robert-walton",
+        "ship-master"
+      ],
+      "text": "Half-frozen European on a drifting sledge is taken aboard",
+      "weight": 3,
+      "quote": "Only one dog remained alive; but there was a human being within it whom the sailors were persuading to enter the vessel."
+    },
+    {
+      "date": null,
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "walton-lieutenant"
+      ],
+      "text": "Stranger says he seeks one who fled from him",
+      "weight": 2,
+      "quote": "His countenance instantly assumed an aspect of the deepest gloom, and he replied, “To seek one who fled from me."
+    },
+    {
+      "date": "08-05",
+      "place": "walton-ship",
+      "characters": [
+        "robert-walton",
+        "the-stranger"
+      ],
+      "text": "Walton comes to love the stranger as a brother",
+      "weight": 2,
+      "quote": "For my own part, I begin to love him as a brother, and his constant and deep grief fills me with sympathy and compassion."
+    },
+    {
+      "date": "08-13",
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "robert-walton"
+      ],
+      "text": "Stranger weeps at Walton's ambition and warns him",
+      "weight": 2,
+      "quote": "Unhappy man! Do you share my madness? Have you drunk also of the intoxicating draught? Hear me; let me reveal my tale, and you will dash the cup from your lips!"
+    },
+    {
+      "date": "08-18",
+      "place": "walton-ship",
+      "characters": [
+        "the-stranger",
+        "robert-walton"
+      ],
+      "text": "Stranger agrees to tell Walton his history",
+      "weight": 3,
+      "quote": "He then told me that he would commence his narrative the next day when I should be at leisure."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

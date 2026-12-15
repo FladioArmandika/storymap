@@ -1,0 +1,242 @@
+{
+  "chapter": 16,
+  "title": null,
+  "narrators": [
+    "the-creature"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Hidden through winter, the creature watches the poor cottagers, secretly helps them, learns words and names, and sees his own hideousness.",
+  "characters": [
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "foolish wretch",
+        "good spirit",
+        "invisible hand"
+      ],
+      "blurb": "Victor's creation, secretly watching and helping the cottagers",
+      "onPage": true
+    },
+    {
+      "id": "old-cottager",
+      "name": "The old cottager",
+      "aliases": [
+        "father",
+        "old man",
+        "venerable blind father",
+        "venerable companion"
+      ],
+      "blurb": "Blind, benevolent father of Felix and Agatha",
+      "onPage": true
+    },
+    {
+      "id": "cottage-girl",
+      "name": "Agatha",
+      "aliases": [
+        "gentle Agatha",
+        "sister",
+        "the girl",
+        "young woman"
+      ],
+      "blurb": "Felix's sad, gentle sister who keeps the cottage",
+      "onPage": true
+    },
+    {
+      "id": "cottage-youth",
+      "name": "Felix",
+      "aliases": [
+        "brother",
+        "excellent Felix",
+        "son",
+        "the youth",
+        "young man"
+      ],
+      "blurb": "The old man's son, saddest of the poor cottagers",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "creature-hovel",
+      "name": "Hovel beside the cottage",
+      "lat": 48.705,
+      "lon": 10.86,
+      "kind": "building"
+    },
+    {
+      "id": "cottagers-cottage",
+      "name": "The cottage",
+      "lat": 48.7052,
+      "lon": 10.8602,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-creature",
+      "place": "creature-hovel",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "old-cottager",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "cottage-girl",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "cottage-youth",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "old-cottager",
+      "b": "cottage-youth",
+      "type": "family",
+      "note": "Father and son",
+      "status": "new"
+    },
+    {
+      "a": "old-cottager",
+      "b": "cottage-girl",
+      "type": "family",
+      "note": "Father and daughter",
+      "status": "new"
+    },
+    {
+      "a": "cottage-youth",
+      "b": "cottage-girl",
+      "type": "family",
+      "note": "Brother and sister",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "cottage-youth",
+      "type": "friend",
+      "note": "Creature secretly loves and helps him",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "cottage-girl",
+      "type": "friend",
+      "note": "Creature secretly loves and helps her",
+      "status": "new"
+    },
+    {
+      "a": "the-creature",
+      "b": "old-cottager",
+      "type": "friend",
+      "note": "Creature reveres him from hiding",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature resolves to stay hidden and study the cottagers",
+      "weight": 2,
+      "quote": "that for the present I would remain quietly in my hovel, watching and endeavouring to discover the motives which influenced their actions."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "old-cottager"
+      ],
+      "text": "Creature perceives the old man is blind",
+      "weight": 2,
+      "quote": "The old man, whom I soon perceived to be blind, employed his leisure hours on his instrument or in contemplation."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature",
+        "old-cottager",
+        "cottage-girl",
+        "cottage-youth"
+      ],
+      "text": "Seeing their poverty, creature stops stealing their food",
+      "weight": 2,
+      "quote": "when I found that in doing this I inflicted pain on the cottagers, I abstained and satisfied myself with berries, nuts, and roots which I gathered from a neighbouring wood."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "cottage-youth",
+        "cottage-girl"
+      ],
+      "text": "Creature secretly gathers firewood for the family at night",
+      "weight": 2,
+      "quote": "during the night I often took his tools, the use of which I quickly discovered, and brought home firing sufficient for the consumption of several days."
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature",
+        "cottage-youth",
+        "cottage-girl",
+        "old-cottager"
+      ],
+      "text": "Creature learns words and the names Felix and Agatha",
+      "weight": 3,
+      "quote": "I learned also the names of the cottagers themselves."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature sees his reflection in a pool and despairs",
+      "weight": 3,
+      "quote": "but how was I terrified when I viewed myself in a transparent pool!"
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "old-cottager",
+        "cottage-girl",
+        "cottage-youth"
+      ],
+      "text": "Cottagers marvel at the invisible helper's labours",
+      "weight": 1,
+      "quote": "I afterwards found that these labours, performed by an invisible hand, greatly astonished them"
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "In spring, creature dreams of winning the cottagers' love",
+      "weight": 2,
+      "quote": "I imagined that they would be disgusted, until, by my gentle demeanour and conciliating words, I should first win their favour and afterwards their love."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

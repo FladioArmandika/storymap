@@ -1,0 +1,172 @@
+{
+  "chapter": 2,
+  "title": "Letter 2",
+  "narrators": [
+    "robert-walton"
+  ],
+  "dateStart": "03-28",
+  "dateEnd": "03-28",
+  "summary": "From Archangel, Walton tells Margaret he has hired a ship and crew, regrets having no friend, and awaits weather to sail.",
+  "characters": [
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "R. Walton",
+        "Walton"
+      ],
+      "blurb": "English explorer, 28, preparing his polar voyage at Archangel",
+      "onPage": true
+    },
+    {
+      "id": "margaret-saville",
+      "name": "Mrs. Margaret Saville",
+      "aliases": [
+        "Margaret",
+        "Mrs. Saville"
+      ],
+      "blurb": "Walton's sister in England, who receives his letters",
+      "onPage": false
+    },
+    {
+      "id": "uncle-thomas",
+      "name": "Uncle Thomas",
+      "aliases": [],
+      "blurb": "Walton's uncle, whose books of voyages he read",
+      "onPage": false
+    },
+    {
+      "id": "walton-lieutenant",
+      "name": "The lieutenant",
+      "aliases": [
+        "my lieutenant"
+      ],
+      "blurb": "Walton's courageous, ambitious English lieutenant, met on a whaler",
+      "onPage": true
+    },
+    {
+      "id": "ship-master",
+      "name": "The master",
+      "aliases": [
+        "my generous friend"
+      ],
+      "blurb": "Gentle, generous ship's master who gave up his beloved",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "archangel",
+      "name": "Archangel",
+      "lat": 64.5401,
+      "lon": 40.5433,
+      "kind": "town"
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "lat": 52.3555,
+      "lon": -1.1743,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "robert-walton",
+      "place": "archangel",
+      "date": "03-28",
+      "order": 1
+    },
+    {
+      "character": "walton-lieutenant",
+      "place": "archangel",
+      "date": "03-28",
+      "order": 2
+    },
+    {
+      "character": "ship-master",
+      "place": "archangel",
+      "date": "03-28",
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "robert-walton",
+      "b": "margaret-saville",
+      "type": "family",
+      "note": "Devoted brother and sister; she raised him",
+      "status": "ongoing"
+    },
+    {
+      "a": "walton-lieutenant",
+      "b": "robert-walton",
+      "type": "servant",
+      "note": "Hired as lieutenant for the expedition",
+      "status": "new"
+    },
+    {
+      "a": "ship-master",
+      "b": "robert-walton",
+      "type": "servant",
+      "note": "Hired as ship's master for his gentleness",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "03-28",
+      "place": "archangel",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Walton hires a vessel and begins gathering his crew",
+      "weight": 2,
+      "quote": "I have hired a vessel and am occupied in collecting my sailors; those whom I have already engaged appear to be men on whom I can depend and are certainly possessed of dauntless courage."
+    },
+    {
+      "date": "03-28",
+      "place": "archangel",
+      "characters": [
+        "robert-walton",
+        "margaret-saville"
+      ],
+      "text": "Walton laments that he has no friend to share his enterprise",
+      "weight": 2,
+      "quote": "You may deem me romantic, my dear sister, but I bitterly feel the want of a friend."
+    },
+    {
+      "date": "03-28",
+      "place": "archangel",
+      "characters": [
+        "robert-walton",
+        "walton-lieutenant"
+      ],
+      "text": "Walton engages an ambitious English lieutenant met on a whaler",
+      "weight": 1,
+      "quote": "I first became acquainted with him on board a whale vessel; finding that he was unemployed in this city, I easily engaged him to assist in my enterprise."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "ship-master"
+      ],
+      "text": "The master once gave his fiancée and fortune to her poor lover",
+      "weight": 1,
+      "quote": "He had already bought a farm with his money, on which he had designed to pass the remainder of his life; but he bestowed the whole on his rival, together with the remains of his prize-money to purchase stock"
+    },
+    {
+      "date": "03-28",
+      "place": "archangel",
+      "characters": [
+        "robert-walton"
+      ],
+      "text": "Walton waits for spring weather to sail for unexplored regions",
+      "weight": 2,
+      "quote": "Those are as fixed as fate, and my voyage is only now delayed until the weather shall permit my embarkation."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

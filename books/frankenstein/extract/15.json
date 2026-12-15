@@ -1,0 +1,282 @@
+{
+  "chapter": 15,
+  "title": null,
+  "narrators": [
+    "the-creature"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The creature recalls his first confused days in the forest, discovering fire, being stoned by villagers, and hiding beside a cottage.",
+  "characters": [
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "poor wretch",
+        "poor, helpless, miserable wretch"
+      ],
+      "blurb": "Victor's creation, recounting his first days of life",
+      "onPage": true
+    },
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Victor"
+      ],
+      "blurb": "Creator listening to his creature's tale",
+      "onPage": false
+    },
+    {
+      "id": "old-shepherd",
+      "name": "The old shepherd",
+      "aliases": [
+        "old man"
+      ],
+      "blurb": "Shepherd who fled his hut in terror of the creature",
+      "onPage": true
+    },
+    {
+      "id": "old-cottager",
+      "name": "The old cottager",
+      "aliases": [
+        "aged cottager",
+        "old man"
+      ],
+      "blurb": "Silver-haired, benevolent old man who plays music in the cottage",
+      "onPage": true
+    },
+    {
+      "id": "cottage-girl",
+      "name": "The young girl",
+      "aliases": [
+        "fair creature",
+        "the girl",
+        "young creature",
+        "young woman"
+      ],
+      "blurb": "Gentle, sad young woman keeping the cottage",
+      "onPage": true
+    },
+    {
+      "id": "cottage-youth",
+      "name": "The young man",
+      "aliases": [
+        "the young man",
+        "the youth"
+      ],
+      "blurb": "Despondent young cottager who works the fields and reads aloud",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "victor-workshop",
+      "name": "Victor's workshop",
+      "lat": 48.765,
+      "lon": 11.4235,
+      "kind": "building"
+    },
+    {
+      "id": "ingolstadt-forest",
+      "name": "Forest near Ingolstadt",
+      "lat": 48.78,
+      "lon": 11.35,
+      "kind": "region"
+    },
+    {
+      "id": "shepherd-hut",
+      "name": "Shepherd's hut",
+      "lat": 48.73,
+      "lon": 11,
+      "kind": "building"
+    },
+    {
+      "id": "stoning-village",
+      "name": "The village",
+      "lat": 48.71,
+      "lon": 10.9,
+      "kind": "town"
+    },
+    {
+      "id": "creature-hovel",
+      "name": "Hovel beside the cottage",
+      "lat": 48.705,
+      "lon": 10.86,
+      "kind": "building"
+    },
+    {
+      "id": "cottagers-cottage",
+      "name": "The cottage",
+      "lat": 48.7052,
+      "lon": 10.8602,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-creature",
+      "place": "victor-workshop",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-creature",
+      "place": "ingolstadt-forest",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "old-shepherd",
+      "place": "shepherd-hut",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-creature",
+      "place": "shepherd-hut",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-creature",
+      "place": "stoning-village",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-creature",
+      "place": "creature-hovel",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "old-cottager",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "cottage-girl",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "cottage-youth",
+      "place": "cottagers-cottage",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-creature",
+      "b": "the-stranger",
+      "type": "enemy",
+      "note": "Creature tells his maker of his abandonment",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-cottager",
+      "b": "cottage-girl",
+      "type": "family",
+      "note": "Live together as a family in the cottage",
+      "status": "new"
+    },
+    {
+      "a": "old-cottager",
+      "b": "cottage-youth",
+      "type": "family",
+      "note": "Youth tenderly supports the old man",
+      "status": "new"
+    },
+    {
+      "a": "cottage-girl",
+      "b": "cottage-youth",
+      "type": "family",
+      "note": "Share the cottage's work and hardship",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "ingolstadt-forest",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Newly made creature wanders into the forest, confused by his senses",
+      "weight": 2,
+      "quote": "This was the forest near Ingolstadt; and here I lay by the side of a brook resting from my fatigue, until I felt tormented by hunger and thirst."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-forest",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Creature discovers fire left by beggars and learns to use it",
+      "weight": 2,
+      "quote": "One day, when I was oppressed by cold, I found a fire which had been left by some wandering beggars, and was overcome with delight at the warmth I experienced from it."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt-forest",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Food scarce, he leaves the forest heading west",
+      "weight": 1,
+      "quote": "wrapping myself up in my cloak, I struck across the wood towards the setting sun."
+    },
+    {
+      "date": null,
+      "place": "shepherd-hut",
+      "characters": [
+        "the-creature",
+        "old-shepherd"
+      ],
+      "text": "A shepherd flees in terror; creature eats his breakfast",
+      "weight": 2,
+      "quote": "He turned on hearing a noise, and perceiving me, shrieked loudly, and quitting the hut, ran across the fields with a speed of which his debilitated form hardly appeared capable."
+    },
+    {
+      "date": null,
+      "place": "stoning-village",
+      "characters": [
+        "the-creature"
+      ],
+      "text": "Villagers attack the creature with stones; he flees to a hovel",
+      "weight": 3,
+      "quote": "The whole village was roused; some fled, some attacked me, until, grievously bruised by stones and many other kinds of missile weapons, I escaped to the open country and fearfully took refuge in a low hovel"
+    },
+    {
+      "date": null,
+      "place": "creature-hovel",
+      "characters": [
+        "the-creature",
+        "old-cottager",
+        "cottage-girl",
+        "cottage-youth"
+      ],
+      "text": "Through a chink, creature secretly watches the poor cottagers' daily life",
+      "weight": 3,
+      "quote": "In one corner, near a small fire, sat an old man, leaning his head on his hands in a disconsolate attitude."
+    },
+    {
+      "date": null,
+      "place": "cottagers-cottage",
+      "characters": [
+        "the-creature",
+        "old-cottager",
+        "cottage-girl"
+      ],
+      "text": "The old man's music and kindness overwhelm the creature with emotion",
+      "weight": 2,
+      "quote": "He raised her and smiled with such kindness and affection that I felt sensations of a peculiar and overpowering nature"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

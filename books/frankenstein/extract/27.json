@@ -1,0 +1,326 @@
+{
+  "chapter": 27,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The creature strangles Elizabeth on her wedding night; Victor's father dies of grief; Victor is jailed as mad, then vows revenge.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "Victor",
+        "my dear Victor",
+        "sir"
+      ],
+      "blurb": "Widowed creator, now sworn to destroy the creature",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "his Elizabeth",
+        "my beloved",
+        "my love",
+        "my wife"
+      ],
+      "blurb": "Victor's bride, strangled by the creature on their wedding night",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my adversary",
+        "my destroyer",
+        "my enemy",
+        "the fiend",
+        "the miserable dæmon",
+        "the monster",
+        "the murderer"
+      ],
+      "blurb": "Victor's creation, murderer of Elizabeth, escaped into the lake",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "excellent and venerable old man",
+        "my father"
+      ],
+      "blurb": "Victor's father, who died of grief",
+      "onPage": true
+    },
+    {
+      "id": "victor-brother",
+      "name": "Ernest Frankenstein",
+      "aliases": [
+        "Ernest"
+      ],
+      "blurb": "Victor's younger brother, still alive in Geneva",
+      "onPage": false
+    },
+    {
+      "id": "genevan-magistrate",
+      "name": "The Genevan magistrate",
+      "aliases": [
+        "Man",
+        "a criminal judge",
+        "the magistrate"
+      ],
+      "blurb": "Geneva judge who hears Victor's story but doubts pursuit",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "evian",
+      "name": "Evian",
+      "lat": 46.4008,
+      "lon": 6.5897,
+      "kind": "town"
+    },
+    {
+      "id": "evian-inn",
+      "name": "Inn at Evian",
+      "lat": 46.4012,
+      "lon": 6.5905,
+      "kind": "building"
+    },
+    {
+      "id": "lake-geneva",
+      "name": "Lake of Geneva",
+      "lat": 46.3,
+      "lon": 6.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "frankenstein-house",
+      "name": "Frankenstein house, Geneva",
+      "lat": 46.2,
+      "lon": 6.148,
+      "kind": "building"
+    },
+    {
+      "id": "geneva-prison",
+      "name": "Geneva prison",
+      "lat": 46.2005,
+      "lon": 6.146,
+      "kind": "building"
+    },
+    {
+      "id": "magistrate-house",
+      "name": "Criminal judge's house, Geneva",
+      "lat": 46.2018,
+      "lon": 6.1475,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "evian-inn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "evian-inn",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-creature",
+      "place": "evian-inn",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-creature",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "victor-father",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "geneva-prison",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "magistrate-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "genevan-magistrate",
+      "place": "magistrate-house",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "married",
+      "note": "Bride murdered on wedding night",
+      "status": "changed"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor vows to destroy him",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-creature",
+      "b": "the-stranger",
+      "type": "prey",
+      "note": "Victor resolves to hunt the creature to death",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father dies in Victor's arms",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "evian-inn",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Armed with a pistol, Victor waits for the creature and sends Elizabeth to bed",
+      "weight": 2,
+      "quote": "I was anxious and watchful, while my right hand grasped a pistol which was hidden in my bosom; every sound terrified me"
+    },
+    {
+      "date": null,
+      "place": "evian-inn",
+      "characters": [
+        "elizabeth-lavenza",
+        "the-creature",
+        "the-stranger"
+      ],
+      "text": "Elizabeth screams and is found strangled on the bed",
+      "weight": 3,
+      "quote": "She was there, lifeless and inanimate, thrown across the bed, her head hanging down and her pale and distorted features half covered by her hair."
+    },
+    {
+      "date": null,
+      "place": "evian-inn",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "The grinning creature appears at the window; Victor fires, it escapes into the lake",
+      "weight": 3,
+      "quote": "I rushed towards the window, and drawing a pistol from my bosom, fired; but he eluded me, leaped from his station, and running with the swiftness of lightning, plunged into the lake."
+    },
+    {
+      "date": null,
+      "place": "lake-geneva",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Searches with boats and nets fail; Victor collapses in fever",
+      "weight": 1,
+      "quote": "I pointed to the spot where he had disappeared, and we followed the track with boats; nets were cast, but in vain."
+    },
+    {
+      "date": null,
+      "place": "lake-geneva",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Fearing for his father and Ernest, Victor is rowed back to Geneva",
+      "weight": 1,
+      "quote": "I hired men to row and took an oar myself, for I had always experienced relief from mental torment in bodily exercise."
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "victor-father",
+        "the-stranger"
+      ],
+      "text": "Victor's father sinks under the news and dies in Victor's arms",
+      "weight": 3,
+      "quote": "he was unable to rise from his bed, and in a few days he died in my arms."
+    },
+    {
+      "date": null,
+      "place": "geneva-prison",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Thought mad, Victor spends months in a solitary cell before release",
+      "weight": 2,
+      "quote": "For they had called me mad, and during many months, as I understood, a solitary cell had been my habitation."
+    },
+    {
+      "date": null,
+      "place": "magistrate-house",
+      "characters": [
+        "the-stranger",
+        "genevan-magistrate"
+      ],
+      "text": "The magistrate doubts the tale; Victor vows his life to the creature's destruction",
+      "weight": 3,
+      "quote": "You refuse my just demand; I have but one resource, and I devote myself, either in my life or death, to his destruction."
+    }
+  ],
+  "states": [
+    {
+      "character": "elizabeth-lavenza",
+      "state": "dead",
+      "note": "Strangled by the creature on wedding night"
+    },
+    {
+      "character": "victor-father",
+      "state": "dead",
+      "note": "Died of grief after Elizabeth's murder"
+    }
+  ],
+  "reveals": []
+}

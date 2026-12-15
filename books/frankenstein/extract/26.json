@@ -1,0 +1,316 @@
+{
+  "chapter": 26,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Back in Geneva after Paris, Victor marries Elizabeth despite the creature's wedding-night threat, and the couple sail to Evian.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "I",
+        "My dearest Victor",
+        "Victor",
+        "my friend",
+        "my poor cousin",
+        "my son"
+      ],
+      "blurb": "Creator, newly married to Elizabeth, dreading the creature's threat",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father",
+        "my uncle"
+      ],
+      "blurb": "Victor's father, who arranges the wedding",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "a bride",
+        "his niece",
+        "my beloved girl",
+        "my cousin",
+        "my love",
+        "sweet cousin"
+      ],
+      "blurb": "Victor's cousin, now his bride",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my adversary",
+        "my torturer",
+        "the dæmon",
+        "the fiend",
+        "the monster",
+        "the wretch I had created"
+      ],
+      "blurb": "Victor's creation, who vowed to come on his wedding-night",
+      "onPage": false
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "Justine",
+        "poor unhappy Justine"
+      ],
+      "blurb": "Executed innocent; Victor blames himself",
+      "onPage": false
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "William"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Henry"
+      ],
+      "blurb": "Victor's friend, murdered by the creature",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    },
+    {
+      "id": "frankenstein-house",
+      "name": "Frankenstein house, Geneva",
+      "lat": 46.2,
+      "lon": 6.148,
+      "kind": "building"
+    },
+    {
+      "id": "lake-geneva",
+      "name": "Lake of Geneva",
+      "lat": 46.3,
+      "lon": 6.3,
+      "kind": "landmark"
+    },
+    {
+      "id": "evian",
+      "name": "Evian",
+      "lat": 46.4008,
+      "lon": 6.5897,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "paris",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "victor-father",
+      "place": "paris",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva",
+      "date": "05-18",
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "victor-father",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-stranger",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "lake-geneva",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "evian",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "evian",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "married",
+      "note": "Married in Geneva, honeymoon voyage to Evian",
+      "status": "changed"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father nurses him, thinks his confessions delirium",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-lavenza",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Uncle who restored part of her inheritance",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor arms himself against the wedding-night threat",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "the-stranger",
+        "victor-father"
+      ],
+      "text": "Resting in Paris, Victor tells his father he killed William, Justine, Henry",
+      "weight": 2,
+      "quote": "William, Justine, and Henry—they all died by my hands."
+    },
+    {
+      "date": "05-18",
+      "place": "geneva",
+      "characters": [
+        "elizabeth-lavenza",
+        "the-stranger"
+      ],
+      "text": "Elizabeth writes asking whether Victor loves another",
+      "weight": 2,
+      "quote": "Tell me, dearest Victor. Answer me, I conjure you by our mutual happiness, with simple truth—Do you not love another?"
+    },
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Recalling the wedding-night threat, Victor resolves to marry anyway",
+      "weight": 2,
+      "quote": "I resolved, therefore, that if my immediate union with my cousin would conduce either to hers or my father’s happiness, my adversary’s designs against my life should not retard it a single hour."
+    },
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Victor promises to reveal his secret the day after the wedding",
+      "weight": 2,
+      "quote": "I will confide this tale of misery and terror to you the day after our marriage shall take place, for, my sweet cousin, there must be perfect confidence between us."
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "the-stranger",
+        "victor-father",
+        "elizabeth-lavenza"
+      ],
+      "text": "Back in Geneva, the wedding is fixed for ten days later",
+      "weight": 2,
+      "quote": "I therefore, with a contented and even cheerful countenance, agreed with my father that if my cousin would consent, the ceremony should take place in ten days, and thus put, as I imagined, the seal to my fate."
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Victor carries pistols and a dagger against the fiend",
+      "weight": 1,
+      "quote": "I carried pistols and a dagger constantly about me and was ever on the watch to prevent artifice, and by these means gained a greater degree of tranquillity."
+    },
+    {
+      "date": null,
+      "place": "lake-geneva",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza",
+        "victor-father"
+      ],
+      "text": "Victor and Elizabeth marry and set off by boat for Evian",
+      "weight": 3,
+      "quote": "After the ceremony was performed a large party assembled at my father’s, but it was agreed that Elizabeth and I should commence our journey by water, sleeping that night at Evian and continuing our voyage on the following day."
+    },
+    {
+      "date": null,
+      "place": "evian",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Landing at Evian at sunset, Victor's fears revive",
+      "weight": 2,
+      "quote": "The sun sank beneath the horizon as we landed, and as I touched the shore I felt those cares and fears revive which soon were to clasp me and cling to me for ever."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

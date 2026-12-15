@@ -1,0 +1,414 @@
+{
+  "chapter": 11,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": "05-07",
+  "dateEnd": null,
+  "summary": "News of William's murder sends Victor home; in a storm he glimpses the creature, and learns Justine stands accused.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Frankenstein",
+        "My dear Frankenstein",
+        "Victor",
+        "my dear cousin",
+        "my dearest Victor",
+        "my son"
+      ],
+      "blurb": "Creator who believes his creature murdered his brother William",
+      "onPage": true
+    },
+    {
+      "id": "henry-clerval",
+      "name": "Henry Clerval",
+      "aliases": [
+        "Clerval",
+        "Henry"
+      ],
+      "blurb": "Victor's devoted friend, left behind at Ingolstadt",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "Your affectionate and afflicted father",
+        "my father",
+        "papa"
+      ],
+      "blurb": "Victor's grieving father, believes Justine guilty but hopes otherwise",
+      "onPage": true
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "Poor William",
+        "William",
+        "her youngest darling",
+        "my brother",
+        "my sweet boy"
+      ],
+      "blurb": "Victor's little brother, strangled at Plainpalais",
+      "onPage": false
+    },
+    {
+      "id": "victor-brother",
+      "name": "Ernest Frankenstein",
+      "aliases": [
+        "Ernest",
+        "my brother"
+      ],
+      "blurb": "Victor's younger brother, who tells him of Justine's arrest",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Dearest niece",
+        "Elizabeth",
+        "my Elizabeth",
+        "my cousin",
+        "my niece"
+      ],
+      "blurb": "Victor's cousin, blames herself, insists on Justine's innocence",
+      "onPage": true
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "Justine",
+        "poor Justine",
+        "this poor girl"
+      ],
+      "blurb": "Family servant accused of William's murder, awaiting trial",
+      "onPage": false
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "my own vampire",
+        "the devil",
+        "the filthy dæmon",
+        "the murderer",
+        "the wretch"
+      ],
+      "blurb": "Victor's creation, glimpsed near William's murder spot in storm",
+      "onPage": true
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "angel mother",
+        "my mother",
+        "your mother"
+      ],
+      "blurb": "Victor's dead mother; her miniature was stolen from William",
+      "onPage": false
+    },
+    {
+      "id": "robert-walton",
+      "name": "Robert Walton",
+      "aliases": [
+        "my friend"
+      ],
+      "blurb": "English explorer hearing Victor's story aboard ship",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "ingolstadt",
+      "name": "Ingolstadt",
+      "lat": 48.7665,
+      "lon": 11.4258,
+      "kind": "town"
+    },
+    {
+      "id": "plainpalais",
+      "name": "Plainpalais",
+      "lat": 46.198,
+      "lon": 6.14,
+      "kind": "region"
+    },
+    {
+      "id": "lausanne",
+      "name": "Lausanne",
+      "lat": 46.5197,
+      "lon": 6.6323,
+      "kind": "town"
+    },
+    {
+      "id": "secheron",
+      "name": "Secheron",
+      "lat": 46.222,
+      "lon": 6.15,
+      "kind": "town"
+    },
+    {
+      "id": "mont-saleve",
+      "name": "Mont Salêve",
+      "lat": 46.12,
+      "lon": 6.17,
+      "kind": "landmark"
+    },
+    {
+      "id": "frankenstein-house",
+      "name": "Frankenstein house, Geneva",
+      "lat": 46.2,
+      "lon": 6.148,
+      "kind": "building"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "ingolstadt",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "henry-clerval",
+      "place": "ingolstadt",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-stranger",
+      "place": "lausanne",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-stranger",
+      "place": "secheron",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "plainpalais",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-creature",
+      "place": "plainpalais",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-creature",
+      "place": "mont-saleve",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "victor-brother",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "victor-father",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-stranger",
+      "b": "william",
+      "type": "family",
+      "note": "Brothers; William murdered",
+      "status": "changed"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor believes creature murdered William",
+      "status": "changed"
+    },
+    {
+      "a": "the-creature",
+      "b": "william",
+      "type": "enemy",
+      "note": "Suspected murderer of William",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-father",
+      "type": "family",
+      "note": "Father summons son home in grief",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "victor-brother",
+      "type": "family",
+      "note": "Ernest welcomes Victor home",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Cousins; Victor comforts her",
+      "status": "ongoing"
+    },
+    {
+      "a": "elizabeth-lavenza",
+      "b": "justine-moritz",
+      "type": "friend",
+      "note": "Elizabeth firmly believes Justine innocent",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "henry-clerval",
+      "type": "friend",
+      "note": "Clerval consoles Victor, parts from him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "05-07",
+      "place": "plainpalais",
+      "characters": [
+        "william",
+        "victor-father",
+        "elizabeth-lavenza",
+        "victor-brother"
+      ],
+      "text": "William found strangled at Plainpalais; mother's miniature missing",
+      "weight": 3,
+      "quote": "About five in the morning I discovered my lovely boy, whom the night before I had seen blooming and active in health, stretched on the grass livid and motionless; the print of the murder’s finger was on his neck."
+    },
+    {
+      "date": null,
+      "place": "ingolstadt",
+      "characters": [
+        "the-stranger",
+        "henry-clerval"
+      ],
+      "text": "Victor reads father's letter and leaves Clerval for Geneva",
+      "weight": 2,
+      "quote": "But now, as soon as the horses arrived, I hurried into a cabriolet, and bade farewell to my friend."
+    },
+    {
+      "date": null,
+      "place": "lausanne",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Dreading home, Victor lingers two days at Lausanne",
+      "weight": 1,
+      "quote": "I remained two days at Lausanne, in this painful state of mind."
+    },
+    {
+      "date": null,
+      "place": "plainpalais",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "In a storm Victor glimpses his creature near the murder site",
+      "weight": 3,
+      "quote": "its gigantic stature, and the deformity of its aspect more hideous than belongs to humanity, instantly informed me that it was the wretch, the filthy dæmon, to whom I had given life."
+    },
+    {
+      "date": null,
+      "place": "mont-saleve",
+      "characters": [
+        "the-stranger",
+        "the-creature"
+      ],
+      "text": "Convinced creature is the murderer, Victor watches it scale Salêve",
+      "weight": 3,
+      "quote": "He was the murderer! I could not doubt it."
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "the-stranger"
+      ],
+      "text": "Fearing he'd seem mad, Victor resolves to stay silent",
+      "weight": 2,
+      "quote": "These reflections determined me, and I resolved to remain silent."
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "victor-brother",
+        "the-stranger",
+        "justine-moritz"
+      ],
+      "text": "Ernest reveals Justine is accused; miniature found in her pocket",
+      "weight": 3,
+      "quote": "Indeed, who would credit that Justine Moritz, who was so amiable, and fond of all the family, could suddenly become so capable of so frightful, so appalling a crime?"
+    },
+    {
+      "date": null,
+      "place": "frankenstein-house",
+      "characters": [
+        "the-stranger",
+        "elizabeth-lavenza",
+        "victor-father"
+      ],
+      "text": "Victor assures Elizabeth that Justine is innocent",
+      "weight": 2,
+      "quote": "She is innocent, my Elizabeth,” said I, “and that shall be proved; fear nothing, but let your spirits be cheered by the assurance of her acquittal."
+    }
+  ],
+  "states": [
+    {
+      "character": "william",
+      "state": "dead",
+      "note": "Strangled at Plainpalais"
+    },
+    {
+      "character": "justine-moritz",
+      "state": "captive",
+      "note": "Arrested for William's murder, awaiting trial"
+    },
+    {
+      "character": "the-creature",
+      "state": "alive",
+      "note": "Seen near Geneva during storm"
+    }
+  ],
+  "reveals": []
+}

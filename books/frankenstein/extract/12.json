@@ -1,0 +1,342 @@
+{
+  "chapter": 12,
+  "title": null,
+  "narrators": [
+    "the-stranger"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Justine is tried for William's murder, falsely confesses under pressure, tells Elizabeth and Victor she is innocent, and is executed.",
+  "characters": [
+    {
+      "id": "the-stranger",
+      "name": "Victor Frankenstein",
+      "aliases": [
+        "Dear sir",
+        "Frankenstein",
+        "Victor",
+        "your cousin",
+        "your son"
+      ],
+      "blurb": "Creator tormented by guilt as Justine dies for his creature's crime",
+      "onPage": true
+    },
+    {
+      "id": "justine-moritz",
+      "name": "Justine Moritz",
+      "aliases": [
+        "Justine",
+        "dear Justine",
+        "poor Justine",
+        "the accused",
+        "the poor sufferer",
+        "the unhappy victim"
+      ],
+      "blurb": "Family servant wrongly condemned and executed for William's murder",
+      "onPage": true
+    },
+    {
+      "id": "elizabeth-lavenza",
+      "name": "Elizabeth Lavenza",
+      "aliases": [
+        "Elizabeth",
+        "dear lady",
+        "dearest Elizabeth",
+        "my Elizabeth",
+        "my cousin",
+        "sweet lady"
+      ],
+      "blurb": "Victor's cousin, defends Justine in court and visits her in prison",
+      "onPage": true
+    },
+    {
+      "id": "victor-father",
+      "name": "Alphonse Frankenstein",
+      "aliases": [
+        "my father"
+      ],
+      "blurb": "Victor's grieving father, a witness at Justine's trial",
+      "onPage": true
+    },
+    {
+      "id": "the-creature",
+      "name": "The creature",
+      "aliases": [
+        "the dæmon"
+      ],
+      "blurb": "Victor's creation, whom Victor believes murdered William and framed Justine",
+      "onPage": false
+    },
+    {
+      "id": "william",
+      "name": "William Frankenstein",
+      "aliases": [
+        "Dear William",
+        "William",
+        "my brother",
+        "the murdered child"
+      ],
+      "blurb": "Victor's murdered little brother",
+      "onPage": false
+    },
+    {
+      "id": "caroline-beaufort",
+      "name": "Caroline Beaufort",
+      "aliases": [
+        "Madame Frankenstein",
+        "my aunt",
+        "your blessed aunt"
+      ],
+      "blurb": "Victor's dead mother, once nursed by Justine",
+      "onPage": false
+    },
+    {
+      "id": "justine-confessor",
+      "name": "Justine's confessor",
+      "aliases": [
+        "my confessor"
+      ],
+      "blurb": "Priest who bullied Justine into a false confession",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "geneva-court",
+      "name": "Court of Geneva",
+      "lat": 46.2015,
+      "lon": 6.1485,
+      "kind": "building"
+    },
+    {
+      "id": "geneva-prison",
+      "name": "Geneva prison",
+      "lat": 46.2005,
+      "lon": 6.146,
+      "kind": "building"
+    },
+    {
+      "id": "frankenstein-house",
+      "name": "Frankenstein house, Geneva",
+      "lat": 46.2,
+      "lon": 6.148,
+      "kind": "building"
+    },
+    {
+      "id": "chene",
+      "name": "Chêne",
+      "lat": 46.1953,
+      "lon": 6.1945,
+      "kind": "town"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "lat": 46.2044,
+      "lon": 6.1432,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-stranger",
+      "place": "geneva-court",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "victor-father",
+      "place": "geneva-court",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva-court",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "justine-moritz",
+      "place": "geneva-court",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "victor-father",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "justine-moritz",
+      "place": "geneva-prison",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-stranger",
+      "place": "geneva-prison",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "geneva-prison",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "the-stranger",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "elizabeth-lavenza",
+      "place": "frankenstein-house",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "elizabeth-lavenza",
+      "b": "justine-moritz",
+      "type": "friend",
+      "note": "Elizabeth defends Justine; Justine calls her only friend",
+      "status": "ongoing"
+    },
+    {
+      "a": "justine-moritz",
+      "b": "victor-father",
+      "type": "servant",
+      "note": "Lived and served in the Frankenstein household",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-stranger",
+      "b": "the-creature",
+      "type": "enemy",
+      "note": "Victor blames the dæmon for framing Justine",
+      "status": "ongoing"
+    },
+    {
+      "a": "justine-confessor",
+      "b": "justine-moritz",
+      "type": "enemy",
+      "note": "Threatened her into a false confession",
+      "status": "new"
+    },
+    {
+      "a": "the-stranger",
+      "b": "elizabeth-lavenza",
+      "type": "family",
+      "note": "Cousins sharing grief over Justine",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "geneva-court",
+      "characters": [
+        "justine-moritz",
+        "the-stranger",
+        "victor-father",
+        "elizabeth-lavenza"
+      ],
+      "text": "Justine is tried for William's murder; the stolen picture weighs against her",
+      "weight": 3,
+      "quote": "The picture was then produced which the servant had found in her pocket; and when Elizabeth, in a faltering voice, proved that it was the same which, an hour before the child had been missed, she had placed round his neck, a murmur of horror and indignation filled the court."
+    },
+    {
+      "date": null,
+      "place": "geneva-court",
+      "characters": [
+        "justine-moritz"
+      ],
+      "text": "Justine explains her night near Chêne searching for William",
+      "weight": 2,
+      "quote": "She then related that, by the permission of Elizabeth, she had passed the evening of the night on which the murder had been committed at the house of an aunt at Chêne, a village situated at about a league from Geneva."
+    },
+    {
+      "date": null,
+      "place": "geneva-court",
+      "characters": [
+        "elizabeth-lavenza",
+        "justine-moritz"
+      ],
+      "text": "Elizabeth speaks to the court in praise of Justine's character",
+      "weight": 2,
+      "quote": "For my own part, I do not hesitate to say that, notwithstanding all the evidence produced against her, I believe and rely on her perfect innocence."
+    },
+    {
+      "date": null,
+      "place": "geneva-court",
+      "characters": [
+        "the-stranger",
+        "justine-moritz"
+      ],
+      "text": "Justine is condemned; Victor hears she has confessed",
+      "weight": 3,
+      "quote": "The ballots had been thrown; they were all black, and Justine was condemned."
+    },
+    {
+      "date": null,
+      "place": "geneva-prison",
+      "characters": [
+        "justine-moritz",
+        "elizabeth-lavenza",
+        "the-stranger",
+        "justine-confessor"
+      ],
+      "text": "In prison Justine says her confessor forced a false confession",
+      "weight": 3,
+      "quote": "I did confess, but I confessed a lie. I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins."
+    },
+    {
+      "date": null,
+      "place": "geneva-prison",
+      "characters": [
+        "justine-moritz",
+        "elizabeth-lavenza"
+      ],
+      "text": "Justine bids Elizabeth a resigned farewell",
+      "weight": 2,
+      "quote": "Farewell, sweet lady, dearest Elizabeth, my beloved and only friend; may heaven, in its bounty, bless and preserve you; may this be the last misfortune that you will ever suffer!"
+    },
+    {
+      "date": null,
+      "place": "geneva",
+      "characters": [
+        "justine-moritz",
+        "the-stranger",
+        "elizabeth-lavenza"
+      ],
+      "text": "Justine is executed on the scaffold despite appeals",
+      "weight": 3,
+      "quote": "And on the morrow Justine died. Elizabeth’s heart-rending eloquence failed to move the judges from their settled conviction in the criminality of the saintly sufferer."
+    }
+  ],
+  "states": [
+    {
+      "character": "justine-moritz",
+      "state": "dead",
+      "note": "Executed on the scaffold as a murderess"
+    }
+  ],
+  "reveals": []
+}
