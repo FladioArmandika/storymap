@@ -1,7 +1,7 @@
 import unittest
 
 import support  # noqa: F401  (puts scripts/ on the path)
-from fetch import HEADING, roman_to_int, split_chapters, strip_gutenberg
+from fetch import HEADING, roman_to_int, split_chapters, strip_gutenberg, strip_illustrations
 
 BOOK = """Title: A Test Book
 Author: Some One
@@ -60,6 +60,43 @@ class SplitChapters(unittest.TestCase):
         with self.assertRaises(SystemExit) as e:
             split_chapters("no headings here\n", HEADING)
         self.assertIn("--pattern", str(e.exception))
+
+    def test_all_headings_follows_numbering_that_restarts(self):
+        # a novel in Books whose chapter numbers restart; the contents are indented, the headings aren't
+        body = ("CONTENTS\n\n  BOOK ONE\n  I. Arrival\n  II. Night\n  BOOK TWO\n  I. Morning\n\n"
+                "BOOK ONE\nTHE COMING\n\n\nI.\nArrival\n\nThey came.\n\nII.\nNight\n\nIt was dark.\n\n"
+                "BOOK TWO\nTHE GOING\n\n\nI.\nMorning\n\nThey left.\n")
+        pattern = r"^(?:BOOK \w+\n.+\n+)?[IVX]+\.$"
+        chapters = split_chapters(body, pattern, all_headings=True)
+        self.assertEqual([c.split("\n")[0] for c in chapters], ["BOOK ONE", "II.", "BOOK TWO"])
+        self.assertTrue(chapters[0].startswith("BOOK ONE\nTHE COMING\n\n\nI.\nArrival\n\nThey came."))
+        self.assertTrue(chapters[1].endswith("It was dark.\n"))
+        self.assertNotIn("CONTENTS", "".join(chapters))
+        # the default keeps one run of numbers, so it would lose a Book
+        self.assertEqual(len(split_chapters(body, r"^([IVX]+)\.$")), 2)
+
+    def test_all_headings_without_numbers(self):
+        body = (" Contents\n\n STORY OF THE DOOR\n SEARCH FOR MR. HYDE\n\n"
+                "STORY OF THE DOOR\n\nMr. Utterson walked.\n\nSEARCH FOR MR. HYDE\n\nThat evening.\n")
+        chapters = split_chapters(body, r"^[A-Z][A-Z .]*[A-Z]$", all_headings=True)
+        self.assertEqual(chapters, ["STORY OF THE DOOR\n\nMr. Utterson walked.\n", "SEARCH FOR MR. HYDE\n\nThat evening.\n"])
+        with self.assertRaises(SystemExit) as e:
+            split_chapters(body, r"^[A-Z][A-Z .]*[A-Z]$")
+        self.assertIn("--all-headings", str(e.exception))
+
+    def test_strip_illustrations(self):
+        # an illustrated edition: the first heading is part of a picture, plates carry nested [captions],
+        # and THE END is a picture followed by the printer's colophon
+        body = ("[Illustration: ·A TEST BOOK·\n\n\n\nChapter I.]\n\n\nIt began.\n\n"
+                "[Illustration: Mr. & Mrs. Bennet\n\n[_Copyright 1894._]]\n\nIt went on.\n\n"
+                "[Illustration:\n\n“A line from chapter two”\n\n[_Copyright 1894._]]\n\n\n\n\n"
+                "CHAPTER II.\n\n\n[Illustration]\n\nAnd then it was over.\n\n"
+                "                [Illustration:\n\n        THE\n        END\n         ]\n\n\n\n"
+                "     CHISWICK PRESS.\n")
+        body = strip_illustrations(body, HEADING)
+        self.assertNotIn("Illustration", body)
+        chapters = split_chapters(body, HEADING)
+        self.assertEqual(chapters, ["Chapter I.\n\nIt began.\n\nIt went on.\n", "CHAPTER II.\n\n\nAnd then it was over.\n"])
 
     def test_roman_numerals(self):
         for s, n in [("I", 1), ("IV", 4), ("IX", 9), ("XIV", 14), ("XL", 40), ("XC", 90), ("XXXVII", 37), ("12", 12)]:
