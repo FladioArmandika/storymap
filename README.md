@@ -1,11 +1,29 @@
 # Storymap (working name)
 
-Turn any story into an explorable, spoiler-safe world: drag through the chapters and watch characters meet, travel and change.
+Maps, recaps and character guides for classic novels that stop exactly where you stopped reading. Pick a book and the last chapter you finished: Storymap shows where everyone is, who knows whom, what has happened, and every chapter so far in a sentence, and nothing past that point.
 
-Books so far, both public domain from Project Gutenberg:
+The books are public domain, from Project Gutenberg. *Dracula*'s data was checked against the text by hand and corrected where `compare.py` turned up spoilers; the others are extracted end to end by `scripts/extract.py` and marked "not yet checked" on the site. Every event carries the passage of the book it comes from.
 
-- Bram Stoker's *Dracula* (#345). Its chapter data was extracted by hand-run agents, checked against the text, and corrected where `compare.py` turned up spoilers.
-- Jules Verne's *Around the World in Eighty Days* (#103). Extracted end to end by `scripts/extract.py`.
+## The site
+
+`scripts/build.py` writes the whole site into `web/`, as static HTML from `templates/`:
+
+- `/`: the library. `/about/`: how it works, how the data is made, its limits, credits.
+- `/<book>/`: the book, whether its data has been checked, and "where are you in the book?" as a grid of chapter numbers. Only numbers: chapter titles can give the plot away.
+- `/<book>/<n>/`: the map and graph at chapter n, and under them a recap written into the page at build time: every chapter so far in a sentence and who's who as of chapter n. The recap reads without JavaScript (search engines, screen readers) and holds nothing from later chapters.
+- The viewer remembers the last chapter read in each book (in the browser, nowhere else), and the library and book pages offer to continue there.
+- `404.html`, `robots.txt`, and `sitemap.xml` when `site.json` gives the site's address.
+
+`site.json` at the top of the repo is optional:
+
+```json
+{
+  "url": "https://example.org/storymap/",
+  "feedback": "https://github.com/OWNER/REPO/issues/new?title={title}&body={body}"
+}
+```
+
+`url` turns on canonical links, the social preview image (`web/social.png`, drawn by `node scripts/social-card.mjs`) and the sitemap. `feedback` is where "Spotted a mistake in this chapter?" goes; `{title}`, `{body}`, `{book}` and `{chapter}` are filled in. Without it the link is hidden.
 
 ## Requirements
 
@@ -21,7 +39,7 @@ python3 scripts/serve.py          # serves web/ without browser caching, so edit
 # open http://localhost:8765
 ```
 
-Drag the scrubber or use the arrow keys to turn chapters (Home and End on the scrubber jump to either end), space to play, Tab to reach the names in the graph and the events, Escape to close a card. `#book=dracula&ch=12` links to a chapter.
+Drag the scrubber or use the arrow keys to turn chapters (Home and End on the scrubber jump to either end), space to play, Tab to reach the names in the graph and the events, Enter on an event to see its passage, Escape to close a card. `/dracula/12/` is chapter 12; old `#book=dracula&ch=12` links still arrive there.
 
 ## Test
 
@@ -32,15 +50,15 @@ npm ci && npx playwright install chromium-headless-shell   # once, for the brows
 npm run test:e2e                           # every chapter of every book in headless Chromium
 ```
 
-`--check` writes nothing and exits 1 if a built story is out of date, the data has a problem (a movement to an unknown place, a missing chapter...), or `web/stories` holds a story no book builds, such as a draft built by name. The browser test serves `web/` the way a static host would and turns through every chapter, checking that nothing from a later chapter is on screen and that reveals fold in on time. It also covers the keyboard, the book picker, links, that story text can't inject markup, the error screen, and that the page makes no request to another site. CI (`.github/workflows/ci.yml`) runs all three on every push.
+`--check` writes nothing and exits 1 if a built story or page is out of date, the data has a problem (a movement to an unknown place, a missing chapter...), or `web/stories` holds a story no book builds, such as a draft built by name. The browser test serves `web/` the way a static host would and turns through every chapter, checking that nothing from a later chapter is on screen and that reveals fold in on time. It also checks that each chapter page's built-in recap matches what the viewer shows, and covers the keyboard, quotes, links and remembered places, the library, book and About pages, reading without JavaScript, that story text can't inject markup, the error screen, and that no page makes a request to another site. CI (`.github/workflows/ci.yml`) runs all three on every push.
 
 ## Deploy
 
-`web/` is the whole site: static files, no server code and no build step beyond `build.py`. Run `python3 scripts/build.py --check` (or let CI) and upload `web/` to any static host.
+`web/` is the whole site: static files, no server code and no build step beyond `build.py`. Fill in `site.json`, run `python3 scripts/build.py` and `--check` (or let CI), and upload `web/` to any static host. Pages link to each other relatively, so the site works from a subfolder too; only `404.html` uses the address in `site.json`. Most hosts serve `404.html` for missing pages on their own.
 
-- Everything the page loads is in `web/vendor`: D3, TopoJSON, the world map and the fonts. `web/vendor/NOTICE.md` lists their versions, sources and licenses. The page asks no other site for anything, and the Content-Security-Policy in `index.html` holds it to that.
+- Everything the page loads is in `web/vendor`: D3, TopoJSON, the world map and the fonts. `web/vendor/NOTICE.md` lists their versions, sources and licenses. The page asks no other site for anything, and the Content-Security-Policy in every page holds it to that.
 - If the host lets you set headers, send the same policy as a `Content-Security-Policy` header, which also covers what a `<meta>` tag can't (`frame-ancestors 'none'`).
-- `web/vendor/` files carry their version in the name, so they can be cached for a long time. `app.js`, `style.css` and `stories/*.json` keep their names between releases, so give them a short cache or revalidation.
+- `web/vendor/` files carry their version in the name, so they can be cached for a long time. Everything else keeps its name between releases, so give it a short cache or revalidation.
 
 ## Add a book
 
@@ -57,7 +75,9 @@ python3 scripts/build.py eighty-days
 
 It skips chapters that already have an extract, so an interrupted run picks up where it stopped. `--chapters 5-9 --force` redoes some. `--show-prompt` prints exactly what a chapter would be sent. *Eighty Days* (37 chapters) took about 16 minutes with Claude Opus 5.5 at high effort, about $6.50 at API prices.
 
-If `fetch.py` can't find the chapters (headings that aren't "CHAPTER I" / "Chapter 12"), pass `--pattern` with a regex for a heading line, or `--file` for a local text.
+If `fetch.py` can't find the chapters (headings that aren't "CHAPTER I" / "Chapter 12"), pass `--pattern` with a regex for a heading line, or `--file` for a local text. `--all-headings` starts a chapter at every matching line, for books whose parts each count from 1 or whose headings have no numbers; `--strip-illustrations` drops `[Illustration: ...]` blocks.
+
+Then, in `books/<book>/book.json`, add a `blurb` (a back-cover sentence that gives nothing away), `chapterLabels` if the book numbers its chapters its own way, and `"draft": true` until the extraction has been looked over. Books extracted before quotes were part of the extraction get them with `python3 scripts/quote.py <book>`.
 
 ## Check the extraction
 
@@ -89,10 +109,15 @@ It flags anyone named, or any relationship established, earlier than in the refe
   - `aliases`: plain duplicate ids two chapters coined for the same thing.
   - `states`: the book's vocabulary of conditions and how each is drawn. The default is alive, injured, captive, missing and dead; *Dracula* adds bitten, turning, undead and destroyed.
   - `notes`: extra guidance for the extraction prompt.
+  - `blurb`: one or two spoiler-free sentences for the library and the book's page.
+  - `chapterLabels`: how the book numbers its chapters, one short label per chapter file, when it isn't 1..N: `"L1"` for Frankenstein's letters, `"II.3"` for Book II, chapter 3. The site shows them in place of roman numerals.
+  - `checked`: true once a person has checked the data against the text. The site says which books are checked.
+  - `draft`: true to keep a book out of the site until it's ready.
 - `scripts/build.py`: merges the extracts, applies aliases and reveals, widens each chapter's dates to the story time it narrates, picks the cast, validates references.
-- `web/`: static viewer (D3), no framework and no bundler.
+- `scripts/sitegen.py` and `templates/`: the site's pages (see "The site").
+- `web/`: the static site; `app.js` is the viewer (D3), `site.js` the plain pages' "Continue" links. No framework and no bundler.
   - The map projection fits wherever the book goes: a conic projection for a region, the whole globe for a world tour.
   - Each chapter is framed on its own places, and trails fade with age.
   - The relationship graph keeps the principal cast plus whoever is active in the last few chapters.
-  - The title is a book picker when there's more than one book.
+  - The title is a book picker when there's more than one book, and the mark beside it leads home.
   - It reads the operating system's reduced-motion setting and then cuts the map and graph animations.
