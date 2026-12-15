@@ -1,0 +1,521 @@
+{
+  "chapter": 14,
+  "title": "The Hound of the Baskervilles",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-19",
+  "dateEnd": "10-20",
+  "summary": "Holmes kills the phosphorus-daubed hound as it attacks Sir Henry, frees the bound Beryl, and Stapleton vanishes in the Grimpen Mire.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes"
+      ],
+      "blurb": "Detective; kills the hound and tracks Stapleton into the mire",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "My friend",
+        "Watson"
+      ],
+      "blurb": "Narrator; scouts Merripit House and shoots at the hound",
+      "onPage": true
+    },
+    {
+      "id": "lestrade",
+      "name": "Lestrade",
+      "aliases": [
+        "the detective",
+        "the little detective",
+        "the little professional"
+      ],
+      "blurb": "Scotland Yard detective; left guarding Merripit House",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "our friend",
+        "the baronet",
+        "the unconscious guest"
+      ],
+      "blurb": "Baronet; survives the hound's attack, falls into fever",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Stapleton",
+        "her husband",
+        "my husband",
+        "our man",
+        "the murderous host",
+        "the naturalist"
+      ],
+      "blurb": "Villain; fled into the mire and presumably drowned",
+      "onPage": true
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Mrs. Stapleton",
+        "madam",
+        "the lady"
+      ],
+      "blurb": "Stapleton's abused wife; found bound, guides pursuers into the mire",
+      "onPage": true
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "savage ally",
+        "the beast",
+        "the creature",
+        "the giant hound",
+        "the hound"
+      ],
+      "blurb": "Huge phosphorus-daubed dog, shot dead by Holmes",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer",
+        "Poor Mortimer"
+      ],
+      "blurb": "Doctor; nurses Sir Henry's fever; his spaniel was killed",
+      "onPage": true
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland"
+      ],
+      "blurb": "Neighbour whose house the party drives past",
+      "onPage": false
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "the poor devil of a convict"
+      ],
+      "blurb": "Dead convict who fled the hound screaming",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "old Sir Charles"
+      ],
+      "blurb": "Late baronet frightened to death by the hound",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "merripit-house",
+      "name": "Merripit House",
+      "lat": 50.555,
+      "lon": -3.925,
+      "kind": "building"
+    },
+    {
+      "id": "ambush-rocks",
+      "name": "Rocks near Merripit House",
+      "lat": 50.5565,
+      "lon": -3.921,
+      "kind": "landmark"
+    },
+    {
+      "id": "moor-path",
+      "name": "Moor path to Merripit House",
+      "lat": 50.557,
+      "lon": -3.915,
+      "kind": "landmark"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen-mire",
+      "name": "Great Grimpen Mire",
+      "lat": 50.545,
+      "lon": -3.94,
+      "kind": "landmark"
+    },
+    {
+      "id": "mire-island",
+      "name": "Tin mine island in the mire",
+      "lat": 50.542,
+      "lon": -3.948,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "ambush-rocks",
+      "date": "10-19",
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "ambush-rocks",
+      "date": "10-19",
+      "order": 2
+    },
+    {
+      "character": "lestrade",
+      "place": "ambush-rocks",
+      "date": "10-19",
+      "order": 3
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 4
+    },
+    {
+      "character": "stapleton",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 5
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 6
+    },
+    {
+      "character": "the-hound",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 7
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "moor-path",
+      "date": "10-19",
+      "order": 8
+    },
+    {
+      "character": "the-hound",
+      "place": "moor-path",
+      "date": "10-19",
+      "order": 9
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "moor-path",
+      "date": "10-19",
+      "order": 10
+    },
+    {
+      "character": "dr-watson",
+      "place": "moor-path",
+      "date": "10-19",
+      "order": 11
+    },
+    {
+      "character": "lestrade",
+      "place": "moor-path",
+      "date": "10-19",
+      "order": 12
+    },
+    {
+      "character": "stapleton",
+      "place": "grimpen-mire",
+      "date": "10-19",
+      "order": 13
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 14
+    },
+    {
+      "character": "dr-watson",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 15
+    },
+    {
+      "character": "lestrade",
+      "place": "merripit-house",
+      "date": "10-19",
+      "order": 16
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "baskerville-hall",
+      "date": "10-19",
+      "order": 17
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-19",
+      "order": 18
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-19",
+      "order": 19
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baskerville-hall",
+      "date": "10-20",
+      "order": 20
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "grimpen-mire",
+      "date": "10-20",
+      "order": 21
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "grimpen-mire",
+      "date": "10-20",
+      "order": 22
+    },
+    {
+      "character": "dr-watson",
+      "place": "grimpen-mire",
+      "date": "10-20",
+      "order": 23
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "mire-island",
+      "date": "10-20",
+      "order": 24
+    },
+    {
+      "character": "dr-watson",
+      "place": "mire-island",
+      "date": "10-20",
+      "order": 25
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stapleton-sister",
+      "b": "stapleton",
+      "type": "married",
+      "note": "Abused wife turns against her husband",
+      "status": "changed"
+    },
+    {
+      "a": "stapleton-sister",
+      "b": "sherlock-holmes",
+      "type": "ally",
+      "note": "Guides Holmes along Stapleton's path through the mire",
+      "status": "new"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "the-hound",
+      "type": "prey",
+      "note": "Hound attacks Henry on the moor path",
+      "status": "ongoing"
+    },
+    {
+      "a": "stapleton",
+      "b": "the-hound",
+      "type": "ally",
+      "note": "Kept and set the hound on its victims",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "stapleton-sister",
+      "type": "suitor",
+      "note": "Henry learns the truth about the woman he loved",
+      "status": "changed"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "james-mortimer",
+      "type": "friend",
+      "note": "Mortimer nurses Henry and travels the world with him",
+      "status": "ongoing"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "stapleton",
+      "type": "enemy",
+      "note": "Holmes hunts Stapleton into the mire",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-19",
+      "place": "merripit-house",
+      "characters": [
+        "dr-watson",
+        "henry-baskerville",
+        "stapleton"
+      ],
+      "text": "Watson spies Henry and Stapleton dining; Stapleton visits the out-house",
+      "weight": 2,
+      "quote": "I saw the naturalist pause at the door of an out-house in the corner of the orchard."
+    },
+    {
+      "date": "10-19",
+      "place": "ambush-rocks",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "lestrade",
+        "henry-baskerville"
+      ],
+      "text": "Fog rolls in as Sir Henry walks home past the ambush",
+      "weight": 2,
+      "quote": "The steps grew louder, and through the fog, as through a curtain, there stepped the man whom we were awaiting."
+    },
+    {
+      "date": "10-19",
+      "place": "moor-path",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "lestrade",
+        "henry-baskerville",
+        "the-hound"
+      ],
+      "text": "The fiery hound attacks Henry; Holmes shoots it dead",
+      "weight": 3,
+      "quote": "But the next instant Holmes had emptied five barrels of his revolver into the creature’s flank."
+    },
+    {
+      "date": "10-19",
+      "place": "moor-path",
+      "characters": [
+        "dr-watson",
+        "sherlock-holmes",
+        "the-hound"
+      ],
+      "text": "Watson finds the hound's glow comes from phosphorus",
+      "weight": 2,
+      "quote": "Phosphorus,” I said."
+    },
+    {
+      "date": "10-19",
+      "place": "merripit-house",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "lestrade",
+        "stapleton-sister"
+      ],
+      "text": "They find Mrs. Stapleton bound and beaten in the museum room",
+      "weight": 3,
+      "quote": "In a minute we had torn off the gag, unswathed the bonds, and Mrs. Stapleton sank upon the floor in front of us."
+    },
+    {
+      "date": "10-19",
+      "place": "merripit-house",
+      "characters": [
+        "stapleton-sister",
+        "sherlock-holmes"
+      ],
+      "text": "Beryl reveals Stapleton's refuge in a tin mine in the mire",
+      "weight": 2,
+      "quote": "There is an old tin mine on an island in the heart of the mire."
+    },
+    {
+      "date": "10-19",
+      "place": "baskerville-hall",
+      "characters": [
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "Henry falls into a high fever, nursed by Mortimer",
+      "weight": 2,
+      "quote": "before morning he lay delirious in a high fever under the care of Dr. Mortimer."
+    },
+    {
+      "date": "10-20",
+      "place": "grimpen-mire",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "stapleton-sister"
+      ],
+      "text": "In the mire Holmes recovers Sir Henry's missing boot",
+      "weight": 2,
+      "quote": "It is worth a mud bath,” said he. “It is our friend Sir Henry’s missing boot."
+    },
+    {
+      "date": "10-20",
+      "place": "grimpen-mire",
+      "characters": [
+        "stapleton"
+      ],
+      "text": "No tracks found; Stapleton presumed swallowed by the mire",
+      "weight": 3,
+      "quote": "Somewhere in the heart of the great Grimpen Mire, down in the foul slime of the huge morass which had sucked him in, this cold and cruel-hearted man is forever buried."
+    },
+    {
+      "date": "10-20",
+      "place": "mire-island",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "On the island they find the hound's lair and Mortimer's dead spaniel",
+      "weight": 2,
+      "quote": "In one of these a staple and chain with a quantity of gnawed bones showed where the animal had been confined."
+    }
+  ],
+  "states": [
+    {
+      "character": "the-hound",
+      "state": "dead",
+      "note": "Shot by Holmes on the moor path"
+    },
+    {
+      "character": "henry-baskerville",
+      "state": "injured",
+      "note": "Shocked, delirious with high fever"
+    },
+    {
+      "character": "stapleton-sister",
+      "state": "alive",
+      "note": "Freed after being tied up and beaten"
+    },
+    {
+      "character": "stapleton",
+      "state": "dead",
+      "note": "Presumed drowned in the Grimpen Mire"
+    }
+  ],
+  "reveals": []
+}

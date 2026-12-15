@@ -1,0 +1,294 @@
+{
+  "chapter": 3,
+  "title": "The problem",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Holmes questions Mortimer about Sir Charles's death and Sir Henry's arrival, then spends the day over a moor map and decides Charles was running for his life.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes"
+      ],
+      "blurb": "Consulting detective, now taking up the Baskerville case",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear fellow"
+      ],
+      "blurb": "Holmes's friend and chronicler; the narrator",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer"
+      ],
+      "blurb": "Country doctor; trustee and executor of Sir Charles's will",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Henry Baskerville",
+        "Sir Henry",
+        "the heir"
+      ],
+      "blurb": "Heir to Baskerville Hall, farmed in Canada, arriving in London",
+      "onPage": true
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles"
+      ],
+      "blurb": "Late squire; Holmes thinks he died running in terror",
+      "onPage": false
+    },
+    {
+      "id": "rodger-baskerville",
+      "name": "Rodger Baskerville",
+      "aliases": [
+        "Rodger"
+      ],
+      "blurb": "Black-sheep youngest brother of Sir Charles; died in Central America",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "Baskerville demon",
+        "hell-hound"
+      ],
+      "blurb": "Spectral hound reportedly seen on the moor before Charles's death",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Mr. Stapleton",
+      "aliases": [
+        "Stapleton",
+        "the naturalist"
+      ],
+      "blurb": "Naturalist whose house Holmes finds on the map",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "waterloo-station",
+      "name": "Waterloo Station",
+      "lat": 51.5031,
+      "lon": -0.1132,
+      "kind": "building"
+    },
+    {
+      "id": "southampton",
+      "name": "Southampton",
+      "lat": 50.9097,
+      "lon": -1.4044,
+      "kind": "city"
+    },
+    {
+      "id": "watsons-club",
+      "name": "Watson's club",
+      "lat": 51.5065,
+      "lon": -0.1335,
+      "kind": "building"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baker-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "southampton",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "james-mortimer",
+      "place": "waterloo-station",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "dr-watson",
+      "place": "watsons-club",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Watson leaves Holmes alone to think",
+      "status": "ongoing"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "james-mortimer",
+      "type": "ally",
+      "note": "Mortimer seeks Holmes's advice on Sir Henry",
+      "status": "ongoing"
+    },
+    {
+      "a": "james-mortimer",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Mortimer, as executor, meets the heir",
+      "status": "new"
+    },
+    {
+      "a": "charles-baskerville",
+      "b": "henry-baskerville",
+      "type": "family",
+      "note": "Uncle and nephew; Henry is son of second brother",
+      "status": "ongoing"
+    },
+    {
+      "a": "rodger-baskerville",
+      "b": "charles-baskerville",
+      "type": "family",
+      "note": "Youngest brother of Sir Charles",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "james-mortimer"
+      ],
+      "text": "Holmes questions Mortimer about the yew alley, gate and cigar ash",
+      "weight": 2,
+      "quote": "Because the ash had twice dropped from his cigar."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "the-hound"
+      ],
+      "text": "Mortimer reports sightings of a spectral hound before the death",
+      "weight": 2,
+      "quote": "I assure you that there is a reign of terror in the district, and that it is a hardy man who will cross the moor at night."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "henry-baskerville",
+        "rodger-baskerville"
+      ],
+      "text": "Mortimer says Sir Henry, last Baskerville, arrives at Waterloo soon",
+      "weight": 3,
+      "quote": "Henry is the last of the Baskervilles. In one hour and five minutes I meet him at Waterloo Station."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "james-mortimer",
+        "henry-baskerville"
+      ],
+      "text": "Holmes asks Mortimer to bring Sir Henry at ten tomorrow",
+      "weight": 2,
+      "quote": "Twenty-four hours. At ten o’clock tomorrow, Dr. Mortimer, I will be much obliged to you if you will call upon me here"
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes studies an Ordnance map of the moor all day",
+      "weight": 1,
+      "quote": "After you left I sent down to Stamford’s for the Ordnance map of this portion of the moor, and my spirit has hovered over it all day."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "charles-baskerville"
+      ],
+      "text": "Holmes deduces Sir Charles ran in terror, waiting for someone",
+      "weight": 3,
+      "quote": "He was running, Watson—running desperately, running for his life, running until he burst his heart—and fell dead upon his face."
+    }
+  ],
+  "states": [
+    {
+      "character": "rodger-baskerville",
+      "state": "dead",
+      "note": "Died of yellow fever in Central America, 1876"
+    }
+  ],
+  "reveals": []
+}

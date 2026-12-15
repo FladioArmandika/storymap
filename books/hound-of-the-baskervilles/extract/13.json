@@ -1,0 +1,444 @@
+{
+  "chapter": 13,
+  "title": "Fixing the nets",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-18",
+  "dateEnd": "10-19",
+  "summary": "Holmes sees Stapleton's face in Hugo's portrait, pretends to leave for London, and gets Laura Lyons to confess. Lestrade then arrives from London.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes",
+        "my companion",
+        "my friend"
+      ],
+      "blurb": "Detective; setting a trap for Stapleton",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my friend Watson"
+      ],
+      "blurb": "Narrator; follows Holmes's plan to fake leaving",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "our rueful friend",
+        "the baronet"
+      ],
+      "blurb": "Baronet; ordered to walk home across the moor as bait",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "John Barrymore",
+      "aliases": [
+        "Barrymore",
+        "your servant"
+      ],
+      "blurb": "Butler; relieved to hear of Selden's death",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Eliza Barrymore",
+      "aliases": [
+        "his wife"
+      ],
+      "blurb": "Butler's wife; mourns her brother Selden",
+      "onPage": true
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "the little wilful boy",
+        "this poor wretch"
+      ],
+      "blurb": "Dead escaped convict, Mrs. Barrymore's brother",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Mr. Vandeleur",
+        "Stapleton",
+        "lean-jawed pike",
+        "the villain",
+        "this very wily man"
+      ],
+      "blurb": "Naturalist; secretly a Baskerville after the inheritance",
+      "onPage": false
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Mrs. Vandeleur",
+        "his wife"
+      ],
+      "blurb": "Posed as Stapleton's sister; really his wife",
+      "onPage": false
+    },
+    {
+      "id": "hugo-baskerville",
+      "name": "Hugo Baskerville",
+      "aliases": [
+        "the old roysterer",
+        "the wicked Hugo",
+        "this Cavalier"
+      ],
+      "blurb": "Wicked ancestor whose portrait looks like Stapleton",
+      "onPage": false
+    },
+    {
+      "id": "cartwright",
+      "name": "Cartwright",
+      "aliases": [
+        "a small boy",
+        "my faithful Cartwright",
+        "the boy"
+      ],
+      "blurb": "Holmes's messenger boy, sent to London with a wire",
+      "onPage": true
+    },
+    {
+      "id": "laura-lyons",
+      "name": "Laura Lyons",
+      "aliases": [
+        "Mrs. Laura Lyons",
+        "Mrs. Lyons",
+        "the lady"
+      ],
+      "blurb": "Typist; admits Stapleton dictated her letter to Sir Charles",
+      "onPage": true
+    },
+    {
+      "id": "lestrade",
+      "name": "Lestrade",
+      "aliases": [
+        "a small, wiry bulldog of a man",
+        "the practical man"
+      ],
+      "blurb": "Scotland Yard detective bringing a warrant",
+      "onPage": true
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "the old gentleman"
+      ],
+      "blurb": "Late baronet, lured to the gate by Laura's letter",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen",
+      "name": "Grimpen, Dartmoor",
+      "lat": 50.57,
+      "lon": -3.92,
+      "kind": "town"
+    },
+    {
+      "id": "coombe-tracey-station",
+      "name": "Coombe Tracey station",
+      "lat": 50.5925,
+      "lon": -3.675,
+      "kind": "building"
+    },
+    {
+      "id": "lyons-rooms",
+      "name": "Laura Lyons's rooms",
+      "lat": 50.5905,
+      "lon": -3.6805,
+      "kind": "building"
+    },
+    {
+      "id": "merripit-house",
+      "name": "Merripit House",
+      "lat": 50.555,
+      "lon": -3.925,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 2
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 3
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 4
+    },
+    {
+      "character": "mrs-barrymore",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 5
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "grimpen",
+      "date": "10-19",
+      "order": 6
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "baskerville-hall",
+      "date": "10-19",
+      "order": 7
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 8
+    },
+    {
+      "character": "dr-watson",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 9
+    },
+    {
+      "character": "cartwright",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 10
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "lyons-rooms",
+      "date": "10-19",
+      "order": 11
+    },
+    {
+      "character": "dr-watson",
+      "place": "lyons-rooms",
+      "date": "10-19",
+      "order": 12
+    },
+    {
+      "character": "laura-lyons",
+      "place": "lyons-rooms",
+      "date": "10-19",
+      "order": 13
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 14
+    },
+    {
+      "character": "dr-watson",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 15
+    },
+    {
+      "character": "lestrade",
+      "place": "coombe-tracey-station",
+      "date": "10-19",
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stapleton",
+      "b": "hugo-baskerville",
+      "type": "family",
+      "note": "Portrait shows Stapleton is a Baskerville throwback",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "henry-baskerville",
+      "type": "prey",
+      "note": "Stapleton is after the Baskerville succession",
+      "status": "ongoing"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "married",
+      "note": "Photographed as Mr. and Mrs. Vandeleur",
+      "status": "ongoing"
+    },
+    {
+      "a": "laura-lyons",
+      "b": "stapleton",
+      "type": "enemy",
+      "note": "Learns he lied and turns against him",
+      "status": "changed"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "lestrade",
+      "type": "colleague",
+      "note": "Holmes calls Lestrade to help with a warrant",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "cartwright",
+      "type": "servant",
+      "note": "Faithful messenger boy carrying out orders",
+      "status": "ongoing"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Henry promises blind obedience to Holmes",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-barrymore",
+      "b": "selden",
+      "type": "family",
+      "note": "Sister weeps for her dead brother",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-18",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson",
+        "barrymore",
+        "mrs-barrymore",
+        "selden"
+      ],
+      "text": "Watson tells the Barrymores Selden is dead; Mrs. Barrymore weeps",
+      "weight": 1,
+      "quote": "To him it may have been an unmitigated relief, but she wept bitterly in her apron."
+    },
+    {
+      "date": "10-18",
+      "place": "baskerville-hall",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "hugo-baskerville",
+        "stapleton"
+      ],
+      "text": "Holmes reveals Stapleton's face in Hugo Baskerville's portrait",
+      "weight": 3,
+      "quote": "The face of Stapleton had sprung out of the canvas."
+    },
+    {
+      "date": "10-18",
+      "place": "baskerville-hall",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "stapleton"
+      ],
+      "text": "Holmes decides Stapleton is a Baskerville after the succession",
+      "weight": 3,
+      "quote": "The fellow is a Baskerville—that is evident."
+    },
+    {
+      "date": "10-19",
+      "place": "baskerville-hall",
+      "characters": [
+        "sherlock-holmes",
+        "henry-baskerville"
+      ],
+      "text": "Holmes tells Henry to dine at Merripit and walk home alone",
+      "weight": 3,
+      "quote": "One more direction! I wish you to drive to Merripit House. Send back your trap, however, and let them know that you intend to walk home."
+    },
+    {
+      "date": "10-19",
+      "place": "coombe-tracey-station",
+      "characters": [
+        "sherlock-holmes",
+        "cartwright"
+      ],
+      "text": "Holmes fakes leaving and sends Cartwright to London with a false wire",
+      "weight": 2,
+      "quote": "You will take this train to town, Cartwright. The moment you arrive you will send a wire to Sir Henry Baskerville, in my name, to say that if he finds the pocketbook which I have dropped he is to send it by registered post to Baker Street."
+    },
+    {
+      "date": "10-19",
+      "place": "lyons-rooms",
+      "characters": [
+        "sherlock-holmes",
+        "laura-lyons",
+        "stapleton",
+        "stapleton-sister"
+      ],
+      "text": "Holmes proves to Laura Lyons that Stapleton is married",
+      "weight": 3,
+      "quote": "The fact is no longer a secret. The person who has passed for his sister is really his wife."
+    },
+    {
+      "date": "10-19",
+      "place": "lyons-rooms",
+      "characters": [
+        "laura-lyons",
+        "stapleton",
+        "charles-baskerville"
+      ],
+      "text": "Laura confesses Stapleton dictated her letter and then frightened her into silence",
+      "weight": 3,
+      "quote": "He said that the death was a very mysterious one, and that I should certainly be suspected if the facts came out. He frightened me into remaining silent."
+    },
+    {
+      "date": "10-19",
+      "place": "coombe-tracey-station",
+      "characters": [
+        "lestrade",
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Lestrade arrives on the London express",
+      "weight": 2,
+      "quote": "The London express came roaring into the station, and a small, wiry bulldog of a man had sprung from a first-class carriage."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

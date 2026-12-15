@@ -1,0 +1,393 @@
+{
+  "chapter": 7,
+  "title": "The Stapletons of Merripit House",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Watson suspects Barrymore and meets the naturalist Stapleton on the moor. Stapleton's sister mistakes Watson for Sir Henry and warns him to leave.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Narrator; guarding Sir Henry and studying the moor neighbours",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "the baronet",
+        "the young baronet"
+      ],
+      "blurb": "New baronet, busy with estate papers at the Hall",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "Barrymore",
+      "aliases": [
+        "Mr. Barrymore",
+        "the butler"
+      ],
+      "blurb": "Butler; lied about wife's sobbing, now suspected by Watson",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Mrs. Barrymore",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Butler's wife; red-eyed from weeping in the night",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Jack",
+        "Mr. Stapleton",
+        "Stapleton",
+        "my brother",
+        "the naturalist"
+      ],
+      "blurb": "Naturalist of Merripit House; knows paths through Grimpen Mire",
+      "onPage": true
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Beryl",
+        "Miss Stapleton",
+        "his sister"
+      ],
+      "blurb": "Stapleton's beautiful dark sister; secretly warns Sir Henry to leave",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer",
+        "Mortimer"
+      ],
+      "blurb": "Country doctor; pointed Watson out to Stapleton",
+      "onPage": false
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Sherlock Holmes"
+      ],
+      "blurb": "Detective kept in London by other cases",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Poor Sir Charles",
+        "Sir Charles"
+      ],
+      "blurb": "Late baronet; often walked to Merripit House",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "fiend dog",
+        "the hound"
+      ],
+      "blurb": "Legendary hound; peasants blame it for a moan on moor",
+      "onPage": false
+    },
+    {
+      "id": "bearded-spy",
+      "name": "Bearded man in the cab",
+      "aliases": [
+        "the cab in Regent Street"
+      ],
+      "blurb": "London spy; Watson wonders if he was Barrymore",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen",
+      "name": "Grimpen, Dartmoor",
+      "lat": 50.57,
+      "lon": -3.92,
+      "kind": "town"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    },
+    {
+      "id": "grimpen-mire",
+      "name": "Great Grimpen Mire",
+      "lat": 50.545,
+      "lon": -3.94,
+      "kind": "landmark"
+    },
+    {
+      "id": "merripit-house",
+      "name": "Merripit House",
+      "lat": 50.555,
+      "lon": -3.925,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mrs-barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "dr-watson",
+      "place": "grimpen",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "stapleton",
+      "place": "grimpen",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "dr-watson",
+      "place": "dartmoor",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "stapleton",
+      "place": "grimpen-mire",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "dartmoor",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "dr-watson",
+      "place": "merripit-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "stapleton",
+      "place": "merripit-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "merripit-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "dartmoor",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "family",
+      "note": "Brother and sister living at Merripit House",
+      "status": "ongoing"
+    },
+    {
+      "a": "stapleton",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "New acquaintance; offers help, probes about Holmes",
+      "status": "new"
+    },
+    {
+      "a": "stapleton-sister",
+      "b": "dr-watson",
+      "type": "ally",
+      "note": "Secretly warns him, meaning Sir Henry, to leave",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "charles-baskerville",
+      "type": "friend",
+      "note": "Close neighbours; Sir Charles often walked over",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "james-mortimer",
+      "type": "friend",
+      "note": "Stapleton calls Mortimer his friend",
+      "status": "new"
+    },
+    {
+      "a": "barrymore",
+      "b": "mrs-barrymore",
+      "type": "married",
+      "note": "He lies to hide her night weeping",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Butler; lies to his master",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "mrs-barrymore",
+        "dr-watson",
+        "henry-baskerville"
+      ],
+      "text": "Barrymore denies his wife wept; Watson sees her red, swollen eyes",
+      "weight": 2,
+      "quote": "It was she, then, who wept in the night, and if she did so her husband must know it."
+    },
+    {
+      "date": null,
+      "place": "grimpen",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Postmaster's boy admits the test telegram went to Mrs. Barrymore",
+      "weight": 2,
+      "quote": "Well, he was up in the loft at the time, so that I could not put it into his own hands, but I gave it into Mrs. Barrymore’s hands, and she promised to deliver it at once."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "stapleton",
+        "dr-watson"
+      ],
+      "text": "Stapleton overtakes Watson, introduces himself, and asks about Holmes",
+      "weight": 2,
+      "quote": "I am Stapleton, of Merripit House."
+    },
+    {
+      "date": null,
+      "place": "grimpen-mire",
+      "characters": [
+        "stapleton",
+        "dr-watson"
+      ],
+      "text": "A moor pony sinks into Grimpen Mire; Stapleton claims to know the paths",
+      "weight": 2,
+      "quote": "It’s gone!” said he. “The mire has him."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "stapleton",
+        "dr-watson",
+        "the-hound"
+      ],
+      "text": "An eerie moan sweeps the moor; peasants blame the Baskerville hound",
+      "weight": 3,
+      "quote": "The peasants say it is the Hound of the Baskervilles calling for its prey. I’ve heard it once or twice before, but never quite so loud."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "stapleton-sister",
+        "dr-watson"
+      ],
+      "text": "Miss Stapleton mistakes Watson for Sir Henry and urges him to leave",
+      "weight": 3,
+      "quote": "Go back!” she said. “Go straight back to London, instantly."
+    },
+    {
+      "date": null,
+      "place": "merripit-house",
+      "characters": [
+        "stapleton",
+        "stapleton-sister",
+        "dr-watson"
+      ],
+      "text": "At Merripit House Stapleton tells of his failed school in the north",
+      "weight": 1,
+      "quote": "I had a school,” said Stapleton. “It was in the north country."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "stapleton-sister",
+        "dr-watson"
+      ],
+      "text": "Beryl intercepts Watson, plays down her warning, and keeps it from her brother",
+      "weight": 2,
+      "quote": "I have run all the way in order to cut you off, Dr. Watson,” said she."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

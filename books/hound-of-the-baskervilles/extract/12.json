@@ -1,0 +1,400 @@
+{
+  "chapter": 12,
+  "title": "Death on the moor",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-18",
+  "dateEnd": "10-18",
+  "summary": "Holmes reveals himself and names Stapleton as the villain. The hound hunts down Selden, dressed in Sir Henry's clothes, and Stapleton arrives shaken.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear fellow",
+        "my friend Watson"
+      ],
+      "blurb": "Narrator; reunited with Holmes on the moor",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Sherlock Holmes",
+        "my friend"
+      ],
+      "blurb": "Detective; secretly on the moor, now hunting Stapleton",
+      "onPage": true
+    },
+    {
+      "id": "cartwright",
+      "name": "Cartwright",
+      "aliases": [
+        "the little chap at the express office"
+      ],
+      "blurb": "Messenger boy secretly supplying Holmes on the moor",
+      "onPage": true
+    },
+    {
+      "id": "moor-boy",
+      "name": "Boy with the bundle",
+      "aliases": [
+        "your boy"
+      ],
+      "blurb": "Urchin carrying food to the stranger's hut",
+      "onPage": false
+    },
+    {
+      "id": "bearded-spy",
+      "name": "Bearded man in the cab",
+      "aliases": [
+        "he who dogged us in London"
+      ],
+      "blurb": "London spy; Holmes says it was Stapleton",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Stapleton",
+        "the fellow",
+        "the man himself",
+        "the naturalist",
+        "the villain"
+      ],
+      "blurb": "Naturalist; Holmes names him the murderer behind the hound",
+      "onPage": true
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Miss Stapleton",
+        "his wife",
+        "my sister"
+      ],
+      "blurb": "Posed as Stapleton's sister; really his wife",
+      "onPage": false
+    },
+    {
+      "id": "laura-lyons",
+      "name": "Laura Lyons",
+      "aliases": [
+        "Mrs. Laura Lyons",
+        "the lady"
+      ],
+      "blurb": "Typist; intimate with Stapleton, hoping to marry him",
+      "onPage": false
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "my neighbour",
+        "the convict",
+        "the criminal"
+      ],
+      "blurb": "Escaped convict; killed fleeing the hound in Sir Henry's clothes",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "my client",
+        "the baronet"
+      ],
+      "blurb": "Baronet; the hound's intended target",
+      "onPage": false
+    },
+    {
+      "id": "barrymore",
+      "name": "John Barrymore",
+      "aliases": [
+        "Barrymore"
+      ],
+      "blurb": "Butler; passed Sir Henry's old clothes to Selden",
+      "onPage": false
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "the old gentleman with the telescope"
+      ],
+      "blurb": "Neighbour whose telescope betrayed Holmes's boy",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "the hound",
+        "this brute of a hound",
+        "this great dog"
+      ],
+      "blurb": "Real hound, heard running Selden down on the moor",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles"
+      ],
+      "blurb": "Late baronet; Holmes says frightened to death by the hound",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "stone-huts",
+      "name": "Prehistoric stone huts on the hillside",
+      "lat": 50.583,
+      "lon": -3.875,
+      "kind": "landmark"
+    },
+    {
+      "id": "selden-cliff",
+      "name": "Rocky cliff where Selden fell",
+      "lat": 50.578,
+      "lon": -3.88,
+      "kind": "landmark"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 1
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 2
+    },
+    {
+      "character": "cartwright",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 3
+    },
+    {
+      "character": "selden",
+      "place": "selden-cliff",
+      "date": "10-18",
+      "order": 4
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "selden-cliff",
+      "date": "10-18",
+      "order": 5
+    },
+    {
+      "character": "dr-watson",
+      "place": "selden-cliff",
+      "date": "10-18",
+      "order": 6
+    },
+    {
+      "character": "stapleton",
+      "place": "selden-cliff",
+      "date": "10-18",
+      "order": 7
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 8
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Reunited; Holmes praises Watson's reports",
+      "status": "ongoing"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "cartwright",
+      "type": "servant",
+      "note": "Cartwright brings Holmes supplies on the moor",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "married",
+      "note": "Revealed as husband and wife, not siblings",
+      "status": "changed"
+    },
+    {
+      "a": "stapleton",
+      "b": "laura-lyons",
+      "type": "suitor",
+      "note": "Close intimacy; she hopes to marry him",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "stapleton",
+      "type": "enemy",
+      "note": "Holmes's nets closing on the murderer",
+      "status": "new"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "stapleton",
+      "type": "prey",
+      "note": "Stapleton plots Sir Henry's murder",
+      "status": "new"
+    },
+    {
+      "a": "selden",
+      "b": "the-hound",
+      "type": "prey",
+      "note": "Hound ran Selden down by Henry's scent",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes reveals himself as the hut's tenant",
+      "weight": 3,
+      "quote": "Come out,” said he, “and please be careful with the revolver."
+    },
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "sherlock-holmes",
+        "cartwright"
+      ],
+      "text": "Holmes explains Cartwright has supplied him secretly",
+      "weight": 2,
+      "quote": "I brought Cartwright down with me—you remember the little chap at the express office—and he has seen after my simple wants: a loaf of bread and a clean collar."
+    },
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "stapleton",
+        "stapleton-sister"
+      ],
+      "text": "Holmes reveals Miss Stapleton is really Stapleton's wife",
+      "weight": 3,
+      "quote": "The lady who has passed here as Miss Stapleton is in reality his wife."
+    },
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "stapleton"
+      ],
+      "text": "Holmes names Stapleton as the London spy and a murderer",
+      "weight": 3,
+      "quote": "It is murder, Watson—refined, cold-blooded, deliberate murder."
+    },
+    {
+      "date": "10-18",
+      "place": "selden-cliff",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "the-hound"
+      ],
+      "text": "Screams and the hound's cry; they find a man dead",
+      "weight": 3,
+      "quote": "The hound!” cried Holmes. “Come, Watson, come! Great heavens, if we are too late!"
+    },
+    {
+      "date": "10-18",
+      "place": "selden-cliff",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "selden"
+      ],
+      "text": "The body in Sir Henry's suit proves to be Selden",
+      "weight": 3,
+      "quote": "It is not the baronet—it is—why, it is my neighbour, the convict!"
+    },
+    {
+      "date": "10-18",
+      "place": "selden-cliff",
+      "characters": [
+        "stapleton",
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Stapleton arrives, is shocked; Holmes pretends the case failed",
+      "weight": 2,
+      "quote": "Who—who’s this?” he stammered."
+    },
+    {
+      "date": "10-18",
+      "place": "baskerville-hall",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes goes to the Hall, plans Henry's dinner alone",
+      "weight": 2,
+      "quote": "Then you must excuse yourself and he must go alone. That will be easily arranged."
+    }
+  ],
+  "states": [
+    {
+      "character": "selden",
+      "state": "dead",
+      "note": "Fell from rocks fleeing the hound"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "moor-boy",
+      "into": "cartwright",
+      "text": "The boy carrying supplies was Cartwright."
+    },
+    {
+      "from": "bearded-spy",
+      "into": "stapleton",
+      "text": "Holmes believes Stapleton was the bearded spy in London."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "chapter": 5,
+  "title": "Three broken threads",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Sir Henry loses a second boot, Watson agrees to go to Dartmoor, and all three of Holmes's leads fail, including the cabman's.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes",
+        "Mr. Sherlock Holmes"
+      ],
+      "blurb": "Consulting detective, outwitted in London by the bearded spy",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear Watson",
+        "my dear fellow",
+        "my friend"
+      ],
+      "blurb": "Holmes's friend and the narrator; agrees to guard Sir Henry",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Baskerville",
+        "Sir Henry",
+        "our young friend",
+        "the baronet"
+      ],
+      "blurb": "Heir to nearly a million; plagued by vanishing boots",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer"
+      ],
+      "blurb": "Country doctor; left a thousand pounds by Sir Charles",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "Barrymore",
+      "aliases": [
+        "Mr. Barrymore",
+        "Sir Charles's butler"
+      ],
+      "blurb": "Black-bearded butler at the Hall; Sir Charles left him £500",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Mrs. Barrymore",
+      "aliases": [],
+      "blurb": "Barrymore's wife; also left five hundred pounds",
+      "onPage": false
+    },
+    {
+      "id": "bearded-spy",
+      "name": "Bearded man in the cab",
+      "aliases": [
+        "Mr. Sherlock Holmes",
+        "cunning rascal",
+        "the fare",
+        "the spy"
+      ],
+      "blurb": "Spy who gave the cabman Holmes's name as his own",
+      "onPage": true
+    },
+    {
+      "id": "john-clayton",
+      "name": "John Clayton",
+      "aliases": [
+        "Clayton",
+        "the cabman"
+      ],
+      "blurb": "Driver of cab No. 2704 who carried the bearded spy",
+      "onPage": true
+    },
+    {
+      "id": "cartwright",
+      "name": "Cartwright",
+      "aliases": [],
+      "blurb": "Messenger boy; failed to find the cut Times",
+      "onPage": false
+    },
+    {
+      "id": "james-desmond",
+      "name": "James Desmond",
+      "aliases": [
+        "Mr. James Desmond"
+      ],
+      "blurb": "Elderly clergyman cousin, next heir after Sir Henry",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "my poor uncle"
+      ],
+      "blurb": "Late baronet whose estate was worth nearly a million",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "northumberland-hotel",
+      "name": "Northumberland Hotel",
+      "lat": 51.507,
+      "lon": -0.1245,
+      "kind": "building"
+    },
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen",
+      "name": "Grimpen, Dartmoor",
+      "lat": 50.57,
+      "lon": -3.92,
+      "kind": "town"
+    },
+    {
+      "id": "waterloo-station",
+      "name": "Waterloo Station",
+      "lat": 51.5031,
+      "lon": -0.1132,
+      "kind": "building"
+    },
+    {
+      "id": "trafalgar-square",
+      "name": "Trafalgar Square",
+      "lat": 51.508,
+      "lon": -0.1281,
+      "kind": "landmark"
+    },
+    {
+      "id": "regent-street",
+      "name": "Regent Street",
+      "lat": 51.5115,
+      "lon": -0.1388,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "northumberland-hotel",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "northumberland-hotel",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "northumberland-hotel",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "james-mortimer",
+      "place": "northumberland-hotel",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "john-clayton",
+      "place": "baker-street",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "bearded-spy",
+      "place": "waterloo-station",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Holmes fears for Watson's safety on Dartmoor",
+      "status": "ongoing"
+    },
+    {
+      "a": "dr-watson",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Watson agrees to accompany and guard Sir Henry",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Holmes directs Sir Henry's protection",
+      "status": "ongoing"
+    },
+    {
+      "a": "bearded-spy",
+      "b": "henry-baskerville",
+      "type": "prey",
+      "note": "Spy followed Sir Henry from his hotel",
+      "status": "ongoing"
+    },
+    {
+      "a": "bearded-spy",
+      "b": "sherlock-holmes",
+      "type": "enemy",
+      "note": "Spy mocks Holmes by using his name",
+      "status": "new"
+    },
+    {
+      "a": "barrymore",
+      "b": "charles-baskerville",
+      "type": "servant",
+      "note": "Butler; family caretakers for four generations",
+      "status": "ongoing"
+    },
+    {
+      "a": "james-desmond",
+      "b": "henry-baskerville",
+      "type": "family",
+      "note": "Distant cousin and next heir to the estate",
+      "status": "new"
+    },
+    {
+      "a": "cartwright",
+      "b": "sherlock-holmes",
+      "type": "servant",
+      "note": "Reports a failed search of the hotels",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes checks the hotel register; the watchers are not staying there",
+      "weight": 1,
+      "quote": "We know now that the people who are so interested in our friend have not settled down in his own hotel."
+    },
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "henry-baskerville",
+        "sherlock-holmes"
+      ],
+      "text": "Sir Henry finds one of his old black boots stolen too",
+      "weight": 2,
+      "quote": "Last night they took one of my brown ones, and today they have sneaked one of the black."
+    },
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "sherlock-holmes",
+        "james-mortimer",
+        "barrymore"
+      ],
+      "text": "Mortimer names bearded Barrymore; Holmes wires to check he is at the Hall",
+      "weight": 2,
+      "quote": "Barrymore, Sir Charles’s butler, is a man with a full, black beard."
+    },
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "james-mortimer",
+        "sherlock-holmes",
+        "henry-baskerville",
+        "james-desmond"
+      ],
+      "text": "Mortimer explains the will: Henry inherits a fortune, Desmond is next heir",
+      "weight": 2,
+      "quote": "Since Rodger Baskerville, Sir Charles’s younger brother died unmarried, the estate would descend to the Desmonds, who are distant cousins."
+    },
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "henry-baskerville"
+      ],
+      "text": "Holmes sends Watson with Sir Henry to Baskerville Hall on Saturday",
+      "weight": 3,
+      "quote": "I will come, with pleasure,” said I. “I do not know how I could employ my time better."
+    },
+    {
+      "date": null,
+      "place": "northumberland-hotel",
+      "characters": [
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "The missing brown boot turns up under a cabinet",
+      "weight": 1,
+      "quote": "We had risen to depart when Baskerville gave a cry of triumph, and diving into one of the corners of the room he drew a brown boot from under a cabinet."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "cartwright",
+        "barrymore"
+      ],
+      "text": "Telegrams: Barrymore is at the Hall; Cartwright cannot trace the Times",
+      "weight": 2,
+      "quote": "Have just heard that Barrymore is at the Hall. BASKERVILLE."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "john-clayton",
+        "sherlock-holmes",
+        "dr-watson",
+        "bearded-spy"
+      ],
+      "text": "Cabman Clayton says his bearded fare called himself Sherlock Holmes",
+      "weight": 3,
+      "quote": "His name,” said the cabman, “was Mr. Sherlock Holmes."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

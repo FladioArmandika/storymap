@@ -1,0 +1,48 @@
+{
+  "title": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "year": 1902,
+  "gutenberg": 2852,
+  "blurb": "Dr Mortimer, a country doctor from Dartmoor, brings Holmes and Watson an old manuscript: the legend of a hound that has plagued the Baskerville family for generations.",
+  "cast": {
+    "sherlock-holmes": {
+      "color": "#d4a55a",
+      "short": "Holmes"
+    },
+    "dr-watson": {
+      "color": "#8fa8d8",
+      "short": "Watson"
+    },
+    "henry-baskerville": {
+      "color": "#7fb8a4",
+      "short": "Sir Henry"
+    },
+    "james-mortimer": {
+      "color": "#a39684",
+      "short": "Mortimer"
+    },
+    "stapleton": {
+      "color": "#a9c46c",
+      "short": "Stapleton"
+    },
+    "stapleton-sister": {
+      "color": "#e7a1b0",
+      "short": "Beryl"
+    },
+    "barrymore": {
+      "color": "#e0884a",
+      "short": "Barrymore"
+    },
+    "mrs-barrymore": {
+      "color": "#b48ad6"
+    },
+    "selden": {
+      "color": "#c8323c",
+      "short": "Selden"
+    },
+    "laura-lyons": {
+      "color": "#e05a8a",
+      "short": "Laura Lyons"
+    }
+  }
+}

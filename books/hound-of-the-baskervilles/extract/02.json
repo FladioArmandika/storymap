@@ -1,0 +1,360 @@
+{
+  "chapter": 2,
+  "title": "The curse of the Baskervilles",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Mortimer reads Holmes the Baskerville hound legend and an account of Sir Charles's death, then reveals he saw a gigantic hound's footprints.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Holmes's friend and chronicler, a medical man; the narrator",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes",
+        "Mr. Sherlock Holmes"
+      ],
+      "blurb": "Consulting detective in Baker Street",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. James Mortimer",
+        "Dr. Mortimer"
+      ],
+      "blurb": "Country doctor; friend and physician of the late Sir Charles",
+      "onPage": true
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles"
+      ],
+      "blurb": "Wealthy squire of Baskerville Hall, died mysteriously in May",
+      "onPage": false
+    },
+    {
+      "id": "hugo-baskerville",
+      "name": "Hugo Baskerville",
+      "aliases": [
+        "Hugo"
+      ],
+      "blurb": "Wicked ancestor whom the legendary hound killed",
+      "onPage": false
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Henry Baskerville",
+      "aliases": [
+        "Mr. Henry Baskerville"
+      ],
+      "blurb": "Sir Charles's nephew and heir, last heard of in America",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "Barrymore",
+      "aliases": [
+        "Barrymore the butler"
+      ],
+      "blurb": "Butler at Baskerville Hall who found Sir Charles's body",
+      "onPage": false
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Mrs. Barrymore",
+      "aliases": [],
+      "blurb": "Barrymore's wife, housekeeper at Baskerville Hall",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Mr. Stapleton",
+      "aliases": [
+        "Stapleton",
+        "the naturalist"
+      ],
+      "blurb": "Naturalist on the moor, friend of Sir Charles",
+      "onPage": false
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland"
+      ],
+      "blurb": "Educated neighbour living at Lafter Hall",
+      "onPage": false
+    },
+    {
+      "id": "murphy",
+      "name": "Murphy",
+      "aliases": [],
+      "blurb": "Drunken gipsy horse-dealer who heard cries that night",
+      "onPage": false
+    },
+    {
+      "id": "yeomans-daughter",
+      "name": "The yeoman's daughter",
+      "aliases": [
+        "the maid",
+        "the maiden"
+      ],
+      "blurb": "Girl Hugo abducted; died of fear on the moor",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "great, black beast",
+        "hound of hell"
+      ],
+      "blurb": "Legendary spectral hound said to plague the Baskervilles",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    },
+    {
+      "id": "america",
+      "name": "America",
+      "lat": 39.8,
+      "lon": -98.6,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baker-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "america",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "james-mortimer",
+      "type": "ally",
+      "note": "Mortimer consults Holmes on the Baskerville case",
+      "status": "new"
+    },
+    {
+      "a": "james-mortimer",
+      "b": "charles-baskerville",
+      "type": "friend",
+      "note": "Personal friend and medical attendant",
+      "status": "new"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "charles-baskerville",
+      "type": "family",
+      "note": "Nephew and heir",
+      "status": "new"
+    },
+    {
+      "a": "hugo-baskerville",
+      "b": "charles-baskerville",
+      "type": "family",
+      "note": "Ancestor of the Baskerville line",
+      "status": "new"
+    },
+    {
+      "a": "barrymore",
+      "b": "charles-baskerville",
+      "type": "servant",
+      "note": "Butler at Baskerville Hall",
+      "status": "new"
+    },
+    {
+      "a": "mrs-barrymore",
+      "b": "charles-baskerville",
+      "type": "servant",
+      "note": "Housekeeper at Baskerville Hall",
+      "status": "new"
+    },
+    {
+      "a": "barrymore",
+      "b": "mrs-barrymore",
+      "type": "married",
+      "note": "Married couple serving the Hall",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "charles-baskerville",
+      "type": "friend",
+      "note": "Mutual friend concerned for his health",
+      "status": "new"
+    },
+    {
+      "a": "yeomans-daughter",
+      "b": "hugo-baskerville",
+      "type": "prey",
+      "note": "Hugo abducted and hunted her",
+      "status": "new"
+    },
+    {
+      "a": "hugo-baskerville",
+      "b": "the-hound",
+      "type": "prey",
+      "note": "Hound tore out Hugo's throat",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "sherlock-holmes",
+        "dr-watson",
+        "charles-baskerville"
+      ],
+      "text": "Mortimer produces a 1742 Baskerville manuscript entrusted by Sir Charles",
+      "weight": 2,
+      "quote": "This family paper was committed to my care by Sir Charles Baskerville, whose sudden and tragic death some three months ago created so much excitement in Devonshire."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "hugo-baskerville",
+        "yeomans-daughter"
+      ],
+      "text": "Legend: Hugo abducts a yeoman's daughter, who escapes across the moor",
+      "weight": 2,
+      "quote": "So it came to pass that one Michaelmas this Hugo, with five or six of his idle and wicked companions, stole down upon the farm and carried off the maiden, her father and brothers being from home, as he well knew."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "hugo-baskerville",
+        "the-hound",
+        "yeomans-daughter"
+      ],
+      "text": "Legend: a hellish hound kills Hugo on the moor",
+      "weight": 3,
+      "quote": "And even as they looked the thing tore the throat out of Hugo Baskerville"
+    },
+    {
+      "date": "05-04",
+      "place": "baskerville-hall",
+      "characters": [
+        "charles-baskerville",
+        "barrymore"
+      ],
+      "text": "Sir Charles dies in the yew alley; Barrymore finds the body",
+      "weight": 3,
+      "quote": "At twelve o’clock Barrymore, finding the hall door still open, became alarmed, and, lighting a lantern, went in search of his master."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "Newspaper names Henry Baskerville in America as heir",
+      "weight": 2,
+      "quote": "It is understood that the next of kin is Mr. Henry Baskerville, if he be still alive, the son of Sir Charles Baskerville’s younger brother."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "james-mortimer",
+        "charles-baskerville"
+      ],
+      "text": "Weeks earlier, Mortimer glimpsed a large black creature that terrified Sir Charles",
+      "weight": 2,
+      "quote": "I whisked round and had just time to catch a glimpse of something which I took to be a large black calf passing at the head of the drive."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Mortimer reveals he saw a gigantic hound's footprints near the body",
+      "weight": 3,
+      "quote": "Mr. Holmes, they were the footprints of a gigantic hound!"
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-baskerville",
+      "state": "dead",
+      "note": "Died 4 May in the yew alley"
+    },
+    {
+      "character": "hugo-baskerville",
+      "state": "dead",
+      "note": "Killed by the hound in the legend"
+    },
+    {
+      "character": "yeomans-daughter",
+      "state": "dead",
+      "note": "Died of fear and fatigue on the moor"
+    }
+  ],
+  "reveals": []
+}

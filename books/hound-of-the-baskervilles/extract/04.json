@@ -1,0 +1,386 @@
+{
+  "chapter": 4,
+  "title": "Sir Henry Baskerville",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Sir Henry brings Holmes an anonymous warning and reports a stolen boot; Holmes trails him and spots a bearded spy in a cab.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear Watson"
+      ],
+      "blurb": "Holmes's friend and chronicler; the narrator",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes",
+        "Mr. Sherlock Holmes"
+      ],
+      "blurb": "Consulting detective investigating threats to Sir Henry",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer",
+        "the doctor"
+      ],
+      "blurb": "Country doctor escorting Sir Henry around London",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Baskerville",
+        "Sir Henry",
+        "the baronet",
+        "the young baronet"
+      ],
+      "blurb": "Fiery young heir, determined to go to Baskerville Hall",
+      "onPage": true
+    },
+    {
+      "id": "bearded-spy",
+      "name": "Bearded man in the cab",
+      "aliases": [
+        "our man",
+        "our unknown",
+        "the shadow"
+      ],
+      "blurb": "Black-bearded stranger shadowing Sir Henry from cab No. 2704",
+      "onPage": true
+    },
+    {
+      "id": "wilson",
+      "name": "Wilson",
+      "aliases": [],
+      "blurb": "Messenger-office manager whom Holmes once helped",
+      "onPage": true
+    },
+    {
+      "id": "cartwright",
+      "name": "Cartwright",
+      "aliases": [],
+      "blurb": "Bright fourteen-year-old messenger boy hired by Holmes",
+      "onPage": true
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "my uncle"
+      ],
+      "blurb": "Sir Henry's late uncle, whose death is under question",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "family fiend",
+        "the hound"
+      ],
+      "blurb": "Legendary family hound, a nursery tale to Sir Henry",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "northumberland-hotel",
+      "name": "Northumberland Hotel",
+      "lat": 51.507,
+      "lon": -0.1245,
+      "kind": "building"
+    },
+    {
+      "id": "oxford-street",
+      "name": "Oxford Street",
+      "lat": 51.5152,
+      "lon": -0.1418,
+      "kind": "landmark"
+    },
+    {
+      "id": "regent-street",
+      "name": "Regent Street",
+      "lat": 51.5115,
+      "lon": -0.1388,
+      "kind": "landmark"
+    },
+    {
+      "id": "district-messenger-office",
+      "name": "District messenger office",
+      "lat": 51.5105,
+      "lon": -0.1365,
+      "kind": "building"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baker-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baker-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "oxford-street",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "james-mortimer",
+      "place": "oxford-street",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "oxford-street",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "dr-watson",
+      "place": "oxford-street",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "regent-street",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "james-mortimer",
+      "place": "regent-street",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "regent-street",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "dr-watson",
+      "place": "regent-street",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "bearded-spy",
+      "place": "regent-street",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "district-messenger-office",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "dr-watson",
+      "place": "district-messenger-office",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "wilson",
+      "place": "district-messenger-office",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "cartwright",
+      "place": "district-messenger-office",
+      "date": null,
+      "order": 17
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Holmes takes up Sir Henry's case",
+      "status": "new"
+    },
+    {
+      "a": "james-mortimer",
+      "b": "henry-baskerville",
+      "type": "friend",
+      "note": "Mortimer accompanies and guides Sir Henry",
+      "status": "new"
+    },
+    {
+      "a": "bearded-spy",
+      "b": "henry-baskerville",
+      "type": "prey",
+      "note": "Bearded man shadows Sir Henry by cab",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "bearded-spy",
+      "type": "enemy",
+      "note": "Holmes chases the spy, who escapes",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "wilson",
+      "type": "friend",
+      "note": "Holmes once saved Wilson's good name",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "cartwright",
+      "type": "servant",
+      "note": "Holmes hires boy to search hotel waste-paper",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Watson joins Holmes in the street pursuit",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "henry-baskerville",
+        "james-mortimer",
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Sir Henry shows Holmes an anonymous warning sent to his hotel",
+      "weight": 3,
+      "quote": "As you value your life or your reason keep away from the moor."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "Holmes traces pasted words to yesterday's Times leading article",
+      "weight": 2,
+      "quote": "And yet, my dear Watson, there is so very close a connection that the one is extracted out of the other."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "henry-baskerville",
+        "sherlock-holmes"
+      ],
+      "text": "Sir Henry reports one new boot stolen from outside his door",
+      "weight": 2,
+      "quote": "I put them both outside my door last night, and there was only one in the morning."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "henry-baskerville",
+        "james-mortimer",
+        "sherlock-holmes"
+      ],
+      "text": "Hearing the legend, Sir Henry vows to go to Baskerville Hall",
+      "weight": 3,
+      "quote": "There is no devil in hell, Mr. Holmes, and there is no man upon earth who can prevent me from going to the home of my own people, and you may take that to be my final answer."
+    },
+    {
+      "date": null,
+      "place": "regent-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson",
+        "bearded-spy"
+      ],
+      "text": "Trailing Sir Henry, Holmes spots a bearded spy who escapes by cab",
+      "weight": 3,
+      "quote": "At that instant I was aware of a bushy black beard and a pair of piercing eyes turned upon us through the side window of the cab."
+    },
+    {
+      "date": null,
+      "place": "regent-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes notes cab number 2704 and suspects a false beard",
+      "weight": 2,
+      "quote": "No. 2704 is our man. But that is no use to us for the moment."
+    },
+    {
+      "date": null,
+      "place": "district-messenger-office",
+      "characters": [
+        "sherlock-holmes",
+        "cartwright",
+        "wilson"
+      ],
+      "text": "Holmes sends Cartwright to search Charing Cross hotels' waste-paper",
+      "weight": 2,
+      "quote": "Now, Cartwright, there are the names of twenty-three hotels here, all in the immediate neighbourhood of Charing Cross."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

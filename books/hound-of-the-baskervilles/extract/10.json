@@ -1,0 +1,375 @@
+{
+  "chapter": 10,
+  "title": "Extract from the diary of Dr. Watson",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-16",
+  "dateEnd": "10-17",
+  "summary": "Barrymore reveals Sir Charles went to meet \"L. L.\"; Mortimer names Laura Lyons; Barrymore says another man hides in the moor's stone huts.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Narrator; keeps a diary, resolves to find the hidden stranger",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "the baronet"
+      ],
+      "blurb": "Baronet; agrees to keep quiet about Selden",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "John Barrymore",
+      "aliases": [
+        "Barrymore",
+        "the butler"
+      ],
+      "blurb": "Butler; reveals the L. L. letter and the hidden stranger",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Eliza Barrymore",
+      "aliases": [
+        "my poor wife",
+        "my wife"
+      ],
+      "blurb": "Butler's wife; found the burned letter's ashes",
+      "onPage": false
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "his brother-in-law",
+        "the convict",
+        "this precious relation of yours"
+      ],
+      "blurb": "Escaped convict on the moor, soon to sail for South America",
+      "onPage": false
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer",
+        "Mortimer"
+      ],
+      "blurb": "Doctor; has lost his spaniel, names Laura Lyons",
+      "onPage": true
+    },
+    {
+      "id": "laura-lyons",
+      "name": "Laura Lyons",
+      "aliases": [
+        "Frankland's daughter",
+        "L. L.",
+        "Mrs. Laura Lyons"
+      ],
+      "blurb": "Frankland's estranged daughter, typist in Coombe Tracey",
+      "onPage": false
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland",
+        "Old Frankland the crank",
+        "the old sinner"
+      ],
+      "blurb": "Litigious neighbour; disowned his daughter Laura",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "our poor master",
+        "your uncle"
+      ],
+      "blurb": "Late baronet; went to the gate to meet L. L.",
+      "onPage": false
+    },
+    {
+      "id": "man-on-tor",
+      "name": "Man on the tor",
+      "aliases": [
+        "another man upon the moor",
+        "the man of darkness",
+        "the other man",
+        "the stranger",
+        "the unseen watcher"
+      ],
+      "blurb": "Gentlemanly stranger hiding in stone huts, served by a lad",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes"
+      ],
+      "blurb": "Detective in London, busy with a blackmail case",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Mr. Stapleton",
+        "Stapleton"
+      ],
+      "blurb": "Naturalist; helped set Laura Lyons up in business",
+      "onPage": false
+    },
+    {
+      "id": "bearded-spy",
+      "name": "Bearded man in the cab",
+      "aliases": [
+        "the face in the cab",
+        "the man in the cab"
+      ],
+      "blurb": "London spy; Watson wonders if he is the tor stranger",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "granite-tor",
+      "name": "Granite tor of the lone figure",
+      "lat": 50.585,
+      "lon": -3.87,
+      "kind": "landmark"
+    },
+    {
+      "id": "foulmire",
+      "name": "Foulmire farmhouse",
+      "lat": 50.57,
+      "lon": -3.88,
+      "kind": "building"
+    },
+    {
+      "id": "coombe-tracey",
+      "name": "Coombe Tracey",
+      "lat": 50.59,
+      "lon": -3.68,
+      "kind": "town"
+    },
+    {
+      "id": "stone-huts",
+      "name": "Prehistoric stone huts on the hillside",
+      "lat": 50.583,
+      "lon": -3.875,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-16",
+      "order": 1
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-16",
+      "order": 2
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": "10-16",
+      "order": 3
+    },
+    {
+      "character": "dr-watson",
+      "place": "granite-tor",
+      "date": "10-17",
+      "order": 4
+    },
+    {
+      "character": "james-mortimer",
+      "place": "foulmire",
+      "date": "10-17",
+      "order": 5
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-17",
+      "order": 6
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baskerville-hall",
+      "date": "10-17",
+      "order": 7
+    },
+    {
+      "character": "man-on-tor",
+      "place": "stone-huts",
+      "date": "10-17",
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "barrymore",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Butler grateful for silence, shares secrets",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "selden",
+      "type": "family",
+      "note": "Brother-in-law; arranging his escape abroad",
+      "status": "ongoing"
+    },
+    {
+      "a": "laura-lyons",
+      "b": "frankland",
+      "type": "family",
+      "note": "Daughter disowned by her father",
+      "status": "new"
+    },
+    {
+      "a": "laura-lyons",
+      "b": "charles-baskerville",
+      "type": "ally",
+      "note": "He helped her; she wrote asking to meet",
+      "status": "new"
+    },
+    {
+      "a": "dr-watson",
+      "b": "sherlock-holmes",
+      "type": "colleague",
+      "note": "Watson reports to Holmes as his agent",
+      "status": "ongoing"
+    },
+    {
+      "a": "dr-watson",
+      "b": "james-mortimer",
+      "type": "friend",
+      "note": "Mortimer gives Watson a lift home",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-16",
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "henry-baskerville",
+        "dr-watson"
+      ],
+      "text": "Barrymore protests the chase; Henry agrees not to report Selden",
+      "weight": 2,
+      "quote": "I guess we are aiding and abetting a felony, Watson? But, after what we have heard I don’t feel as if I could give the man up, so there is an end of it."
+    },
+    {
+      "date": "10-16",
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "henry-baskerville",
+        "dr-watson",
+        "charles-baskerville"
+      ],
+      "text": "Barrymore reveals Sir Charles went to the gate to meet a woman",
+      "weight": 3,
+      "quote": "I know why he was at the gate at that hour. It was to meet a woman."
+    },
+    {
+      "date": "10-16",
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "mrs-barrymore",
+        "charles-baskerville"
+      ],
+      "text": "Burned letter's postscript, signed L. L., asked for a meeting at ten",
+      "weight": 3,
+      "quote": "Please, please, as you are a gentleman, burn this letter, and be at the gate by ten o clock."
+    },
+    {
+      "date": "10-16",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson",
+        "sherlock-holmes"
+      ],
+      "text": "Watson writes to Holmes about the L. L. clue",
+      "weight": 1,
+      "quote": "I went at once to my room and drew up my report of the morning’s conversation for Holmes."
+    },
+    {
+      "date": "10-17",
+      "place": "granite-tor",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Watson climbs the tor in the rain but finds no stranger",
+      "weight": 1,
+      "quote": "Nowhere was there any trace of that lonely man whom I had seen on the same spot two nights before."
+    },
+    {
+      "date": "10-17",
+      "place": "foulmire",
+      "characters": [
+        "dr-watson",
+        "james-mortimer",
+        "laura-lyons"
+      ],
+      "text": "Mortimer names Laura Lyons of Coombe Tracey as L. L.",
+      "weight": 3,
+      "quote": "There is Laura Lyons—her initials are L. L.—but she lives in Coombe Tracey."
+    },
+    {
+      "date": "10-17",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson",
+        "barrymore",
+        "man-on-tor",
+        "selden"
+      ],
+      "text": "Barrymore says another man hides in the stone huts",
+      "weight": 3,
+      "quote": "Yes, sir; there is another man upon the moor."
+    },
+    {
+      "date": "10-17",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Watson vows to find the stranger's hut",
+      "weight": 2,
+      "quote": "I swear that another day shall not have passed before I have done all that man can do to reach the heart of the mystery."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

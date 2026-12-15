@@ -1,0 +1,357 @@
+{
+  "chapter": 11,
+  "title": "The man on the tor",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-18",
+  "dateEnd": "10-18",
+  "summary": "Watson questions Laura Lyons, learns of a boy from Frankland, finds the stranger's hut, and waits until a familiar voice greets him.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear Watson"
+      ],
+      "blurb": "Narrator; tracks the stranger to his hut on the moor",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "the baronet"
+      ],
+      "blurb": "Baronet; stays at the Hall while Watson investigates",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer"
+      ],
+      "blurb": "Doctor; played cards late with Sir Henry",
+      "onPage": false
+    },
+    {
+      "id": "perkins",
+      "name": "Perkins",
+      "aliases": [],
+      "blurb": "Groom; drives Watson to Coombe Tracey",
+      "onPage": true
+    },
+    {
+      "id": "laura-lyons",
+      "name": "Laura Lyons",
+      "aliases": [
+        "Mrs. Laura Lyons",
+        "Mrs. Lyons",
+        "the lady"
+      ],
+      "blurb": "Typist; admits writing to Sir Charles, denies keeping appointment",
+      "onPage": true
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland",
+        "the old autocrat",
+        "the old sinner"
+      ],
+      "blurb": "Litigious neighbour; spies a boy through his rooftop telescope",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Mr. Stapleton"
+      ],
+      "blurb": "Naturalist; helped Laura Lyons, per her account",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "the late Sir Charles Baskerville"
+      ],
+      "blurb": "Late baronet; Laura Lyons's benefactor",
+      "onPage": false
+    },
+    {
+      "id": "barrymore",
+      "name": "John Barrymore",
+      "aliases": [
+        "Barrymore"
+      ],
+      "blurb": "Butler; told Watson of the stranger in the huts",
+      "onPage": false
+    },
+    {
+      "id": "moor-boy",
+      "name": "Boy with the bundle",
+      "aliases": [
+        "a child",
+        "a small urchin",
+        "the boy"
+      ],
+      "blurb": "Urchin carrying food to the stranger's hut",
+      "onPage": true
+    },
+    {
+      "id": "man-on-tor",
+      "name": "Man on the tor",
+      "aliases": [
+        "its tenant",
+        "the secret man",
+        "the stranger",
+        "the unknown"
+      ],
+      "blurb": "Hidden watcher in the stone hut, turns out to be Holmes",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "a well-known voice",
+        "my master"
+      ],
+      "blurb": "Detective; secretly living on the moor, greets Watson at hut",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "coombe-tracey",
+      "name": "Coombe Tracey",
+      "lat": 50.59,
+      "lon": -3.68,
+      "kind": "town"
+    },
+    {
+      "id": "lyons-rooms",
+      "name": "Laura Lyons's rooms",
+      "lat": 50.5905,
+      "lon": -3.6805,
+      "kind": "building"
+    },
+    {
+      "id": "lafter-hall",
+      "name": "Lafter Hall",
+      "lat": 50.502,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "granite-tor",
+      "name": "Black Tor",
+      "lat": 50.585,
+      "lon": -3.87,
+      "kind": "landmark"
+    },
+    {
+      "id": "stone-huts",
+      "name": "Prehistoric stone huts on the hillside",
+      "lat": 50.583,
+      "lon": -3.875,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 1
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 2
+    },
+    {
+      "character": "perkins",
+      "place": "coombe-tracey",
+      "date": "10-18",
+      "order": 3
+    },
+    {
+      "character": "dr-watson",
+      "place": "lyons-rooms",
+      "date": "10-18",
+      "order": 4
+    },
+    {
+      "character": "laura-lyons",
+      "place": "lyons-rooms",
+      "date": "10-18",
+      "order": 5
+    },
+    {
+      "character": "dr-watson",
+      "place": "lafter-hall",
+      "date": "10-18",
+      "order": 6
+    },
+    {
+      "character": "frankland",
+      "place": "lafter-hall",
+      "date": "10-18",
+      "order": 7
+    },
+    {
+      "character": "perkins",
+      "place": "baskerville-hall",
+      "date": "10-18",
+      "order": 8
+    },
+    {
+      "character": "moor-boy",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 9
+    },
+    {
+      "character": "dr-watson",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 10
+    },
+    {
+      "character": "sherlock-holmes",
+      "place": "stone-huts",
+      "date": "10-18",
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "laura-lyons",
+      "b": "frankland",
+      "type": "family",
+      "note": "Estranged daughter; she owes him nothing",
+      "status": "ongoing"
+    },
+    {
+      "a": "laura-lyons",
+      "b": "charles-baskerville",
+      "type": "ally",
+      "note": "He helped her financially; she wrote asking to meet",
+      "status": "ongoing"
+    },
+    {
+      "a": "laura-lyons",
+      "b": "stapleton",
+      "type": "friend",
+      "note": "He was kind and told Sir Charles of her",
+      "status": "ongoing"
+    },
+    {
+      "a": "moor-boy",
+      "b": "sherlock-holmes",
+      "type": "servant",
+      "note": "Brings food and reports on Watson",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Holmes secretly watched Watson, then greets him",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-18",
+      "place": "lyons-rooms",
+      "characters": [
+        "dr-watson",
+        "laura-lyons"
+      ],
+      "text": "Laura Lyons admits she wrote asking Sir Charles to meet her",
+      "weight": 3,
+      "quote": "I did write it. Why should I deny it? I have no reason to be ashamed of it."
+    },
+    {
+      "date": "10-18",
+      "place": "lyons-rooms",
+      "characters": [
+        "dr-watson",
+        "laura-lyons"
+      ],
+      "text": "She claims she never went, having got help elsewhere",
+      "weight": 2,
+      "quote": "Because I received help in the interval from another source."
+    },
+    {
+      "date": "10-18",
+      "place": "lafter-hall",
+      "characters": [
+        "dr-watson",
+        "frankland"
+      ],
+      "text": "Frankland boasts of lawsuits and of watching a boy carrying food",
+      "weight": 2,
+      "quote": "You’ll be surprised to hear that his food is taken to him by a child. I see him every day through my telescope upon the roof."
+    },
+    {
+      "date": "10-18",
+      "place": "lafter-hall",
+      "characters": [
+        "dr-watson",
+        "frankland",
+        "moor-boy"
+      ],
+      "text": "Through the telescope they see the boy cross the hill",
+      "weight": 2,
+      "quote": "There he was, sure enough, a small urchin with a little bundle upon his shoulder, toiling slowly up the hill."
+    },
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Watson finds the empty hut and a note reporting his movements",
+      "weight": 3,
+      "quote": "I raised it, and this was what I read, roughly scrawled in pencil: “Dr. Watson has gone to Coombe Tracey."
+    },
+    {
+      "date": "10-18",
+      "place": "stone-huts",
+      "characters": [
+        "dr-watson",
+        "sherlock-holmes"
+      ],
+      "text": "Waiting armed, Watson hears Holmes's familiar voice at the hut",
+      "weight": 3,
+      "quote": "It is a lovely evening, my dear Watson,” said a well-known voice."
+    }
+  ],
+  "states": [],
+  "reveals": [
+    {
+      "from": "man-on-tor",
+      "into": "sherlock-holmes",
+      "text": "The hidden man on the moor is Sherlock Holmes."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "chapter": 1,
+  "title": "Mr. Sherlock Holmes",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Holmes and Watson study a stick left by a visitor; its owner, Dr. James Mortimer, returns to ask Holmes for help with a problem.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Holmes",
+        "Mr. Sherlock Holmes"
+      ],
+      "blurb": "Consulting detective, a specialist in crime, in Baker Street",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear Watson"
+      ],
+      "blurb": "Holmes's friend and chronicler, a medical man; the narrator",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. James Mortimer",
+        "Dr. Mortimer",
+        "Mr. Mortimer"
+      ],
+      "blurb": "Young country doctor from Grimpen, Dartmoor; owns a curly-haired spaniel",
+      "onPage": true
+    },
+    {
+      "id": "bertillon",
+      "name": "Monsieur Bertillon",
+      "aliases": [
+        "Bertillon"
+      ],
+      "blurb": "French expert whom Mortimer ranks above Holmes",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "charing-cross-hospital",
+      "name": "Charing Cross Hospital",
+      "lat": 51.5092,
+      "lon": -0.1246,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen",
+      "name": "Grimpen, Dartmoor",
+      "lat": 50.57,
+      "lon": -3.92,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baker-street",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Close companions; Watson chronicles Holmes's cases",
+      "status": "ongoing"
+    },
+    {
+      "a": "james-mortimer",
+      "b": "sherlock-holmes",
+      "type": "ally",
+      "note": "Mortimer seeks Holmes's help with a problem",
+      "status": "new"
+    },
+    {
+      "a": "james-mortimer",
+      "b": "dr-watson",
+      "type": "colleague",
+      "note": "Fellow medical men; Holmes calls him Watson's professional brother",
+      "status": "new"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "bertillon",
+      "type": "rival",
+      "note": "Mortimer calls Bertillon Europe's top expert, irking Holmes",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "dr-watson",
+        "sherlock-holmes"
+      ],
+      "text": "Watson examines a stick left behind by a missed visitor",
+      "weight": 2,
+      "quote": "I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes corrects Watson's deductions: C.C.H. means Charing Cross Hospital",
+      "weight": 2,
+      "quote": "I would suggest, for example, that a presentation to a doctor is more likely to come from a hospital than from a hunt, and that when the initials ‘C.C.’ are placed before that hospital the words ‘Charing Cross’ very naturally suggest themselves."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Medical Directory shows Mortimer practises at Grimpen, Dartmoor",
+      "weight": 1,
+      "quote": "Mortimer, James, M.R.C.S., 1882, Grimpen, Dartmoor, Devon."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "james-mortimer"
+      ],
+      "text": "Holmes deduces the spaniel just as Mortimer arrives at the door",
+      "weight": 2,
+      "quote": "For the very simple reason that I see the dog himself on our very door-step, and there is the ring of its owner."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Mortimer explains the stick was a wedding gift and admires Holmes's skull",
+      "weight": 1,
+      "quote": "It is not my intention to be fulsome, but I confess that I covet your skull."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "james-mortimer",
+        "sherlock-holmes"
+      ],
+      "text": "Mortimer says he faces a serious, extraordinary problem needing Holmes",
+      "weight": 3,
+      "quote": "I came to you, Mr. Holmes, because I recognized that I am myself an unpractical man and because I am suddenly confronted with a most serious and extraordinary problem."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

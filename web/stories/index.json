@@ -35,6 +35,13 @@
     "chapters": 9
   },
   {
+    "slug": "hound-of-the-baskervilles",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "year": 1902,
+    "chapters": 15
+  },
+  {
     "slug": "jekyll-hyde",
     "title": "Strange Case of Dr Jekyll and Mr Hyde",
     "author": "Robert Louis Stevenson",

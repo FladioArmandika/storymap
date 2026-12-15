@@ -1,0 +1,436 @@
+{
+  "chapter": 6,
+  "title": "Baskerville Hall",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Watson travels with Sir Henry and Mortimer to Devon, hears of an escaped convict, reaches the gloomy Hall, and hears a woman sobbing at night.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Narrator; sent to Dartmoor to guard Sir Henry and report",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Sherlock Holmes",
+        "my friend"
+      ],
+      "blurb": "Consulting detective; stays in London, asks Watson for facts",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Baskerville",
+        "Sir Henry",
+        "its master",
+        "the young heir",
+        "young Baskerville"
+      ],
+      "blurb": "New baronet, arriving at his ancestral Hall for the first time",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer"
+      ],
+      "blurb": "Country doctor; escorts Sir Henry home, then goes to his wife",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "Barrymore",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Black-bearded butler; says he and his wife wish to leave",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Mrs. Barrymore",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Barrymore's wife; helps welcome Sir Henry to the Hall",
+      "onPage": true
+    },
+    {
+      "id": "perkins",
+      "name": "Perkins",
+      "aliases": [
+        "our driver",
+        "the coachman"
+      ],
+      "blurb": "Hard-faced coachman of the Baskerville wagonette",
+      "onPage": true
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "convict",
+        "the Notting Hill murderer"
+      ],
+      "blurb": "Brutal murderer escaped from Princetown, loose on the moor",
+      "onPage": true
+    },
+    {
+      "id": "james-desmond",
+      "name": "James Desmond",
+      "aliases": [
+        "Mr. James Desmond"
+      ],
+      "blurb": "Amiable elderly next heir; Holmes rules him out",
+      "onPage": false
+    },
+    {
+      "id": "stapleton",
+      "name": "Mr. Stapleton",
+      "aliases": [
+        "Stapleton",
+        "the naturalist"
+      ],
+      "blurb": "Naturalist neighbour on Holmes's list of suspects",
+      "onPage": false
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Stapleton's sister",
+      "aliases": [
+        "his sister"
+      ],
+      "blurb": "Naturalist's sister, said to be an attractive young lady",
+      "onPage": false
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland"
+      ],
+      "blurb": "Lafter Hall neighbour; an unknown factor to Holmes",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "my uncle"
+      ],
+      "blurb": "Late baronet; Barrymores were attached to him",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "london-station",
+      "name": "London railway station",
+      "lat": 51.5154,
+      "lon": -0.1755,
+      "kind": "building"
+    },
+    {
+      "id": "devon-train",
+      "name": "Train to Devonshire",
+      "lat": 51,
+      "lon": -2.8,
+      "kind": "vehicle"
+    },
+    {
+      "id": "wayside-station",
+      "name": "Wayside station near the moor",
+      "lat": 50.6,
+      "lon": -3.85,
+      "kind": "building"
+    },
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "grimpen",
+      "name": "Grimpen, Dartmoor",
+      "lat": 50.57,
+      "lon": -3.92,
+      "kind": "town"
+    },
+    {
+      "id": "princetown",
+      "name": "Princetown",
+      "lat": 50.5436,
+      "lon": -3.9894,
+      "kind": "town"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "london-station",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "london-station",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "london-station",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "james-mortimer",
+      "place": "london-station",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "dr-watson",
+      "place": "devon-train",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "devon-train",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "james-mortimer",
+      "place": "devon-train",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "dr-watson",
+      "place": "wayside-station",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "wayside-station",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "james-mortimer",
+      "place": "wayside-station",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "perkins",
+      "place": "wayside-station",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "selden",
+      "place": "dartmoor",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "james-mortimer",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "perkins",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "mrs-barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "james-mortimer",
+      "place": "grimpen",
+      "date": null,
+      "order": 19
+    }
+  ],
+  "relationships": [
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "colleague",
+      "note": "Holmes sends Watson to report facts",
+      "status": "ongoing"
+    },
+    {
+      "a": "dr-watson",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Watson guards Sir Henry at the Hall",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Butler serves new master but plans to leave",
+      "status": "changed"
+    },
+    {
+      "a": "barrymore",
+      "b": "mrs-barrymore",
+      "type": "married",
+      "note": "Butler and wife keep the Hall",
+      "status": "ongoing"
+    },
+    {
+      "a": "perkins",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Coachman drives Sir Henry to the Hall",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "family",
+      "note": "Brother and sister neighbours",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london-station",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes tells Watson to report facts and lists the moor suspects",
+      "weight": 2,
+      "quote": "I wish you simply to report facts in the fullest possible manner to me, and you can leave me to do the theorizing."
+    },
+    {
+      "date": null,
+      "place": "london-station",
+      "characters": [
+        "sherlock-holmes",
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "Holmes warns Sir Henry never to go about alone",
+      "weight": 2,
+      "quote": "I beg, Sir Henry, that you will not go about alone. Some great misfortune will befall you if you do."
+    },
+    {
+      "date": null,
+      "place": "devon-train",
+      "characters": [
+        "dr-watson",
+        "henry-baskerville",
+        "james-mortimer"
+      ],
+      "text": "Train journey to Devon; Sir Henry delights in the scenery",
+      "weight": 1,
+      "quote": "Young Baskerville stared eagerly out of the window and cried aloud with delight as he recognized the familiar features of the Devon scenery."
+    },
+    {
+      "date": null,
+      "place": "dartmoor",
+      "characters": [
+        "perkins",
+        "james-mortimer",
+        "selden"
+      ],
+      "text": "Perkins reports Selden the murderer has escaped from Princetown",
+      "weight": 3,
+      "quote": "There’s a convict escaped from Princetown, sir. He’s been out three days now, and the warders watch every road and every station, but they’ve had no sight of him yet."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "mrs-barrymore",
+        "henry-baskerville",
+        "dr-watson",
+        "james-mortimer"
+      ],
+      "text": "The Barrymores welcome Sir Henry; Mortimer drives home",
+      "weight": 2,
+      "quote": "A tall man had stepped from the shadow of the porch to open the door of the wagonette."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "henry-baskerville"
+      ],
+      "text": "Barrymore says he and his wife wish to leave service",
+      "weight": 2,
+      "quote": "I fear that we shall never again be easy in our minds at Baskerville Hall."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson"
+      ],
+      "text": "Watson hears a woman sobbing in the house at night",
+      "weight": 3,
+      "quote": "It was the sob of a woman, the muffled, strangling gasp of one who is torn by an uncontrollable sorrow."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,419 @@
+{
+  "chapter": 9,
+  "title": "The light upon the moor [Second report of Dr. Watson]",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": "10-13",
+  "dateEnd": "10-15",
+  "summary": "Stapleton breaks up Sir Henry's proposal; the Barrymores confess to feeding Selden; Watson and Henry chase him and glimpse a stranger on a tor.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Narrator; reports to Holmes, chases Selden across the moor",
+      "onPage": true
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "our friend",
+        "the baronet"
+      ],
+      "blurb": "Baronet; proposed to Miss Stapleton, now shaken by the hound's cry",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Stapleton",
+        "her brother",
+        "the naturalist",
+        "this brother of hers"
+      ],
+      "blurb": "Naturalist; furiously interrupted the proposal, then apologised",
+      "onPage": true
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Miss Stapleton",
+        "his sister",
+        "the lady"
+      ],
+      "blurb": "Stapleton's sister; Sir Henry proposed, she urged him to leave",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "John Barrymore",
+      "aliases": [
+        "Barrymore",
+        "John",
+        "the butler"
+      ],
+      "blurb": "Butler who signals food to his wife's convict brother",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Eliza Barrymore",
+      "aliases": [
+        "Eliza",
+        "Mrs. Barrymore"
+      ],
+      "blurb": "Butler's wife, born Selden; elder sister of the convict",
+      "onPage": true
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "my unhappy brother",
+        "the convict",
+        "the criminal",
+        "the escaped convict"
+      ],
+      "blurb": "Escaped convict hiding on the moor, fed by his sister",
+      "onPage": true
+    },
+    {
+      "id": "man-on-tor",
+      "name": "Man on the tor",
+      "aliases": [
+        "a tall, thin man",
+        "lonely man upon the tor",
+        "the figure of a man upon the tor"
+      ],
+      "blurb": "Mysterious tall figure Watson glimpsed on a tor at night",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "my dear Holmes"
+      ],
+      "blurb": "Detective in London receiving Watson's reports",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "a hell-hound",
+        "the hound"
+      ],
+      "blurb": "Legendary hound; its cry heard again near the Mire",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "quarry-hill",
+      "name": "Hill cut into the dark quarry",
+      "lat": 50.558,
+      "lon": -3.91,
+      "kind": "landmark"
+    },
+    {
+      "id": "moor-path",
+      "name": "Moor path to Merripit House",
+      "lat": 50.557,
+      "lon": -3.915,
+      "kind": "landmark"
+    },
+    {
+      "id": "cleft-tor",
+      "name": "Cleft Tor",
+      "lat": 50.575,
+      "lon": -3.885,
+      "kind": "landmark"
+    },
+    {
+      "id": "granite-tor",
+      "name": "Granite tor of the lone figure",
+      "lat": 50.585,
+      "lon": -3.87,
+      "kind": "landmark"
+    },
+    {
+      "id": "grimpen-mire",
+      "name": "Great Grimpen Mire",
+      "lat": 50.545,
+      "lon": -3.94,
+      "kind": "landmark"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 1
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 2
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "moor-path",
+      "date": "10-13",
+      "order": 3
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "moor-path",
+      "date": "10-13",
+      "order": 4
+    },
+    {
+      "character": "dr-watson",
+      "place": "quarry-hill",
+      "date": "10-13",
+      "order": 5
+    },
+    {
+      "character": "stapleton",
+      "place": "moor-path",
+      "date": "10-13",
+      "order": 6
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 7
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 8
+    },
+    {
+      "character": "stapleton",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 9
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": "10-14",
+      "order": 10
+    },
+    {
+      "character": "mrs-barrymore",
+      "place": "baskerville-hall",
+      "date": "10-14",
+      "order": 11
+    },
+    {
+      "character": "selden",
+      "place": "cleft-tor",
+      "date": "10-14",
+      "order": 12
+    },
+    {
+      "character": "dr-watson",
+      "place": "cleft-tor",
+      "date": "10-14",
+      "order": 13
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "cleft-tor",
+      "date": "10-14",
+      "order": 14
+    },
+    {
+      "character": "man-on-tor",
+      "place": "granite-tor",
+      "date": "10-14",
+      "order": 15
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-15",
+      "order": 16
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-15",
+      "order": 17
+    }
+  ],
+  "relationships": [
+    {
+      "a": "henry-baskerville",
+      "b": "stapleton-sister",
+      "type": "suitor",
+      "note": "Proposed marriage; agreed to wait three months",
+      "status": "changed"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "stapleton",
+      "type": "rival",
+      "note": "Stapleton raged at proposal, then apologised",
+      "status": "changed"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "family",
+      "note": "Brother possessive; led her away angrily",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-barrymore",
+      "b": "selden",
+      "type": "family",
+      "note": "Elder sister secretly feeding convict brother",
+      "status": "new"
+    },
+    {
+      "a": "barrymore",
+      "b": "mrs-barrymore",
+      "type": "married",
+      "note": "Butler aids convict for his wife's sake",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Nearly dismissed, then forgiven",
+      "status": "changed"
+    },
+    {
+      "a": "dr-watson",
+      "b": "henry-baskerville",
+      "type": "friend",
+      "note": "Watch and hunt together at night",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "selden",
+      "type": "prey",
+      "note": "Henry and Watson hunt the convict",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "10-13",
+      "place": "moor-path",
+      "characters": [
+        "henry-baskerville",
+        "stapleton-sister",
+        "stapleton",
+        "dr-watson"
+      ],
+      "text": "Stapleton furiously interrupts Sir Henry's courtship of his sister on the moor",
+      "weight": 3,
+      "quote": "Stapleton was the cause of the interruption. He was running wildly towards them, his absurd net dangling behind him."
+    },
+    {
+      "date": "10-13",
+      "place": "baskerville-hall",
+      "characters": [
+        "stapleton",
+        "henry-baskerville"
+      ],
+      "text": "Stapleton apologises; Henry promises three months' patience",
+      "weight": 2,
+      "quote": "He had come to offer apologies for his rudeness of the morning, and after a long private interview with Sir Henry in his study the upshot of their conversation was that the breach is quite healed"
+    },
+    {
+      "date": "10-14",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson",
+        "henry-baskerville",
+        "barrymore"
+      ],
+      "text": "Watson and Henry catch Barrymore signalling with a candle; a light answers",
+      "weight": 2,
+      "quote": "And then I gave a cry of exultation, for a tiny pinpoint of yellow light had suddenly transfixed the dark veil, and glowed steadily in the centre of the black square framed by the window."
+    },
+    {
+      "date": "10-14",
+      "place": "baskerville-hall",
+      "characters": [
+        "mrs-barrymore",
+        "barrymore",
+        "selden"
+      ],
+      "text": "Mrs. Barrymore reveals the convict Selden is her brother",
+      "weight": 3,
+      "quote": "The escaped convict, sir—Selden, the criminal."
+    },
+    {
+      "date": "10-14",
+      "place": "dartmoor",
+      "characters": [
+        "henry-baskerville",
+        "dr-watson",
+        "the-hound"
+      ],
+      "text": "Hound-like cry from the Mire terrifies Sir Henry",
+      "weight": 2,
+      "quote": "Watson,” said the baronet, “it was the cry of a hound."
+    },
+    {
+      "date": "10-14",
+      "place": "cleft-tor",
+      "characters": [
+        "dr-watson",
+        "henry-baskerville",
+        "selden"
+      ],
+      "text": "Selden hurls a rock and escapes the chase",
+      "weight": 2,
+      "quote": "At the same moment the convict screamed out a curse at us and hurled a rock which splintered up against the boulder which had sheltered us."
+    },
+    {
+      "date": "10-14",
+      "place": "granite-tor",
+      "characters": [
+        "dr-watson",
+        "man-on-tor"
+      ],
+      "text": "Watson sees a tall stranger silhouetted on a tor",
+      "weight": 3,
+      "quote": "There, outlined as black as an ebony statue on that shining background, I saw the figure of a man upon the tor."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

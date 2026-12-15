@@ -1,0 +1,395 @@
+{
+  "chapter": 15,
+  "title": "A retrospection",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "In late November at Baker Street, Holmes explains the whole Baskerville plot to Watson: Stapleton's true identity, his methods and Beryl's role.",
+  "characters": [
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "My friend",
+        "my friend"
+      ],
+      "blurb": "Detective; explains the solved Baskerville case to Watson",
+      "onPage": true
+    },
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson",
+        "my dear Watson"
+      ],
+      "blurb": "Narrator; hears Holmes's full account of the case",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Rodger Baskerville",
+        "Stapleton",
+        "Vandeleur",
+        "the man who called himself Stapleton",
+        "the real murderer",
+        "this fellow"
+      ],
+      "blurb": "Dead villain; secretly Rodger Baskerville's son and heir-claimant",
+      "onPage": false
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Beryl Garcia",
+        "Mrs. Stapleton",
+        "his wife",
+        "the lady"
+      ],
+      "blurb": "Costa Rican wife of Stapleton; posed as his sister",
+      "onPage": false
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Sir Henry",
+        "our client",
+        "our friend",
+        "the baronet"
+      ],
+      "blurb": "Baronet; leaving on a long voyage to recover his nerves",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer"
+      ],
+      "blurb": "Doctor; accompanying Sir Henry on his voyage",
+      "onPage": true
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "Sir Charles",
+        "the baronet",
+        "the old gentleman",
+        "the old man"
+      ],
+      "blurb": "Late baronet, lured out and frightened to death by Stapleton",
+      "onPage": false
+    },
+    {
+      "id": "rodger-baskerville",
+      "name": "Rodger Baskerville",
+      "aliases": [
+        "Rodger"
+      ],
+      "blurb": "Sir Charles's brother; secretly married, father of Stapleton",
+      "onPage": false
+    },
+    {
+      "id": "laura-lyons",
+      "name": "Laura Lyons",
+      "aliases": [
+        "Mrs. Laura Lyons",
+        "Mrs. Lyons"
+      ],
+      "blurb": "Typist Stapleton duped with promises of marriage",
+      "onPage": false
+    },
+    {
+      "id": "cartwright",
+      "name": "Cartwright",
+      "aliases": [],
+      "blurb": "Holmes's boy; disguised as country lad, supplied him on moor",
+      "onPage": false
+    },
+    {
+      "id": "anthony",
+      "name": "Anthony",
+      "aliases": [
+        "Antonio",
+        "an old manservant",
+        "this old man"
+      ],
+      "blurb": "Stapleton's old servant; likely tended the hound; fled abroad",
+      "onPage": false
+    },
+    {
+      "id": "the-hound",
+      "name": "The Hound of the Baskervilles",
+      "aliases": [
+        "the beast",
+        "the creature",
+        "the dog",
+        "the hound"
+      ],
+      "blurb": "Savage dog bought in London, painted to look demonic",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baker-street",
+      "name": "221B Baker Street",
+      "lat": 51.5238,
+      "lon": -0.1586,
+      "kind": "building"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "yew-alley",
+      "name": "The yew alley",
+      "lat": 50.5605,
+      "lon": -3.9005,
+      "kind": "landmark"
+    },
+    {
+      "id": "grimpen-mire",
+      "name": "Great Grimpen Mire",
+      "lat": 50.545,
+      "lon": -3.94,
+      "kind": "landmark"
+    },
+    {
+      "id": "mexborough-hotel",
+      "name": "Mexborough Private Hotel, Craven Street",
+      "lat": 51.5077,
+      "lon": -0.1252,
+      "kind": "building"
+    },
+    {
+      "id": "merripit-house",
+      "name": "Merripit House",
+      "lat": 50.555,
+      "lon": -3.925,
+      "kind": "building"
+    },
+    {
+      "id": "coombe-tracey",
+      "name": "Coombe Tracey",
+      "lat": 50.59,
+      "lon": -3.68,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "sherlock-holmes",
+      "place": "baker-street",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "dr-watson",
+      "place": "baker-street",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "london",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "james-mortimer",
+      "place": "london",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stapleton",
+      "b": "rodger-baskerville",
+      "type": "family",
+      "note": "Stapleton is Rodger's secret son",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "charles-baskerville",
+      "type": "family",
+      "note": "Nephew who murdered his uncle",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "henry-baskerville",
+      "type": "family",
+      "note": "Cousin who plotted his death",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "married",
+      "note": "Abusive husband; she turned to hatred",
+      "status": "ongoing"
+    },
+    {
+      "a": "anthony",
+      "b": "stapleton",
+      "type": "servant",
+      "note": "Old manservant, likely kept the hound",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "laura-lyons",
+      "type": "suitor",
+      "note": "Falsely promised marriage to control her",
+      "status": "changed"
+    },
+    {
+      "a": "cartwright",
+      "b": "sherlock-holmes",
+      "type": "servant",
+      "note": "Fed Holmes and watched Watson on moor",
+      "status": "ongoing"
+    },
+    {
+      "a": "henry-baskerville",
+      "b": "james-mortimer",
+      "type": "friend",
+      "note": "Travelling together on a long voyage",
+      "status": "ongoing"
+    },
+    {
+      "a": "sherlock-holmes",
+      "b": "dr-watson",
+      "type": "friend",
+      "note": "Discuss the case; off to the opera",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "In late November Holmes agrees to review the Baskerville case",
+      "weight": 1,
+      "quote": "It was the end of November, and Holmes and I sat, upon a raw and foggy night, on either side of a blazing fire in our sitting-room in Baker Street."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "stapleton",
+        "rodger-baskerville",
+        "stapleton-sister"
+      ],
+      "text": "Stapleton revealed as Rodger Baskerville's son, wed to Beryl Garcia",
+      "weight": 3,
+      "quote": "He was a son of that Rodger Baskerville, the younger brother of Sir Charles, who fled with a sinister reputation to South America, where he was said to have died unmarried."
+    },
+    {
+      "date": null,
+      "place": "grimpen-mire",
+      "characters": [
+        "stapleton",
+        "the-hound"
+      ],
+      "text": "Stapleton bought the hound in London and hid it in the mire",
+      "weight": 2,
+      "quote": "The dog he bought in London from Ross and Mangles, the dealers in Fulham Road."
+    },
+    {
+      "date": null,
+      "place": "yew-alley",
+      "characters": [
+        "stapleton",
+        "laura-lyons",
+        "charles-baskerville",
+        "the-hound"
+      ],
+      "text": "Via Laura's letter, Stapleton lured Sir Charles out to his death",
+      "weight": 3,
+      "quote": "He therefore put pressure upon Mrs. Lyons to write this letter, imploring the old man to give her an interview on the evening before his departure for London."
+    },
+    {
+      "date": null,
+      "place": "mexborough-hotel",
+      "characters": [
+        "stapleton",
+        "stapleton-sister"
+      ],
+      "text": "Stapleton locked Beryl in a London hotel and shadowed Mortimer in a beard",
+      "weight": 2,
+      "quote": "Here he kept his wife imprisoned in her room while he, disguised in a beard, followed Dr. Mortimer to Baker Street and afterwards to the station and to the Northumberland Hotel."
+    },
+    {
+      "date": null,
+      "place": "merripit-house",
+      "characters": [
+        "anthony",
+        "the-hound"
+      ],
+      "text": "Servant Anthony probably tended the hound, then fled the country",
+      "weight": 2,
+      "quote": "There was an old manservant at Merripit House, whose name was Anthony."
+    },
+    {
+      "date": null,
+      "place": "coombe-tracey",
+      "characters": [
+        "sherlock-holmes",
+        "cartwright"
+      ],
+      "text": "Holmes hid mostly at Coombe Tracey, helped by disguised Cartwright",
+      "weight": 1,
+      "quote": "I stayed for the most part at Coombe Tracey, and only used the hut upon the moor when it was necessary to be near the scene of action."
+    },
+    {
+      "date": null,
+      "place": "merripit-house",
+      "characters": [
+        "stapleton",
+        "stapleton-sister"
+      ],
+      "text": "Beryl turned on Stapleton, so he tied her up",
+      "weight": 2,
+      "quote": "Her fidelity turned in an instant to bitter hatred, and he saw that she would betray him."
+    },
+    {
+      "date": null,
+      "place": "baker-street",
+      "characters": [
+        "sherlock-holmes",
+        "dr-watson"
+      ],
+      "text": "Holmes invites Watson to the opera and dinner",
+      "weight": 1,
+      "quote": "I have a box for Les Huguenots"
+    }
+  ],
+  "states": [
+    {
+      "character": "anthony",
+      "state": "missing",
+      "note": "Disappeared and escaped the country"
+    }
+  ],
+  "reveals": []
+}

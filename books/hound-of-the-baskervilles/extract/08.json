@@ -1,0 +1,455 @@
+{
+  "chapter": 8,
+  "title": "First report of Dr. Watson",
+  "narrators": [
+    "dr-watson"
+  ],
+  "dateStart": null,
+  "dateEnd": "10-13",
+  "summary": "Watson writes to Holmes: Sir Henry is courting Miss Stapleton, Frankland is a litigious neighbour, and Barrymore signals secretly from a window at night.",
+  "characters": [
+    {
+      "id": "dr-watson",
+      "name": "Dr. Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "blurb": "Narrator; reports to Holmes by letter from Baskerville Hall",
+      "onPage": true
+    },
+    {
+      "id": "sherlock-holmes",
+      "name": "Sherlock Holmes",
+      "aliases": [
+        "Holmes",
+        "Mr. Sherlock Holmes",
+        "my dear Holmes"
+      ],
+      "blurb": "Detective in London receiving Watson's reports",
+      "onPage": false
+    },
+    {
+      "id": "henry-baskerville",
+      "name": "Sir Henry Baskerville",
+      "aliases": [
+        "Baskerville",
+        "Sir Henry",
+        "the baronet"
+      ],
+      "blurb": "Baronet strongly attracted to Miss Stapleton",
+      "onPage": true
+    },
+    {
+      "id": "stapleton",
+      "name": "Jack Stapleton",
+      "aliases": [
+        "Stapleton",
+        "the brother"
+      ],
+      "blurb": "Naturalist; seems to oppose his sister's romance with Sir Henry",
+      "onPage": true
+    },
+    {
+      "id": "stapleton-sister",
+      "name": "Beryl Stapleton",
+      "aliases": [
+        "Miss Stapleton",
+        "our fair neighbour",
+        "the sister"
+      ],
+      "blurb": "Stapleton's beautiful sister; Sir Henry is courting her",
+      "onPage": true
+    },
+    {
+      "id": "james-mortimer",
+      "name": "James Mortimer",
+      "aliases": [
+        "Dr. Mortimer",
+        "the good doctor"
+      ],
+      "blurb": "Doctor excavating barrows; showed the yew alley",
+      "onPage": true
+    },
+    {
+      "id": "frankland",
+      "name": "Mr. Frankland",
+      "aliases": [
+        "Frankland",
+        "Frankland, of Lafter Hall"
+      ],
+      "blurb": "Litigious old neighbour; watches the moor by telescope",
+      "onPage": true
+    },
+    {
+      "id": "barrymore",
+      "name": "Barrymore",
+      "aliases": [
+        "the butler"
+      ],
+      "blurb": "Butler seen secretly watching the moor from a window at night",
+      "onPage": true
+    },
+    {
+      "id": "mrs-barrymore",
+      "name": "Mrs. Barrymore",
+      "aliases": [
+        "my wife"
+      ],
+      "blurb": "Butler's wife; took the test telegram, often tearful",
+      "onPage": true
+    },
+    {
+      "id": "selden",
+      "name": "Selden",
+      "aliases": [
+        "the escaped convict",
+        "this Notting Hill criminal"
+      ],
+      "blurb": "Escaped convict, thought to have left the moor",
+      "onPage": false
+    },
+    {
+      "id": "perkins",
+      "name": "Perkins",
+      "aliases": [
+        "Perkins the groom"
+      ],
+      "blurb": "Groom; offered as a guard for the Stapletons",
+      "onPage": false
+    },
+    {
+      "id": "charles-baskerville",
+      "name": "Sir Charles Baskerville",
+      "aliases": [
+        "the old gentleman",
+        "the old man"
+      ],
+      "blurb": "Late baronet who fled down the yew alley",
+      "onPage": false
+    },
+    {
+      "id": "hugo-baskerville",
+      "name": "Hugo Baskerville",
+      "aliases": [
+        "the wicked Hugo"
+      ],
+      "blurb": "Wicked ancestor of the hound legend",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "baskerville-hall",
+      "name": "Baskerville Hall",
+      "lat": 50.56,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "merripit-house",
+      "name": "Merripit House",
+      "lat": 50.555,
+      "lon": -3.925,
+      "kind": "building"
+    },
+    {
+      "id": "legend-stones",
+      "name": "Valley of the two great stones",
+      "lat": 50.58,
+      "lon": -3.93,
+      "kind": "landmark"
+    },
+    {
+      "id": "yew-alley",
+      "name": "The yew alley",
+      "lat": 50.5605,
+      "lon": -3.9005,
+      "kind": "landmark"
+    },
+    {
+      "id": "lafter-hall",
+      "name": "Lafter Hall",
+      "lat": 50.502,
+      "lon": -3.9,
+      "kind": "building"
+    },
+    {
+      "id": "dartmoor",
+      "name": "Dartmoor",
+      "lat": 50.57,
+      "lon": -3.95,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "stapleton",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "dr-watson",
+      "place": "legend-stones",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "legend-stones",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "stapleton",
+      "place": "legend-stones",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "dr-watson",
+      "place": "merripit-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "merripit-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "stapleton",
+      "place": "merripit-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "merripit-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "james-mortimer",
+      "place": "yew-alley",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "dr-watson",
+      "place": "yew-alley",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "yew-alley",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "stapleton",
+      "place": "yew-alley",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "stapleton-sister",
+      "place": "yew-alley",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "frankland",
+      "place": "lafter-hall",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "mrs-barrymore",
+      "place": "baskerville-hall",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "barrymore",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 18
+    },
+    {
+      "character": "dr-watson",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 19
+    },
+    {
+      "character": "henry-baskerville",
+      "place": "baskerville-hall",
+      "date": "10-13",
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "henry-baskerville",
+      "b": "stapleton-sister",
+      "type": "suitor",
+      "note": "Sir Henry strongly attracted; feeling seems mutual",
+      "status": "new"
+    },
+    {
+      "a": "stapleton",
+      "b": "stapleton-sister",
+      "type": "family",
+      "note": "Brother dominates her, discourages Sir Henry's attentions",
+      "status": "changed"
+    },
+    {
+      "a": "dr-watson",
+      "b": "sherlock-holmes",
+      "type": "colleague",
+      "note": "Watson sends Holmes written reports",
+      "status": "ongoing"
+    },
+    {
+      "a": "dr-watson",
+      "b": "henry-baskerville",
+      "type": "ally",
+      "note": "Plan a campaign together over Barrymore",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "henry-baskerville",
+      "type": "servant",
+      "note": "Questioned about telegram; given old clothes",
+      "status": "ongoing"
+    },
+    {
+      "a": "barrymore",
+      "b": "mrs-barrymore",
+      "type": "married",
+      "note": "Wife answered telegram for him",
+      "status": "ongoing"
+    },
+    {
+      "a": "frankland",
+      "b": "james-mortimer",
+      "type": "enemy",
+      "note": "Rumoured to plan suing Mortimer over skull",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "legend-stones",
+      "characters": [
+        "stapleton",
+        "henry-baskerville",
+        "dr-watson"
+      ],
+      "text": "Stapleton shows Sir Henry and Watson the site of the Hugo legend",
+      "weight": 2,
+      "quote": "In the middle of it rose two great stones, worn and sharpened at the upper end until they looked like the huge corroding fangs of some monstrous beast."
+    },
+    {
+      "date": null,
+      "place": "merripit-house",
+      "characters": [
+        "henry-baskerville",
+        "stapleton-sister",
+        "dr-watson"
+      ],
+      "text": "Sir Henry meets Miss Stapleton and falls for her",
+      "weight": 3,
+      "quote": "From the first moment that he saw her he appeared to be strongly attracted by her, and I am much mistaken if the feeling was not mutual."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "stapleton",
+        "henry-baskerville",
+        "stapleton-sister"
+      ],
+      "text": "Stapleton shows strong disapproval of Sir Henry's attentions to his sister",
+      "weight": 2,
+      "quote": "and yet I have more than once caught a look of the strongest disapprobation in his face when Sir Henry has been paying some attention to his sister."
+    },
+    {
+      "date": null,
+      "place": "yew-alley",
+      "characters": [
+        "james-mortimer",
+        "henry-baskerville",
+        "dr-watson",
+        "stapleton",
+        "stapleton-sister"
+      ],
+      "text": "Mortimer shows everyone where Sir Charles died in the yew alley",
+      "weight": 2,
+      "quote": "The Stapletons came in afterwards, and the good doctor took us all to the yew alley at Sir Henry’s request to show us exactly how everything occurred upon that fatal night."
+    },
+    {
+      "date": null,
+      "place": "lafter-hall",
+      "characters": [
+        "frankland"
+      ],
+      "text": "Litigious Frankland watches the moor for the convict by telescope",
+      "weight": 1,
+      "quote": "he has an excellent telescope, with which he lies upon the roof of his own house and sweeps the moor all day in the hope of catching a glimpse of the escaped convict."
+    },
+    {
+      "date": null,
+      "place": "baskerville-hall",
+      "characters": [
+        "henry-baskerville",
+        "barrymore",
+        "mrs-barrymore"
+      ],
+      "text": "Barrymore admits his wife took and answered the test telegram",
+      "weight": 2,
+      "quote": "No; I told my wife what to answer and she went down to write it."
+    },
+    {
+      "date": "10-13",
+      "place": "baskerville-hall",
+      "characters": [
+        "barrymore",
+        "dr-watson"
+      ],
+      "text": "Watson spies Barrymore at night holding a candle to a window",
+      "weight": 3,
+      "quote": "Barrymore was crouching at the window with the candle held against the glass. His profile was half turned towards me, and his face seemed to be rigid with expectation as he stared out into the blackness of the moor."
+    },
+    {
+      "date": "10-13",
+      "place": "baskerville-hall",
+      "characters": [
+        "dr-watson",
+        "henry-baskerville"
+      ],
+      "text": "Watson and Sir Henry plan a campaign to uncover Barrymore",
+      "weight": 2,
+      "quote": "I have had a long talk with Sir Henry this morning, and we have made a plan of campaign founded upon my observations of last night."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}
