@@ -1,0 +1,310 @@
+{
+  "chapter": 13,
+  "title": "The pirates sail to Jackson's Island",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Feeling unloved, Tom, Joe Harper and Huck run away as pirates, steal a raft at midnight, and camp on Jackson's Island.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the Black Avenger",
+        "the Black Avenger of the Spanish Main"
+      ],
+      "blurb": "Runaway boy turned pirate captain on Jackson's Island",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe",
+        "Joe Harper the Terror of the Seas",
+        "the Terror of the Seas"
+      ],
+      "blurb": "Tom's sworn comrade, runs away after an unjust whipping",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Finn the Red-Handed",
+        "Huck",
+        "Huck Finn the Red-Handed",
+        "Hucky",
+        "the Red-Handed"
+      ],
+      "blurb": "Outcast boy, joins the pirates and smokes a corn-cob pipe",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "His mother"
+      ],
+      "blurb": "Joe's mother, who whipped him over cream",
+      "onPage": false
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "she"
+      ],
+      "blurb": "Tom's sweetheart, whom he wishes could see him now",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "meadow-lane",
+      "name": "Meadow Lane",
+      "lat": 39.705,
+      "lon": -91.362,
+      "kind": "landmark"
+    },
+    {
+      "id": "river-rendezvous",
+      "name": "River-bank meeting spot above the village",
+      "lat": 39.737,
+      "lon": -91.372,
+      "kind": "landmark"
+    },
+    {
+      "id": "pirate-raft",
+      "name": "The pirates' log raft",
+      "lat": 39.69,
+      "lon": -91.345,
+      "kind": "vehicle"
+    },
+    {
+      "id": "jacksons-island",
+      "name": "Jackson's Island",
+      "lat": 39.665,
+      "lon": -91.33,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "meadow-lane",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "joe-harper",
+      "place": "meadow-lane",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "river-rendezvous",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "joe-harper",
+      "place": "river-rendezvous",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "river-rendezvous",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "pirate-raft",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "joe-harper",
+      "place": "pirate-raft",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "pirate-raft",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "joe-harper",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Swear to be brothers and turn pirates together",
+      "status": "changed"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Fellow pirate on Jackson's Island",
+      "status": "ongoing"
+    },
+    {
+      "a": "joe-harper",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Pirate crewmates",
+      "status": "new"
+    },
+    {
+      "a": "joe-harper",
+      "b": "joe-harpers-mother",
+      "type": "family",
+      "note": "Mother whipped him unjustly over cream",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Wishes she could see him as pirate",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "meadow-lane",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Feeling forsaken, Tom resolves to lead a life of crime",
+      "weight": 2,
+      "quote": "Yes, they had forced him to it at last: he would lead a life of crime. There was no choice."
+    },
+    {
+      "date": null,
+      "place": "meadow-lane",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom and Joe pact as brothers; Joe agrees to be a pirate",
+      "weight": 2,
+      "quote": "As the two boys walked sorrowing along, they made a new compact to stand by each other and be brothers and never separate till death relieved them of their troubles."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Huck joins; Jackson's Island chosen as pirate rendezvous",
+      "weight": 2,
+      "quote": "Then they hunted up Huckleberry Finn, and he joined them promptly, for all careers were one to him; he was indifferent."
+    },
+    {
+      "date": null,
+      "place": "river-rendezvous",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Midnight meeting with pirate names and countersign 'Blood'",
+      "weight": 2,
+      "quote": "Tom Sawyer, the Black Avenger of the Spanish Main. Name your names."
+    },
+    {
+      "date": null,
+      "place": "pirate-raft",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Boys steal fire and a raft, drift past the sleeping town",
+      "weight": 3,
+      "quote": "They shoved off, presently, Tom in command, Huck at the after oar and Joe at the forward."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Raft lands at Jackson's Island about two in the morning",
+      "weight": 3,
+      "quote": "About two o’clock in the morning the raft grounded on the bar two hundred yards above the head of the island, and they waded back and forth until they had landed their freight."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Campfire feast and pirate talk; Huck smokes his pipe",
+      "weight": 2,
+      "quote": "It’s just the life for me,” said Tom. “You don’t have to get up, mornings, and you don’t have to go to school, and wash, and all that blame foolishness."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Conscience over stolen meat; they vow to stop stealing",
+      "weight": 1,
+      "quote": "So they inwardly resolved that so long as they remained in the business, their piracies should not again be sullied with the crime of stealing."
+    }
+  ],
+  "states": [
+    {
+      "character": "tom-sawyer",
+      "state": "missing",
+      "note": "Ran away to Jackson's Island"
+    },
+    {
+      "character": "joe-harper",
+      "state": "missing",
+      "note": "Ran away to Jackson's Island"
+    },
+    {
+      "character": "huckleberry-finn",
+      "state": "missing",
+      "note": "Ran away to Jackson's Island"
+    }
+  ],
+  "reveals": []
+}

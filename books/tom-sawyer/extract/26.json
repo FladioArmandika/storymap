@@ -1,0 +1,280 @@
+{
+  "chapter": 26,
+  "title": "Injun Joe finds the treasure",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Hiding upstairs in the haunted house, Tom and Huck watch the disguised Injun Joe and a comrade dig up gold and carry it off.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Treasure-hunting boy who fears Injun Joe's revenge",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Tom's treasure-hunting partner, terrified in the haunted house",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "Joe",
+        "the Spaniard",
+        "the halfbreed",
+        "the old deaf and dumb Spaniard"
+      ],
+      "blurb": "Fugitive murderer disguised as a deaf and dumb Spaniard",
+      "onPage": true
+    },
+    {
+      "id": "injun-joes-comrade",
+      "name": "Injun Joe's comrade",
+      "aliases": [
+        "lad",
+        "pard",
+        "t'other",
+        "the stranger"
+      ],
+      "blurb": "Ragged partner of Injun Joe, with a wife Nance and kids",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "dead-limb-tree",
+      "name": "Dead-limb tree beyond Still-House branch",
+      "lat": 39.745,
+      "lon": -91.385,
+      "kind": "landmark"
+    },
+    {
+      "id": "cardiff-hill-woods",
+      "name": "Woods beyond Cardiff Hill",
+      "lat": 39.723,
+      "lon": -91.36,
+      "kind": "landmark"
+    },
+    {
+      "id": "haunted-house",
+      "name": "The haunted house up Still-House branch",
+      "lat": 39.738,
+      "lon": -91.378,
+      "kind": "building"
+    },
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "haunted-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "haunted-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "injun-joe",
+      "place": "haunted-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "injun-joes-comrade",
+      "place": "haunted-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Treasure-hunting partners sharing danger",
+      "status": "ongoing"
+    },
+    {
+      "a": "injun-joe",
+      "b": "injun-joes-comrade",
+      "type": "ally",
+      "note": "Partners in crime planning a job, then Texas",
+      "status": "new"
+    },
+    {
+      "a": "injun-joe",
+      "b": "tom-sawyer",
+      "type": "enemy",
+      "note": "Tom fears Joe's planned revenge targets him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "dead-limb-tree",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Realizing it is Friday, the boys postpone and play Robin Hood",
+      "weight": 1,
+      "quote": "So they played Robin Hood all the afternoon, now and then casting a yearning eye down upon the haunted house and passing a remark about the morrow’s prospects and possibilities there."
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "On Saturday the boys explore the haunted house and go upstairs",
+      "weight": 2,
+      "quote": "This was something like cutting off retreat, but they got to daring each other, and of course there could be but one result—they threw their tools into a corner and made the ascent."
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "injun-joe",
+        "injun-joes-comrade",
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The deaf and dumb Spaniard speaks; he is Injun Joe in disguise",
+      "weight": 3,
+      "quote": "This voice made the boys gasp and quake. It was Injun Joe’s!"
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "injun-joe",
+        "injun-joes-comrade"
+      ],
+      "text": "Joe plans a 'dangerous' revenge job, then flight to Texas",
+      "weight": 2,
+      "quote": "We’ll do that ‘dangerous’ job after I’ve spied around a little and think things look well for it. Then for Texas!"
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "injun-joe",
+        "injun-joes-comrade"
+      ],
+      "text": "Burying their silver, the men unearth a box of gold coins",
+      "weight": 3,
+      "quote": "He reached his hand in and drew it out— “Man, it’s money!"
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "injun-joe",
+        "injun-joes-comrade"
+      ],
+      "text": "Seeing fresh earth on the tools, Joe moves treasure to 'Number Two'",
+      "weight": 3,
+      "quote": "No—Number Two—under the cross. The other place is bad—too common."
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "injun-joe",
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Joe climbs toward the boys but the rotten stairway collapses",
+      "weight": 2,
+      "quote": "they were about to spring for the closet, when there was a crash of rotten timbers and Injun Joe landed on the ground amid the debris of the ruined stairway."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The boys resolve to track the Spaniard; Tom fears revenge on him",
+      "weight": 2,
+      "quote": "Revenge? What if he means us, Huck!"
+    }
+  ],
+  "states": [
+    {
+      "character": "injun-joe",
+      "state": "alive",
+      "note": "Found hiding near town disguised as Spaniard"
+    }
+  ],
+  "reveals": []
+}

@@ -1,0 +1,306 @@
+{
+  "chapter": 20,
+  "title": "Tom takes Becky's punishment",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Becky scorns Tom and tears the master's anatomy book; Tom is whipped for the inked spelling-book, then takes the blame for her.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Mr. Thomas Sawyer",
+        "Tom"
+      ],
+      "blurb": "Takes Becky's whipping nobly and wins her back",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, whose forgiving kiss cheers him",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "Poor girl",
+        "Rebecca Thatcher",
+        "the girl"
+      ],
+      "blurb": "Tom's sweetheart; tore the master's book, saved by Tom",
+      "onPage": true
+    },
+    {
+      "id": "new-boy",
+      "name": "Alfred Temple",
+      "aliases": [],
+      "blurb": "Boy who secretly inked Tom's spelling-book",
+      "onPage": false
+    },
+    {
+      "id": "schoolmaster",
+      "name": "Mr. Dobbins",
+      "aliases": [
+        "old Dobbins",
+        "the master"
+      ],
+      "blurb": "Schoolmaster longing to be a doctor; reads a secret anatomy book",
+      "onPage": true
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [
+        "Benjamin Rogers"
+      ],
+      "blurb": "Schoolboy questioned about the torn book",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joseph Harper"
+      ],
+      "blurb": "Tom's friend, questioned about the torn book",
+      "onPage": true
+    },
+    {
+      "id": "amy-lawrence",
+      "name": "Amy Lawrence",
+      "aliases": [
+        "Amy"
+      ],
+      "blurb": "Schoolgirl questioned about the torn book",
+      "onPage": true
+    },
+    {
+      "id": "grace-miller",
+      "name": "Grace Miller",
+      "aliases": [
+        "Gracie Miller"
+      ],
+      "blurb": "Schoolgirl questioned about the torn book",
+      "onPage": true
+    },
+    {
+      "id": "susy-harper",
+      "name": "Susy Harper",
+      "aliases": [
+        "Susan Harper"
+      ],
+      "blurb": "Schoolgirl questioned about the torn book",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "meadow-lane",
+      "name": "Meadow Lane",
+      "lat": 39.705,
+      "lon": -91.362,
+      "kind": "landmark"
+    },
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "meadow-lane",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "new-girl",
+      "place": "meadow-lane",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "schoolmaster",
+      "place": "school-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "ben-rogers",
+      "place": "school-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "joe-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "amy-lawrence",
+      "place": "school-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "grace-miller",
+      "place": "school-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "susy-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Rejected, then reconciled after Tom takes her blame",
+      "status": "changed"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-boy",
+      "type": "enemy",
+      "note": "Tom plans vengeance for the inked book",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "Her forgiving kiss lifts his spirits",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "meadow-lane",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom apologizes to Becky; she scornfully refuses to speak to him",
+      "weight": 2,
+      "quote": "I’ll thank you to keep yourself to yourself, Mr. Thomas Sawyer. I’ll never speak to you again."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-girl",
+        "tom-sawyer",
+        "schoolmaster"
+      ],
+      "text": "Becky peeks at Dobbins's anatomy book and tears a page",
+      "weight": 3,
+      "quote": "Becky snatched at the book to close it, and had the hard luck to tear the pictured page half down the middle."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "schoolmaster"
+      ],
+      "text": "Tom is whipped for the inked spelling-book; Becky keeps silent",
+      "weight": 2,
+      "quote": "Tom took his whipping and went back to his seat not at all broken-hearted"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "schoolmaster",
+        "ben-rogers",
+        "joe-harper",
+        "amy-lawrence",
+        "grace-miller",
+        "susy-harper",
+        "new-girl"
+      ],
+      "text": "Dobbins finds the torn page and questions pupils one by one",
+      "weight": 2,
+      "quote": "There was silence while one might count ten—the master was gathering his wrath. Then he spoke: “Who tore this book?"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "schoolmaster"
+      ],
+      "text": "Tom falsely confesses to save Becky and takes a merciless flogging",
+      "weight": 3,
+      "quote": "A thought shot like lightning through Tom’s brain. He sprang to his feet and shouted—“I done it!"
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "new-boy"
+      ],
+      "text": "Becky confesses all; Tom plots revenge on Alfred, sleeps happy",
+      "weight": 2,
+      "quote": "Tom went to bed that night planning vengeance against Alfred Temple; for with shame and repentance Becky had told him all, not forgetting her own treachery"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

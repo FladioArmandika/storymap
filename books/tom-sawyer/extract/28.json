@@ -1,0 +1,258 @@
+{
+  "chapter": 28,
+  "title": "Tom stumbles on Injun Joe in No. 2",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On a dark Thursday night Tom opens the tavern's No. 2 and finds Injun Joe drunk asleep; the boys flee and plan nightly watches.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Boy who found Injun Joe asleep in the tavern's No. 2",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Tom's partner, vows to watch the tavern every night",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "the Spaniard"
+      ],
+      "blurb": "Murderer found drunk asleep in the tavern's whiskey room",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "his aunt"
+      ],
+      "blurb": "Tom's aunt, whose old tin lantern and towel Tom borrows",
+      "onPage": false
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [],
+      "blurb": "Schoolboy who lets Huck sleep in his hayloft",
+      "onPage": false
+    },
+    {
+      "id": "uncle-jake",
+      "name": "Uncle Jake",
+      "aliases": [],
+      "blurb": "Rogers family's enslaved man who feeds Huck",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "temperance-tavern",
+      "name": "The less ostentatious tavern",
+      "lat": 39.7093,
+      "lon": -91.3568,
+      "kind": "building"
+    },
+    {
+      "id": "huck-hogshead",
+      "name": "Huck's empty sugar hogshead",
+      "lat": 39.7096,
+      "lon": -91.3565,
+      "kind": "landmark"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "slaughter-house-shed",
+      "name": "Deserted slaughter-house shed",
+      "lat": 39.703,
+      "lon": -91.356,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "huck-hogshead",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "injun-joe",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "slaughter-house-shed",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "slaughter-house-shed",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Partners watching the tavern for the treasure",
+      "status": "ongoing"
+    },
+    {
+      "a": "injun-joe",
+      "b": "tom-sawyer",
+      "type": "enemy",
+      "note": "Tom fears and spies on the murderer",
+      "status": "ongoing"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "uncle-jake",
+      "type": "friend",
+      "note": "Jake feeds Huck; Huck totes water for him",
+      "status": "new"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "ben-rogers",
+      "type": "friend",
+      "note": "Ben lets Huck sleep in his hayloft",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Boys watch the tavern nightly, waiting for darkness to try keys",
+      "weight": 1,
+      "quote": "They hung about the neighborhood of the tavern until after nine, one watching the alley at a distance and the other the tavern door."
+    },
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "On dark Thursday night Tom creeps into the alley with a lantern",
+      "weight": 2,
+      "quote": "Huck stood sentry and Tom felt his way into the alley."
+    },
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "tom-sawyer",
+        "injun-joe"
+      ],
+      "text": "Tom opens unlocked No. 2 and nearly steps on drunk sleeping Injun Joe",
+      "weight": 3,
+      "quote": "Huck, I most stepped onto Injun Joe’s hand!"
+    },
+    {
+      "date": null,
+      "place": "slaughter-house-shed",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Boys flee to a slaughter-house shed as the storm bursts",
+      "weight": 2,
+      "quote": "The boys never stopped till they reached the shed of a deserted slaughter-house at the lower end of the village. Just as they got within its shelter the storm burst and the rain poured down."
+    },
+    {
+      "date": null,
+      "place": "slaughter-house-shed",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom deduces the haunted room is full of whiskey",
+      "weight": 1,
+      "quote": "Why, it’s ha’nted with whiskey! Maybe all the Temperance Taverns have got a ha’nted room, hey, Huck?"
+    },
+    {
+      "date": null,
+      "place": "slaughter-house-shed",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Huck agrees to watch every night and signal Tom by meowing",
+      "weight": 2,
+      "quote": "Well, I’m agreed. I’ll watch the whole night long, and I’ll do it every night, too, if you’ll do the other part of the job."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

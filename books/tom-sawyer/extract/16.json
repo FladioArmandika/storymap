@@ -1,0 +1,224 @@
+{
+  "chapter": 16,
+  "title": "Homesick pirates, first pipes, and the storm",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Homesick Joe and Huck nearly leave until Tom reveals a secret plan; the boys get sick learning to smoke, then survive a violent storm.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Pirate chief who keeps the gang together with a secret plan",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe",
+        "the crybaby"
+      ],
+      "blurb": "Homesick pirate who nearly goes home to his mother",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Pirate who makes the pipes and already smokes",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart, whose name he writes in the sand",
+      "onPage": false
+    },
+    {
+      "id": "jeff-thatcher",
+      "name": "Jeff Thatcher",
+      "aliases": [],
+      "blurb": "Village boy the pirates boast could not smoke",
+      "onPage": false
+    },
+    {
+      "id": "johnny-miller",
+      "name": "Johnny Miller",
+      "aliases": [],
+      "blurb": "Village boy the pirates boast could not smoke",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "island-sandbar",
+      "name": "White sandbar at Jackson's Island",
+      "lat": 39.672,
+      "lon": -91.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "jacksons-island",
+      "name": "Jackson's Island",
+      "lat": 39.665,
+      "lon": -91.33,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "island-sandbar",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "joe-harper",
+      "place": "island-sandbar",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "island-sandbar",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "joe-harper",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Quarrel over homesickness, reconciled by Tom's secret",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Huck almost leaves, then returns with Tom",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom pines, writing her name in the sand",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "island-sandbar",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "The boys dig turtle eggs, swim, and play circus on the bar",
+      "weight": 1,
+      "quote": "After dinner all the gang turned out to hunt for turtle eggs on the bar."
+    },
+    {
+      "date": null,
+      "place": "island-sandbar",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom writes BECKY in the sand, then erases it",
+      "weight": 1,
+      "quote": "Tom found himself writing “BECKY” in the sand with his big toe; he scratched it out, and was angry with himself for his weakness."
+    },
+    {
+      "date": null,
+      "place": "island-sandbar",
+      "characters": [
+        "joe-harper",
+        "huckleberry-finn",
+        "tom-sawyer"
+      ],
+      "text": "Homesick Joe wades off toward Illinois; Huck follows",
+      "weight": 2,
+      "quote": "Presently, without a parting word, Joe began to wade off toward the Illinois shore. Tom’s heart began to sink."
+    },
+    {
+      "date": null,
+      "place": "island-sandbar",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Tom reveals his secret plan; the boys cheer and stay",
+      "weight": 3,
+      "quote": "They presently stopped and turned around. When he got to where they were, he began unfolding his secret, and they listened moodily till at last they saw the “point” he was driving at"
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Tom and Joe try smoking and slip away sick",
+      "weight": 2,
+      "quote": "Joe said feebly: “I’ve lost my knife. I reckon I better go and find it."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "A violent midnight storm wrecks the camp and blasts the sycamore",
+      "weight": 2,
+      "quote": "the great sycamore, the shelter of their beds, was a ruin, now, blasted by the lightnings, and they were not under it when the catastrophe happened."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Playing Indians, they smoke a peace pipe and finally manage it",
+      "weight": 1,
+      "quote": "they found that they could now smoke a little without having to go and hunt for a lost knife; they did not get sick enough to be seriously uncomfortable."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

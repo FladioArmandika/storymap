@@ -1,0 +1,239 @@
+{
+  "chapter": 12,
+  "title": "Tom doses Peter with Pain-killer",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Pining for sick Becky, Tom endures Aunt Polly's quack cures, doses the cat with Pain-killer, then shows off for Becky, who snubs him.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the boy"
+      ],
+      "blurb": "Lovesick boy pining for Becky, dosed with quack medicines",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "aunt",
+        "aunty",
+        "his aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, devoted to patent medicines and water cures",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart, back from illness, snubs his showing off",
+      "onPage": true
+    },
+    {
+      "id": "peter",
+      "name": "Peter",
+      "aliases": [
+        "poor dumb beast",
+        "the cat"
+      ],
+      "blurb": "Aunt Polly's yellow cat, given Pain-killer by Tom",
+      "onPage": true
+    },
+    {
+      "id": "jeff-thatcher",
+      "name": "Jeff Thatcher",
+      "aliases": [
+        "Jeff",
+        "the giddy lad"
+      ],
+      "blurb": "Schoolboy Tom pumps for news of Becky",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, whom Aunt Polly would trust",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "thatcher-house",
+      "name": "Jeff Thatcher's house",
+      "lat": 39.709,
+      "lon": -91.3595,
+      "kind": "building"
+    },
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "peter",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jeff-thatcher",
+      "place": "school-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom pines for Becky; she snubs him",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She doses him with quack cures",
+      "status": "ongoing"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "peter",
+      "type": "family",
+      "note": "Her yellow cat",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "thatcher-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Becky stops coming to school; Tom haunts her father's house at night",
+      "weight": 2,
+      "quote": "Becky Thatcher had stopped coming to school. Tom had struggled with his pride a few days, and tried to “whistle her down the wind,” but failed."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Aunt Polly subjects melancholy Tom to water cures and quack medicines",
+      "weight": 2,
+      "quote": "She had him out at daylight every morning, stood him up in the wood-shed and drowned him with a deluge of cold water"
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Tom feigns fondness for Pain-killer and pours it into a floor crack",
+      "weight": 1,
+      "quote": "She found that the medicine did really diminish, but it did not occur to her that the boy was mending the health of a crack in the sitting-room floor with it."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "peter"
+      ],
+      "text": "Tom doses Peter the cat, who wrecks the room and flies out the window",
+      "weight": 3,
+      "quote": "Peter sprang a couple of yards in the air, and then delivered a war-whoop and set off round and round the room, banging against furniture, upsetting flower-pots, and making general havoc."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Caught, Tom says the cat had no aunt; Polly relents and stops medicine",
+      "weight": 2,
+      "quote": "I done it out of pity for him—because he hadn’t any aunt."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "jeff-thatcher"
+      ],
+      "text": "Tom waits at the schoolyard gate, fishing Jeff for news of Becky",
+      "weight": 1,
+      "quote": "When Jeff arrived, Tom accosted him; and “led up” warily to opportunities for remark about Becky, but the giddy lad never could see the bait."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Becky returns; Tom shows off wildly and she snubs him",
+      "weight": 3,
+      "quote": "she turned, with her nose in the air, and he heard her say: “Mf! some people think they’re mighty smart—always showing off!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,282 @@
+{
+  "chapter": 22,
+  "title": "A dull vacation, measles, and revival",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom drifts through a dull summer vacation, catches measles, finds the town gone religious, fears a storm, relapses, then finds friends backsliding.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the boy"
+      ],
+      "blurb": "Bored on vacation, ill with measles, haunted by the murder secret",
+      "onPage": true
+    },
+    {
+      "id": "judge-frazer",
+      "name": "Judge Frazer",
+      "aliases": [
+        "old Judge Frazer",
+        "the Judge"
+      ],
+      "blurb": "Justice of the peace whose funeral Tom hoped to parade at",
+      "onPage": false
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Tom's friend; briefly got religion, then backslid",
+      "onPage": true
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [],
+      "blurb": "Schoolboy who visited the poor with tracts after the revival",
+      "onPage": true
+    },
+    {
+      "id": "jim-hollis",
+      "name": "Jim Hollis",
+      "aliases": [],
+      "blurb": "Village boy, pious after revival, later judges a cat",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck Finn"
+      ],
+      "blurb": "Tom's outcast friend, briefly pious, then eats a stolen melon",
+      "onPage": true
+    },
+    {
+      "id": "mr-benton",
+      "name": "Mr. Benton",
+      "aliases": [
+        "United States Senator"
+      ],
+      "blurb": "U.S. Senator who disappoints Tom on the Fourth of July",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart, away at Constantinople for vacation",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "constantinople",
+      "name": "Constantinople",
+      "lat": 39.55,
+      "lon": -91.65,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mr-benton",
+      "place": "st-petersburg",
+      "date": "07-04",
+      "order": 2
+    },
+    {
+      "character": "new-girl",
+      "place": "constantinople",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "joe-harper",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ben-rogers",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jim-hollis",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Play minstrels; later backslide together",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Tom seeks refuge with Huck",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom misses Becky while she is away",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom joins the Cadets of Temperance for their showy regalia",
+      "weight": 1,
+      "quote": "Tom joined the new order of Cadets of Temperance, being attracted by the showy character of their “regalia."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "judge-frazer"
+      ],
+      "text": "Tom resigns; Judge Frazer dies that night",
+      "weight": 2,
+      "quote": "He handed in his resignation at once—and that night the Judge suffered a relapse and died."
+    },
+    {
+      "date": "07-04",
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "mr-benton"
+      ],
+      "text": "Rainy Fourth of July; Senator Benton disappoints Tom",
+      "weight": 1,
+      "quote": "Even the Glorious Fourth was in some sense a failure, for it rained hard, there was no procession in consequence"
+    },
+    {
+      "date": null,
+      "place": "constantinople",
+      "characters": [
+        "new-girl"
+      ],
+      "text": "Becky goes home to Constantinople for vacation",
+      "weight": 1,
+      "quote": "Becky Thatcher was gone to her Constantinople home to stay with her parents during vacation—so there was no bright side to life anywhere."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom lies ill with measles for two weeks",
+      "weight": 2,
+      "quote": "During two long weeks Tom lay a prisoner, dead to the world and its happenings."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "ben-rogers",
+        "jim-hollis",
+        "huckleberry-finn"
+      ],
+      "text": "A revival has made everyone religious, even Huck",
+      "weight": 2,
+      "quote": "There had been a “revival,” and everybody had “got religion,” not only the adults, but even the boys and girls."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "A terrible storm convinces Tom he is doomed",
+      "weight": 2,
+      "quote": "He covered his head with the bedclothes and waited in a horror of suspense for his doom; for he had not the shadow of a doubt that all this hubbub was about him."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn",
+        "jim-hollis"
+      ],
+      "text": "After relapse, Tom finds Joe and Huck eating a stolen melon",
+      "weight": 1,
+      "quote": "He found Joe Harper and Huck Finn up an alley eating a stolen melon. Poor lads! they—like Tom—had suffered a relapse."
+    }
+  ],
+  "states": [
+    {
+      "character": "judge-frazer",
+      "state": "dead",
+      "note": "Died after a relapse"
+    }
+  ],
+  "reveals": []
+}

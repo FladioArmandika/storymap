@@ -1,0 +1,231 @@
+{
+  "chapter": 35,
+  "title": "Huck joins respectable society",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The treasure makes the boys famous. Huck flees the widow's civilizing, but Tom coaxes him back with the promise of a robber gang.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Rich young hero, planning to start a robber gang",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck Finn",
+        "old chap",
+        "the refugee"
+      ],
+      "blurb": "Rich boy who hates the widow's civilized life",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "the widder",
+        "the widow"
+      ],
+      "blurb": "Huck's guardian, trying to civilize him",
+      "onPage": false
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [
+        "her father",
+        "the Judge"
+      ],
+      "blurb": "Becky's father, invests Tom's money and praises Tom",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart; tells her father how Tom took her whipping",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, asks the Judge to invest Tom's money",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "douglas-mansion",
+      "name": "Douglas mansion on Cardiff Hill",
+      "lat": 39.7195,
+      "lon": -91.3575,
+      "kind": "building"
+    },
+    {
+      "id": "judge-thatcher-house",
+      "name": "Judge Thatcher's house",
+      "lat": 39.7093,
+      "lon": -91.3598,
+      "kind": "building"
+    },
+    {
+      "id": "slaughter-house-shed",
+      "name": "Deserted slaughter-house shed",
+      "lat": 39.703,
+      "lon": -91.356,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "huckleberry-finn",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "new-girl",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "slaughter-house-shed",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "slaughter-house-shed",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Tom coaxes Huck back with the gang",
+      "status": "ongoing"
+    },
+    {
+      "a": "widow-douglas",
+      "b": "huckleberry-finn",
+      "type": "mentor",
+      "note": "Widow takes in and civilizes Huck",
+      "status": "changed"
+    },
+    {
+      "a": "judge-thatcher",
+      "b": "tom-sawyer",
+      "type": "mentor",
+      "note": "Judge admires Tom, plans his career",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Becky shares her father's praise with Tom",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The treasure stirs the village; men tear up haunted houses",
+      "weight": 2,
+      "quote": "So vast a sum, all in actual cash, seemed next to incredible."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "widow-douglas",
+        "judge-thatcher",
+        "aunt-polly"
+      ],
+      "text": "Widow and Judge invest the boys' money at six per cent",
+      "weight": 1,
+      "quote": "The Widow Douglas put Huck’s money out at six per cent., and Judge Thatcher did the same with Tom’s at Aunt Polly’s request."
+    },
+    {
+      "date": null,
+      "place": "judge-thatcher-house",
+      "characters": [
+        "judge-thatcher",
+        "new-girl",
+        "tom-sawyer"
+      ],
+      "text": "Judge praises Tom's noble lie and plans his career",
+      "weight": 2,
+      "quote": "the Judge said with a fine outburst that it was a noble, a generous, a magnanimous lie"
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "huckleberry-finn",
+        "widow-douglas"
+      ],
+      "text": "Huck runs away from the widow; town drags the river",
+      "weight": 2,
+      "quote": "He bravely bore his miseries three weeks, and then one day turned up missing."
+    },
+    {
+      "date": null,
+      "place": "slaughter-house-shed",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom finds Huck in a hogshead behind the slaughter-house",
+      "weight": 3,
+      "quote": "Early the third morning Tom Sawyer wisely went poking among some old empty hogsheads down behind the abandoned slaughter-house, and in one of them he found the refugee."
+    },
+    {
+      "date": null,
+      "place": "slaughter-house-shed",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Huck agrees to return to the widow to join Tom's gang",
+      "weight": 3,
+      "quote": "Well, I’ll go back to the widder for a month and tackle it and see if I can come to stand it, if you’ll let me b’long to the gang, Tom."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,202 @@
+{
+  "chapter": 7,
+  "title": "Tom and Becky get engaged",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom and Joe are whipped over a tick; at noon Tom and Becky get engaged, but his slip about Amy Lawrence ends it.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Mischievous boy, briefly engaged to Becky, storms off",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe",
+        "bosom friend"
+      ],
+      "blurb": "Tom's bosom friend and deskmate, whipped over the tick",
+      "onPage": true
+    },
+    {
+      "id": "schoolmaster",
+      "name": "The schoolmaster",
+      "aliases": [
+        "the master"
+      ],
+      "blurb": "Village schoolmaster who whips Tom and Joe",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "the child"
+      ],
+      "blurb": "Judge Thatcher's daughter, engaged to Tom then heartbroken",
+      "onPage": true
+    },
+    {
+      "id": "amy-lawrence",
+      "name": "Amy Lawrence",
+      "aliases": [],
+      "blurb": "Tom's former sweetheart, once 'engaged' to him",
+      "onPage": false
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [],
+      "blurb": "Village boy cited on clowns' pay",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "joe-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "schoolmaster",
+      "place": "school-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Sworn friends; quarrel over the tick",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "engaged",
+      "note": "Secretly engaged, then broken off over Amy",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "amy-lawrence",
+      "type": "suitor",
+      "note": "Former 'engagement' revealed to Becky",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom and Joe play with a tick on a divided slate",
+      "weight": 1,
+      "quote": "So he put Joe’s slate on the desk and drew a line down the middle of it from top to bottom."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "schoolmaster"
+      ],
+      "text": "The master whips both boys as they quarrel over the tick",
+      "weight": 2,
+      "quote": "A tremendous whack came down on Tom’s shoulders, and its duplicate on Joe’s; and for the space of two minutes the dust continued to fly from the two jackets and the whole school to enjoy it."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom and Becky meet secretly in the empty school at noon",
+      "weight": 2,
+      "quote": "In a little while the two met at the bottom of the lane, and when they reached the school they had it all to themselves."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Becky whispers 'I love you' and they kiss, becoming engaged",
+      "weight": 3,
+      "quote": "No, I’ll never love anybody but you, Tom, and I’ll never marry anybody but you—and you ain’t to ever marry anybody but me, either."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "amy-lawrence"
+      ],
+      "text": "Tom lets slip his earlier engagement to Amy; Becky cries",
+      "weight": 3,
+      "quote": "Oh, Tom! Then I ain’t the first you’ve ever been engaged to!"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Becky rejects his brass knob; Tom leaves school for the day",
+      "weight": 2,
+      "quote": "She struck it to the floor. Then Tom marched out of the house and over the hills and far away, to return to school no more that day."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-girl"
+      ],
+      "text": "Becky repents, calls for Tom in vain, and cries alone",
+      "weight": 1,
+      "quote": "Tom! Come back, Tom!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

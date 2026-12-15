@@ -1,0 +1,239 @@
+{
+  "chapter": 5,
+  "title": "The pinchbug and the poodle in church",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At the Sunday sermon, a bored Tom's pinchbug bites a stray poodle, which disrupts the service with frantic yelping laps.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "The boy whose history this book relates",
+        "Tom"
+      ],
+      "blurb": "Mischievous boy whose pinchbug disrupts the sermon",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "His aunt"
+      ],
+      "blurb": "Tom's aunt, who brings the family to church",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's well-behaved half-brother",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's kind cousin",
+      "onPage": true
+    },
+    {
+      "id": "mr-sprague",
+      "name": "Rev. Mr. Sprague",
+      "aliases": [
+        "the clergyman",
+        "the minister",
+        "the poor parson"
+      ],
+      "blurb": "Village minister with a long, prosy sermon",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [],
+      "blurb": "Generous, well-to-do widow with the town's hill mansion",
+      "onPage": true
+    },
+    {
+      "id": "willie-mufferson",
+      "name": "Willie Mufferson",
+      "aliases": [
+        "the Model Boy"
+      ],
+      "blurb": "Model Boy the village boys all hate",
+      "onPage": true
+    },
+    {
+      "id": "poodle",
+      "name": "The poodle",
+      "aliases": [
+        "the frantic sufferer",
+        "vagrant poodle dog"
+      ],
+      "blurb": "Stray dog bitten by Tom's pinchbug during the sermon",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "church",
+      "name": "Church and Sunday-school",
+      "lat": 39.7098,
+      "lon": -91.359,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "church",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "aunt-polly",
+      "place": "church",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sid",
+      "place": "church",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mary",
+      "place": "church",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mr-sprague",
+      "place": "church",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "widow-douglas",
+      "place": "church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "willie-mufferson",
+      "place": "church",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "poodle",
+      "place": "church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "Aunt makes him release a captured fly",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "willie-mufferson",
+      "type": "rival",
+      "note": "Boys hate the Model Boy held up to them",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer",
+        "sid",
+        "mary",
+        "widow-douglas",
+        "willie-mufferson"
+      ],
+      "text": "Congregation gathers for the morning sermon; Tom seated by the aisle",
+      "weight": 1,
+      "quote": "Aunt Polly came, and Tom and Sid and Mary sat with her—Tom being placed next the aisle, in order that he might be as far away from the open window and the seductive outside summer scenes as possible."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "mr-sprague",
+        "tom-sawyer",
+        "aunt-polly"
+      ],
+      "text": "During the prayer Tom catches a fly; Aunt Polly makes him free it",
+      "weight": 1,
+      "quote": "But with the closing sentence his hand began to curve and steal forward; and the instant the “Amen” was out the fly was a prisoner of war. His aunt detected the act and made him let it go."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom's pinchbug bites his finger and lands in the aisle",
+      "weight": 2,
+      "quote": "The first thing the beetle did was to take him by the finger. A natural fillip followed, the beetle went floundering into the aisle and lit on its back, and the hurt finger went into the boy’s mouth."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "poodle"
+      ],
+      "text": "A stray poodle sits on the beetle and races yelping round the church",
+      "weight": 3,
+      "quote": "Then there was a wild yelp of agony and the poodle went sailing up the aisle; the yelps continued, and so did the dog; he crossed the house in front of the altar; he flew down the other aisle"
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "mr-sprague"
+      ],
+      "text": "Suppressed laughter ruins the sermon until the benediction",
+      "weight": 2,
+      "quote": "By this time the whole church was red-faced and suffocating with suppressed laughter, and the sermon had come to a dead standstill."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom goes home cheerful, sorry only that the dog took his pinchbug",
+      "weight": 1,
+      "quote": "Tom Sawyer went home quite cheerful, thinking to himself that there was some satisfaction about divine service when there was a bit of variety in it."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

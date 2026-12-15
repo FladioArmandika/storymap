@@ -1,0 +1,551 @@
+{
+  "chapter": 29,
+  "title": "Huck saves the widow",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Becky's picnic party explores McDougal's cave; meanwhile Huck follows Injun Joe to Widow Douglas's, overhears a revenge plot, and alerts the Welshman.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Boy at Becky's picnic, plans night at Widow Douglas's",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "the child",
+        "the girl"
+      ],
+      "blurb": "Tom's sweetheart, back in town, hosts the cave picnic",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [
+        "her mother",
+        "mamma"
+      ],
+      "blurb": "Becky's mother, lets her stay overnight with Susy Harper",
+      "onPage": true
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [],
+      "blurb": "Becky's father, whose family has returned to town",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, sick and missing the picnic",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, stays home to tend Sid",
+      "onPage": true
+    },
+    {
+      "id": "susy-harper",
+      "name": "Susy Harper",
+      "aliases": [],
+      "blurb": "Schoolgirl Becky says she'll stay with overnight",
+      "onPage": false
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "the small watcher"
+      ],
+      "blurb": "Tom's partner, foils Injun Joe's attack on the widow",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Murderer plotting to mutilate Widow Douglas for revenge",
+      "onPage": true
+    },
+    {
+      "id": "injun-joes-comrade",
+      "name": "Injun Joe's comrade",
+      "aliases": [
+        "my friend",
+        "the stranger"
+      ],
+      "blurb": "Injun Joe's reluctant partner in the revenge job",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "her",
+        "the widow"
+      ],
+      "blurb": "Kind, hospitable widow targeted by Injun Joe's revenge",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas-husband",
+      "name": "Widow Douglas's late husband",
+      "aliases": [
+        "her husband",
+        "the justice of the peace"
+      ],
+      "blurb": "Late justice who had Injun Joe horsewhipped",
+      "onPage": false
+    },
+    {
+      "id": "old-welshman",
+      "name": "The old Welshman",
+      "aliases": [
+        "the Welshman",
+        "the old man"
+      ],
+      "blurb": "Old man halfway up Cardiff Hill who heeds Huck's warning",
+      "onPage": true
+    },
+    {
+      "id": "welshmans-sons",
+      "name": "The Welshman's sons",
+      "aliases": [
+        "lads",
+        "two stalwart sons"
+      ],
+      "blurb": "Armed sons who go with their father to stop the attack",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "thatcher-house",
+      "name": "Jeff Thatcher's house",
+      "lat": 39.709,
+      "lon": -91.3595,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "steam-ferry-boat",
+      "name": "The steam ferry-boat",
+      "lat": 39.695,
+      "lon": -91.342,
+      "kind": "ship"
+    },
+    {
+      "id": "picnic-hollow",
+      "name": "Woody hollow three miles below town",
+      "lat": 39.686,
+      "lon": -91.333,
+      "kind": "landmark"
+    },
+    {
+      "id": "mcdougals-cave",
+      "name": "McDougal's cave",
+      "lat": 39.688,
+      "lon": -91.3378,
+      "kind": "landmark"
+    },
+    {
+      "id": "temperance-tavern",
+      "name": "The less ostentatious tavern",
+      "lat": 39.7093,
+      "lon": -91.3568,
+      "kind": "building"
+    },
+    {
+      "id": "welshmans-house",
+      "name": "The old Welshman's house",
+      "lat": 39.716,
+      "lon": -91.357,
+      "kind": "building"
+    },
+    {
+      "id": "cardiff-hill-quarry",
+      "name": "Old quarry on Cardiff Hill",
+      "lat": 39.718,
+      "lon": -91.3575,
+      "kind": "landmark"
+    },
+    {
+      "id": "sumach-path",
+      "name": "Sumach path by the widow's stile",
+      "lat": 39.7192,
+      "lon": -91.3578,
+      "kind": "landmark"
+    },
+    {
+      "id": "douglas-mansion",
+      "name": "Douglas mansion on Cardiff Hill",
+      "lat": 39.7195,
+      "lon": -91.3575,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "new-girl",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "mrs-thatcher",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "steam-ferry-boat",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "new-girl",
+      "place": "steam-ferry-boat",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "picnic-hollow",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "new-girl",
+      "place": "picnic-hollow",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "new-girl",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "steam-ferry-boat",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "new-girl",
+      "place": "steam-ferry-boat",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "injun-joe",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "injun-joes-comrade",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "injun-joe",
+      "place": "sumach-path",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "injun-joes-comrade",
+      "place": "sumach-path",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "sumach-path",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "widow-douglas",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cardiff-hill-quarry",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "old-welshman",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "welshmans-sons",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 26
+    },
+    {
+      "character": "old-welshman",
+      "place": "sumach-path",
+      "date": null,
+      "order": 27
+    },
+    {
+      "character": "welshmans-sons",
+      "place": "sumach-path",
+      "date": null,
+      "order": 28
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cardiff-hill-quarry",
+      "date": null,
+      "order": 29
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Reconciled; Tom coaxes her to Widow Douglas's",
+      "status": "ongoing"
+    },
+    {
+      "a": "new-girl",
+      "b": "mrs-thatcher",
+      "type": "family",
+      "note": "Mother and daughter",
+      "status": "ongoing"
+    },
+    {
+      "a": "injun-joe",
+      "b": "widow-douglas",
+      "type": "enemy",
+      "note": "Plans to mutilate her for revenge",
+      "status": "new"
+    },
+    {
+      "a": "injun-joe",
+      "b": "widow-douglas-husband",
+      "type": "enemy",
+      "note": "Justice had Joe jailed and horsewhipped",
+      "status": "new"
+    },
+    {
+      "a": "widow-douglas",
+      "b": "widow-douglas-husband",
+      "type": "married",
+      "note": "Widow of the late justice",
+      "status": "new"
+    },
+    {
+      "a": "injun-joe",
+      "b": "injun-joes-comrade",
+      "type": "ally",
+      "note": "Comrade coerced into revenge job under threat",
+      "status": "changed"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "widow-douglas",
+      "type": "friend",
+      "note": "She has been kind to Huck",
+      "status": "new"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "old-welshman",
+      "type": "ally",
+      "note": "Huck warns him; he promises secrecy",
+      "status": "new"
+    },
+    {
+      "a": "old-welshman",
+      "b": "welshmans-sons",
+      "type": "family",
+      "note": "Father and two stalwart sons",
+      "status": "new"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "injun-joe",
+      "type": "enemy",
+      "note": "Huck shadows Joe and foils his plan",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "thatcher-house",
+      "characters": [
+        "new-girl",
+        "mrs-thatcher",
+        "tom-sawyer"
+      ],
+      "text": "Thatchers return; Becky gets her long-promised picnic set for next day",
+      "weight": 2,
+      "quote": "Becky teased her mother to appoint the next day for the long-promised and long-delayed picnic, and she consented."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom persuades Becky to spend the night secretly at Widow Douglas's",
+      "weight": 2,
+      "quote": "The Widow Douglas’ splendid hospitality was a tempting bait. It and Tom’s persuasions presently carried the day."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Picnickers ferry downriver and explore the labyrinth of McDougal's cave",
+      "weight": 2,
+      "quote": "for McDougal’s cave was but a vast labyrinth of crooked aisles that ran into each other and out again and led nowhere."
+    },
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "huckleberry-finn",
+        "injun-joe",
+        "injun-joes-comrade"
+      ],
+      "text": "Huck follows two men carrying a box from the tavern up Cardiff Hill",
+      "weight": 3,
+      "quote": "No, he would stick to their wake and follow them; he would trust to the darkness for security from discovery."
+    },
+    {
+      "date": null,
+      "place": "sumach-path",
+      "characters": [
+        "huckleberry-finn",
+        "injun-joe",
+        "injun-joes-comrade",
+        "widow-douglas"
+      ],
+      "text": "Huck overhears Injun Joe plotting to mutilate Widow Douglas for revenge",
+      "weight": 3,
+      "quote": "When you want to get revenge on a woman you don’t kill her—bosh! you go for her looks. You slit her nostrils—you notch her ears like a sow!"
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "huckleberry-finn",
+        "old-welshman",
+        "welshmans-sons"
+      ],
+      "text": "Huck begs the Welshman for help, swearing him to secrecy",
+      "weight": 3,
+      "quote": "Please don’t ever tell I told you,” were Huck’s first words when he got in."
+    },
+    {
+      "date": null,
+      "place": "sumach-path",
+      "characters": [
+        "old-welshman",
+        "welshmans-sons",
+        "huckleberry-finn"
+      ],
+      "text": "Armed Welshmen creep up the path; gunfire and a cry; Huck flees",
+      "weight": 3,
+      "quote": "There was a lagging, anxious silence, and then all of a sudden there was an explosion of firearms and a cry."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

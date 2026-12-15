@@ -1,0 +1,297 @@
+{
+  "chapter": 17,
+  "title": "The boys attend their own funeral",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The village mourns the lost boys; at their Sunday funeral, Tom, Joe and Huck march up the aisle, to everyone's joy.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "Tom Sawyer the Pirate"
+      ],
+      "blurb": "Pirate who returns to attend his own funeral",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Pirate returned home at his own funeral",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "poor motherless thing"
+      ],
+      "blurb": "Ragged outcast, uncomfortable under Aunt Polly's welcome",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart, grieving and regretting her harsh words",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "aunt"
+      ],
+      "blurb": "Tom's aunt, overjoyed at his return",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, in mourning at the funeral",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, overjoyed at his return",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "the Harper family",
+        "the Harpers"
+      ],
+      "blurb": "Joe's mother, mourning then rejoicing",
+      "onPage": true
+    },
+    {
+      "id": "mr-sprague",
+      "name": "Rev. Mr. Sprague",
+      "aliases": [
+        "the clergyman",
+        "the minister",
+        "the old minister",
+        "the preacher"
+      ],
+      "blurb": "Minister who preaches the boys' funeral sermon",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    },
+    {
+      "id": "church",
+      "name": "Church and Sunday-school",
+      "lat": 39.7098,
+      "lon": -91.359,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "aunt-polly",
+      "place": "church",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sid",
+      "place": "church",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mary",
+      "place": "church",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "joe-harpers-mother",
+      "place": "church",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mr-sprague",
+      "place": "church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "church",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "joe-harper",
+      "place": "church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "church",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "new-girl",
+      "b": "tom-sawyer",
+      "type": "suitor",
+      "note": "Becky mourns Tom, regrets their quarrel",
+      "status": "changed"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Aunt Polly welcomes motherless Huck",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Tom insists someone be glad to see Huck",
+      "status": "ongoing"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Joyful reunion of cuffs and kisses",
+      "status": "ongoing"
+    },
+    {
+      "a": "joe-harpers-mother",
+      "b": "joe-harper",
+      "type": "family",
+      "note": "Mother reunited with her returned son",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-girl"
+      ],
+      "text": "Becky mopes at the schoolhouse, regretting her words to Tom",
+      "weight": 2,
+      "quote": "It was right here. Oh, if it was to do over again, I wouldn’t say that—I wouldn’t say it for the whole world. But he’s gone now; I’ll never, never, never see him any more."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [],
+      "text": "Playmates argue over who last saw the dead boys",
+      "weight": 1,
+      "quote": "Then there was a dispute about who saw the dead boys last in life, and many claimed that dismal distinction, and offered evidences, more or less tampered with by the witness"
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "mr-sprague",
+        "aunt-polly",
+        "sid",
+        "mary",
+        "joe-harpers-mother"
+      ],
+      "text": "Funeral service held; the whole congregation weeps for the boys",
+      "weight": 2,
+      "quote": "The congregation became more and more moved, as the pathetic tale went on, till at last the whole company broke down and joined the weeping mourners in a chorus of anguished sobs"
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn",
+        "mr-sprague"
+      ],
+      "text": "The three 'dead' boys march up the aisle during their funeral",
+      "weight": 3,
+      "quote": "They had been hid in the unused gallery listening to their own funeral sermon!"
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "aunt-polly"
+      ],
+      "text": "Tom insists someone welcome Huck; Aunt Polly embraces him",
+      "weight": 2,
+      "quote": "Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "mr-sprague"
+      ],
+      "text": "Congregation sings Old Hundred; Tom's proudest moment",
+      "weight": 2,
+      "quote": "Old Hundred swelled up with a triumphant burst, and while it shook the rafters Tom Sawyer the Pirate looked around upon the envying juveniles about him and confessed in his heart that this was the proudest moment of his life."
+    }
+  ],
+  "states": [
+    {
+      "character": "tom-sawyer",
+      "state": "alive",
+      "note": "Returns home alive at his funeral"
+    },
+    {
+      "character": "joe-harper",
+      "state": "alive",
+      "note": "Returns home alive at his funeral"
+    },
+    {
+      "character": "huckleberry-finn",
+      "state": "alive",
+      "note": "Returns to town alive at the funeral"
+    }
+  ],
+  "reveals": []
+}

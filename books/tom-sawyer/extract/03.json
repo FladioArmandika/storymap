@@ -1,0 +1,324 @@
+{
+  "chapter": 3,
+  "title": "Tom falls for the new girl",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom finishes the fence, wins a mock battle, falls for a new girl, is wrongly punished, and gets drenched under her window.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "General",
+        "Tom",
+        "the fresh-crowned hero",
+        "the prone martyr"
+      ],
+      "blurb": "Mischievous village boy, newly smitten with a new girl",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, who wrongly punishes him and regrets it",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [
+        "that pet model"
+      ],
+      "blurb": "Tom's half-brother; breaks the sugar-bowl unpunished",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Tom's bosom friend, general of the rival boy army",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "The new girl",
+      "aliases": [
+        "new angel",
+        "the Adored Unknown",
+        "the little girl"
+      ],
+      "blurb": "Blue-eyed, yellow-haired girl at Jeff Thatcher's house",
+      "onPage": true
+    },
+    {
+      "id": "amy-lawrence",
+      "name": "Amy Lawrence",
+      "aliases": [],
+      "blurb": "Tom's former sweetheart, instantly forgotten",
+      "onPage": false
+    },
+    {
+      "id": "jeff-thatcher",
+      "name": "Jeff Thatcher",
+      "aliases": [],
+      "blurb": "Village resident at whose house the new girl is",
+      "onPage": false
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [
+        "cousin Mary"
+      ],
+      "blurb": "Tom's cousin, back from a week in the country",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "public-square",
+      "name": "Public square",
+      "lat": 39.7095,
+      "lon": -91.3585,
+      "kind": "landmark"
+    },
+    {
+      "id": "thatcher-house",
+      "name": "Jeff Thatcher's house",
+      "lat": 39.709,
+      "lon": -91.3595,
+      "kind": "building"
+    },
+    {
+      "id": "log-raft",
+      "name": "Log raft on the river",
+      "lat": 39.7105,
+      "lon": -91.3553,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "public-square",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "joe-harper",
+      "place": "public-square",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "new-girl",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "log-raft",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "thatcher-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Bosom friends; rival generals in boys' battles",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom falls for her at first sight",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "amy-lawrence",
+      "type": "suitor",
+      "note": "Tom's love for her vanishes instantly",
+      "status": "changed"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "sid",
+      "type": "rival",
+      "note": "Tom pelts Sid with clods for tattling",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She wrongly strikes him, then silently regrets it",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "mary",
+      "type": "family",
+      "note": "Cousin",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Aunt Polly finds the fence fully whitewashed and lets Tom play",
+      "weight": 2,
+      "quote": "When she found the entire fence white-washed, and not only whitewashed but elaborately coated and recoated, and even a streak added to the ground, her astonishment was almost unspeakable."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "sid"
+      ],
+      "text": "Tom pelts Sid with clods in revenge and escapes",
+      "weight": 1,
+      "quote": "Clods were handy and the air was full of them in a twinkling. They raged around Sid like a hail-storm"
+    },
+    {
+      "date": null,
+      "place": "public-square",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom's boy army defeats Joe Harper's in a mock battle",
+      "weight": 1,
+      "quote": "Tom’s army won a great victory, after a long and hard-fought battle."
+    },
+    {
+      "date": null,
+      "place": "thatcher-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "amy-lawrence"
+      ],
+      "text": "Tom falls for a new girl and forgets Amy Lawrence",
+      "weight": 3,
+      "quote": "The fresh-crowned hero fell without firing a shot. A certain Amy Lawrence vanished out of his heart and left not even a memory of herself behind."
+    },
+    {
+      "date": null,
+      "place": "thatcher-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "The girl tosses Tom a pansy, which he treasures",
+      "weight": 2,
+      "quote": "But his face lit up, right away, for she tossed a pansy over the fence a moment before she disappeared."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "sid",
+        "aunt-polly"
+      ],
+      "text": "Sid breaks the sugar-bowl but Aunt Polly strikes Tom",
+      "weight": 2,
+      "quote": "Hold on, now, what ’er you belting me for?—Sid broke it!"
+    },
+    {
+      "date": null,
+      "place": "log-raft",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom broods on a log raft, wishing to drown",
+      "weight": 1,
+      "quote": "A log raft in the river invited him, and he seated himself on its outer edge and contemplated the dreary vastness of the stream"
+    },
+    {
+      "date": null,
+      "place": "thatcher-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Lying under the girl's window, Tom is drenched by a maid",
+      "weight": 2,
+      "quote": "The window went up, a maid-servant’s discordant voice profaned the holy calm, and a deluge of water drenched the prone martyr’s remains!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

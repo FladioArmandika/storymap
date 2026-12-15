@@ -1,0 +1,484 @@
+{
+  "chapter": 33,
+  "title": "Injun Joe's end and the treasure found",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Injun Joe is found starved in the cave and buried. Tom and Huck then recover the treasure and are hurried to the Widow Douglas's party.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Finds Injun Joe's treasure under the cross in the cave",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck, my boy"
+      ],
+      "blurb": "Recovered from his fever; now rich with Tom",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "bloody-minded outcast",
+        "the captive",
+        "the hapless half-breed",
+        "the prisoner",
+        "this wretch"
+      ],
+      "blurb": "Murderer who starved to death behind the sealed cave door",
+      "onPage": true
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [
+        "the Thatchers"
+      ],
+      "blurb": "Becky's father; leads the party opening the cave",
+      "onPage": true
+    },
+    {
+      "id": "old-welshman",
+      "name": "Mr. Jones",
+      "aliases": [
+        "the Welshman",
+        "the old Welshman"
+      ],
+      "blurb": "Old Welshman who hurries the boys to the widow's",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "Mrs. Douglas",
+        "the widow"
+      ],
+      "blurb": "Hosts a grand village gathering; gives the boys new suits",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, mortified by his muddy state at the party",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, a guest at the widow's",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, a guest at the widow's",
+      "onPage": true
+    },
+    {
+      "id": "mr-sprague",
+      "name": "Rev. Mr. Sprague",
+      "aliases": [
+        "the minister"
+      ],
+      "blurb": "Minister, a guest at the widow's",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "the Thatchers"
+      ],
+      "blurb": "Tom's sweetheart, at the widow's party with her family",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [
+        "the Thatchers"
+      ],
+      "blurb": "Becky's mother, at the widow's party",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "the Harpers"
+      ],
+      "blurb": "Joe's mother, among the party guests",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [],
+      "blurb": "Tom's friend, picked for Tom Sawyer's Gang",
+      "onPage": false
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [
+        "the Rogerses"
+      ],
+      "blurb": "Schoolboy picked for Tom Sawyer's Gang",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "mcdougals-cave",
+      "name": "McDougal's cave",
+      "lat": 39.688,
+      "lon": -91.3378,
+      "kind": "landmark"
+    },
+    {
+      "id": "cave-exit-hole",
+      "name": "Hole from the cave onto the river",
+      "lat": 39.63,
+      "lon": -91.28,
+      "kind": "landmark"
+    },
+    {
+      "id": "cross-rock-cavern",
+      "name": "Treasure cavern under the cross rock",
+      "lat": 39.6315,
+      "lon": -91.2825,
+      "kind": "landmark"
+    },
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "welshmans-house",
+      "name": "The old Welshman's house",
+      "lat": 39.716,
+      "lon": -91.357,
+      "kind": "building"
+    },
+    {
+      "id": "douglas-mansion",
+      "name": "Douglas mansion on Cardiff Hill",
+      "lat": 39.7195,
+      "lon": -91.3575,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "injun-joe",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cave-exit-hole",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cave-exit-hole",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cross-rock-cavern",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cross-rock-cavern",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "old-welshman",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "widow-douglas",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "aunt-polly",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "sid",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "mary",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "mr-sprague",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "mrs-thatcher",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "new-girl",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "joe-harpers-mother",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 24
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 25
+    },
+    {
+      "character": "old-welshman",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 26
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Share secrets and find the treasure together",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "injun-joe",
+      "type": "enemy",
+      "note": "Tom pities the dead man but feels relief",
+      "status": "changed"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "widow-douglas",
+      "type": "friend",
+      "note": "Widow has been a good friend to Huck",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-welshman",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Bought Huck a new suit",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She is mortified by his muddy state",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "judge-thatcher",
+        "injun-joe"
+      ],
+      "text": "Cave door opened; Injun Joe found starved to death inside",
+      "weight": 3,
+      "quote": "Injun Joe lay stretched upon the ground, dead, with his face close to the crack of the door, as if his longing eyes had been fixed, to the latest moment, upon the light and the cheer of the free world outside."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "injun-joe"
+      ],
+      "text": "Injun Joe buried near the cave mouth before festive crowds",
+      "weight": 2,
+      "quote": "Injun Joe was buried near the mouth of the cave; and people flocked there in boats and wagons from the towns and from all the farms and hamlets for seven miles around"
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Boys swap stories; Tom tells Huck the money is in the cave",
+      "weight": 2,
+      "quote": "Huck, it’s in the cave!"
+    },
+    {
+      "date": null,
+      "place": "cave-exit-hole",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom shows Huck the secret hole and plans Tom Sawyer's Gang",
+      "weight": 2,
+      "quote": "Tom Sawyer’s Gang—it sounds splendid, don’t it, Huck?"
+    },
+    {
+      "date": null,
+      "place": "cross-rock-cavern",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "They find the smoke cross where Tom saw Injun Joe",
+      "weight": 2,
+      "quote": "Now where’s your Number Two? ‘under the cross,’ hey? Right yonder’s where I saw Injun Joe poke up his candle, Huck!"
+    },
+    {
+      "date": null,
+      "place": "cross-rock-cavern",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Digging under the rock, the boys find the treasure-box",
+      "weight": 3,
+      "quote": "Got it at last!” said Huck, ploughing among the tarnished coins with his hand. “My, but we’re rich, Tom!"
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "old-welshman"
+      ],
+      "text": "Mr. Jones catches the boys and hauls their wagon to the widow's",
+      "weight": 2,
+      "quote": "Come along with me, boys, you are keeping everybody waiting."
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "widow-douglas",
+        "aunt-polly"
+      ],
+      "text": "At the widow's grand gathering, the muddy boys get new suits",
+      "weight": 2,
+      "quote": "Now wash and dress yourselves. Here are two new suits of clothes—shirts, socks, everything complete."
+    }
+  ],
+  "states": [
+    {
+      "character": "injun-joe",
+      "state": "dead",
+      "note": "Starved to death behind the sealed cave door"
+    }
+  ],
+  "reveals": []
+}

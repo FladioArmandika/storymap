@@ -1,0 +1,41 @@
+{
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "year": 1876,
+  "gutenberg": 74,
+  "blurb": "In the shabby village of St. Petersburg, Tom Sawyer dodges Aunt Polly, plays hooky, fights the new boy, and tricks his friends into paying to whitewash a fence.",
+  "cast": {
+    "tom-sawyer": {
+      "color": "#d4a55a",
+      "short": "Tom"
+    },
+    "huckleberry-finn": {
+      "color": "#7fb8a4",
+      "short": "Huck"
+    },
+    "new-girl": {
+      "color": "#e7a1b0",
+      "short": "Becky"
+    },
+    "aunt-polly": {
+      "color": "#8fa8d8",
+      "short": "Aunt Polly"
+    },
+    "joe-harper": {
+      "color": "#b48ad6",
+      "short": "Joe Harper"
+    },
+    "injun-joe": {
+      "color": "#c8323c",
+      "short": "Injun Joe"
+    },
+    "sid": {
+      "color": "#a9c46c",
+      "short": "Sid"
+    },
+    "muff-potter": {
+      "color": "#e0884a",
+      "short": "Muff Potter"
+    }
+  }
+}

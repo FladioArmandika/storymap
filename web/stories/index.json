@@ -1,5 +1,12 @@
 [
   {
+    "slug": "tom-sawyer",
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "year": 1876,
+    "chapters": 35
+  },
+  {
     "slug": "eighty-days",
     "title": "Around the World in Eighty Days",
     "author": "Jules Verne",

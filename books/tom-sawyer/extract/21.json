@@ -1,0 +1,163 @@
+{
+  "chapter": 21,
+  "title": "Examination Evening and the gilded head",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On Examination Evening Tom freezes mid-speech, girls read gushing compositions, and the boys' prank exposes the tipsy master's gilded bald head.",
+  "characters": [
+    {
+      "id": "schoolmaster",
+      "name": "Mr. Dobbins",
+      "aliases": [
+        "the dominie",
+        "the master",
+        "the teacher"
+      ],
+      "blurb": "Tyrannical bald schoolmaster, humiliated by the boys' wig prank",
+      "onPage": true
+    },
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Breaks down with stage fright during his Examination speech",
+      "onPage": true
+    },
+    {
+      "id": "signpainters-boy",
+      "name": "The signpainter's boy",
+      "aliases": [],
+      "blurb": "Boy whose family boards the master; gilds his bald head",
+      "onPage": false
+    },
+    {
+      "id": "examination-cat",
+      "name": "The cat",
+      "aliases": [],
+      "blurb": "Cat lowered from the garret to snatch the master's wig",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "schoolmaster",
+      "place": "school-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "examination-cat",
+      "place": "school-house",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "signpainters-boy",
+      "b": "schoolmaster",
+      "type": "enemy",
+      "note": "Hates the master who boards with his family",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "schoolmaster",
+      "type": "enemy",
+      "note": "Pupil under the master's harsh rule",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "schoolmaster"
+      ],
+      "text": "Master grows crueler before Examination; small boys plot revenge",
+      "weight": 2,
+      "quote": "At last they conspired together and hit upon a plan that promised a dazzling victory."
+    },
+    {
+      "date": null,
+      "place": null,
+      "characters": [
+        "signpainters-boy"
+      ],
+      "text": "Boys recruit the signpainter's boy to carry out the scheme",
+      "weight": 2,
+      "quote": "They swore in the signpainter’s boy, told him the scheme, and asked his help."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "schoolmaster"
+      ],
+      "text": "Examination Evening begins before town dignitaries and parents",
+      "weight": 1,
+      "quote": "At eight in the evening the schoolhouse was brilliantly lighted, and adorned with wreaths and festoons of foliage and flowers."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom breaks down with stage fright during his liberty speech",
+      "weight": 2,
+      "quote": "Tom struggled awhile and then retired, utterly defeated."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [],
+      "text": "Young ladies read gushing compositions; \"A Vision\" wins first prize",
+      "weight": 1,
+      "quote": "This composition was considered to be the very finest effort of the evening."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "schoolmaster",
+        "examination-cat",
+        "signpainters-boy"
+      ],
+      "text": "Lowered cat snatches the master's wig, revealing his gilded bald head",
+      "weight": 3,
+      "quote": "And how the light did blaze abroad from the master’s bald pate—for the signpainter’s boy had gilded it!"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "schoolmaster"
+      ],
+      "text": "The meeting breaks up; the boys are avenged and vacation begins",
+      "weight": 2,
+      "quote": "That broke up the meeting. The boys were avenged. Vacation had come."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

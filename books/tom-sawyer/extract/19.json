@@ -1,0 +1,130 @@
+{
+  "chapter": 19,
+  "title": "Aunt Polly finds the bark",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Aunt Polly scolds Tom for the dream lie; he says he came to comfort her, and she finds his bark message and forgives him.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "child"
+      ],
+      "blurb": "Returned pirate, forgiven by Aunt Polly after his bark message",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "auntie",
+        "his aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, moved to tears by his bark message",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "Sereny Harper"
+      ],
+      "blurb": "Joe's mother, who learned the truth of Tom's visit",
+      "onPage": false
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Fellow pirate who told his mother about Tom's visit",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Angry over the dream lie, then forgives him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer",
+        "joe-harpers-mother",
+        "joe-harper"
+      ],
+      "text": "Aunt Polly scolds Tom: Sereny Harper learned from Joe he heard them",
+      "weight": 2,
+      "quote": "Here I go over to Sereny Harper, like an old softy, expecting I’m going to make her believe all that rubbage about that dream, when lo and behold you she’d found out from Joe that you was over here and heard all the talk we had that night."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "aunt-polly"
+      ],
+      "text": "Tom says he came to stop her grieving and kissed her",
+      "weight": 2,
+      "quote": "Because I loved you so, and you laid there moaning and I was so sorry."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Aunt Polly softens, kisses Tom, and sends him to school",
+      "weight": 1,
+      "quote": "Kiss me again, Tom!—and be off with you to school, now, and don’t bother me any more."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly"
+      ],
+      "text": "Aunt Polly finds the bark in his jacket and forgives him",
+      "weight": 3,
+      "quote": "A moment later she was reading Tom’s piece of bark through flowing tears and saying: “I could forgive the boy, now, if he’d committed a million sins!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

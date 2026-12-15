@@ -1,0 +1,298 @@
+{
+  "chapter": 9,
+  "title": "Murder in the graveyard",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At midnight Tom and Huck see grave robbers in the graveyard; Injun Joe kills Dr. Robinson and convinces a drunk Muff Potter he did it.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Boy who secretly witnesses a murder in the graveyard",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huckleberry",
+        "Hucky"
+      ],
+      "blurb": "Outcast boy, Tom's companion on the midnight graveyard trip",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, asleep as Tom sneaks out",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "his aunt"
+      ],
+      "blurb": "Tom's aunt, snoring while Tom slips away",
+      "onPage": true
+    },
+    {
+      "id": "muff-potter",
+      "name": "Muff Potter",
+      "aliases": [
+        "Potter",
+        "old Muff Potter"
+      ],
+      "blurb": "Village drunkard tricked into believing he killed the doctor",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "Joe",
+        "the half-breed",
+        "the ruffian",
+        "the stolid murderer"
+      ],
+      "blurb": "Vengeful half-breed who murders Dr. Robinson and frames Potter",
+      "onPage": true
+    },
+    {
+      "id": "doctor-robinson",
+      "name": "Doctor Robinson",
+      "aliases": [
+        "Sawbones",
+        "the doctor",
+        "the young man",
+        "young Doctor Robinson"
+      ],
+      "blurb": "Young doctor robbing a grave, murdered by Injun Joe",
+      "onPage": true
+    },
+    {
+      "id": "hoss-williams",
+      "name": "Hoss Williams",
+      "aliases": [
+        "Mister Williams",
+        "Williams"
+      ],
+      "blurb": "Dead man whose fresh grave the robbers dig up",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "graveyard",
+      "name": "Graveyard on the hill",
+      "lat": 39.7,
+      "lon": -91.378,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "graveyard",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "graveyard",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "muff-potter",
+      "place": "graveyard",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "injun-joe",
+      "place": "graveyard",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doctor-robinson",
+      "place": "graveyard",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Comrades on the midnight graveyard trip",
+      "status": "changed"
+    },
+    {
+      "a": "injun-joe",
+      "b": "doctor-robinson",
+      "type": "enemy",
+      "note": "Old grudge; Joe murders him",
+      "status": "new"
+    },
+    {
+      "a": "muff-potter",
+      "b": "injun-joe",
+      "type": "ally",
+      "note": "Potter's 'pard', who secretly frames him",
+      "status": "new"
+    },
+    {
+      "a": "doctor-robinson",
+      "b": "muff-potter",
+      "type": "colleague",
+      "note": "Doctor hired Potter to rob a grave",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom sneaks out at night to meet Huck with his dead cat",
+      "weight": 2,
+      "quote": "Huckleberry Finn was there, with his dead cat."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The boys hide by Hoss Williams's fresh grave",
+      "weight": 1,
+      "quote": "They found the sharp new heap they were seeking, and ensconced themselves within the protection of three great elms that grew in a bunch within a few feet of the grave."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "muff-potter",
+        "injun-joe",
+        "doctor-robinson"
+      ],
+      "text": "Potter, Injun Joe and Dr. Robinson arrive to rob the grave",
+      "weight": 2,
+      "quote": "Here it is,” said the third voice; and the owner of it held the lantern up and revealed the face of young Doctor Robinson."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "injun-joe",
+        "doctor-robinson",
+        "muff-potter"
+      ],
+      "text": "After digging up the body, Joe demands more pay and recalls old grudge",
+      "weight": 2,
+      "quote": "Five years ago you drove me away from your father’s kitchen one night, when I come to ask for something to eat, and you said I warn’t there for any good"
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "injun-joe",
+        "doctor-robinson",
+        "muff-potter"
+      ],
+      "text": "In the fight, the doctor fells Potter; Injun Joe stabs the doctor dead",
+      "weight": 3,
+      "quote": "All at once the doctor flung himself free, seized the heavy headboard of Williams’ grave and felled Potter to the earth with it—and in the same instant the half-breed saw his chance and drove the knife to the hilt in the young man’s breast."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Terrified, Tom and Huck flee into the dark",
+      "weight": 2,
+      "quote": "He reeled and fell partly upon Potter, flooding him with his blood, and in the same moment the clouds blotted out the dreadful spectacle and the two frightened boys went speeding away in the dark."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "injun-joe",
+        "muff-potter"
+      ],
+      "text": "Joe robs the body and plants the knife in Potter's hand",
+      "weight": 3,
+      "quote": "Then he robbed the body. After which he put the fatal knife in Potter’s open right hand, and sat down on the dismantled coffin."
+    },
+    {
+      "date": null,
+      "place": "graveyard",
+      "characters": [
+        "injun-joe",
+        "muff-potter"
+      ],
+      "text": "Joe convinces Potter he did it, promises silence; Potter runs off",
+      "weight": 3,
+      "quote": "No, you’ve always been fair and square with me, Muff Potter, and I won’t go back on you. There, now, that’s as fair as a man can say."
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-robinson",
+      "state": "dead",
+      "note": "Stabbed by Injun Joe in the graveyard"
+    },
+    {
+      "character": "muff-potter",
+      "state": "injured",
+      "note": "Knocked out with a headboard"
+    }
+  ],
+  "reveals": []
+}

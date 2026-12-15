@@ -1,0 +1,314 @@
+{
+  "chapter": 10,
+  "title": "The blood oath and the howling dog",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom and Huck flee to the old tannery, swear a blood oath of silence, hear a stray dog howl at Potter; Tom is shamed at home.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the culprit"
+      ],
+      "blurb": "Boy sworn to silence about the graveyard murder",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck Finn",
+        "Huckleberry",
+        "Hucky"
+      ],
+      "blurb": "Outcast boy who swears a blood oath with Tom",
+      "onPage": true
+    },
+    {
+      "id": "muff-potter",
+      "name": "Muff Potter",
+      "aliases": [
+        "Potter",
+        "the snorer"
+      ],
+      "blurb": "Drunkard found sleeping in the tannery; omen dog howls at him",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "That Injun devil"
+      ],
+      "blurb": "Murderer the boys fear will kill them if they tell",
+      "onPage": false
+    },
+    {
+      "id": "doctor-robinson",
+      "name": "Doctor Robinson",
+      "aliases": [],
+      "blurb": "Doctor stabbed by Injun Joe in the graveyard",
+      "onPage": false
+    },
+    {
+      "id": "stray-dog",
+      "name": "The stray dog",
+      "aliases": [
+        "the strange dog"
+      ],
+      "blurb": "Howling stray dog, an omen of death, facing Potter",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, who saw Tom sneak back in",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "his aunt"
+      ],
+      "blurb": "Tom's aunt, who weeps over his misconduct",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [],
+      "blurb": "Tom's friend, flogged with him for playing hookey",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [],
+      "blurb": "Tom's estranged sweetheart; his brass knob comes back",
+      "onPage": false
+    },
+    {
+      "id": "huck-pap",
+      "name": "Pap",
+      "aliases": [
+        "pap"
+      ],
+      "blurb": "Huck's drunkard father, gone from town",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "old-tannery",
+      "name": "The old tannery",
+      "lat": 39.7075,
+      "lon": -91.364,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "old-tannery",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "old-tannery",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "muff-potter",
+      "place": "old-tannery",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "stray-dog",
+      "place": "old-tannery",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "joe-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Bound by a blood oath of silence",
+      "status": "changed"
+    },
+    {
+      "a": "injun-joe",
+      "b": "tom-sawyer",
+      "type": "enemy",
+      "note": "Boys fear Joe would kill them if they tell",
+      "status": "new"
+    },
+    {
+      "a": "injun-joe",
+      "b": "huckleberry-finn",
+      "type": "enemy",
+      "note": "Boys fear Joe would kill them if they tell",
+      "status": "new"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "She weeps over him; he begs forgiveness",
+      "status": "ongoing"
+    },
+    {
+      "a": "sid",
+      "b": "tom-sawyer",
+      "type": "rival",
+      "note": "Sid tells on Tom's night escapade",
+      "status": "ongoing"
+    },
+    {
+      "a": "new-girl",
+      "b": "tom-sawyer",
+      "type": "suitor",
+      "note": "Becky returns his brass andiron knob",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "old-tannery",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom and Huck flee the graveyard to the old tannery",
+      "weight": 2,
+      "quote": "They gained steadily on it, and at last, breast to breast, they burst through the open door and fell grateful and exhausted in the sheltering shadows beyond."
+    },
+    {
+      "date": null,
+      "place": "old-tannery",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The boys sign a blood oath to keep mum",
+      "weight": 3,
+      "quote": "Huck Finn and Tom Sawyer swears they will keep mum about This and They wish They may Drop down dead in Their Tracks if They ever Tell and Rot."
+    },
+    {
+      "date": null,
+      "place": "old-tannery",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "stray-dog"
+      ],
+      "text": "A stray dog howls outside, terrifying the boys",
+      "weight": 2,
+      "quote": "Oh, Huck, it’s a stray dog!"
+    },
+    {
+      "date": null,
+      "place": "old-tannery",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "muff-potter",
+        "stray-dog"
+      ],
+      "text": "They find Muff Potter asleep; the dog howls facing him",
+      "weight": 2,
+      "quote": "They turned and saw the strange dog standing within a few feet of where Potter was lying, and facing Potter, with his nose pointing heavenward."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "sid"
+      ],
+      "text": "Tom sneaks home, unaware Sid is awake",
+      "weight": 1,
+      "quote": "He was not aware that the gently-snoring Sid was awake, and had been so for an hour."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Aunt Polly weeps over Tom instead of whipping him",
+      "weight": 2,
+      "quote": "This was worse than a thousand whippings, and Tom’s heart was sorer now than his body."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "new-girl"
+      ],
+      "text": "Tom is flogged at school and finds his andiron knob returned",
+      "weight": 2,
+      "quote": "A long, lingering, colossal sigh followed, and his heart broke. It was his brass andiron knob!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

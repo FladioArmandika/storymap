@@ -1,0 +1,235 @@
+{
+  "chapter": 34,
+  "title": "Tom reveals the treasure",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At the widow's party Mr. Jones reveals Huck's heroism, the widow offers Huck a home, and Tom pours out twelve thousand dollars in gold.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Reveals the treasure at the party; now rich with Huck",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Reluctant party hero, offered a home by the widow",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [
+        "Mr. Siddy"
+      ],
+      "blurb": "Tom's half-brother who leaked Mr. Jones's secret",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "auntie"
+      ],
+      "blurb": "Tom's aunt, baffled by his antics at the party",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, readied his Sunday clothes",
+      "onPage": false
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "the widow"
+      ],
+      "blurb": "Hosts the party; offers Huck a home and education",
+      "onPage": true
+    },
+    {
+      "id": "old-welshman",
+      "name": "Mr. Jones",
+      "aliases": [
+        "old Mr. Jones",
+        "the Welshman"
+      ],
+      "blurb": "Old Welshman whose surprise about Huck falls flat",
+      "onPage": true
+    },
+    {
+      "id": "welshmans-sons",
+      "name": "The Welshman's sons",
+      "aliases": [
+        "his sons"
+      ],
+      "blurb": "Honored guests at the widow's party",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "douglas-mansion",
+      "name": "Douglas mansion on Cardiff Hill",
+      "lat": 39.7195,
+      "lon": -91.3575,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sid",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "widow-douglas",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "old-welshman",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "welshmans-sons",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "aunt-polly",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "sid",
+      "type": "rival",
+      "note": "Tom cuffs Sid for leaking Huck's secret",
+      "status": "ongoing"
+    },
+    {
+      "a": "widow-douglas",
+      "b": "huckleberry-finn",
+      "type": "mentor",
+      "note": "Widow offers Huck a home and education",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Partners sharing the treasure half and half",
+      "status": "ongoing"
+    },
+    {
+      "a": "old-welshman",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Jones publicly credits Huck's heroism",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "huckleberry-finn",
+        "tom-sawyer"
+      ],
+      "text": "Huck wants to escape out the window; Tom promises to look after him",
+      "weight": 1,
+      "quote": "Well, I ain’t used to that kind of a crowd. I can’t stand it. I ain’t going down there, Tom."
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "tom-sawyer",
+        "sid"
+      ],
+      "text": "Sid admits leaking Jones's secret; Tom cuffs and kicks him out",
+      "weight": 2,
+      "quote": "There—no thanks, as the widow says”—and Tom cuffed Sid’s ears and helped him to the door with several kicks."
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "old-welshman",
+        "huckleberry-finn",
+        "widow-douglas"
+      ],
+      "text": "Mr. Jones reveals Huck's part in saving the widow",
+      "weight": 2,
+      "quote": "He sprung his secret about Huck’s share in the adventure in the finest dramatic manner he was master of, but the surprise it occasioned was largely counterfeit"
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "widow-douglas",
+        "huckleberry-finn"
+      ],
+      "text": "Widow offers Huck a home, schooling and a start in business",
+      "weight": 3,
+      "quote": "The widow said she meant to give Huck a home under her roof and have him educated; and that when she could spare the money she would start him in business in a modest way."
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom pours the gold on the table, half his, half Huck's",
+      "weight": 3,
+      "quote": "Tom poured the mass of yellow coin upon the table and said: “There—what did I tell you? Half of it’s Huck’s and half of it’s mine!"
+    },
+    {
+      "date": null,
+      "place": "douglas-mansion",
+      "characters": [
+        "tom-sawyer",
+        "old-welshman"
+      ],
+      "text": "The treasure is counted: over twelve thousand dollars",
+      "weight": 2,
+      "quote": "The money was counted. The sum amounted to a little over twelve thousand dollars."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,327 @@
+{
+  "chapter": 6,
+  "title": "Tom meets Huck and Becky",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom fakes illness, loses a tooth, trades it to Huck Finn, then is punished at school by being seated beside Becky Thatcher.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Thomas Sawyer",
+        "Tom",
+        "the artist"
+      ],
+      "blurb": "Mischievous boy who wins Becky's attention at school",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, alarmed by Tom's fake dying",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "auntie",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, who pulls his loose tooth",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's kind cousin",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huckleberry",
+        "Hucky",
+        "juvenile pariah of the village",
+        "the romantic outcast"
+      ],
+      "blurb": "Free-roaming outcast boy, son of the town drunkard",
+      "onPage": true
+    },
+    {
+      "id": "schoolmaster",
+      "name": "The schoolmaster",
+      "aliases": [
+        "the master"
+      ],
+      "blurb": "Village schoolmaster who whips Tom",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "the girl",
+        "unknown idol"
+      ],
+      "blurb": "Judge Thatcher's daughter, warming to Tom's courtship",
+      "onPage": true
+    },
+    {
+      "id": "huck-pap",
+      "name": "Pap",
+      "aliases": [
+        "pap",
+        "the town drunkard"
+      ],
+      "blurb": "Huck's drunkard father",
+      "onPage": false
+    },
+    {
+      "id": "mother-hopkins",
+      "name": "Mother Hopkins",
+      "aliases": [],
+      "blurb": "Old woman said to be a witch",
+      "onPage": false
+    },
+    {
+      "id": "hoss-williams",
+      "name": "Hoss Williams",
+      "aliases": [
+        "old Hoss Williams"
+      ],
+      "blurb": "Wicked man recently buried in the graveyard",
+      "onPage": false
+    },
+    {
+      "id": "bob-tanner",
+      "name": "Bob Tanner",
+      "aliases": [],
+      "blurb": "Wartiest boy in town",
+      "onPage": false
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [],
+      "blurb": "Village boy who sold Huck a blue ticket",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "schoolmaster",
+      "place": "school-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Forbidden playmates; plan a midnight graveyard trip",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom woos Becky; she seems pleased",
+      "status": "changed"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "huck-pap",
+      "type": "family",
+      "note": "Huck is son of the town drunkard",
+      "status": "new"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "She sees through his fake illness",
+      "status": "ongoing"
+    },
+    {
+      "a": "sid",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Sid fooled by Tom's groaning",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "sid",
+        "aunt-polly",
+        "mary"
+      ],
+      "text": "Tom fakes a mortified toe to stay home from school",
+      "weight": 2,
+      "quote": "Oh, auntie, my sore toe’s mortified!"
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Aunt Polly pulls Tom's loose tooth with a thread",
+      "weight": 1,
+      "quote": "Then she seized the chunk of fire and suddenly thrust it almost into the boy’s face. The tooth hung dangling by the bedpost, now."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom meets Huckleberry Finn carrying a dead cat",
+      "weight": 3,
+      "quote": "Shortly Tom came upon the juvenile pariah of the village, Huckleberry Finn, son of the town drunkard."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "They plan a midnight graveyard trip to cure warts",
+      "weight": 3,
+      "quote": "To-night. I reckon they’ll come after old Hoss Williams to-night."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom trades his pulled tooth for Huck's tick",
+      "weight": 1,
+      "quote": "Well, all right,” said Huckleberry, “it’s a trade."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "schoolmaster"
+      ],
+      "text": "Tom confesses talking with Huck; whipped and seated with girls",
+      "weight": 2,
+      "quote": "Now, sir, go and sit with the girls! And let this be a warning to you."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom woos the girl, learns she is Becky Thatcher",
+      "weight": 3,
+      "quote": "Becky Thatcher. What’s yours? Oh, I know. It’s Thomas Sawyer."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "schoolmaster"
+      ],
+      "text": "Master hauls Tom back; he botches lessons, loses spelling medal",
+      "weight": 1,
+      "quote": "till he brought up at the foot and yielded up the pewter medal which he had worn with ostentation for months."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

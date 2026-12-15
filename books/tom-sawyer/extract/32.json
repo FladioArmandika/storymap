@@ -1,0 +1,361 @@
+{
+  "chapter": 32,
+  "title": "Tom and Becky are found",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom and Becky escape the cave through a hole by the river; weeks later Tom learns the Judge sealed the cave.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "boy"
+      ],
+      "blurb": "Found the cave's way out; learns Injun Joe is sealed in",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "the saved ones"
+      ],
+      "blurb": "Tom's sweetheart, rescued from the cave, slow to recover",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, grief-whitened, now overjoyed",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [],
+      "blurb": "Becky's mother, delirious with grief until Becky returns",
+      "onPage": true
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [
+        "the Judge"
+      ],
+      "blurb": "Becky's father; had the cave door sealed with iron",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Recovering from fever under the widow's watch",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "The Widow Douglas"
+      ],
+      "blurb": "Nurses Huck and keeps visitors calm",
+      "onPage": true
+    },
+    {
+      "id": "injun-joes-comrade",
+      "name": "Injun Joe's comrade",
+      "aliases": [
+        "the ragged man"
+      ],
+      "blurb": "Found drowned near the ferry-landing",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [],
+      "blurb": "Fugitive murderer, now locked inside the sealed cave",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "cave-exit-hole",
+      "name": "Hole from the cave onto the river",
+      "lat": 39.63,
+      "lon": -91.28,
+      "kind": "landmark"
+    },
+    {
+      "id": "judge-thatcher-house",
+      "name": "Judge Thatcher's house",
+      "lat": 39.7093,
+      "lon": -91.3598,
+      "kind": "building"
+    },
+    {
+      "id": "mcdougals-cave",
+      "name": "McDougal's cave",
+      "lat": 39.688,
+      "lon": -91.3378,
+      "kind": "landmark"
+    },
+    {
+      "id": "welshmans-house",
+      "name": "The old Welshman's house",
+      "lat": 39.716,
+      "lon": -91.357,
+      "kind": "building"
+    },
+    {
+      "id": "ferry-landing",
+      "name": "Village ferry landing",
+      "lat": 39.7085,
+      "lon": -91.354,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "aunt-polly",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-thatcher",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cave-exit-hole",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "new-girl",
+      "place": "cave-exit-hole",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "new-girl",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "injun-joes-comrade",
+      "place": "ferry-landing",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "widow-douglas",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "judge-thatcher-house",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "injun-joe",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom saved Becky from the cave",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Tom visits sick Huck daily",
+      "status": "ongoing"
+    },
+    {
+      "a": "widow-douglas",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Widow nurses Huck, guards his rest",
+      "status": "ongoing"
+    },
+    {
+      "a": "new-girl",
+      "b": "mrs-thatcher",
+      "type": "family",
+      "note": "Mother and daughter reunited",
+      "status": "ongoing"
+    },
+    {
+      "a": "new-girl",
+      "b": "judge-thatcher",
+      "type": "family",
+      "note": "Father and daughter",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "mrs-thatcher",
+        "aunt-polly"
+      ],
+      "text": "Village mourns; most searchers give up; Mrs. Thatcher delirious",
+      "weight": 1,
+      "quote": "The majority of the searchers had given up the quest and gone back to their daily avocations, saying that it was plain the children could never be found."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Midnight bells ring: the lost children are found and paraded home",
+      "weight": 3,
+      "quote": "Away in the middle of the night a wild peal burst from the village bells, and in a moment the streets were swarming with frantic half-clad people, who shouted, “Turn out! turn out! they’re found! they’re found!"
+    },
+    {
+      "date": null,
+      "place": "cave-exit-hole",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom found daylight through a hole and led Becky out",
+      "weight": 3,
+      "quote": "dropped the line and groped toward it, pushed his head and shoulders through a small hole, and saw the broad Mississippi rolling by!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "judge-thatcher"
+      ],
+      "text": "Judge Thatcher's search party is tracked down and told the news",
+      "weight": 1,
+      "quote": "Before day-dawn, Judge Thatcher and the handful of searchers with him were tracked out, in the cave, by the twine clews they had strung behind them, and informed of the great news."
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "widow-douglas"
+      ],
+      "text": "Tom visits recovering Huck under the widow's watch",
+      "weight": 1,
+      "quote": "He was admitted daily after that, but was warned to keep still about his adventure and introduce no exciting topic. The Widow Douglas stayed by to see that he obeyed."
+    },
+    {
+      "date": null,
+      "place": "ferry-landing",
+      "characters": [
+        "injun-joes-comrade"
+      ],
+      "text": "The ragged man's body is found drowned near the ferry-landing",
+      "weight": 2,
+      "quote": "also that the “ragged man’s” body had eventually been found in the river near the ferry-landing; he had been drowned while trying to escape, perhaps."
+    },
+    {
+      "date": null,
+      "place": "judge-thatcher-house",
+      "characters": [
+        "tom-sawyer",
+        "judge-thatcher",
+        "injun-joe"
+      ],
+      "text": "Judge says cave door is sealed; Tom cries Injun Joe's inside",
+      "weight": 3,
+      "quote": "Because I had its big door sheathed with boiler iron two weeks ago, and triple-locked—and I’ve got the keys."
+    }
+  ],
+  "states": [
+    {
+      "character": "tom-sawyer",
+      "state": "alive",
+      "note": "Rescued from the cave, recovered"
+    },
+    {
+      "character": "new-girl",
+      "state": "alive",
+      "note": "Rescued from the cave, slowly recovering"
+    },
+    {
+      "character": "huckleberry-finn",
+      "state": "alive",
+      "note": "Recovered from fever"
+    },
+    {
+      "character": "injun-joes-comrade",
+      "state": "dead",
+      "note": "Drowned in the river"
+    },
+    {
+      "character": "injun-joe",
+      "state": "captive",
+      "note": "Sealed in the cave behind iron door"
+    }
+  ],
+  "reveals": []
+}

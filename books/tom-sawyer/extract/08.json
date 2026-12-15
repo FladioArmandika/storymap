@@ -1,0 +1,171 @@
+{
+  "chapter": 8,
+  "title": "Tom plans to be a pirate",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Heartbroken, Tom broods in the woods on Cardiff Hill, resolves to become a pirate, then plays Robin Hood with Joe Harper.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Robin Hood",
+        "Tom",
+        "Tom Sawyer the Pirate",
+        "the Black Avenger of the Spanish Main"
+      ],
+      "blurb": "Heartbroken boy who resolves to run away and become a pirate",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Guy of Guisborne",
+        "Joe"
+      ],
+      "blurb": "Tom's bosom friend, his partner in Robin Hood games",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "she",
+        "this girl"
+      ],
+      "blurb": "Judge Thatcher's daughter, whose rejection sends Tom brooding",
+      "onPage": false
+    },
+    {
+      "id": "jimmy-hodges",
+      "name": "Jimmy Hodges",
+      "aliases": [],
+      "blurb": "Recently dead boy whom Tom half envies",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    },
+    {
+      "id": "douglas-mansion",
+      "name": "Douglas mansion on Cardiff Hill",
+      "lat": 39.7195,
+      "lon": -91.3575,
+      "kind": "building"
+    },
+    {
+      "id": "cardiff-hill-woods",
+      "name": "Woods beyond Cardiff Hill",
+      "lat": 39.723,
+      "lon": -91.36,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "douglas-mansion",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "joe-harper",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Play Robin Hood together in the woods",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom sulks, wants her sorry for spurning him",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "cardiff-hill-woods",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom flees to the woods and broods over Becky's rejection",
+      "weight": 2,
+      "quote": "She would be sorry some day—maybe when it was too late. Ah, if he could only die temporarily!"
+    },
+    {
+      "date": null,
+      "place": "cardiff-hill-woods",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom resolves to run away and become a pirate",
+      "weight": 3,
+      "quote": "Yes, it was settled; his career was determined. He would run away from home and enter upon it. He would start the very next morning."
+    },
+    {
+      "date": null,
+      "place": "cardiff-hill-woods",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom's buried-marble charm fails; he blames a witch",
+      "weight": 1,
+      "quote": "He puzzled over the matter some time, and finally decided that some witch had interfered and broken the charm."
+    },
+    {
+      "date": null,
+      "place": "cardiff-hill-woods",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom and Joe play Robin Hood with lath swords",
+      "weight": 2,
+      "quote": "I, indeed! I am Robin Hood, as thy caitiff carcase soon shall know."
+    },
+    {
+      "date": null,
+      "place": "cardiff-hill-woods",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "The boys lament that outlaws no longer exist",
+      "weight": 1,
+      "quote": "They said they would rather be outlaws a year in Sherwood Forest than President of the United States forever."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

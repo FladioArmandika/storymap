@@ -1,0 +1,305 @@
+{
+  "chapter": 23,
+  "title": "Tom testifies at Muff Potter's trial",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Guilt-ridden Tom and Huck comfort jailed Potter; at the trial Tom testifies, exposing Injun Joe, who leaps through a window and escapes.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Thomas Sawyer",
+        "Tom",
+        "the boy"
+      ],
+      "blurb": "Boy who testifies at Potter's trial, naming Injun Joe",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Tom's friend, sworn to silence about the murder",
+      "onPage": true
+    },
+    {
+      "id": "muff-potter",
+      "name": "Muff Potter",
+      "aliases": [
+        "Potter",
+        "old Muff",
+        "the prisoner"
+      ],
+      "blurb": "Jailed drunkard on trial for the doctor's murder",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "that halfbreed devil",
+        "the halfbreed"
+      ],
+      "blurb": "True murderer, flees the courtroom when Tom testifies",
+      "onPage": true
+    },
+    {
+      "id": "sheriff",
+      "name": "The Sheriff",
+      "aliases": [],
+      "blurb": "Village sheriff who opens the court",
+      "onPage": true
+    },
+    {
+      "id": "potters-lawyer",
+      "name": "Potter's lawyer",
+      "aliases": [
+        "Counsel for Potter",
+        "counsel for the defence",
+        "his own counsel"
+      ],
+      "blurb": "Defence attorney who surprises the court by calling Tom",
+      "onPage": true
+    },
+    {
+      "id": "doctor-robinson",
+      "name": "Doctor Robinson",
+      "aliases": [
+        "the doctor"
+      ],
+      "blurb": "Murdered doctor whose killing is on trial",
+      "onPage": false
+    },
+    {
+      "id": "hoss-williams",
+      "name": "Hoss Williams",
+      "aliases": [
+        "Horse Williams"
+      ],
+      "blurb": "Dead man near whose grave the murder happened",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "village-jail",
+      "name": "Village jail",
+      "lat": 39.7045,
+      "lon": -91.362,
+      "kind": "building"
+    },
+    {
+      "id": "courthouse",
+      "name": "Village courthouse",
+      "lat": 39.7092,
+      "lon": -91.3582,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "village-jail",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "village-jail",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "muff-potter",
+      "place": "village-jail",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "courthouse",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "muff-potter",
+      "place": "courthouse",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "injun-joe",
+      "place": "courthouse",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "sheriff",
+      "place": "courthouse",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "potters-lawyer",
+      "place": "courthouse",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Swear their oath of silence again",
+      "status": "ongoing"
+    },
+    {
+      "a": "muff-potter",
+      "b": "tom-sawyer",
+      "type": "friend",
+      "note": "Potter thanks Tom for gifts and loyalty",
+      "status": "ongoing"
+    },
+    {
+      "a": "muff-potter",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Potter once shared fish with Huck",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "injun-joe",
+      "type": "enemy",
+      "note": "Tom's testimony exposes Joe as murderer",
+      "status": "new"
+    },
+    {
+      "a": "potters-lawyer",
+      "b": "muff-potter",
+      "type": "ally",
+      "note": "Defends Potter, springs surprise witness",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "potters-lawyer",
+      "type": "ally",
+      "note": "Tom secretly became the defence's witness",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom and Huck renew their oath of silence about the murder",
+      "weight": 2,
+      "quote": "So they swore again with dread solemnities."
+    },
+    {
+      "date": null,
+      "place": "village-jail",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn",
+        "muff-potter"
+      ],
+      "text": "The boys bring Potter tobacco; his gratitude stings their consciences",
+      "weight": 2,
+      "quote": "The boys did as they had often done before—went to the cell grating and gave Potter some tobacco and matches."
+    },
+    {
+      "date": null,
+      "place": "courthouse",
+      "characters": [
+        "muff-potter",
+        "potters-lawyer"
+      ],
+      "text": "Prosecution witnesses go unchallenged by Potter's lawyer",
+      "weight": 2,
+      "quote": "Every detail of the damaging circumstances that occurred in the graveyard upon that morning which all present remembered so well was brought out by credible witnesses, but none of them were cross-examined by Potter’s lawyer."
+    },
+    {
+      "date": null,
+      "place": "courthouse",
+      "characters": [
+        "potters-lawyer",
+        "tom-sawyer"
+      ],
+      "text": "Defence drops the drunkenness plea and calls Tom Sawyer",
+      "weight": 3,
+      "quote": "We have changed our mind. We shall not offer that plea.” [Then to the clerk:] “Call Thomas Sawyer!"
+    },
+    {
+      "date": null,
+      "place": "courthouse",
+      "characters": [
+        "tom-sawyer",
+        "injun-joe"
+      ],
+      "text": "Tom testifies to what he saw in the graveyard",
+      "weight": 3,
+      "quote": "—and as the doctor fetched the board around and Muff Potter fell, Injun Joe jumped with the knife and—"
+    },
+    {
+      "date": null,
+      "place": "courthouse",
+      "characters": [
+        "injun-joe"
+      ],
+      "text": "Injun Joe leaps through a window and escapes",
+      "weight": 3,
+      "quote": "Crash! Quick as lightning the halfbreed sprang for a window, tore his way through all opposers, and was gone!"
+    }
+  ],
+  "states": [
+    {
+      "character": "injun-joe",
+      "state": "missing",
+      "note": "Fled the courtroom through a window"
+    }
+  ],
+  "reveals": []
+}

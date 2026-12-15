@@ -1,0 +1,193 @@
+{
+  "chapter": 27,
+  "title": "Tom and Huck hunt for No. 2",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom confirms the treasure wasn't a dream, finds a mysterious locked No. 2 in a tavern, and Huck agrees to shadow Injun Joe.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Boy determined to track Injun Joe's treasure to No. 2",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Tom's partner, reluctantly agrees to shadow Injun Joe",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "that patch-eyed Spanish devil",
+        "the Spanish devil"
+      ],
+      "blurb": "Disguised murderer who hid the gold in 'Number Two'",
+      "onPage": false
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "auntie"
+      ],
+      "blurb": "Tom's aunt, whose door keys Tom plans to take",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "flatboat",
+      "name": "Flatboat at the river-bank",
+      "lat": 39.7088,
+      "lon": -91.3548,
+      "kind": "landmark"
+    },
+    {
+      "id": "temperance-tavern",
+      "name": "The less ostentatious tavern",
+      "lat": 39.7093,
+      "lon": -91.3568,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "flatboat",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "flatboat",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "temperance-tavern",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "flatboat",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Partners tracking the treasure to No. 2",
+      "status": "ongoing"
+    },
+    {
+      "a": "injun-joe",
+      "b": "tom-sawyer",
+      "type": "prey",
+      "note": "Boys plan to track Joe to the money",
+      "status": "changed"
+    },
+    {
+      "a": "injun-joe",
+      "b": "huckleberry-finn",
+      "type": "enemy",
+      "note": "Huck dreams of Joe and fears him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom wakes doubting the treasure adventure was real",
+      "weight": 1,
+      "quote": "Then it occurred to him that the great adventure itself must be a dream!"
+    },
+    {
+      "date": null,
+      "place": "flatboat",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Huck confirms the adventure was real and laments the lost money",
+      "weight": 2,
+      "quote": "Tom, if we’d ’a’ left the blame tools at the dead tree, we’d ’a’ got the money. Oh, ain’t it awful!"
+    },
+    {
+      "date": null,
+      "place": "flatboat",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The boys guess 'Number Two' is a tavern room",
+      "weight": 2,
+      "quote": "Well, that’s so. Lemme think a minute. Here—it’s the number of a room—in a tavern, you know!"
+    },
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom finds a locked, mysterious No. 2 in the lesser tavern",
+      "weight": 3,
+      "quote": "In the less ostentatious house, No. 2 was a mystery. The tavern-keeper’s young son said it was kept locked all the time, and he never saw anybody go into it or come out of it except at night"
+    },
+    {
+      "date": null,
+      "place": "flatboat",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom plans to try stolen keys on No. 2's back door",
+      "weight": 2,
+      "quote": "Now you get hold of all the doorkeys you can find, and I’ll nip all of auntie’s, and the first dark night we’ll go there and try ’em."
+    },
+    {
+      "date": null,
+      "place": "flatboat",
+      "characters": [
+        "huckleberry-finn",
+        "tom-sawyer"
+      ],
+      "text": "Huck vows to follow Injun Joe if he appears",
+      "weight": 2,
+      "quote": "It’s so, Tom, it’s so. I’ll foller him; I will, by jingoes!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

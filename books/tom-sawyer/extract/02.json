@@ -1,0 +1,234 @@
+{
+  "chapter": 2,
+  "title": "Tom whitewashes the fence",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Made to whitewash the fence on Saturday, Tom tricks the village boys into paying him to do the work for him.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Mars Tom",
+        "Tom",
+        "the retired artist"
+      ],
+      "blurb": "Mischievous village boy who turns a chore into profit",
+      "onPage": true
+    },
+    {
+      "id": "jim",
+      "name": "Jim",
+      "aliases": [
+        "the small colored boy"
+      ],
+      "blurb": "Small Black boy who fetches water for Aunt Polly",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "Ole missis",
+        "aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's soft-hearted aunt, his dead mother's sister",
+      "onPage": true
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [
+        "Ben",
+        "the Big Missouri"
+      ],
+      "blurb": "Village boy tricked into whitewashing for an apple",
+      "onPage": true
+    },
+    {
+      "id": "billy-fisher",
+      "name": "Billy Fisher",
+      "aliases": [],
+      "blurb": "Village boy who trades a kite to whitewash",
+      "onPage": true
+    },
+    {
+      "id": "johnny-miller",
+      "name": "Johnny Miller",
+      "aliases": [],
+      "blurb": "Village boy who trades a dead rat to whitewash",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [
+        "Siddy",
+        "Sidney"
+      ],
+      "blurb": "Tom's quiet, well-behaved half-brother who tattles on him",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "town-pump",
+      "name": "Town pump",
+      "lat": 39.7106,
+      "lon": -91.3571,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jim",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jim",
+      "place": "town-pump",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "ben-rogers",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "billy-fisher",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "johnny-miller",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She sets him to whitewash the fence",
+      "status": "ongoing"
+    },
+    {
+      "a": "jim",
+      "b": "aunt-polly",
+      "type": "servant",
+      "note": "Jim does chores under her orders",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "jim",
+      "type": "friend",
+      "note": "Tom tries to bribe Jim into swapping chores",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "ben-rogers",
+      "type": "friend",
+      "note": "Ben mocks Tom, then pays to whitewash",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom despairs at the long fence he must whitewash",
+      "weight": 2,
+      "quote": "Thirty yards of board fence nine feet high. Life to him seemed hollow, and existence but a burden."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "jim",
+        "aunt-polly"
+      ],
+      "text": "Tom bribes Jim, and Aunt Polly drives Jim off with a slipper",
+      "weight": 2,
+      "quote": "In another moment he was flying down the street with his pail and a tingling rear, Tom was whitewashing with vigor, and Aunt Polly was retiring from the field with a slipper in her hand and triumph in her eye."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom has an inspiration about how to get out of the work",
+      "weight": 2,
+      "quote": "At this dark and hopeless moment an inspiration burst upon him! Nothing less than a great, magnificent inspiration."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "ben-rogers"
+      ],
+      "text": "Tom acts as if whitewashing is a treat; Ben pays his apple to try",
+      "weight": 3,
+      "quote": "Tom gave up the brush with reluctance in his face, but alacrity in his heart."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "billy-fisher",
+        "johnny-miller"
+      ],
+      "text": "Boy after boy pays Tom in treasures for a turn",
+      "weight": 2,
+      "quote": "There was no lack of material; boys happened along every little while; they came to jeer, but remained to whitewash."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "The fence gets three coats and Tom ends up rich in loot",
+      "weight": 2,
+      "quote": "He had had a nice, good, idle time all the while—plenty of company—and the fence had three coats of whitewash on it!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

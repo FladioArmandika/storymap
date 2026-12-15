@@ -1,0 +1,217 @@
+{
+  "chapter": 24,
+  "title": "Tom's splendid days and fearful nights",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom is a hero and Potter is embraced, but Tom and Huck dread the fugitive Injun Joe, whom a St. Louis detective fails to find.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the boy"
+      ],
+      "blurb": "Village hero after the trial, haunted by fear of Injun Joe",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Poor Huck",
+        "the poor fellow"
+      ],
+      "blurb": "Tom's friend, terrified his part in the story will leak out",
+      "onPage": true
+    },
+    {
+      "id": "muff-potter",
+      "name": "Muff Potter",
+      "aliases": [
+        "Potter"
+      ],
+      "blurb": "Freed drunkard, now fondled by the town, grateful to Tom",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "that man"
+      ],
+      "blurb": "Fugitive murderer, still uncaught despite rewards",
+      "onPage": false
+    },
+    {
+      "id": "potters-lawyer",
+      "name": "Potter's lawyer",
+      "aliases": [
+        "the attorney",
+        "the lawyer"
+      ],
+      "blurb": "Lawyer Tom confided in; promised Huck secrecy",
+      "onPage": false
+    },
+    {
+      "id": "st-louis-detective",
+      "name": "The detective",
+      "aliases": [
+        "a detective"
+      ],
+      "blurb": "St. Louis detective who only 'found a clew'",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "st-louis",
+      "name": "St. Louis",
+      "lat": 38.627,
+      "lon": -90.1994,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "muff-potter",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "st-louis-detective",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "st-louis-detective",
+      "place": "st-louis",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "injun-joe",
+      "type": "enemy",
+      "note": "Tom dreads revenge from the man he exposed",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "muff-potter",
+      "type": "friend",
+      "note": "Potter is daily grateful to Tom",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Huck shaken that Tom broke their oath",
+      "status": "changed"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "potters-lawyer",
+      "type": "ally",
+      "note": "Lawyer promised Huck secrecy",
+      "status": "new"
+    },
+    {
+      "a": "st-louis-detective",
+      "b": "injun-joe",
+      "type": "prey",
+      "note": "Detective hunts the fugitive without success",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom is hailed a hero; the village paper praises him",
+      "weight": 2,
+      "quote": "Tom was a glittering hero once more—the pet of the old, the envy of the young. His name even went into immortal print, for the village paper magnified him."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "muff-potter"
+      ],
+      "text": "The fickle town embraces freed Muff Potter",
+      "weight": 2,
+      "quote": "As usual, the fickle, unreasoning world took Muff Potter to its bosom and fondled him as lavishly as it had abused him before."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "injun-joe"
+      ],
+      "text": "Tom's nights are haunted by dreams of Injun Joe",
+      "weight": 2,
+      "quote": "Tom’s days were days of splendor and exultation to him, but his nights were seasons of horror. Injun Joe infested all his dreams, and always with doom in his eye."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "huckleberry-finn",
+        "tom-sawyer",
+        "potters-lawyer"
+      ],
+      "text": "Huck fears exposure since Tom told the lawyer everything",
+      "weight": 2,
+      "quote": "The poor fellow had got the attorney to promise secrecy, but what of that?"
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "st-louis-detective",
+        "injun-joe"
+      ],
+      "text": "Rewards and a St. Louis detective fail to find Injun Joe",
+      "weight": 2,
+      "quote": "Rewards had been offered, the country had been scoured, but no Injun Joe was found."
+    }
+  ],
+  "states": [
+    {
+      "character": "muff-potter",
+      "state": "alive",
+      "note": "Freed and embraced by the town"
+    }
+  ],
+  "reveals": []
+}

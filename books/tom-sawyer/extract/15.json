@@ -1,0 +1,319 @@
+{
+  "chapter": 15,
+  "title": "Tom's secret visit home",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom secretly returns home, hides under the bed and hears his family mourn him, kisses Aunt Polly, and returns to the island.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the boy"
+      ],
+      "blurb": "Runaway pirate who secretly spies on his grieving family",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "his aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, grieving him as drowned",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, scolded for criticizing dead Tom",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, crying for him",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "Joe Harper's mother"
+      ],
+      "blurb": "Joe's mother, regretting whipping him over sour cream",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Pirate who trusts Tom will return",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck"
+      ],
+      "blurb": "Pirate eyeing Tom's left-behind things",
+      "onPage": true
+    },
+    {
+      "id": "peter",
+      "name": "Peter",
+      "aliases": [
+        "the cat"
+      ],
+      "blurb": "Aunt Polly's cat, dosed with Pain-killer",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "island-sandbar",
+      "name": "White sandbar at Jackson's Island",
+      "lat": 39.672,
+      "lon": -91.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "illinois-shore",
+      "name": "Illinois shore woods",
+      "lat": 39.705,
+      "lon": -91.335,
+      "kind": "region"
+    },
+    {
+      "id": "steam-ferry-boat",
+      "name": "The steam ferry-boat",
+      "lat": 39.708,
+      "lon": -91.345,
+      "kind": "ship"
+    },
+    {
+      "id": "ferry-landing",
+      "name": "Village ferry landing",
+      "lat": 39.7085,
+      "lon": -91.354,
+      "kind": "landmark"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "jacksons-island",
+      "name": "Jackson's Island",
+      "lat": 39.665,
+      "lon": -91.33,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "island-sandbar",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "illinois-shore",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "steam-ferry-boat",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "ferry-landing",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "joe-harpers-mother",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "ferry-landing",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "illinois-shore",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "joe-harper",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She mourns him; he kisses her secretly",
+      "status": "ongoing"
+    },
+    {
+      "a": "joe-harper",
+      "b": "joe-harpers-mother",
+      "type": "family",
+      "note": "She regrets whipping him",
+      "status": "ongoing"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "joe-harpers-mother",
+      "type": "friend",
+      "note": "Bereaved women console each other",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Joe insists Tom is true-blue",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "sid",
+      "type": "family",
+      "note": "Sid hints at Tom's faults",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "steam-ferry-boat",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom swims to Illinois shore and stows away in the ferry's skiff",
+      "weight": 2,
+      "quote": "He crept down the bank, watching with all his eyes, slipped into the water, swam three or four strokes and climbed into the skiff that did “yawl” duty at the boat’s stern."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "aunt-polly",
+        "sid",
+        "mary",
+        "joe-harpers-mother"
+      ],
+      "text": "Tom hides under the bed as family and Mrs. Harper mourn",
+      "weight": 3,
+      "quote": "Tom disappeared under the bed just in time. He lay and “breathed” himself for a time, and then crept to where he could almost touch his aunt’s foot."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "aunt-polly"
+      ],
+      "text": "Tom learns funerals will be preached Sunday if bodies aren't found",
+      "weight": 3,
+      "quote": "If the bodies continued missing until Sunday, all hope would be given over, and the funerals would be preached on that morning. Tom shuddered."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "aunt-polly"
+      ],
+      "text": "Tom keeps his bark note, kisses sleeping Aunt Polly, and leaves",
+      "weight": 2,
+      "quote": "His face lighted with a happy solution of his thought; he put the bark hastily in his pocket. Then he bent over and kissed the faded lips, and straightway made his stealthy exit, latching the door behind him."
+    },
+    {
+      "date": null,
+      "place": "illinois-shore",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom rows the ferry skiff back across the river",
+      "weight": 1,
+      "quote": "He untied the skiff at the stern, slipped into it, and was soon rowing cautiously upstream."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Tom returns to camp dramatically and boasts of his adventures",
+      "weight": 2,
+      "quote": "Which he is!” exclaimed Tom, with fine dramatic effect, stepping grandly into camp."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

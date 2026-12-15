@@ -1,0 +1,446 @@
+{
+  "chapter": 30,
+  "title": "Huck's secret and the missing children",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Huck tells the Welshman the Spaniard is Injun Joe; Tom and Becky are found missing in the cave, and Huck falls feverishly ill.",
+  "characters": [
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck Finn",
+        "Poor Huck",
+        "lad",
+        "poor wreck",
+        "the vagabond boy"
+      ],
+      "blurb": "Secret saviour of the widow, now sick with fever",
+      "onPage": true
+    },
+    {
+      "id": "old-welshman",
+      "name": "The old Welshman",
+      "aliases": [
+        "the Welshman",
+        "the old man"
+      ],
+      "blurb": "Shot at the villains; keeps Huck's secret, searches the cave",
+      "onPage": true
+    },
+    {
+      "id": "welshmans-sons",
+      "name": "The Welshman's sons",
+      "aliases": [
+        "brace of tall sons",
+        "the boys",
+        "the young men"
+      ],
+      "blurb": "Sons who fired on the villains, then join the sheriff",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "the Spaniard",
+        "the deaf and dumb Spaniard"
+      ],
+      "blurb": "Fugitive murderer behind the foiled attack on the widow",
+      "onPage": true
+    },
+    {
+      "id": "injun-joes-comrade",
+      "name": "Injun Joe's comrade",
+      "aliases": [
+        "rusty, ragged-looking devil",
+        "the ragged one"
+      ],
+      "blurb": "Injun Joe's ragged partner, escaped into the woods",
+      "onPage": true
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "madam",
+        "the widow"
+      ],
+      "blurb": "Grateful widow who nurses feverish Huck",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [
+        "Judge Thatcher's wife"
+      ],
+      "blurb": "Becky's mother, crazed with grief over her lost child",
+      "onPage": true
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [],
+      "blurb": "Joe's mother, reveals Becky never stayed with her",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, distraught that Tom is missing",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Tom's friend, can't recall when he last saw Tom",
+      "onPage": true
+    },
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "my Tom"
+      ],
+      "blurb": "Boy lost in McDougal's cave with Becky",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "my Becky"
+      ],
+      "blurb": "Tom's sweetheart, lost with him in the cave",
+      "onPage": true
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [],
+      "blurb": "Becky's father, searching the cave",
+      "onPage": true
+    },
+    {
+      "id": "sheriff",
+      "name": "The Sheriff",
+      "aliases": [
+        "the sheriff"
+      ],
+      "blurb": "Leads a gang to beat the woods for the villains",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "welshmans-house",
+      "name": "The old Welshman's house",
+      "lat": 39.716,
+      "lon": -91.357,
+      "kind": "building"
+    },
+    {
+      "id": "church",
+      "name": "Church and Sunday-school",
+      "lat": 39.7098,
+      "lon": -91.359,
+      "kind": "building"
+    },
+    {
+      "id": "mcdougals-cave",
+      "name": "McDougal's cave",
+      "lat": 39.688,
+      "lon": -91.3378,
+      "kind": "landmark"
+    },
+    {
+      "id": "temperance-tavern",
+      "name": "The less ostentatious tavern",
+      "lat": 39.7093,
+      "lon": -91.3568,
+      "kind": "building"
+    },
+    {
+      "id": "sumach-path",
+      "name": "Sumach path by the widow's stile",
+      "lat": 39.7192,
+      "lon": -91.3578,
+      "kind": "landmark"
+    },
+    {
+      "id": "cardiff-hill-woods",
+      "name": "Woods beyond Cardiff Hill",
+      "lat": 39.723,
+      "lon": -91.36,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "huckleberry-finn",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "old-welshman",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "welshmans-sons",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "injun-joe",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "injun-joes-comrade",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "widow-douglas",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mrs-thatcher",
+      "place": "church",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "joe-harpers-mother",
+      "place": "church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "aunt-polly",
+      "place": "church",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "joe-harper",
+      "place": "church",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "new-girl",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "old-welshman",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "old-welshman",
+      "place": "welshmans-house",
+      "date": null,
+      "order": 15
+    }
+  ],
+  "relationships": [
+    {
+      "a": "huckleberry-finn",
+      "b": "old-welshman",
+      "type": "ally",
+      "note": "Welshman shelters Huck and keeps his secret",
+      "status": "new"
+    },
+    {
+      "a": "widow-douglas",
+      "b": "huckleberry-finn",
+      "type": "ally",
+      "note": "Widow nurses feverish Huck",
+      "status": "new"
+    },
+    {
+      "a": "injun-joe",
+      "b": "old-welshman",
+      "type": "enemy",
+      "note": "Welshman fired on him at the stile",
+      "status": "new"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Polly grieves her missing nephew",
+      "status": "ongoing"
+    },
+    {
+      "a": "mrs-thatcher",
+      "b": "new-girl",
+      "type": "family",
+      "note": "Mother mourns lost Becky",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "friend",
+      "note": "Lost together in the cave",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "huckleberry-finn",
+        "old-welshman"
+      ],
+      "text": "Huck returns at dawn; Welshman says the villains escaped after a sneeze",
+      "weight": 2,
+      "quote": "It’s a name that can open this door night or day, lad!—and welcome!"
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "huckleberry-finn",
+        "old-welshman",
+        "injun-joe"
+      ],
+      "text": "Huck slips up and reveals the Spaniard is Injun Joe",
+      "weight": 3,
+      "quote": "Huck looked into the old man’s honest eyes a moment, then bent over and whispered in his ear: “’Tain’t a Spaniard—it’s Injun Joe!"
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "huckleberry-finn",
+        "old-welshman"
+      ],
+      "text": "Captured bundle proves to be burglar's tools, not the treasure",
+      "weight": 2,
+      "quote": "Of burglar’s tools. Why, what’s the matter with you?"
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "widow-douglas",
+        "old-welshman"
+      ],
+      "text": "Widow thanks the Welshman, who keeps the hero's name secret",
+      "weight": 1,
+      "quote": "There’s another that you’re more beholden to than you are to me and my boys, maybe, but he don’t allow me to tell his name."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "mrs-thatcher",
+        "joe-harpers-mother",
+        "aunt-polly",
+        "joe-harper"
+      ],
+      "text": "After church, mothers discover Tom and Becky never came home",
+      "weight": 3,
+      "quote": "One young man finally blurted out his fear that they were still in the cave! Mrs. Thatcher swooned away. Aunt Polly fell to crying and wringing her hands."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "judge-thatcher",
+        "old-welshman"
+      ],
+      "text": "Two hundred men search the cave for the lost children",
+      "weight": 2,
+      "quote": "before the horror was half an hour old, two hundred men were pouring down highroad and river toward the cave."
+    },
+    {
+      "date": null,
+      "place": "welshmans-house",
+      "characters": [
+        "huckleberry-finn",
+        "widow-douglas"
+      ],
+      "text": "Huck falls delirious with fever; the widow nurses him",
+      "weight": 2,
+      "quote": "He found Huck still in the bed that had been provided for him, and delirious with fever. The physicians were all at the cave, so the Widow Douglas came and took charge of the patient."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "mrs-thatcher",
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Searchers find 'BECKY & TOM' on the wall and Becky's ribbon",
+      "weight": 2,
+      "quote": "the names “BECKY & TOM” had been found traced upon the rocky wall with candle-smoke, and near at hand a grease-soiled bit of ribbon."
+    },
+    {
+      "date": null,
+      "place": "temperance-tavern",
+      "characters": [
+        "huckleberry-finn",
+        "widow-douglas"
+      ],
+      "text": "Tavern found keeping liquor; Huck thinks the treasure is gone forever",
+      "weight": 1,
+      "quote": "Liquor!—and the place has been shut up. Lie down, child—what a turn you did give me!"
+    }
+  ],
+  "states": [
+    {
+      "character": "tom-sawyer",
+      "state": "missing",
+      "note": "Lost in McDougal's cave for three days"
+    },
+    {
+      "character": "new-girl",
+      "state": "missing",
+      "note": "Lost in McDougal's cave with Tom"
+    },
+    {
+      "character": "huckleberry-finn",
+      "state": "injured",
+      "note": "Delirious with fever, very sick"
+    }
+  ],
+  "reveals": []
+}

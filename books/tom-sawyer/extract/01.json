@@ -1,0 +1,252 @@
+{
+  "chapter": 1,
+  "title": "Tom plays, fights, and hides",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom escapes Aunt Polly, skips school, is exposed by Sid, fights a well-dressed newcomer, and is caught sneaking home late.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Mischievous village boy raised by his aunt",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "aunt",
+        "the old lady"
+      ],
+      "blurb": "Tom's soft-hearted aunt, his dead mother's sister",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [
+        "Siddy",
+        "Sidney"
+      ],
+      "blurb": "Tom's quiet, well-behaved half-brother who tattles on him",
+      "onPage": true
+    },
+    {
+      "id": "jim",
+      "name": "Jim",
+      "aliases": [
+        "the small colored boy"
+      ],
+      "blurb": "Small Black boy who does chores at Aunt Polly's",
+      "onPage": true
+    },
+    {
+      "id": "new-boy",
+      "name": "The new boy",
+      "aliases": [
+        "the enemy",
+        "the stranger"
+      ],
+      "blurb": "Well-dressed newcomer to the village whom Tom fights",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "new-boys-house",
+      "name": "The new boy's house",
+      "lat": 39.71,
+      "lon": -91.36,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jim",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "new-boy",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "new-boy",
+      "place": "new-boys-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "new-boys-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "aunt-polly",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Aunt raising her dead sister's son",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "sid",
+      "type": "family",
+      "note": "Half-brothers",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "sid",
+      "type": "rival",
+      "note": "Sid tattles; Tom vows to lick him",
+      "status": "new"
+    },
+    {
+      "a": "aunt-polly",
+      "b": "sid",
+      "type": "family",
+      "note": "Sid lives with and obeys Aunt Polly",
+      "status": "new"
+    },
+    {
+      "a": "jim",
+      "b": "aunt-polly",
+      "type": "servant",
+      "note": "Does household chores",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-boy",
+      "type": "enemy",
+      "note": "Fought in the street; Tom vows revenge",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Polly catches Tom with jam; he tricks her and escapes over fence",
+      "weight": 2,
+      "quote": "The lad fled on the instant, scrambled up the high board-fence, and disappeared over it."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "jim"
+      ],
+      "text": "Tom plays hookey, then lets Jim do most of the chores",
+      "weight": 1,
+      "quote": "Tom did play hookey, and he had a very good time."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer",
+        "sid"
+      ],
+      "text": "Sid exposes Tom's resewn collar during Polly's questioning",
+      "weight": 2,
+      "quote": "Well, now, if I didn’t think you sewed his collar with white thread, but it’s black."
+    },
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "new-boy"
+      ],
+      "text": "Tom confronts a well-dressed stranger and beats him in a fight",
+      "weight": 3,
+      "quote": "In an instant both boys were rolling and tumbling in the dirt, gripped together like cats"
+    },
+    {
+      "date": null,
+      "place": "new-boys-house",
+      "characters": [
+        "tom-sawyer",
+        "new-boy"
+      ],
+      "text": "New boy hits Tom with a stone; Tom chases him home",
+      "weight": 2,
+      "quote": "Tom chased the traitor home, and thus found out where he lived."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "aunt-polly",
+        "tom-sawyer"
+      ],
+      "text": "Polly catches Tom sneaking in; resolves Saturday hard labor",
+      "weight": 2,
+      "quote": "when she saw the state his clothes were in her resolution to turn his Saturday holiday into captivity at hard labor became adamantine in its firmness."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

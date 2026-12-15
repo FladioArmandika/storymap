@@ -1,0 +1,417 @@
+{
+  "chapter": 18,
+  "title": "Tom's dream and Becky's revenge",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom passes off his secret visit as a prophetic dream, becomes a school hero, snubs Becky for Amy, and Alfred Temple inks his spelling-book.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Returned pirate, now a hero, jealous over Becky",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [
+        "auntie",
+        "the old lady"
+      ],
+      "blurb": "Tom's aunt, convinced his 'dream' was prophecy",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [],
+      "blurb": "Tom's cousin, defends his thoughtlessness",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's half-brother, suspects the dream is a lie",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Fellow pirate, a school hero with Tom",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [],
+      "blurb": "Fellow pirate who returned for the funeral",
+      "onPage": false
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [
+        "Sereny Harper",
+        "old Miss Harper"
+      ],
+      "blurb": "Joe's mother, a skeptic of dreams",
+      "onPage": false
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky"
+      ],
+      "blurb": "Tom's sweetheart, hurt and seeking revenge",
+      "onPage": true
+    },
+    {
+      "id": "amy-lawrence",
+      "name": "Amy Lawrence",
+      "aliases": [
+        "Amy"
+      ],
+      "blurb": "Tom's former sweetheart, now his flirtation partner",
+      "onPage": true
+    },
+    {
+      "id": "new-boy",
+      "name": "Alfred Temple",
+      "aliases": [
+        "Alfred",
+        "that Saint Louis smarty",
+        "the new boy"
+      ],
+      "blurb": "St. Louis boy Tom fought; inks Tom's spelling-book",
+      "onPage": true
+    },
+    {
+      "id": "mary-austin",
+      "name": "Mary Austin",
+      "aliases": [],
+      "blurb": "Schoolgirl Becky invites to her picnic",
+      "onPage": true
+    },
+    {
+      "id": "grace-miller",
+      "name": "Grace Miller",
+      "aliases": [],
+      "blurb": "Schoolgirl invited to Becky's picnic",
+      "onPage": true
+    },
+    {
+      "id": "sally-rogers",
+      "name": "Sally Rogers",
+      "aliases": [],
+      "blurb": "Schoolgirl invited to Becky's picnic",
+      "onPage": true
+    },
+    {
+      "id": "susy-harper",
+      "name": "Susy Harper",
+      "aliases": [],
+      "blurb": "Schoolgirl, asks invitation for herself and Joe",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "missouri-shore-landing",
+      "name": "Missouri shore below the village",
+      "lat": 39.64,
+      "lon": -91.29,
+      "kind": "landmark"
+    },
+    {
+      "id": "church",
+      "name": "Church and Sunday-school",
+      "lat": 39.7098,
+      "lon": -91.359,
+      "kind": "building"
+    },
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "school-house",
+      "name": "School-house",
+      "lat": 39.711,
+      "lon": -91.361,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "missouri-shore-landing",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "joe-harper",
+      "place": "missouri-shore-landing",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "church",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "joe-harper",
+      "place": "church",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "school-house",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "joe-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "new-girl",
+      "place": "school-house",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "amy-lawrence",
+      "place": "school-house",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "new-boy",
+      "place": "school-house",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "mary-austin",
+      "place": "school-house",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "grace-miller",
+      "place": "school-house",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "sally-rogers",
+      "place": "school-house",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "susy-harper",
+      "place": "school-house",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "aunt-polly",
+      "type": "family",
+      "note": "She forgives him over his 'dream'",
+      "status": "ongoing"
+    },
+    {
+      "a": "sid",
+      "b": "tom-sawyer",
+      "type": "rival",
+      "note": "Sid doubts Tom's dream story",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Mutual spite and jealousy after the island",
+      "status": "changed"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "amy-lawrence",
+      "type": "suitor",
+      "note": "Tom flirts with Amy to wound Becky",
+      "status": "changed"
+    },
+    {
+      "a": "new-boy",
+      "b": "tom-sawyer",
+      "type": "enemy",
+      "note": "Alfred spoils Tom's spelling-book in spite",
+      "status": "changed"
+    },
+    {
+      "a": "new-girl",
+      "b": "new-boy",
+      "type": "friend",
+      "note": "Becky uses Alfred to spite Tom, then rejects him",
+      "status": "new"
+    },
+    {
+      "a": "new-girl",
+      "b": "mary-austin",
+      "type": "friend",
+      "note": "Invited to Becky's picnic",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "missouri-shore-landing",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Pirates crossed on a log and hid in the church gallery",
+      "weight": 2,
+      "quote": "They had paddled over to the Missouri shore on a log, at dusk on Saturday, landing five or six miles below the village"
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "aunt-polly",
+        "mary",
+        "sid"
+      ],
+      "text": "Tom passes off his secret visit as a prophetic dream",
+      "weight": 3,
+      "quote": "Tom! The sperrit was upon you! You was a prophesying—that’s what you was doing! Land alive, go on, Tom!"
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "sid"
+      ],
+      "text": "Sid privately doubts the dream",
+      "weight": 1,
+      "quote": "Pretty thin—as long a dream as that, without any mistakes in it!"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom and Joe become school heroes, smoking their pipes",
+      "weight": 2,
+      "quote": "And finally, when they got out their pipes and went serenely puffing around, the very summit of glory was reached."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "tom-sawyer",
+        "new-girl",
+        "amy-lawrence",
+        "mary-austin",
+        "grace-miller",
+        "sally-rogers",
+        "susy-harper"
+      ],
+      "text": "Tom flirts with Amy; Becky leaves him out of her picnic",
+      "weight": 2,
+      "quote": "Then Tom turned coolly away, still talking, and took Amy with him. Becky’s lips trembled and the tears came to her eyes"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-girl",
+        "new-boy",
+        "tom-sawyer"
+      ],
+      "text": "Becky makes Tom jealous by looking at pictures with Alfred Temple",
+      "weight": 3,
+      "quote": "She was sitting cosily on a little bench behind the schoolhouse looking at a picture-book with Alfred Temple—and so absorbed were they, and their heads so close together over the book"
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-boy",
+        "new-girl"
+      ],
+      "text": "Rejected by Becky, Alfred pours ink on Tom's spelling-book",
+      "weight": 3,
+      "quote": "He gratefully opened to the lesson for the afternoon and poured ink upon the page."
+    },
+    {
+      "date": null,
+      "place": "school-house",
+      "characters": [
+        "new-girl",
+        "tom-sawyer"
+      ],
+      "text": "Becky sees the act but resolves to let Tom be whipped",
+      "weight": 2,
+      "quote": "She resolved to let him get whipped on the damaged spelling-book’s account, and to hate him forever, into the bargain."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

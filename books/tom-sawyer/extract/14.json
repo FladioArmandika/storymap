@@ -1,0 +1,205 @@
+{
+  "chapter": 14,
+  "title": "The pirates learn they are drowned",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On Jackson's Island the pirates swim and explore; a cannon on the ferry tells them the town thinks they drowned. Tom then sneaks away at night.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom",
+        "the musing boy"
+      ],
+      "blurb": "Pirate leader who secretly leaves camp at night",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe",
+        "the waverer"
+      ],
+      "blurb": "Homesick pirate who hints at going home",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Finn the Red-Handed",
+        "Huck",
+        "Huckleberry"
+      ],
+      "blurb": "Outcast pirate, knows how searchers find drowned bodies",
+      "onPage": true
+    },
+    {
+      "id": "bill-turner",
+      "name": "Bill Turner",
+      "aliases": [],
+      "blurb": "Boy drowned last summer, searched for with cannon",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "jacksons-island",
+      "name": "Jackson's Island",
+      "lat": 39.665,
+      "lon": -91.33,
+      "kind": "landmark"
+    },
+    {
+      "id": "island-sandbar",
+      "name": "White sandbar at Jackson's Island",
+      "lat": 39.672,
+      "lon": -91.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "steam-ferry-boat",
+      "name": "The steam ferry-boat",
+      "lat": 39.695,
+      "lon": -91.35,
+      "kind": "ship"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "joe-harper",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "jacksons-island",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "island-sandbar",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "joe-harper",
+      "type": "friend",
+      "note": "Fellow pirates; Tom scorns Joe's homesickness",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Fellow pirates; Huck sides with Tom",
+      "status": "ongoing"
+    },
+    {
+      "a": "joe-harper",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Fellow pirates on the island",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer"
+      ],
+      "text": "Tom wakes at dawn and watches the island's wildlife",
+      "weight": 1,
+      "quote": "When Tom awoke in the morning, he wondered where he was."
+    },
+    {
+      "date": null,
+      "place": "island-sandbar",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "The boys swim and find their raft has drifted away",
+      "weight": 2,
+      "quote": "A vagrant current or a slight rise in the river had carried off their raft, but this only gratified them, since its going was something like burning the bridge between them and civilization."
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "They explore the island, then grow quietly homesick",
+      "weight": 1,
+      "quote": "They fell to thinking. A sort of undefined longing crept upon them."
+    },
+    {
+      "date": null,
+      "place": "steam-ferry-boat",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "The ferry-boat fires a cannon to find drowned bodies",
+      "weight": 2,
+      "quote": "I know now!” exclaimed Tom; “somebody’s drownded!"
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Tom realizes the town is searching for them",
+      "weight": 3,
+      "quote": "Boys, I know who’s drownded—it’s us!"
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper",
+        "huckleberry-finn"
+      ],
+      "text": "Joe hints at going home; Tom mocks him down",
+      "weight": 2,
+      "quote": "Tom withered him with derision!"
+    },
+    {
+      "date": null,
+      "place": "jacksons-island",
+      "characters": [
+        "tom-sawyer",
+        "joe-harper"
+      ],
+      "text": "Tom writes bark notes, leaves treasures in Joe's hat, slips away",
+      "weight": 3,
+      "quote": "Then he tiptoed his way cautiously among the trees till he felt that he was out of hearing, and straightway broke into a keen run in the direction of the sandbar."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,192 @@
+{
+  "chapter": 31,
+  "title": "Lost in the cave",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom and Becky wander deep into McDougal's cave, get lost, run out of candles and food, and Tom glimpses Injun Joe there.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Lost in the cave, trying to keep Becky alive",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "Becky Thatcher",
+      "aliases": [
+        "Becky",
+        "the girl"
+      ],
+      "blurb": "Tom's sweetheart, lost in the cave and growing weak",
+      "onPage": true
+    },
+    {
+      "id": "injun-joe",
+      "name": "Injun Joe",
+      "aliases": [
+        "Joe",
+        "the Spaniard"
+      ],
+      "blurb": "Fugitive murderer, glimpsed by Tom hiding in the cave",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [
+        "your mother"
+      ],
+      "blurb": "Becky's mother, who thinks Becky is at the Harpers'",
+      "onPage": false
+    },
+    {
+      "id": "joe-harpers-mother",
+      "name": "Mrs. Harper",
+      "aliases": [],
+      "blurb": "Joe's mother, where Becky was meant to stay",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "mcdougals-cave",
+      "name": "McDougal's cave",
+      "lat": 39.688,
+      "lon": -91.3378,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "new-girl",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "injun-joe",
+      "place": "mcdougals-cave",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom comforts and protects Becky while lost",
+      "status": "ongoing"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "injun-joe",
+      "type": "enemy",
+      "note": "Tom fears Joe will kill him for testifying",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom finds a hidden stairway and leads Becky deep into the cave",
+      "weight": 2,
+      "quote": "Tom squeezed his small body behind it in order to illuminate it for Becky’s gratification."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Bats attack and put out Becky's candle; they flee",
+      "weight": 1,
+      "quote": "a bat struck Becky’s light out with its wing while she was passing out of the cavern."
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Tom made no marks; they realize they are lost",
+      "weight": 3,
+      "quote": "Tom, Tom, we’re lost! we’re lost! We never can get out of this awful place!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "By a spring they share their wedding-cake; one candle left",
+      "weight": 2,
+      "quote": "Well, then, Becky, we must stay here, where there’s water to drink. That little piece is our last candle!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "The last candle burns out, leaving them in darkness",
+      "weight": 2,
+      "quote": "saw the feeble flame rise and fall, climb the thin column of smoke, linger at its top a moment, and then—the horror of utter darkness reigned!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Distant searchers' shouts approach, then fade beyond a pitfall",
+      "weight": 2,
+      "quote": "They listened; evidently the distant shoutings were growing more distant!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "injun-joe"
+      ],
+      "text": "Exploring with a kite-line, Tom sees Injun Joe, who runs off",
+      "weight": 3,
+      "quote": "Tom lifted up a glorious shout, and instantly that hand was followed by the body it belonged to—Injun Joe’s!"
+    },
+    {
+      "date": null,
+      "place": "mcdougals-cave",
+      "characters": [
+        "tom-sawyer",
+        "new-girl"
+      ],
+      "text": "Becky, too weak to move, waits as Tom explores alone",
+      "weight": 2,
+      "quote": "She told Tom to go with the kite-line and explore if he chose; but she implored him to come back every little while and speak to her"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

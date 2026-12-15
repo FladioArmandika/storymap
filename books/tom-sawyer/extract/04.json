@@ -1,0 +1,366 @@
+{
+  "chapter": 4,
+  "title": "Tom wins a Bible at Sunday-school",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom trades for Sunday-school tickets, claims a Bible before visiting Judge Thatcher, then is shamed when asked to name two disciples.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Thomas",
+        "Thomas Sawyer",
+        "Tom",
+        "the new hero"
+      ],
+      "blurb": "Mischievous boy who wins a Bible with traded tickets",
+      "onPage": true
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "aliases": [
+        "the girl"
+      ],
+      "blurb": "Tom's kind cousin who coaches and dresses him",
+      "onPage": true
+    },
+    {
+      "id": "sid",
+      "name": "Sid",
+      "aliases": [],
+      "blurb": "Tom's well-behaved half-brother, fond of Sunday-school",
+      "onPage": true
+    },
+    {
+      "id": "aunt-polly",
+      "name": "Aunt Polly",
+      "aliases": [],
+      "blurb": "Tom's aunt, who leads family worship",
+      "onPage": true
+    },
+    {
+      "id": "billy-fisher",
+      "name": "Billy Fisher",
+      "aliases": [
+        "Billy"
+      ],
+      "blurb": "Village boy who sells Tom a yellow ticket",
+      "onPage": true
+    },
+    {
+      "id": "mr-walters",
+      "name": "Mr. Walters",
+      "aliases": [
+        "Walters",
+        "the superintendent"
+      ],
+      "blurb": "Earnest Sunday-school superintendent eager to show off",
+      "onPage": true
+    },
+    {
+      "id": "lawyer-thatcher",
+      "name": "Lawyer Thatcher",
+      "aliases": [
+        "lawyer Thatcher"
+      ],
+      "blurb": "Village lawyer, brother of Judge Thatcher",
+      "onPage": true
+    },
+    {
+      "id": "judge-thatcher",
+      "name": "Judge Thatcher",
+      "aliases": [
+        "the Judge",
+        "the county judge",
+        "the great man"
+      ],
+      "blurb": "County judge from Constantinople, father of the new girl",
+      "onPage": true
+    },
+    {
+      "id": "mrs-thatcher",
+      "name": "Mrs. Thatcher",
+      "aliases": [
+        "a dignified lady",
+        "the lady"
+      ],
+      "blurb": "Judge Thatcher's wife",
+      "onPage": true
+    },
+    {
+      "id": "new-girl",
+      "name": "The new girl",
+      "aliases": [
+        "small newcomer",
+        "the child",
+        "this angel"
+      ],
+      "blurb": "Judge Thatcher's daughter, Tom's new love",
+      "onPage": true
+    },
+    {
+      "id": "amy-lawrence",
+      "name": "Amy Lawrence",
+      "aliases": [],
+      "blurb": "Tom's former sweetheart, heartbroken and jealous",
+      "onPage": true
+    },
+    {
+      "id": "jeff-thatcher",
+      "name": "Jeff Thatcher",
+      "aliases": [
+        "Jeff"
+      ],
+      "blurb": "Schoolboy who greets the judge to be envied",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "aunt-pollys-house",
+      "name": "Aunt Polly's house",
+      "lat": 39.7118,
+      "lon": -91.3577,
+      "kind": "building"
+    },
+    {
+      "id": "church",
+      "name": "Church and Sunday-school",
+      "lat": 39.7098,
+      "lon": -91.359,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "aunt-polly",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mary",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "sid",
+      "place": "aunt-pollys-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "church",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mary",
+      "place": "church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "sid",
+      "place": "church",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "billy-fisher",
+      "place": "church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "mr-walters",
+      "place": "church",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "amy-lawrence",
+      "place": "church",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jeff-thatcher",
+      "place": "church",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lawyer-thatcher",
+      "place": "church",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "judge-thatcher",
+      "place": "church",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "mrs-thatcher",
+      "place": "church",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "new-girl",
+      "place": "church",
+      "date": null,
+      "order": 15
+    }
+  ],
+  "relationships": [
+    {
+      "a": "judge-thatcher",
+      "b": "new-girl",
+      "type": "family",
+      "note": "Father and daughter",
+      "status": "new"
+    },
+    {
+      "a": "judge-thatcher",
+      "b": "mrs-thatcher",
+      "type": "married",
+      "note": "Judge and his wife",
+      "status": "new"
+    },
+    {
+      "a": "judge-thatcher",
+      "b": "lawyer-thatcher",
+      "type": "family",
+      "note": "Brothers",
+      "status": "new"
+    },
+    {
+      "a": "tom-sawyer",
+      "b": "new-girl",
+      "type": "suitor",
+      "note": "Tom shows off to win her",
+      "status": "ongoing"
+    },
+    {
+      "a": "amy-lawrence",
+      "b": "tom-sawyer",
+      "type": "suitor",
+      "note": "Amy jealous and heartbroken over Tom",
+      "status": "changed"
+    },
+    {
+      "a": "mary",
+      "b": "tom-sawyer",
+      "type": "family",
+      "note": "Mary coaches, rewards and dresses Tom",
+      "status": "ongoing"
+    },
+    {
+      "a": "mr-walters",
+      "b": "tom-sawyer",
+      "type": "mentor",
+      "note": "Superintendent suspicious of Tom's Bible prize",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "mary"
+      ],
+      "text": "Tom learns his verses and Mary rewards him with a Barlow knife",
+      "weight": 1,
+      "quote": "Mary gave him a brand-new “Barlow” knife worth twelve and a half cents; and the convulsion of delight that swept his system shook him to his foundations."
+    },
+    {
+      "date": null,
+      "place": "aunt-pollys-house",
+      "characters": [
+        "tom-sawyer",
+        "mary"
+      ],
+      "text": "Mary washes and dresses a reluctant Tom for Sunday-school",
+      "weight": 1,
+      "quote": "He now looked exceedingly improved and uncomfortable."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "billy-fisher"
+      ],
+      "text": "Tom buys Sunday-school tickets from boys at the church door",
+      "weight": 2,
+      "quote": "Tom exhibited. They were satisfactory, and the property changed hands."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "judge-thatcher",
+        "lawyer-thatcher",
+        "mrs-thatcher",
+        "new-girl",
+        "tom-sawyer"
+      ],
+      "text": "Judge Thatcher's family visits; Tom shows off for the new girl",
+      "weight": 2,
+      "quote": "But when he saw this small newcomer his soul was all ablaze with bliss in a moment."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "mr-walters"
+      ],
+      "text": "Tom presents traded tickets and claims a Bible prize",
+      "weight": 3,
+      "quote": "And now at this moment, when hope was dead, Tom Sawyer came forward with nine yellow tickets, nine red tickets, and ten blue ones, and demanded a Bible."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "amy-lawrence",
+        "tom-sawyer"
+      ],
+      "text": "Amy realizes Tom ignores her and is heartbroken",
+      "weight": 1,
+      "quote": "a furtive glance told her worlds—and then her heart broke, and she was jealous, and angry, and the tears came and she hated everybody."
+    },
+    {
+      "date": null,
+      "place": "church",
+      "characters": [
+        "tom-sawyer",
+        "judge-thatcher",
+        "mrs-thatcher",
+        "mr-walters"
+      ],
+      "text": "Asked the first two disciples, Tom answers David and Goliah",
+      "weight": 2,
+      "quote": "Let us draw the curtain of charity over the rest of the scene."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

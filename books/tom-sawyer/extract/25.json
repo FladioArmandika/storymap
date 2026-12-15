@@ -1,0 +1,220 @@
+{
+  "chapter": 25,
+  "title": "Tom and Huck dig for treasure",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Tom and Huck dig for robbers' treasure under a dead-limb tree by day and at midnight, find nothing, and resolve to try the haunted house.",
+  "characters": [
+    {
+      "id": "tom-sawyer",
+      "name": "Tom Sawyer",
+      "aliases": [
+        "Tom"
+      ],
+      "blurb": "Boy seized by a desire to dig for hidden treasure",
+      "onPage": true
+    },
+    {
+      "id": "huckleberry-finn",
+      "name": "Huckleberry Finn",
+      "aliases": [
+        "Huck",
+        "Huck Finn",
+        "Huck Finn the Red-Handed"
+      ],
+      "blurb": "Tom's willing treasure-digging partner, fearful of ghosts",
+      "onPage": true
+    },
+    {
+      "id": "joe-harper",
+      "name": "Joe Harper",
+      "aliases": [
+        "Joe"
+      ],
+      "blurb": "Tom's friend, not found for the treasure hunt",
+      "onPage": false
+    },
+    {
+      "id": "ben-rogers",
+      "name": "Ben Rogers",
+      "aliases": [
+        "Ben"
+      ],
+      "blurb": "Schoolboy who had gone fishing",
+      "onPage": false
+    },
+    {
+      "id": "huck-pap",
+      "name": "Pap",
+      "aliases": [
+        "pap"
+      ],
+      "blurb": "Huck's drunkard father, who would grab any money",
+      "onPage": false
+    },
+    {
+      "id": "widow-douglas",
+      "name": "Widow Douglas",
+      "aliases": [
+        "the widow"
+      ],
+      "blurb": "Widow on whose Cardiff Hill land a dead tree stands",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "st-petersburg",
+      "name": "St. Petersburg",
+      "lat": 39.7084,
+      "lon": -91.3585,
+      "kind": "town"
+    },
+    {
+      "id": "dead-limb-tree",
+      "name": "Dead-limb tree beyond Still-House branch",
+      "lat": 39.745,
+      "lon": -91.385,
+      "kind": "landmark"
+    },
+    {
+      "id": "haunted-house",
+      "name": "The haunted house up Still-House branch",
+      "lat": 39.738,
+      "lon": -91.378,
+      "kind": "building"
+    },
+    {
+      "id": "cardiff-hill-woods",
+      "name": "Woods beyond Cardiff Hill",
+      "lat": 39.723,
+      "lon": -91.36,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "tom-sawyer",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "st-petersburg",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "dead-limb-tree",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "tom-sawyer",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "huckleberry-finn",
+      "place": "cardiff-hill-woods",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "tom-sawyer",
+      "b": "huckleberry-finn",
+      "type": "friend",
+      "note": "Partners in a treasure hunt",
+      "status": "ongoing"
+    },
+    {
+      "a": "huckleberry-finn",
+      "b": "huck-pap",
+      "type": "family",
+      "note": "Huck fears Pap would seize his treasure",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "st-petersburg",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom wants to dig for treasure and recruits Huck",
+      "weight": 2,
+      "quote": "Presently he stumbled upon Huck Finn the Red-Handed. Huck would answer."
+    },
+    {
+      "date": null,
+      "place": "dead-limb-tree",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "The boys dig by day under a dead-limb tree, finding nothing",
+      "weight": 2,
+      "quote": "They worked and sweated for half an hour. No result. They toiled another halfhour. Still no result."
+    },
+    {
+      "date": null,
+      "place": "dead-limb-tree",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Tom hints he will marry a girl; Huck is dismayed",
+      "weight": 1,
+      "quote": "I’m going to buy a new drum, and a sure’nough sword, and a red necktie and a bull pup, and get married."
+    },
+    {
+      "date": null,
+      "place": "dead-limb-tree",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "They return at midnight to dig where the shadow falls; still nothing",
+      "weight": 2,
+      "quote": "By and by they judged that twelve had come; they marked where the shadow fell, and began to dig."
+    },
+    {
+      "date": null,
+      "place": "dead-limb-tree",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "Spooked, they resolve to dig at the haunted house by day",
+      "weight": 3,
+      "quote": "The ha’nted house. That’s it!"
+    },
+    {
+      "date": null,
+      "place": "haunted-house",
+      "characters": [
+        "tom-sawyer",
+        "huckleberry-finn"
+      ],
+      "text": "They view the ruined haunted house and skirt it going home",
+      "weight": 2,
+      "quote": "There in the middle of the moonlit valley below them stood the “ha’nted” house, utterly isolated, its fences gone long ago, rank weeds smothering the very doorsteps, the chimney crumbled to ruin"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}
