@@ -1,0 +1,281 @@
+{
+  "chapter": 13,
+  "title": "Monseigneur in town",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "After Monseigneur's lavish reception, a haughty Marquis's speeding carriage kills Gaspard's child; he tosses coins, and one is thrown back.",
+  "characters": [
+    {
+      "id": "monseigneur",
+      "name": "Monseigneur",
+      "aliases": [],
+      "blurb": "Great lord of the Court, needing four men to serve his chocolate",
+      "onPage": true
+    },
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "Monsieur",
+        "the Marquis",
+        "the master",
+        "this person"
+      ],
+      "blurb": "Haughty sixty-year-old noble whose carriage kills a child",
+      "onPage": true
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard",
+      "aliases": [
+        "a tall man in a nightcap",
+        "my Gaspard",
+        "the father",
+        "the joker",
+        "the tall joker",
+        "the wretched father"
+      ],
+      "blurb": "Saint Antoine man whose child the Marquis's carriage killed",
+      "onPage": true
+    },
+    {
+      "id": "gaspard-child",
+      "name": "Gaspard's child",
+      "aliases": [
+        "a bundle",
+        "the motionless bundle",
+        "the poor little plaything"
+      ],
+      "blurb": "Gaspard's small child, run down and killed by the carriage",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Monsieur Defarge",
+      "aliases": [
+        "Defarge",
+        "Defarge the vendor of wine",
+        "philosopher and vendor of wine",
+        "the last comer"
+      ],
+      "blurb": "Wine-shop keeper who comforts Gaspard and faces the Marquis",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "a dark stout woman, knitting",
+        "the woman who stood knitting"
+      ],
+      "blurb": "Knitting woman who stares the Marquis full in the face",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "monseigneur-hotel",
+      "name": "Monseigneur's grand hotel, Paris",
+      "lat": 48.857,
+      "lon": 2.325,
+      "kind": "building"
+    },
+    {
+      "id": "paris-fountain",
+      "name": "Street-corner fountain, Paris",
+      "lat": 48.8535,
+      "lon": 2.366,
+      "kind": "landmark"
+    },
+    {
+      "id": "marquis-carriage",
+      "name": "The Marquis's carriage",
+      "lat": 48.855,
+      "lon": 2.35,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "monseigneur",
+      "place": "monseigneur-hotel",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-marquis",
+      "place": "monseigneur-hotel",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-marquis",
+      "place": "marquis-carriage",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-marquis",
+      "place": "paris-fountain",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "gaspard",
+      "place": "paris-fountain",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "gaspard-child",
+      "place": "paris-fountain",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "defarge",
+      "place": "paris-fountain",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "madame-defarge",
+      "place": "paris-fountain",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "the-marquis",
+      "b": "monseigneur",
+      "type": "rival",
+      "note": "Coldly received; Marquis curses him to the Devil",
+      "status": "new"
+    },
+    {
+      "a": "gaspard",
+      "b": "gaspard-child",
+      "type": "family",
+      "note": "Father of the killed child",
+      "status": "new"
+    },
+    {
+      "a": "gaspard",
+      "b": "the-marquis",
+      "type": "enemy",
+      "note": "Marquis's carriage killed his child",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "gaspard",
+      "type": "friend",
+      "note": "Defarge comforts the grieving father",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "the-marquis",
+      "type": "enemy",
+      "note": "Stares him down after the coin is thrown",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "She stands where he stood, knitting",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "monseigneur-hotel",
+      "characters": [
+        "monseigneur"
+      ],
+      "text": "Monseigneur takes chocolate served by four men, then holds his reception",
+      "weight": 1,
+      "quote": "It took four men, all four ablaze with gorgeous decoration, and the Chief of them unable to exist with fewer than two gold watches in his pocket, emulative of the noble and chaste fashion set by Monseigneur, to conduct the happy chocolate to Monseigneur’s lips."
+    },
+    {
+      "date": null,
+      "place": "monseigneur-hotel",
+      "characters": [
+        "the-marquis",
+        "monseigneur"
+      ],
+      "text": "A slighted Marquis leaves, cursing Monseigneur to the Devil",
+      "weight": 2,
+      "quote": "I devote you,” said this person, stopping at the last door on his way, and turning in the direction of the sanctuary, “to the Devil!"
+    },
+    {
+      "date": null,
+      "place": "paris-fountain",
+      "characters": [
+        "the-marquis",
+        "gaspard",
+        "gaspard-child"
+      ],
+      "text": "The Marquis's reckless carriage runs over and kills Gaspard's child",
+      "weight": 3,
+      "quote": "Killed!” shrieked the man, in wild desperation, extending both arms at their length above his head, and staring at him. “Dead!"
+    },
+    {
+      "date": null,
+      "place": "paris-fountain",
+      "characters": [
+        "the-marquis",
+        "gaspard"
+      ],
+      "text": "The Marquis scolds the crowd and tosses a gold coin as payment",
+      "weight": 2,
+      "quote": "It is extraordinary to me,” said he, “that you people cannot take care of yourselves and your children. One or the other of you is for ever in the way."
+    },
+    {
+      "date": null,
+      "place": "paris-fountain",
+      "characters": [
+        "defarge",
+        "gaspard",
+        "the-marquis"
+      ],
+      "text": "Defarge comforts Gaspard; the Marquis tosses him a coin too",
+      "weight": 2,
+      "quote": "I know all, I know all,” said the last comer. “Be a brave man, my Gaspard! It is better for the poor little plaything to die so, than to live."
+    },
+    {
+      "date": null,
+      "place": "paris-fountain",
+      "characters": [
+        "the-marquis",
+        "madame-defarge"
+      ],
+      "text": "A coin is flung back into the carriage; the Marquis threatens the crowd",
+      "weight": 3,
+      "quote": "You dogs!” said the Marquis, but smoothly, and with an unchanged front, except as to the spots on his nose: “I would ride over any of you very willingly, and exterminate you from the earth."
+    },
+    {
+      "date": null,
+      "place": "paris-fountain",
+      "characters": [
+        "madame-defarge",
+        "the-marquis"
+      ],
+      "text": "The knitting woman looks the Marquis in the face, then knits on",
+      "weight": 2,
+      "quote": "But the woman who stood knitting looked up steadily, and looked the Marquis in the face."
+    }
+  ],
+  "states": [
+    {
+      "character": "gaspard-child",
+      "state": "dead",
+      "note": "Run over by the Marquis's carriage"
+    }
+  ],
+  "reveals": []
+}

@@ -1,0 +1,132 @@
+{
+  "chapter": 2,
+  "title": "The mail",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On the misty Dover road, a messenger stops the mail to give Jarvis Lorry a despatch; Lorry answers cryptically, \"Recalled to life.\"",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the passenger"
+      ],
+      "blurb": "Tellson's Bank man travelling to Paris on business",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry",
+      "aliases": [
+        "the hoarse messenger",
+        "the rider"
+      ],
+      "blurb": "Hoarse messenger who rides from Temple Bar for Tellson's",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "shooters-hill",
+      "name": "Shooter's Hill",
+      "lat": 51.4686,
+      "lon": 0.0663,
+      "kind": "landmark"
+    },
+    {
+      "id": "dover-mail",
+      "name": "Dover mail coach",
+      "lat": 51.465,
+      "lon": 0.09,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "shooters-hill",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jerry",
+      "place": "shooters-hill",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "dover-mail",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jarvis-lorry",
+      "b": "jerry",
+      "type": "colleague",
+      "note": "Jerry carries Tellson's despatches to Lorry",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "shooters-hill",
+      "characters": [
+        "jarvis-lorry"
+      ],
+      "text": "The Dover mail struggles up misty Shooter's Hill, passengers walking alongside",
+      "weight": 1,
+      "quote": "The Dover road lay, as to him, beyond the Dover mail, as it lumbered up Shooter’s Hill."
+    },
+    {
+      "date": null,
+      "place": "shooters-hill",
+      "characters": [
+        "jerry",
+        "jarvis-lorry"
+      ],
+      "text": "A galloping rider stops the mail, asking for Mr. Jarvis Lorry",
+      "weight": 2,
+      "quote": "What passenger?” “Mr. Jarvis Lorry."
+    },
+    {
+      "date": null,
+      "place": "shooters-hill",
+      "characters": [
+        "jerry",
+        "jarvis-lorry"
+      ],
+      "text": "Jerry hands Lorry a despatch: wait at Dover for Mam'selle",
+      "weight": 2,
+      "quote": "He opened it in the light of the coach-lamp on that side, and read—first to himself and then aloud: “‘Wait at Dover for Mam’selle."
+    },
+    {
+      "date": null,
+      "place": "shooters-hill",
+      "characters": [
+        "jarvis-lorry",
+        "jerry"
+      ],
+      "text": "Lorry sends back the cryptic answer \"Recalled to life\"",
+      "weight": 3,
+      "quote": "Jerry, say that my answer was, RECALLED TO LIFE."
+    },
+    {
+      "date": null,
+      "place": "shooters-hill",
+      "characters": [
+        "jerry"
+      ],
+      "text": "Alone in the mist, Jerry puzzles uneasily over the strange message",
+      "weight": 1,
+      "quote": "You’d be in a Blazing bad way, if recalling to life was to come into fashion, Jerry!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

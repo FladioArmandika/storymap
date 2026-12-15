@@ -1,0 +1,345 @@
+{
+  "chapter": 21,
+  "title": "Knitting",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The mender of roads tells the Jacques how Gaspard was caught and hanged; they condemn the Marquis's race, and the Defarges take him to Versailles.",
+  "characters": [
+    {
+      "id": "defarge",
+      "name": "Monsieur Defarge",
+      "aliases": [
+        "Defarge",
+        "Jacques",
+        "Jacques Four",
+        "monsieur",
+        "the master of the wine-shop"
+      ],
+      "blurb": "Wine-shop keeper and revolutionary leader, Jacques Four",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "My wife",
+        "his wife",
+        "madame",
+        "madame my wife"
+      ],
+      "blurb": "Keeps the Jacques' death register knitted into her work",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "Jacques",
+        "Jacques Five",
+        "a good child",
+        "the countryman",
+        "the narrator",
+        "the witness",
+        "this rustic"
+      ],
+      "blurb": "Village road-mender, witness to Gaspard's capture and hanging",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques One",
+        "Jacques Three",
+        "Jacques Two",
+        "Number One",
+        "Number Three",
+        "the hungry man",
+        "the man with the craving",
+        "the three"
+      ],
+      "blurb": "Revolutionary conspirators who judge and register the doomed",
+      "onPage": true
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard",
+      "aliases": [
+        "him",
+        "that unhappy one",
+        "the prisoner",
+        "the tall man"
+      ],
+      "blurb": "Bereaved father who killed the Marquis; hanged in the village",
+      "onPage": true
+    },
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "Monseigneur",
+        "the Marquis"
+      ],
+      "blurb": "Murdered noble whose chateau and race are now doomed",
+      "onPage": false
+    },
+    {
+      "id": "king-and-queen",
+      "name": "The King and Queen",
+      "aliases": [
+        "Royalty",
+        "the fair-faced Queen",
+        "the large-faced King"
+      ],
+      "blurb": "French monarchs, seen passing in their golden coach at Versailles",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "defarge-garret",
+      "name": "Garret above the wine-shop",
+      "lat": 48.8526,
+      "lon": 2.3747,
+      "kind": "building"
+    },
+    {
+      "id": "marquis-village",
+      "name": "The Marquis's village",
+      "lat": 48.7,
+      "lon": 2.55,
+      "kind": "town"
+    },
+    {
+      "id": "village-prison",
+      "name": "Prison on the crag",
+      "lat": 48.702,
+      "lon": 2.548,
+      "kind": "building"
+    },
+    {
+      "id": "versailles",
+      "name": "Versailles",
+      "lat": 48.8049,
+      "lon": 2.1204,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "gaspard",
+      "place": "marquis-village",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "defarge",
+      "place": "versailles",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "madame-defarge",
+      "place": "versailles",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "versailles",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "king-and-queen",
+      "place": "versailles",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Partners in the revolutionary plot",
+      "status": "ongoing"
+    },
+    {
+      "a": "defarge",
+      "b": "the-three-jacques",
+      "type": "ally",
+      "note": "Fellow Jacques who form a secret tribunal",
+      "status": "ongoing"
+    },
+    {
+      "a": "defarge",
+      "b": "mender-of-roads",
+      "type": "ally",
+      "note": "Defarge brings him to Paris and takes charge of him",
+      "status": "new"
+    },
+    {
+      "a": "gaspard",
+      "b": "the-marquis",
+      "type": "enemy",
+      "note": "Gaspard killed the Marquis for his child's death",
+      "status": "changed"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "mender-of-roads",
+      "type": "ally",
+      "note": "He dreads her; she lectures him",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge"
+      ],
+      "text": "Saint Antoine broods for days in the wine-shop while Madame presides",
+      "weight": 1,
+      "quote": "This had been the third morning in succession, on which there had been early drinking at the wine-shop of Monsieur Defarge."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "defarge",
+        "mender-of-roads",
+        "the-three-jacques"
+      ],
+      "text": "Defarge returns with the mender of roads; three men slip out",
+      "weight": 2,
+      "quote": "It was high noontide, when two dusty men passed through his streets and under his swinging lamps: of whom, one was Monsieur Defarge: the other a mender of roads in a blue cap."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "mender-of-roads",
+        "defarge",
+        "the-three-jacques",
+        "gaspard"
+      ],
+      "text": "Mender tells how soldiers caught the tall man and caged him",
+      "weight": 3,
+      "quote": "There I see him, high up, behind the bars of a lofty iron cage, bloody and dusty as last night, looking through."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "the-three-jacques",
+        "defarge",
+        "king-and-queen"
+      ],
+      "text": "Defarge had risked his life petitioning the King for Gaspard",
+      "weight": 2,
+      "quote": "It is Defarge whom you see here, who, at the hazard of his life, darted out before the horses, with the petition in his hand."
+    },
+    {
+      "date": null,
+      "place": "marquis-village",
+      "characters": [
+        "gaspard",
+        "mender-of-roads"
+      ],
+      "text": "Gaspard is hanged on a forty-foot gallows over the fountain",
+      "weight": 3,
+      "quote": "He is hanged there forty feet high—and is left hanging, poisoning the water."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "defarge",
+        "the-three-jacques",
+        "madame-defarge"
+      ],
+      "text": "Jacques doom the chateau and race, recorded in Madame's knitting",
+      "weight": 3,
+      "quote": "The chateau and all the race,” returned Defarge. “Extermination."
+    },
+    {
+      "date": null,
+      "place": "versailles",
+      "characters": [
+        "madame-defarge",
+        "defarge",
+        "mender-of-roads",
+        "king-and-queen"
+      ],
+      "text": "At Versailles the mender cheers royalty; Madame says she knits shrouds",
+      "weight": 2,
+      "quote": "For instance,” returned Madame Defarge, composedly, “shrouds."
+    }
+  ],
+  "states": [
+    {
+      "character": "gaspard",
+      "state": "dead",
+      "note": "Hanged on gallows above village fountain"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "spectre-man",
+      "into": "gaspard",
+      "text": "The man under the carriage was Gaspard, the bereaved father."
+    },
+    {
+      "from": "jacques-assassin",
+      "into": "gaspard",
+      "text": "Gaspard was the Jacques who stabbed the Marquis."
+    }
+  ]
+}

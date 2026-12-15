@@ -1,0 +1,307 @@
+{
+  "chapter": 4,
+  "title": "The preparation",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At Dover, Lorry tells young Miss Manette that her father, long thought dead, is alive in Paris; she faints and a fierce woman tends her.",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the gentleman from Tellson's",
+        "the gentleman in brown",
+        "the passenger",
+        "you in brown"
+      ],
+      "blurb": "Methodical Tellson's clerk, sixty, escorting Miss Manette to Paris",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Miss Manette",
+      "aliases": [
+        "Mam'selle",
+        "my bird",
+        "my precious"
+      ],
+      "blurb": "Golden-haired seventeen-year-old orphan, ward of Tellson's, Doctor's daughter",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Monsieur Manette",
+        "the Doctor of Beauvais",
+        "the buried man"
+      ],
+      "blurb": "Miss Manette's father, secretly imprisoned for years, found alive",
+      "onPage": true
+    },
+    {
+      "id": "buried-man",
+      "name": "The buried man",
+      "aliases": [
+        "the buried person",
+        "the spectre"
+      ],
+      "blurb": "Man buried eighteen years, now known as Doctor Manette",
+      "onPage": false
+    },
+    {
+      "id": "madame-manette",
+      "name": "Madame Manette",
+      "aliases": [
+        "an English lady",
+        "the doctor's wife"
+      ],
+      "blurb": "Doctor's English wife; died heartbroken when daughter was two",
+      "onPage": false
+    },
+    {
+      "id": "strong-woman",
+      "name": "The strong woman",
+      "aliases": [
+        "a wild-looking woman",
+        "this figure"
+      ],
+      "blurb": "Red-haired, brawny woman fiercely devoted to Miss Manette",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "dover-mail",
+      "name": "Dover mail coach",
+      "lat": 51.1265,
+      "lon": 1.3135,
+      "kind": "vehicle"
+    },
+    {
+      "id": "royal-george-hotel",
+      "name": "Royal George Hotel, Dover",
+      "lat": 51.1255,
+      "lon": 1.313,
+      "kind": "building"
+    },
+    {
+      "id": "dover-beach",
+      "name": "Dover beach",
+      "lat": 51.123,
+      "lon": 1.317,
+      "kind": "landmark"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    },
+    {
+      "id": "beauvais",
+      "name": "Beauvais",
+      "lat": 49.4295,
+      "lon": 2.0807,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "dover-mail",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "royal-george-hotel",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "dover-beach",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "royal-george-hotel",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lucie-manette",
+      "place": "royal-george-hotel",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "strong-woman",
+      "place": "royal-george-hotel",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "doctor-manette",
+      "place": "paris",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "ally",
+      "note": "Her protector on the journey; carried her to England",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Daughter who believed him long dead",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "madame-manette",
+      "type": "family",
+      "note": "Mother hid father's fate, died when Lucie was two",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "madame-manette",
+      "type": "married",
+      "note": "She searched for him in vain",
+      "status": "new"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "colleague",
+      "note": "Lorry was his banker and trustee in Paris",
+      "status": "new"
+    },
+    {
+      "a": "strong-woman",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Fiercely protective attendant",
+      "status": "new"
+    },
+    {
+      "a": "strong-woman",
+      "b": "jarvis-lorry",
+      "type": "rival",
+      "note": "Blames him for frightening her charge",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "jarvis-lorry"
+      ],
+      "text": "Lorry reaches Dover's Royal George and awaits a young lady",
+      "weight": 1,
+      "quote": "When the mail got successfully to Dover, in the course of the forenoon, the head drawer at the Royal George Hotel opened the coach-door as his custom was."
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "lucie-manette"
+      ],
+      "text": "Miss Manette arrives from London to meet the Tellson's man",
+      "weight": 2,
+      "quote": "In a very few minutes the waiter came in to announce that Miss Manette had arrived from London, and would be happy to see the gentleman from Tellson’s."
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "lucie-manette",
+        "jarvis-lorry"
+      ],
+      "text": "She realises Lorry carried her to England as an orphan",
+      "weight": 2,
+      "quote": "it was you who brought me to England. I am almost sure it was you."
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lorry explains her father vanished into secret imprisonment",
+      "weight": 2,
+      "quote": "if he had been spirited away; if it had not been difficult to guess to what dreadful place, though no art could trace him"
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lorry reveals her father is alive, sheltered in Paris",
+      "weight": 3,
+      "quote": "But he has been—been found. He is alive. Greatly changed, it is too probable; almost a wreck, it is possible; though we will hope the best."
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "lucie-manette"
+      ],
+      "text": "Lucie fears she will meet only his Ghost",
+      "weight": 2,
+      "quote": "I am going to see his Ghost! It will be his Ghost—not him!"
+    },
+    {
+      "date": null,
+      "place": "royal-george-hotel",
+      "characters": [
+        "lucie-manette",
+        "strong-woman",
+        "jarvis-lorry"
+      ],
+      "text": "Lucie faints; red-haired woman shoves Lorry away and tends her",
+      "weight": 2,
+      "quote": "by laying a brawny hand upon his chest, and sending him flying back against the nearest wall."
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-manette",
+      "state": "alive",
+      "note": "Found alive in Paris after long imprisonment"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "buried-man",
+      "into": "doctor-manette",
+      "text": "The buried man recalled to life is Doctor Manette."
+    }
+  ]
+}

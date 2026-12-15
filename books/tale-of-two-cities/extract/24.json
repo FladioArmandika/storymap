@@ -1,0 +1,327 @@
+{
+  "chapter": 24,
+  "title": "Nine days",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lucie marries Darnay and leaves on her honeymoon. Doctor Manette falls back into shoemaking, and Lorry and Miss Pross secretly watch him for nine days.",
+  "characters": [
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Dear Doctor",
+        "her father",
+        "the Doctor",
+        "the shoemaker"
+      ],
+      "blurb": "Lucie's father, slipped back into silent shoemaking after the wedding",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Ladybird",
+        "Lucie",
+        "my dear girl",
+        "the bride"
+      ],
+      "blurb": "Now Darnay's wife, on honeymoon and unaware of her father's relapse",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Mr. Charles",
+        "her husband"
+      ],
+      "blurb": "Lucie's new husband, after a private talk with the Doctor",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the man of business"
+      ],
+      "blurb": "Tellson's man, secretly watching over the relapsed Doctor",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross",
+        "my Pross"
+      ],
+      "blurb": "Lucie's devoted companion, helping Lorry hide the Doctor's relapse",
+      "onPage": true
+    },
+    {
+      "id": "solomon-pross",
+      "name": "Solomon Pross",
+      "aliases": [
+        "her brother Solomon"
+      ],
+      "blurb": "Miss Pross's brother, whom she wishes were the bridegroom",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    },
+    {
+      "id": "soho-church",
+      "name": "Neighbouring church, Soho",
+      "lat": 51.5131,
+      "lon": -0.1316,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "warwickshire",
+      "name": "Warwickshire",
+      "lat": 52.28,
+      "lon": -1.58,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lucie-manette",
+      "place": "soho-church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "charles-darnay",
+      "place": "soho-church",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "doctor-manette",
+      "place": "soho-church",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "soho-church",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "strong-woman",
+      "place": "soho-church",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "lucie-manette",
+      "place": "warwickshire",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "charles-darnay",
+      "place": "warwickshire",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 16
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Married quietly in a neighbouring church",
+      "status": "changed"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Father gives his daughter away",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "strong-woman",
+      "type": "friend",
+      "note": "Joke together; share watches over the Doctor",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Leaves Tellson's to watch his relapsed friend",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Gives a bachelor's blessing and diamonds",
+      "status": "ongoing"
+    },
+    {
+      "a": "strong-woman",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Devoted companion, writes Lucie a kind deception",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Doctor comes out deadly pale from a private talk with Darnay",
+      "weight": 2,
+      "quote": "He was so deadly pale—which had not been the case when they went in together—that no vestige of colour was to be seen in his face."
+    },
+    {
+      "date": null,
+      "place": "soho-church",
+      "characters": [
+        "charles-darnay",
+        "lucie-manette",
+        "doctor-manette",
+        "jarvis-lorry",
+        "strong-woman"
+      ],
+      "text": "Charles Darnay and Lucie Manette are married",
+      "weight": 3,
+      "quote": "The rest followed in another carriage, and soon, in a neighbouring church, where no strange eyes looked on, Charles Darnay and Lucie Manette were happily married."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "The Doctor gives Lucie to Charles; the couple leave on honeymoon",
+      "weight": 2,
+      "quote": "But her father cheered her, and said at last, gently disengaging himself from her enfolding arms, “Take her, Charles! She is yours!"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "strong-woman",
+        "doctor-manette"
+      ],
+      "text": "Lorry returns to find the Doctor making shoes again",
+      "weight": 3,
+      "quote": "What is to be told to Ladybird? He doesn’t know me, and is making shoes!"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "strong-woman"
+      ],
+      "text": "Lorry and Pross hide the relapse from Lucie and everyone else",
+      "weight": 2,
+      "quote": "Two things at once impressed themselves on Mr. Lorry, as important above all others; the first, that this must be kept secret from Lucie; the second, that it must be kept secret from all who knew him."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "Lorry watches for nine days while the Doctor's skill grows",
+      "weight": 2,
+      "quote": "The third day came and went, the fourth, the fifth. Five days, six days, seven days, eight days, nine days."
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-manette",
+      "state": "injured",
+      "note": "Mental relapse; silently making shoes, knows no one"
+    }
+  ],
+  "reveals": []
+}

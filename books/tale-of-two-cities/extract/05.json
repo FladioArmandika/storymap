@@ -1,0 +1,325 @@
+{
+  "chapter": 5,
+  "title": "The wine-shop",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "In starving Saint Antoine, wine-shop keeper Defarge leads Lorry and Lucie up to a locked garret where a white-haired man makes shoes.",
+  "characters": [
+    {
+      "id": "defarge",
+      "name": "Monsieur Defarge",
+      "aliases": [
+        "Jacques",
+        "friend Defarge",
+        "the keeper of the wine-shop",
+        "the master of the wine-shop",
+        "the wine-shop keeper"
+      ],
+      "blurb": "Bold Saint Antoine wine-shop keeper, Doctor Manette's former servant",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "his wife"
+      ],
+      "blurb": "Defarge's watchful, composed wife, always knitting behind the counter",
+      "onPage": true
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard",
+      "aliases": [
+        "the joker",
+        "the tall joker"
+      ],
+      "blurb": "Tall wine-stained man who scrawls BLOOD on a wall",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "good boys",
+        "the three of one name",
+        "the triumvirate of customers"
+      ],
+      "blurb": "Three customers all called Jacques, shown the prisoner by Defarge",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the elderly gentleman"
+      ],
+      "blurb": "Methodical Tellson's clerk bringing Lucie to her father",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Miss Manette",
+      "aliases": [
+        "dear miss",
+        "the daughter",
+        "the young lady"
+      ],
+      "blurb": "Doctor Manette's young daughter, terrified to meet her father",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Monsieur Manette",
+        "a white-haired man",
+        "the unfortunate gentleman"
+      ],
+      "blurb": "Freed prisoner kept locked in a garret, making shoes",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "saint-antoine",
+      "name": "Saint Antoine, Paris",
+      "lat": 48.853,
+      "lon": 2.372,
+      "kind": "region"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "defarge-garret",
+      "name": "Garret above the wine-shop",
+      "lat": 48.8526,
+      "lon": 2.3747,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "gaspard",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "defarge",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lucie-manette",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doctor-manette",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lucie-manette",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Wine-shop keeper and his watchful wife",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "doctor-manette",
+      "type": "servant",
+      "note": "Former servant now keeping the Doctor",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "the-three-jacques",
+      "type": "ally",
+      "note": "Fellow Jacques, secret brotherhood",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "jarvis-lorry",
+      "type": "ally",
+      "note": "Guides Lorry to the Doctor",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Daughter about to meet her father",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Supports and encourages her up the stairs",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "saint-antoine",
+      "characters": [],
+      "text": "A wine cask breaks; starving crowd scrambles to drink it",
+      "weight": 2,
+      "quote": "A large cask of wine had been dropped and broken, in the street."
+    },
+    {
+      "date": null,
+      "place": "saint-antoine",
+      "characters": [
+        "gaspard"
+      ],
+      "text": "Gaspard scrawls BLOOD on a wall in wine-lees",
+      "weight": 2,
+      "quote": "and one tall joker so besmirched, his head more out of a long squalid bag of a nightcap than in it, scrawled upon a wall with his finger dipped in muddy wine-lees—BLOOD."
+    },
+    {
+      "date": null,
+      "place": "saint-antoine",
+      "characters": [
+        "defarge",
+        "gaspard"
+      ],
+      "text": "Defarge smears out the word and rebukes Gaspard",
+      "weight": 1,
+      "quote": "Put it on, put it on,” said the other. “Call wine, wine; and finish there."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "defarge",
+        "madame-defarge",
+        "the-three-jacques"
+      ],
+      "text": "Madame Defarge signals; Defarge sends the three Jacques to the garret",
+      "weight": 2,
+      "quote": "How goes it, Jacques?” said one of these three to Monsieur Defarge. “Is all the spilt wine swallowed?"
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "defarge",
+        "jarvis-lorry",
+        "lucie-manette"
+      ],
+      "text": "Lorry speaks to Defarge; Defarge kneels and kisses Lucie's hand",
+      "weight": 2,
+      "quote": "Monsieur Defarge bent down on one knee to the child of his old master, and put her hand to his lips."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "defarge",
+        "jarvis-lorry"
+      ],
+      "text": "Defarge explains the Doctor must be kept locked in",
+      "weight": 2,
+      "quote": "I think it necessary to turn the key.” Monsieur Defarge whispered it closer in his ear, and frowned heavily."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "defarge",
+        "the-three-jacques",
+        "jarvis-lorry"
+      ],
+      "text": "Three Jacques found peeping; Defarge shows the prisoner to chosen few",
+      "weight": 2,
+      "quote": "I show him, in the way you have seen, to a chosen few."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "jarvis-lorry",
+        "defarge"
+      ],
+      "text": "They enter and find a white-haired man making shoes",
+      "weight": 3,
+      "quote": "a white-haired man sat on a low bench, stooping forward and very busy, making shoes."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

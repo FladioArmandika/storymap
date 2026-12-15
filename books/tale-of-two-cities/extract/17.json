@@ -1,0 +1,151 @@
+{
+  "chapter": 17,
+  "title": "A companion picture",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At dawn in his chambers, Stryver tells Carton he means to marry Lucie Manette and advises Carton to marry a landlady.",
+  "characters": [
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver",
+        "Stryver the portly",
+        "his friend Stryver",
+        "your ancient chum"
+      ],
+      "blurb": "Pompous barrister who resolves to marry Lucie Manette",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Syd",
+        "Sydney",
+        "his jackal",
+        "old boy"
+      ],
+      "blurb": "Stryver's hard-drinking jackal, silently hearing of Stryver's marriage plan",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Miss Manette",
+        "a golden-haired doll",
+        "the young lady"
+      ],
+      "blurb": "The Doctor's daughter, whom Stryver means to marry",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [],
+      "blurb": "Lucie's father, whose house Stryver and Carton visit",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "stryver-chambers",
+      "name": "Stryver's chambers, the Temple",
+      "lat": 51.5128,
+      "lon": -0.108,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "stryver",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stryver",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Stryver resolves to marry Lucie",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "stryver",
+      "type": "colleague",
+      "note": "Carton clears Stryver's papers; old chums",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver"
+      ],
+      "text": "Carton finishes clearing Stryver's backlog of papers before the long vacation",
+      "weight": 1,
+      "quote": "The clearance was effected at last; the Stryver arrears were handsomely fetched up; everything was got rid of until November should come with its fogs atmospheric, and fogs legal, and bring grist to the mill again."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "stryver",
+        "ceiling-gentleman"
+      ],
+      "text": "Stryver scolds Carton for his sullen manners at Doctor Manette's house",
+      "weight": 1,
+      "quote": "You’ve been at Doctor Manette’s house as much as I have, or more than I have. Why, I have been ashamed of your moroseness there!"
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "stryver",
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Stryver announces he intends to marry Lucie Manette",
+      "weight": 3,
+      "quote": "You made mention of the young lady as a golden-haired doll. The young lady is Miss Manette."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton drinks punch heavily, feigning indifference to the news",
+      "weight": 2,
+      "quote": "Carton, still drinking the punch, rejoined, “Why should I not approve?"
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "stryver",
+        "ceiling-gentleman"
+      ],
+      "text": "Stryver advises Carton to marry a respectable landlady for security",
+      "weight": 1,
+      "quote": "Find out some respectable woman with a little property—somebody in the landlady way, or lodging-letting way—and marry her, against a rainy day."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

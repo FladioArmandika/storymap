@@ -1,0 +1,199 @@
+{
+  "chapter": 25,
+  "title": "An opinion",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The Doctor recovers, advises Lorry on a \"friend's\" relapse, and allows the bench to go. After he joins Lucie, Lorry and Pross destroy it.",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "a persistent man of business",
+        "a plodding man of business",
+        "my dear Lorry"
+      ],
+      "blurb": "Tellson's man who quietly cures the Doctor and destroys his bench",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "my dear Manette",
+        "the Doctor",
+        "the shoemaker"
+      ],
+      "blurb": "Lucie's father, recovered from his relapse and unaware of it",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [],
+      "blurb": "Lucie's companion, holding the candle while the bench is destroyed",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "his daughter"
+      ],
+      "blurb": "Darnay's wife, kept unaware of her father's relapse",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "her husband"
+      ],
+      "blurb": "Lucie's husband, joined by the Doctor after the honeymoon",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    },
+    {
+      "id": "warwickshire",
+      "name": "Warwickshire",
+      "lat": 52.28,
+      "lon": -1.58,
+      "kind": "region"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "doctor-manette",
+      "place": "warwickshire",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Lorry tactfully seeks the Doctor's advice on his own case",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "strong-woman",
+      "type": "ally",
+      "note": "Together they destroy the shoemaker's bench in secret",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Relapse kept from her; he goes to join her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "On the tenth morning Lorry finds the Doctor recovered, reading by the window",
+      "weight": 2,
+      "quote": "he perceived that the shoemaker’s bench and tools were put aside again, and that the Doctor himself sat reading at the window."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "Lorry asks the Doctor's opinion on a 'friend's' relapse",
+      "weight": 2,
+      "quote": "If I understand,” said the Doctor, in a subdued tone, “some mental shock—?"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Doctor blames revived painful memories and hopes the danger is over",
+      "weight": 2,
+      "quote": "I trust, and I almost believe, that the circumstances likely to renew it are exhausted."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "For Lucie's sake, the Doctor agrees to let the bench go",
+      "weight": 3,
+      "quote": "In her name, then, let it be done; I sanction it. But, I would not take it away while he was present."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "Fully recovered, the Doctor leaves to join Lucie and Darnay",
+      "weight": 2,
+      "quote": "On the three following days he remained perfectly well, and on the fourteenth day he went away to join Lucie and her husband."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "strong-woman"
+      ],
+      "text": "Lorry and Pross hack up and burn the bench and bury the tools",
+      "weight": 3,
+      "quote": "On the night of the day on which he left the house, Mr. Lorry went into his room with a chopper, saw, chisel, and hammer, attended by Miss Pross carrying a light."
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-manette",
+      "state": "alive",
+      "note": "Recovered from his nine-day relapse"
+    }
+  ],
+  "reveals": []
+}

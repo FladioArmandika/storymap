@@ -1,0 +1,457 @@
+{
+  "chapter": 42,
+  "title": "Darkness",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Carton overhears Madame Defarge's plot against Lucie. Manette returns broken and lost to madness, and Carton binds Lorry to a pledged escape plan.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Sydney Carton, an Englishman",
+        "The English customer",
+        "the listener"
+      ],
+      "blurb": "Sober now, spies on the Defarges and plans the family's escape",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Thérèse Defarge",
+      "aliases": [
+        "Madame Defarge",
+        "citizeness",
+        "madame",
+        "my wife",
+        "this woman"
+      ],
+      "blurb": "Sister of the Evrémondes' peasant victims, plotting to denounce Lucie",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge",
+        "thou"
+      ],
+      "blurb": "Wine-shop keeper, uneasy about killing the Doctor's family",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques",
+        "Jacques Three",
+        "the Juryman"
+      ],
+      "blurb": "Jacques Three, croaking juror, cheers Madame's extermination doctrine",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "my little Vengeance"
+      ],
+      "blurb": "Madame Defarge's admiring companion at the wine-shop",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the old gentleman",
+        "the old man"
+      ],
+      "blurb": "Tellson's man, pledged to carry out Carton's escape plan",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "Doctor Manette",
+        "her father",
+        "the Doctor",
+        "the figure in the chair"
+      ],
+      "blurb": "Failed to save Darnay; has fallen back into shoemaker madness",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Her",
+        "Lucie",
+        "his daughter"
+      ],
+      "blurb": "Darnay's wife, in danger of denunciation by Madame Defarge",
+      "onPage": false
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her child"
+      ],
+      "blurb": "Darnay's daughter, also threatened by Madame Defarge",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Evrémonde",
+        "her husband"
+      ],
+      "blurb": "Condemned prisoner Carton will see tomorrow",
+      "onPage": false
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "the spy"
+      ],
+      "blurb": "Spy who confirms Madame Defarge's plot to Carton",
+      "onPage": false
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "a wood-sawyer"
+      ],
+      "blurb": "Wood-sawyer rehearsed to accuse Lucie of signalling prisoners",
+      "onPage": false
+    },
+    {
+      "id": "peasant-boy",
+      "name": "The peasant boy",
+      "aliases": [
+        "my brother",
+        "the mortally wounded boy"
+      ],
+      "blurb": "Madame Defarge's brother, killed by the Evrémondes",
+      "onPage": false
+    },
+    {
+      "id": "peasant-sister",
+      "name": "The peasant boy's sister",
+      "aliases": [
+        "my sister"
+      ],
+      "blurb": "Madame Defarge's elder sister, ruined by the Evrémondes",
+      "onPage": false
+    },
+    {
+      "id": "peasant-younger-sister",
+      "name": "The peasant boy's younger sister",
+      "aliases": [],
+      "blurb": "Hidden younger sister, now known as Madame Defarge",
+      "onPage": false
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "the compassionate wife of the Marquis"
+      ],
+      "blurb": "Marchioness whom Defarge weakly remembers kindly",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "saint-antoine",
+      "name": "Saint Antoine, Paris",
+      "lat": 48.853,
+      "lon": 2.372,
+      "kind": "region"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "ceiling-gentleman",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "the-vengeance",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "doctor-manette",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "madame-defarge",
+      "b": "peasant-boy",
+      "type": "family",
+      "note": "Revealed as his sister",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "peasant-sister",
+      "type": "family",
+      "note": "Revealed as her younger sister",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "lucie-manette",
+      "type": "prey",
+      "note": "Plans to denounce Lucie and her child",
+      "status": "changed"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "doctor-manette",
+      "type": "enemy",
+      "note": "Deems him no true friend of the Republic",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "jarvis-lorry",
+      "type": "ally",
+      "note": "Pledged together to the escape plan",
+      "status": "changed"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "He would stop; she demands extermination",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "madame-defarge",
+      "type": "enemy",
+      "note": "Spies on her plot, posing as English customer",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Breathes a blessing and farewell at her window",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "saint-antoine",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton, now sober, decides to show himself in Saint Antoine",
+      "weight": 1,
+      "quote": "It is best,” he said, finally resolved, “that these people should know there is such a man as I here.” And he turned his face towards Saint Antoine."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "ceiling-gentleman",
+        "madame-defarge",
+        "defarge",
+        "the-three-jacques",
+        "the-vengeance"
+      ],
+      "text": "Posing as English, Carton is noted as looking like Evrémonde",
+      "weight": 2,
+      "quote": "he heard her say, “I swear to you, like Evrémonde!"
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "defarge",
+        "the-three-jacques",
+        "the-vengeance",
+        "ceiling-gentleman"
+      ],
+      "text": "Madame Defarge demands extermination, including the Doctor and his daughter",
+      "weight": 2,
+      "quote": "At extermination,” said madame."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "defarge"
+      ],
+      "text": "Madame Defarge reveals the Evrémondes' peasant victims were her family",
+      "weight": 3,
+      "quote": "Defarge, that sister of the mortally wounded boy upon the ground was my sister, that husband was my sister’s husband, that unborn child was their child, that brother was my brother, that father was my father"
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry",
+        "ceiling-gentleman"
+      ],
+      "text": "Manette returns at midnight, relapsed, begging for his shoemaker's bench",
+      "weight": 3,
+      "quote": "Where is my bench? I have been looking everywhere for my bench, and I can’t find it. What have they done with my work? Time presses: I must finish those shoes."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry"
+      ],
+      "text": "Carton gives Lorry his pass and the Manettes' travel certificate",
+      "weight": 2,
+      "quote": "Keep it for me until to-morrow. I shall see him to-morrow, you remember, and I had better not take it into the prison."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry"
+      ],
+      "text": "Carton warns of Madame Defarge's plot; Lorry pledges a 2pm escape",
+      "weight": 3,
+      "quote": "Remember these words to-morrow: change the course, or delay in it—for any reason—and no life can possibly be saved, and many lives must inevitably be sacrificed."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "ceiling-gentleman",
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Carton escorts Manette to Lucie's courtyard and breathes a farewell",
+      "weight": 2,
+      "quote": "Before he went away, he breathed a blessing towards it, and a Farewell."
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-manette",
+      "state": "injured",
+      "note": "Relapsed into shoemaker madness"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "peasant-younger-sister",
+      "into": "madame-defarge",
+      "text": "The hidden younger sister of the Evrémondes' victims is Madame Defarge."
+    }
+  ]
+}

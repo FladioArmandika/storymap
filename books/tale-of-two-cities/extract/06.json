@@ -1,0 +1,315 @@
+{
+  "chapter": 6,
+  "title": "The shoemaker",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "In the garret, Doctor Manette dimly recognises his daughter through her golden hair; Lorry and Defarge then take him out of Paris that night.",
+  "characters": [
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Monsieur Manette",
+        "One Hundred and Five, North Tower",
+        "monsieur with the white head",
+        "the buried man",
+        "the captive",
+        "the prisoner",
+        "the shoemaker"
+      ],
+      "blurb": "Broken former Bastille prisoner, freed and taken from Paris",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Jarvis Lorry",
+        "Mr. Lorry",
+        "monsieur"
+      ],
+      "blurb": "Tellson's man, old acquaintance of the Doctor, arranging the escape",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Miss Manette",
+      "aliases": [
+        "his daughter",
+        "my gentle angel",
+        "the daughter"
+      ],
+      "blurb": "Doctor Manette's daughter, reunited with her father at last",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Monsieur Defarge",
+      "aliases": [
+        "Defarge"
+      ],
+      "blurb": "Wine-shop keeper, Manette's old servant, who gets him through the Barrier",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [],
+      "blurb": "Defarge's knitting wife, who sees nothing and fetches the tools",
+      "onPage": true
+    },
+    {
+      "id": "madame-manette",
+      "name": "Madame Manette",
+      "aliases": [
+        "my poor mother"
+      ],
+      "blurb": "Doctor's dead wife; he kept her golden hairs in prison",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "defarge-garret",
+      "name": "Garret above the wine-shop",
+      "lat": 48.8526,
+      "lon": 2.3747,
+      "kind": "building"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "paris-barrier",
+      "name": "The Barrier, Paris city gate",
+      "lat": 48.884,
+      "lon": 2.359,
+      "kind": "landmark"
+    },
+    {
+      "id": "manette-coach",
+      "name": "Coach out of Paris",
+      "lat": 49.1,
+      "lon": 2.4,
+      "kind": "vehicle"
+    }
+  ],
+  "movements": [
+    {
+      "character": "doctor-manette",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "lucie-manette",
+      "place": "defarge-garret",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "doctor-manette",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "lucie-manette",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "defarge",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-coach",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-coach",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-coach",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Daughter reunited with her father",
+      "status": "changed"
+    },
+    {
+      "a": "defarge",
+      "b": "doctor-manette",
+      "type": "servant",
+      "note": "Former servant who shelters and frees him",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Old banker from former times",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "ally",
+      "note": "Escorts her and her father out of France",
+      "status": "ongoing"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Husband and wife",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "doctor-manette",
+        "defarge",
+        "jarvis-lorry"
+      ],
+      "text": "Asked his name, the shoemaker gives only his prison cell number",
+      "weight": 2,
+      "quote": "Did you ask me for my name?"
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "jarvis-lorry",
+        "doctor-manette",
+        "defarge"
+      ],
+      "text": "Lorry addresses him as Monsieur Manette; a flicker of recognition fades",
+      "weight": 2,
+      "quote": "Monsieur Manette, do you remember nothing of me?"
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "madame-manette"
+      ],
+      "text": "Manette compares Lucie's hair with golden hairs kept from his wife",
+      "weight": 3,
+      "quote": "He took her hair into his hand again, and looked closely at it. “It is the same. How can it be! When was it! How was it!"
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lucie embraces her father, promising England; he weeps on her breast",
+      "weight": 3,
+      "quote": "Good gentlemen, thank God! I feel his sacred tears upon my face, and his sobs strike against my heart."
+    },
+    {
+      "date": null,
+      "place": "defarge-garret",
+      "characters": [
+        "jarvis-lorry",
+        "defarge",
+        "lucie-manette"
+      ],
+      "text": "Lorry and Defarge arrange carriage and papers while Lucie watches him",
+      "weight": 2,
+      "quote": "Say, shall I hire a carriage and post-horses?"
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "doctor-manette"
+      ],
+      "text": "Madame Defarge fetches the Doctor's shoemaking tools for the coach",
+      "weight": 1,
+      "quote": "Madame Defarge immediately called to her husband that she would get them, and went, knitting, out of the lamplight, through the courtyard."
+    },
+    {
+      "date": null,
+      "place": "paris-barrier",
+      "characters": [
+        "defarge",
+        "doctor-manette"
+      ],
+      "text": "Defarge gets them past the Barrier guards and bids them farewell",
+      "weight": 2,
+      "quote": "It is well. Forward!” from the uniform. “Adieu!” from Defarge."
+    },
+    {
+      "date": null,
+      "place": "manette-coach",
+      "characters": [
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "Through the night, Lorry wonders whether Manette can be recalled to life",
+      "weight": 2,
+      "quote": "I hope you care to be recalled to life?"
+    }
+  ],
+  "states": [
+    {
+      "character": "doctor-manette",
+      "state": "alive",
+      "note": "Freed and taken out of Paris"
+    }
+  ],
+  "reveals": []
+}

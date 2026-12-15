@@ -1,0 +1,312 @@
+{
+  "chapter": 12,
+  "title": "Hundreds of people",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Four months after the trial, Lorry spends a Sunday at the Manettes' Soho home; Darnay's Tower story shakes the Doctor, and a storm breaks.",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Jarvis Lorry",
+        "Mr. Lorry",
+        "master",
+        "the man of business"
+      ],
+      "blurb": "Tellson's man, now the Manettes' close family friend",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father",
+        "my father",
+        "the Doctor"
+      ],
+      "blurb": "Restored doctor in Soho; keeps his shoemaker's bench, fears his past",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Ladybird",
+        "Lucie",
+        "Miss Lucie",
+        "Miss Manette",
+        "the darling",
+        "the pet"
+      ],
+      "blurb": "Doctor's devoted daughter, centre of the Soho household",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "The strong woman",
+        "the wild red woman"
+      ],
+      "blurb": "Lucie's jealous, devoted red-haired companion since she was ten",
+      "onPage": true
+    },
+    {
+      "id": "solomon-pross",
+      "name": "Solomon Pross",
+      "aliases": [
+        "Solomon",
+        "my brother Solomon"
+      ],
+      "blurb": "Miss Pross's scoundrel brother who robbed and abandoned her",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Darnay",
+        "Mr. Darnay"
+      ],
+      "blurb": "Acquitted Frenchman, now a visitor at the Manettes'",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Mr. Carton"
+      ],
+      "blurb": "Moody barrister who also visits; foresees a great crowd coming",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry"
+      ],
+      "blurb": "Tellson's messenger, Lorry's lantern-bearing escort at night",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "clerkenwell",
+      "name": "Clerkenwell",
+      "lat": 51.5236,
+      "lon": -0.1052,
+      "kind": "region"
+    },
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "clerkenwell",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jerry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "clerkenwell",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jerry",
+      "place": "clerkenwell",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Lorry has become the Doctor's intimate friend",
+      "status": "changed"
+    },
+    {
+      "a": "strong-woman",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Paid companion since Lucie was ten; fiercely devoted",
+      "status": "ongoing"
+    },
+    {
+      "a": "strong-woman",
+      "b": "solomon-pross",
+      "type": "family",
+      "note": "Brother who robbed her; she still believes in him",
+      "status": "new"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "strong-woman",
+      "type": "friend",
+      "note": "Lorry deeply respects her faithful heart",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Welcomed visitor at the Soho home",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Lounges in as a visitor",
+      "status": "new"
+    },
+    {
+      "a": "jerry",
+      "b": "jarvis-lorry",
+      "type": "servant",
+      "note": "Escorts Lorry home against foot-pads",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "strong-woman"
+      ],
+      "text": "Miss Pross complains of unworthy crowds seeking her Ladybird",
+      "weight": 1,
+      "quote": "I don’t want dozens of people who are not at all worthy of Ladybird, to come here looking after her,” said Miss Pross."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "strong-woman",
+        "doctor-manette"
+      ],
+      "text": "Lorry and Pross discuss the Doctor's kept bench and fear of his past",
+      "weight": 2,
+      "quote": "Well! To the best of my understanding, and bad’s the best, you’ll tell me,” said Miss Pross, softened by the tone of the apology, “he is afraid of the whole subject."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Darnay tells of a Tower prisoner's hidden paper marked DIG",
+      "weight": 2,
+      "quote": "What the unknown prisoner had written will never be read, but he had written something, and hidden it away to keep it from the gaoler."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry",
+        "charles-darnay"
+      ],
+      "text": "The Doctor starts up shaken; Lorry sees his strange look at Darnay",
+      "weight": 3,
+      "quote": "He had suddenly started up, with his hand to his head. His manner and his look quite terrified them all."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Lucie's echoing footsteps fancy; Carton foresees a great crowd coming",
+      "weight": 2,
+      "quote": "There is a great crowd coming one day into our lives, if that be so,” Sydney Carton struck in, in his moody way."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette",
+        "charles-darnay",
+        "ceiling-gentleman"
+      ],
+      "text": "A great thunderstorm breaks over Soho until midnight",
+      "weight": 1,
+      "quote": "A memorable storm of thunder and lightning broke with that sweep of water, and there was not a moment’s interval in crash, and fire, and rain, until after the moon rose at midnight."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "jerry"
+      ],
+      "text": "Jerry escorts Lorry home to Clerkenwell at one in the morning",
+      "weight": 1,
+      "quote": "What a night it has been! Almost a night, Jerry,” said Mr. Lorry, “to bring the dead out of their graves."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

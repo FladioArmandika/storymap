@@ -1,0 +1,253 @@
+{
+  "chapter": 8,
+  "title": "A sight",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jerry is sent to the Old Bailey, where Charles Darnay stands trial for treason; a white-haired man and his daughter are witnesses against him.",
+  "characters": [
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Jerry the messenger",
+        "Mr. Cruncher",
+        "Mr. Jerry Cruncher",
+        "honest tradesman",
+        "the messenger"
+      ],
+      "blurb": "Tellson's messenger, sent to wait on Mr. Lorry in court",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man, seated among the lawyers at the treason trial",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "a young man",
+        "the accused",
+        "the prisoner"
+      ],
+      "blurb": "Composed young gentleman on trial for treason, aiding France",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "a gentleman",
+        "her father"
+      ],
+      "blurb": "White-haired father, a witness against the prisoner",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Miss Manette",
+      "aliases": [
+        "a young lady",
+        "his daughter"
+      ],
+      "blurb": "Doctor's daughter, witness against the prisoner, full of pity",
+      "onPage": true
+    },
+    {
+      "id": "attorney-general",
+      "name": "Mr. Attorney-General",
+      "aliases": [],
+      "blurb": "Crown prosecutor rising to open the treason case",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Wigged gentleman watching the ceiling",
+      "aliases": [
+        "another wigged gentleman",
+        "the one wigged gentleman who looked at the ceiling"
+      ],
+      "blurb": "Lawyer in court who stares only at the ceiling",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "old-bailey",
+      "name": "The Old Bailey",
+      "lat": 51.5153,
+      "lon": -0.1019,
+      "kind": "building"
+    },
+    {
+      "id": "newgate",
+      "name": "Newgate",
+      "lat": 51.5155,
+      "lon": -0.1015,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jerry",
+      "place": "old-bailey",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "old-bailey",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "attorney-general",
+      "place": "old-bailey",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "old-bailey",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "charles-darnay",
+      "place": "old-bailey",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "doctor-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "lucie-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jerry",
+      "b": "jarvis-lorry",
+      "type": "servant",
+      "note": "Sent as messenger to wait on Lorry in court",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Father and daughter sit together as witnesses",
+      "status": "ongoing"
+    },
+    {
+      "a": "attorney-general",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Prosecutes Darnay for treason",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "jerry"
+      ],
+      "text": "An old clerk sends Jerry to the Old Bailey with a note for Lorry",
+      "weight": 1,
+      "quote": "Find the door where the witnesses go in, and show the door-keeper this note for Mr. Lorry. He will then let you in."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "jerry",
+        "jarvis-lorry"
+      ],
+      "text": "Jerry squeezes into court and signals Lorry, who nods",
+      "weight": 1,
+      "quote": "After some gruff coughing and rubbing of his chin and signing with his hand, Jerry attracted the notice of Mr. Lorry, who had stood up to look for him, and who quietly nodded and sat down again."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Charles Darnay is brought to the bar, charged with treason for France",
+      "weight": 3,
+      "quote": "Silence in the court! Charles Darnay had yesterday pleaded Not Guilty to an indictment denouncing him (with infinite jingle and jangle) for that he was a false traitor to our serene, illustrious, excellent, and so forth, prince, our Lord the King"
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Darnay's gaze falls on a young lady and her white-haired father",
+      "weight": 2,
+      "quote": "The spectators saw in the two figures, a young lady of little more than twenty, and a gentleman who was evidently her father; a man of a very remarkable appearance in respect of the absolute whiteness of his hair"
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "jerry"
+      ],
+      "text": "The pair are revealed as witnesses against the prisoner",
+      "weight": 3,
+      "quote": ""
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "attorney-general",
+        "charles-darnay"
+      ],
+      "text": "The Attorney-General rises to open the prosecution",
+      "weight": 2,
+      "quote": "The Judge, whose eyes had gone in the general direction, recalled them, leaned back in his seat, and looked steadily at the man whose life was in his hand, as Mr. Attorney-General rose to spin the rope, grind the axe, and hammer the nails into the scaffold."
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "captive",
+      "note": "On trial for treason at the Old Bailey"
+    }
+  ],
+  "reveals": []
+}

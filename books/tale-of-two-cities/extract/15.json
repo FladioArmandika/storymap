@@ -1,0 +1,271 @@
+{
+  "chapter": 15,
+  "title": "The Gorgon's head",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At the chateau, the Marquis's nephew Charles Darnay renounces his family's estate. By morning the Marquis lies stabbed, with a note signed \"Jacques.\"",
+  "characters": [
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "Monseigneur",
+        "the Marquis",
+        "the fine mask",
+        "the imperturbable master",
+        "the polished uncle",
+        "the uncle"
+      ],
+      "blurb": "Cruel noble, Darnay's uncle, found stabbed dead in his bed",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Monsieur Charles",
+        "Monsieur my nephew",
+        "My nephew",
+        "the nephew",
+        "the nephew of Monseigneur"
+      ],
+      "blurb": "The Marquis's nephew; renounces the family estate and lives in England",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "the grizzled mender of roads"
+      ],
+      "blurb": "Village road-mender who runs to the fountain with the news",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Gabelle"
+      ],
+      "blurb": "Village postmaster, hurried away on horseback after the murder",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "A Doctor"
+      ],
+      "blurb": "Exile in England whom the Marquis hints at knowingly",
+      "onPage": false
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "a daughter"
+      ],
+      "blurb": "The Doctor's daughter, mentioned by the Marquis",
+      "onPage": false
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard",
+      "aliases": [
+        "the tall man"
+      ],
+      "blurb": "Bereaved father the Marquis recalls crying \"Dead!\"",
+      "onPage": false
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "my dear mother"
+      ],
+      "blurb": "Dead mother who begged Darnay to show mercy and put things right",
+      "onPage": false
+    },
+    {
+      "id": "jacques-assassin",
+      "name": "Jacques",
+      "aliases": [],
+      "blurb": "Unknown killer who signed the note left on the Marquis's body",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "marquis-chateau",
+      "name": "The Marquis's chateau",
+      "lat": 48.69,
+      "lon": 2.58,
+      "kind": "building"
+    },
+    {
+      "id": "marquis-village",
+      "name": "The Marquis's village",
+      "lat": 48.7,
+      "lon": 2.55,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-marquis",
+      "place": "marquis-chateau",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "charles-darnay",
+      "place": "marquis-chateau",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "marquis-village",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "gabelle",
+      "place": "marquis-village",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles-darnay",
+      "b": "the-marquis",
+      "type": "family",
+      "note": "Nephew and uncle; the Marquis is his father's twin",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "the-marquis",
+      "type": "enemy",
+      "note": "Darnay distrusts him; the Marquis would jail him",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "darnay-mother",
+      "type": "family",
+      "note": "Her dying plea for mercy guides him",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Darnay knows the Doctor and his daughter",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "the-marquis"
+      ],
+      "text": "Marquis sups alone and sees something outside the blinds",
+      "weight": 1,
+      "quote": "What is that?” he calmly asked, looking with attention at the horizontal lines of black and stone colour."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "charles-darnay",
+        "the-marquis"
+      ],
+      "text": "The nephew arrives; he is Charles Darnay",
+      "weight": 3,
+      "quote": "He was to be told (said Monseigneur) that supper awaited him then and there, and that he was prayed to come to it. In a little while he came. He had been known in England as Charles Darnay."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "charles-darnay",
+        "the-marquis"
+      ],
+      "text": "Darnay says the family's wrongs are bearing fruit; the Marquis defends repression",
+      "weight": 2,
+      "quote": "My friend, I will die, perpetuating the system under which I have lived."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "charles-darnay",
+        "the-marquis"
+      ],
+      "text": "Darnay renounces France and the property, choosing to work in England",
+      "weight": 3,
+      "quote": "This property and France are lost to me,” said the nephew, sadly; “I renounce them."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "the-marquis",
+        "charles-darnay",
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "The Marquis hints darkly at the Doctor and his daughter",
+      "weight": 2,
+      "quote": "Yes,” repeated the Marquis. “A Doctor with a daughter. Yes. So commences the new philosophy! You are fatigued. Good night!"
+    },
+    {
+      "date": null,
+      "place": "marquis-village",
+      "characters": [
+        "mender-of-roads",
+        "gabelle"
+      ],
+      "text": "Alarm at dawn; mender runs to the fountain; Gabelle hurried away",
+      "weight": 2,
+      "quote": "Whether or no, the mender of roads ran, on the sultry morning, as if for his life, down the hill, knee-high in dust, and never stopped till he got to the fountain."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "the-marquis",
+        "jacques-assassin"
+      ],
+      "text": "The Marquis is found stabbed in bed, with a note signed Jacques",
+      "weight": 3,
+      "quote": "Driven home into the heart of the stone figure attached to it, was a knife. Round its hilt was a frill of paper, on which was scrawled"
+    }
+  ],
+  "states": [
+    {
+      "character": "the-marquis",
+      "state": "dead",
+      "note": "Stabbed through the heart in his bed"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "monsieur-charles",
+      "into": "charles-darnay",
+      "text": "Monsieur Charles, the Marquis's nephew, is Charles Darnay."
+    }
+  ]
+}

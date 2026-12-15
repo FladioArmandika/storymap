@@ -1,0 +1,250 @@
+{
+  "chapter": 34,
+  "title": "Calm in storm",
+  "narrators": [],
+  "dateStart": "09-06",
+  "dateEnd": null,
+  "summary": "Manette saves Darnay from the La Force massacre and becomes a prison physician, but Darnay stays imprisoned through fifteen months of Terror.",
+  "characters": [
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "my dear friend",
+        "the Bastille Captive",
+        "the Doctor",
+        "the healer"
+      ],
+      "blurb": "Former Bastille prisoner, now inspecting physician of three prisons",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the sagacious Mr. Lorry"
+      ],
+      "blurb": "Tellson's man and the Doctor's trusted confidant",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge"
+      ],
+      "blurb": "Wine-shop keeper sitting on the La Force tribunal",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Lucie's husband",
+        "his son-in-law",
+        "the prisoner"
+      ],
+      "blurb": "Emigrant held in La Force for fifteen months",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "my beloved child"
+      ],
+      "blurb": "Darnay's wife, kept from knowing the massacre's horrors",
+      "onPage": false
+    },
+    {
+      "id": "king-and-queen",
+      "name": "The King and Queen",
+      "aliases": [
+        "his fair wife",
+        "the king"
+      ],
+      "blurb": "French monarchs, tried and beheaded",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "doctor-manette",
+      "place": "la-force",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "defarge",
+      "place": "la-force",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "charles-darnay",
+      "place": "la-force",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": "09-06",
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": "09-06",
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "family",
+      "note": "Father-in-law striving to free him",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "jarvis-lorry",
+      "type": "friend",
+      "note": "Lorry trusts the Doctor to take the lead",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "defarge",
+      "type": "ally",
+      "note": "Defarge identifies him before the tribunal",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Roles reversed: he is now her strength",
+      "status": "changed"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Separated; he sends letters she cannot answer",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "doctor-manette",
+        "defarge"
+      ],
+      "text": "At La Force's tribunal, Defarge identifies Manette as a Bastille prisoner",
+      "weight": 2,
+      "quote": "that, one of the body so sitting in judgment had risen and identified him, and that this man was Defarge."
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Darnay nearly freed, but held in safe custody after secret conference",
+      "weight": 3,
+      "quote": "the man sitting as President had then informed Doctor Manette that the prisoner must remain in custody, but should, for his sake, be held inviolate in safe custody."
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "Manette tends a wounded prisoner and swoons amid the butchery",
+      "weight": 1,
+      "quote": "the Doctor had covered his eyes with his hands, and swooned away in the midst of it."
+    },
+    {
+      "date": "09-06",
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Manette returns to Lorry, vowing to deliver Darnay",
+      "weight": 2,
+      "quote": "As my beloved child was helpful in restoring me to myself, I will be helpful now in restoring the dearest part of herself to her; by the aid of Heaven I will do it!"
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Manette becomes inspecting physician of three prisons, seeing Darnay weekly",
+      "weight": 2,
+      "quote": "he was soon the inspecting physician of three prisons, and among them of La Force."
+    },
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "king-and-queen"
+      ],
+      "text": "The King and then the Queen are beheaded",
+      "weight": 2,
+      "quote": "the executioner showed the people the head of the king—and now, it seemed almost in the same breath, the head of his fair wife which had had eight weary months of imprisoned widowhood and misery, to turn it grey."
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "By December, Darnay has been imprisoned fifteen months",
+      "weight": 2,
+      "quote": "Charles had lain in prison one year and three months when the Doctor was thus steady and confident."
+    }
+  ],
+  "states": [
+    {
+      "character": "king-and-queen",
+      "state": "dead",
+      "note": "Both beheaded by the guillotine"
+    }
+  ],
+  "reveals": []
+}

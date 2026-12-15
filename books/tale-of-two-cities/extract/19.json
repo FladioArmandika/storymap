@@ -1,0 +1,189 @@
+{
+  "chapter": 19,
+  "title": "The fellow of no delicacy",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "In August, Sydney Carton visits Lucie alone and confesses his hopeless love. He swears he would give his life for anyone she loves.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Mr. Carton",
+        "Sydney",
+        "his jackal"
+      ],
+      "blurb": "Dissolute jackal who confesses hopeless love to Lucie, vowing sacrifice",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "Miss Manette"
+      ],
+      "blurb": "Doctor's daughter; keeps Carton's confession secret and weeps for him",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver"
+      ],
+      "blurb": "Pompous barrister, gone to Devonshire after dropping his marriage plan",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "the Doctor",
+        "your father"
+      ],
+      "blurb": "Lucie's father, whose home with her moves Carton",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    },
+    {
+      "id": "devonshire",
+      "name": "Devonshire",
+      "lat": 50.7,
+      "lon": -3.8,
+      "kind": "region"
+    },
+    {
+      "id": "carton-lodgings",
+      "name": "Carton's lodgings",
+      "lat": 51.514,
+      "lon": -0.109,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "stryver",
+      "place": "devonshire",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Confesses hopeless love; she promises to keep secret",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "stryver",
+      "type": "colleague",
+      "note": "Stryver tells his jackal he dropped marriage plan",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton haunts the streets around the Doctor's house night and dawn",
+      "weight": 1,
+      "quote": "Many a night he vaguely and unhappily wandered there, when wine had brought no transitory gladness to him"
+    },
+    {
+      "date": null,
+      "place": "devonshire",
+      "characters": [
+        "stryver",
+        "ceiling-gentleman"
+      ],
+      "text": "Stryver drops his marriage plan and goes to Devonshire",
+      "weight": 1,
+      "quote": "On a day in August, when Mr. Stryver (after notifying to his jackal that “he had thought better of that marrying matter”) had carried his delicacy into Devonshire"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Carton calls and finds Lucie alone at her work",
+      "weight": 2,
+      "quote": "He was shown up-stairs, and found Lucie at her work, alone."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Carton confesses Lucie is the last dream of his soul",
+      "weight": 3,
+      "quote": "I wish you to know that you have been the last dream of my soul."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "ceiling-gentleman"
+      ],
+      "text": "Lucie promises to keep his confession secret",
+      "weight": 2,
+      "quote": "Mr. Carton,” she answered, after an agitated pause, “the secret is yours, not mine; and I promise to respect it."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Carton vows he would give his life for anyone she loves",
+      "weight": 3,
+      "quote": "think now and then that there is a man who would give his life, to keep a life you love beside you!"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Carton bids farewell and leaves Lucie weeping",
+      "weight": 1,
+      "quote": "He said, “Farewell!” said a last “God bless you!” and left her."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

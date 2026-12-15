@@ -1,0 +1,322 @@
+{
+  "chapter": 37,
+  "title": "A knock at the door",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On the evening of his acquittal, armed men arrest Darnay again at home, denounced by the Defarges and one unnamed other.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Charles Evrémonde, called Darnay",
+        "Citizen Evrémonde",
+        "Evrémonde",
+        "her husband"
+      ],
+      "blurb": "Acquitted emigrant, rearrested the same evening",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Citizen Doctor",
+        "her father",
+        "her grandfather",
+        "the Doctor"
+      ],
+      "blurb": "Proud of saving Darnay, stunned by the rearrest",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Ladybird",
+        "Lucie",
+        "his wife",
+        "my child"
+      ],
+      "blurb": "Darnay's wife, fearful even after his release",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "the child"
+      ],
+      "blurb": "Darnay's daughter, listening to her grandfather's story",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross"
+      ],
+      "blurb": "Lucie's loyal English companion, does the household shopping",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher"
+      ],
+      "blurb": "Now the Darnay household's daily retainer",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man, expected back from the bank",
+      "onPage": true
+    },
+    {
+      "id": "red-cap-arresters",
+      "name": "The four men in red caps",
+      "aliases": [
+        "Him of Saint Antoine",
+        "four rough men",
+        "he of Saint Antoine",
+        "the first"
+      ],
+      "blurb": "Armed citizens who rearrest Darnay for Saint Antoine",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Citizen Defarge"
+      ],
+      "blurb": "Wine-shop keeper who denounces Darnay",
+      "onPage": false
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "Citizeness Defarge"
+      ],
+      "blurb": "Knitting woman who denounces Darnay",
+      "onPage": false
+    },
+    {
+      "id": "solomon-pross",
+      "name": "Solomon Pross",
+      "aliases": [
+        "my brother Solomon"
+      ],
+      "blurb": "Miss Pross's brother, quoted by her",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "lucie-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "little-lucie",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jerry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "red-cap-arresters",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Lucie clings to her restored husband",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "family",
+      "note": "Father-in-law who saved him",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "charles-darnay",
+      "type": "servant",
+      "note": "Jerry becomes the household's daily retainer",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Denounces Darnay to Saint Antoine",
+      "status": "changed"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Denounces Darnay to Saint Antoine",
+      "status": "ongoing"
+    },
+    {
+      "a": "strong-woman",
+      "b": "jerry",
+      "type": "colleague",
+      "note": "Shop together every evening",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "lucie-manette",
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "Lucie still fears for Darnay; Manette rejoices in having saved him",
+      "weight": 2,
+      "quote": "I have saved him.” It was not another of the dreams in which he had often come back; he was really here. And yet his wife trembled, and a vague but heavy fear was upon her."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "jerry",
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Darnay's name as Evrémonde is painted on the doorpost",
+      "weight": 1,
+      "quote": "the owner of that name himself appeared, from overlooking a painter whom Doctor Manette had employed to add to the list the name of Charles Evrémonde, called Darnay."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "strong-woman",
+        "doctor-manette"
+      ],
+      "text": "Pross asks about leaving France; Manette says not yet",
+      "weight": 1,
+      "quote": "I fear not yet. It would be dangerous for Charles yet."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "strong-woman",
+        "jerry"
+      ],
+      "text": "Pross and Jerry go out for the evening shopping",
+      "weight": 1,
+      "quote": "They went out, leaving Lucie, and her husband, her father, and the child, by a bright fire."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "red-cap-arresters",
+        "charles-darnay",
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Four armed men burst in and rearrest Darnay",
+      "weight": 3,
+      "quote": "I know you, Evrémonde; I saw you before the Tribunal to-day. You are again the prisoner of the Republic."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "red-cap-arresters",
+        "doctor-manette",
+        "defarge",
+        "madame-defarge"
+      ],
+      "text": "Darnay was denounced by the Defarges and one unnamed other",
+      "weight": 3,
+      "quote": "But he is denounced—and gravely—by the Citizen and Citizeness Defarge. And by one other."
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "captive",
+      "note": "Rearrested, to be tried again tomorrow"
+    }
+  ],
+  "reveals": []
+}

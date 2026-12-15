@@ -1,0 +1,220 @@
+{
+  "chapter": 26,
+  "title": "A plea",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Carton asks Darnay for friendship and visiting rights; that night Lucie begs her husband to treat Carton generously, and he promises.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Mr. Carton",
+        "Sydney",
+        "one forlorn wanderer",
+        "poor Mr. Carton",
+        "this lost man"
+      ],
+      "blurb": "Dissolute lawyer, now a privileged friend of the Darnay household",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Darnay",
+        "Mr. Darnay",
+        "My husband",
+        "dearest Charles",
+        "her husband"
+      ],
+      "blurb": "Lucie's husband, newly home, who promises kindness to Carton",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "dear Heart",
+        "his fair young wife",
+        "my Life",
+        "my Lucie",
+        "my own"
+      ],
+      "blurb": "Darnay's wife, who pleads compassion for Carton",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross"
+      ],
+      "blurb": "Lucie's devoted companion",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "the Doctor"
+      ],
+      "blurb": "Lucie's father, back home with the newly-weds",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man and family friend",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver"
+      ],
+      "blurb": "Pompous barrister, Carton's patron",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "Carton asks for friendship; Darnay agrees",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Newly-weds home from honeymoon",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "ceiling-gentleman",
+      "type": "friend",
+      "note": "Lucie defends Carton, keeping his confession secret",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay",
+        "lucie-manette"
+      ],
+      "text": "Carton is the first to congratulate the newly-weds on their return",
+      "weight": 1,
+      "quote": "When the newly-married pair came home, the first person who appeared, to offer his congratulations, was Sydney Carton."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton asks Darnay for friendship and leave to visit freely",
+      "weight": 3,
+      "quote": "I should ask that I might be permitted to come and go as a privileged person here; that I might be regarded as an useless (and I would add, if it were not for the resemblance I detected between you and me, an unornamental) piece of furniture"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "charles-darnay",
+        "strong-woman",
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Darnay describes Carton to the household as careless and reckless",
+      "weight": 1,
+      "quote": "Charles Darnay made some mention of this conversation in general terms, and spoke of Sydney Carton as a problem of carelessness and recklessness."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "Lucie begs Darnay to treat Carton generously, hinting at his wounded heart",
+      "weight": 3,
+      "quote": "I would ask you to believe that he has a heart he very, very seldom reveals, and that there are deep wounds in it. My dear, I have seen it bleeding."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "charles-darnay",
+        "lucie-manette"
+      ],
+      "text": "Darnay promises always to remember Carton's misery",
+      "weight": 2,
+      "quote": "The supplication touched him home. “I will always remember it, dear Heart! I will remember it as long as I live."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

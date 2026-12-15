@@ -1,0 +1,392 @@
+{
+  "chapter": 43,
+  "title": "Fifty-two",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Carton drugs Darnay, swaps clothes and takes his place among the fifty-two condemned, while Lorry's coach carries the family out of Paris.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Darnay",
+        "Evrémonde",
+        "Sydney Carton. Advocate. English.",
+        "the Aristocrat",
+        "the insensible traveller",
+        "the prisoner"
+      ],
+      "blurb": "Condemned man, drugged and smuggled out in Carton's clothes",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Citizen Evrémonde",
+        "Dear Carton",
+        "Evrémonde",
+        "Mr. Carton",
+        "stranger"
+      ],
+      "blurb": "Takes Darnay's place in the cell, bound for the guillotine",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Barsad",
+        "the Spy"
+      ],
+      "blurb": "Spy who carries the drugged Darnay out of the prison",
+      "onPage": true
+    },
+    {
+      "id": "seamstress",
+      "name": "The little seamstress",
+      "aliases": [
+        "a poor little seamstress",
+        "my poor sister",
+        "this pitiable girl"
+      ],
+      "blurb": "Innocent condemned girl who guesses Carton's sacrifice",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Jarvis Lorry. Banker. English.",
+        "Mr. Lorry",
+        "the old man"
+      ],
+      "blurb": "Leads the family's escape coach out of Paris",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "my darling",
+        "the wife of Evrémonde"
+      ],
+      "blurb": "Darnay's wife, fleeing Paris in Lorry's coach",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "Lucie, her child",
+        "child of Evrémonde"
+      ],
+      "blurb": "Darnay's daughter, kissed by an official at the Barrier",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "Alexandre Manette. Physician.",
+        "the Citizen-Doctor"
+      ],
+      "blurb": "Wandering, witless old man in the escape coach",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    },
+    {
+      "id": "paris-barrier",
+      "name": "The Barrier, Paris city gate",
+      "lat": 48.884,
+      "lon": 2.359,
+      "kind": "landmark"
+    },
+    {
+      "id": "escape-coach",
+      "name": "Lorry's escape coach",
+      "lat": 49,
+      "lon": 2.3,
+      "kind": "vehicle"
+    },
+    {
+      "id": "posting-village",
+      "name": "Village posting-house beyond Paris",
+      "lat": 48.97,
+      "lon": 2.32,
+      "kind": "town"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "conciergerie",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "john-barsad",
+      "place": "conciergerie",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "seamstress",
+      "place": "conciergerie",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "charles-darnay",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "lucie-manette",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "little-lucie",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doctor-manette",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "charles-darnay",
+      "place": "posting-village",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "posting-village",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "lucie-manette",
+      "place": "posting-village",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "little-lucie",
+      "place": "posting-village",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "doctor-manette",
+      "place": "posting-village",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "charles-darnay",
+      "place": "escape-coach",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "escape-coach",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "lucie-manette",
+      "place": "escape-coach",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "little-lucie",
+      "place": "escape-coach",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "doctor-manette",
+      "place": "escape-coach",
+      "date": null,
+      "order": 19
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "Carton gives his life in Darnay's place",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "john-barsad",
+      "type": "ally",
+      "note": "Barsad keeps his bargain, smuggling Darnay out",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "seamstress",
+      "type": "friend",
+      "note": "He holds her hand to the end",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Dies for her husband, as he once swore",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Writes her a farewell letter; escapes with her",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Shepherds her family past the Barrier",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay writes farewell letters to Lucie, Manette and Lorry",
+      "weight": 2,
+      "quote": "Being allowed to purchase the means of writing, and a light, he sat down to write until such time as the prison lamps should be extinguished."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton enters the cell and forces Darnay to exchange clothes",
+      "weight": 3,
+      "quote": "Draw on these boots of mine. Put your hands to them; put your will to them. Quick!"
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton dictates a note, then drugs Darnay insensible",
+      "weight": 3,
+      "quote": "For a few seconds he faintly struggled with the man who had come to lay down his life for him; but, within a minute or so, he was stretched insensible on the ground."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "john-barsad",
+        "charles-darnay",
+        "ceiling-gentleman"
+      ],
+      "text": "Barsad carries the unconscious Darnay out as Carton",
+      "weight": 3,
+      "quote": "Come, then, my children,” said Barsad. “Lift him, and come away!"
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "ceiling-gentleman",
+        "seamstress"
+      ],
+      "text": "Called as Evrémonde, Carton meets a seamstress who guesses his sacrifice",
+      "weight": 3,
+      "quote": "Are you dying for him?” she whispered."
+    },
+    {
+      "date": null,
+      "place": "paris-barrier",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "little-lucie",
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Lorry's coach passes the Barrier, Darnay posing as swooning Carton",
+      "weight": 3,
+      "quote": "He lies here, in this corner of the carriage. He, too, is pointed out."
+    },
+    {
+      "date": null,
+      "place": "escape-coach",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "The coach flees through the night, fearing pursuit; Darnay revives",
+      "weight": 2,
+      "quote": "The wind is rushing after us, and the clouds are flying after us, and the moon is plunging after us, and the whole wild night is in pursuit of us; but, so far, we are pursued by nothing else."
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "alive",
+      "note": "Escaped prison, drugged, reviving in the coach"
+    },
+    {
+      "character": "ceiling-gentleman",
+      "state": "captive",
+      "note": "Condemned in Darnay's place, awaiting guillotine"
+    },
+    {
+      "character": "seamstress",
+      "state": "captive",
+      "note": "Condemned among the fifty-two"
+    }
+  ],
+  "reveals": []
+}

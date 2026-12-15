@@ -1,0 +1,357 @@
+{
+  "chapter": 22,
+  "title": "Still knitting",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The Defarges learn of the spy Barsad. He probes their wine-shop and reports that Lucie will marry Darnay, the new Marquis, whom Madame has already registered.",
+  "characters": [
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "a Missionary",
+        "a great woman",
+        "his wife",
+        "madame",
+        "the admirable woman"
+      ],
+      "blurb": "Implacable knitter registering spies and aristocrats for vengeance",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge",
+        "Jacques",
+        "Monsieur Defarge",
+        "my friend",
+        "the keeper of the wine-shop"
+      ],
+      "blurb": "Wine-shop keeper, Manette's old servant, wavering in patience",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Barsad",
+        "Mr. Barsad",
+        "the new-comer",
+        "the spy",
+        "the stranger",
+        "the visitor"
+      ],
+      "blurb": "English spy newly assigned to Saint Antoine",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "a speck in a blue cap"
+      ],
+      "blurb": "Village road-mender, trudging home from Versailles",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Ma'amselle Manette",
+        "Miss Manette",
+        "his daughter"
+      ],
+      "blurb": "Doctor's daughter, reportedly engaged to Charles Darnay",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Mr. Charles Darnay",
+        "her husband",
+        "the nephew of Monsieur the Marquis",
+        "the present Marquis"
+      ],
+      "blurb": "Marquis's nephew in England, engaged to Lucie; on Madame's register",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Monsieur her father"
+      ],
+      "blurb": "Lucie's father, once in Defarge's charge",
+      "onPage": false
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Lorry",
+        "a neat brown monsieur"
+      ],
+      "blurb": "Tellson's man who took the Manettes to England",
+      "onPage": false
+    },
+    {
+      "id": "gaspard",
+      "name": "Gaspard",
+      "aliases": [
+        "poor Gaspard",
+        "that dangling figure"
+      ],
+      "blurb": "Hanged killer of the Marquis",
+      "onPage": false
+    },
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "Monsieur the Marquis petrified"
+      ],
+      "blurb": "Murdered noble, now in his grave",
+      "onPage": false
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "D'Aulnais"
+      ],
+      "blurb": "Of the D'Aulnais family, source of Darnay's English name",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "paris-barrier",
+      "name": "The Barrier, Paris city gate",
+      "lat": 48.884,
+      "lon": 2.359,
+      "kind": "landmark"
+    },
+    {
+      "id": "saint-antoine",
+      "name": "Saint Antoine, Paris",
+      "lat": 48.853,
+      "lon": 2.372,
+      "kind": "region"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "marquis-village",
+      "name": "The Marquis's village",
+      "lat": 48.7,
+      "lon": 2.55,
+      "kind": "town"
+    },
+    {
+      "id": "marquis-chateau",
+      "name": "The Marquis's chateau",
+      "lat": 48.69,
+      "lon": 2.58,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mender-of-roads",
+      "place": "marquis-village",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "defarge",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "madame-defarge",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "defarge",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "madame-defarge",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "john-barsad",
+      "place": "defarge-wine-shop",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "john-barsad",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "madame-defarge",
+      "place": "saint-antoine",
+      "date": null,
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "a": "madame-defarge",
+      "b": "defarge",
+      "type": "married",
+      "note": "She steels her wavering husband",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "john-barsad",
+      "type": "enemy",
+      "note": "She registers the spy in her knitting",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "john-barsad",
+      "type": "enemy",
+      "note": "Defarge stonewalls the spy",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "His name proscribed in her register",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "engaged",
+      "note": "Barsad reports Lucie will marry Darnay",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "doctor-manette",
+      "type": "servant",
+      "note": "His old domestic; feels sympathy for him",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "paris-barrier",
+      "characters": [
+        "defarge",
+        "madame-defarge"
+      ],
+      "text": "Returning to Paris, Defarge learns from a police Jacques of spy Barsad",
+      "weight": 2,
+      "quote": "There is another spy commissioned for our quarter. There may be many more, for all that he can say, but he knows of one."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "defarge"
+      ],
+      "text": "Madame rallies Defarge's flagging faith in the coming revolution",
+      "weight": 2,
+      "quote": "Vengeance and retribution require a long time; it is the rule."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "john-barsad",
+        "madame-defarge"
+      ],
+      "text": "Barsad enters; Madame's rose signals customers to leave",
+      "weight": 2,
+      "quote": "The moment Madame Defarge took up the rose, the customers ceased talking, and began gradually to drop out of the wine-shop."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "john-barsad"
+      ],
+      "text": "Madame knits Barsad's name into her register as he probes",
+      "weight": 2,
+      "quote": "Stay long enough, and I shall knit ‘BARSAD’ before you go."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "john-barsad",
+        "defarge",
+        "madame-defarge",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "Barsad reveals Lucie will marry Darnay, the new Marquis",
+      "weight": 3,
+      "quote": "it is a curious thing that she is going to marry the nephew of Monsieur the Marquis, for whom Gaspard was exalted to that height of so many feet; in other words, the present Marquis."
+    },
+    {
+      "date": null,
+      "place": "defarge-wine-shop",
+      "characters": [
+        "madame-defarge",
+        "defarge",
+        "charles-darnay"
+      ],
+      "text": "Defarge is troubled; Madame has Darnay already registered for doom",
+      "weight": 3,
+      "quote": "I have them both here, of a certainty; and they are both here for their merits; that is enough."
+    },
+    {
+      "date": null,
+      "place": "saint-antoine",
+      "characters": [
+        "madame-defarge",
+        "defarge"
+      ],
+      "text": "Madame stirs Saint Antoine's knitting women at evening",
+      "weight": 1,
+      "quote": "A great woman,” said he, “a strong woman, a grand woman, a frightfully grand woman!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,228 @@
+{
+  "chapter": 16,
+  "title": "Two promises",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "A year on, Darnay tells Doctor Manette he loves Lucie; the Doctor promises support but delays learning Darnay's true name, then returns to shoemaking.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Darnay",
+        "Mr. Charles Darnay",
+        "the young man",
+        "young Mr. Darnay"
+      ],
+      "blurb": "French tutor in England; loves Lucie and confides in her father",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father",
+        "the Doctor",
+        "the Doctor of Beauvais"
+      ],
+      "blurb": "Recovered exile; promises Darnay support, then relapses into shoemaking",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "Miss Manette"
+      ],
+      "blurb": "The Doctor's devoted daughter, loved by Darnay",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [],
+      "blurb": "Lucie's devoted companion, out with her on household errands",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver"
+      ],
+      "blurb": "Barrister who visits the Manettes occasionally; a possible suitor",
+      "onPage": false
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Mr. Carton"
+      ],
+      "blurb": "Moody barrister who visits the Manettes; a possible suitor",
+      "onPage": false
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "my mother"
+      ],
+      "blurb": "Dead mother whose name Darnay's adopted name slightly resembles",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge",
+      "lat": 52.2053,
+      "lon": 0.1218,
+      "kind": "town"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "cambridge",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Darnay loves Lucie but has not told her",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "doctor-manette",
+      "type": "ally",
+      "note": "Doctor promises not to oppose his suit",
+      "status": "changed"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Father and daughter with uncommon devotion",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Doctor names him as possible suitor",
+      "status": "new"
+    },
+    {
+      "a": "stryver",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Doctor names him as possible suitor",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "london",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay prospers as a French tutor in London and Cambridge",
+      "weight": 1,
+      "quote": "So, with great perseverance and untiring industry, he prospered."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "Darnay confesses to the Doctor his love for Lucie",
+      "weight": 3,
+      "quote": "Dear Doctor Manette, I love your daughter fondly, dearly, disinterestedly, devotedly. If ever there were love in the world, I love her."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Doctor promises to give Lucie to Darnay if she loves him",
+      "weight": 3,
+      "quote": "If she should ever tell me that you are essential to her perfect happiness, I will give her to you."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay"
+      ],
+      "text": "Doctor stops Darnay revealing his true name until his marriage morning",
+      "weight": 3,
+      "quote": "If your suit should prosper, if Lucie should love you, you shall tell me on your marriage morning. Do you promise?"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lucie finds her father hammering at shoemaking again and calms him",
+      "weight": 2,
+      "quote": "Nothing was said in answer, but she heard a low hammering sound in his bedroom."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

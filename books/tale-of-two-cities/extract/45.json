@@ -1,0 +1,293 @@
+{
+  "chapter": 45,
+  "title": "The footsteps die out for ever",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The tumbrils carry Carton, taken for Evrémonde, to the guillotine. He comforts the seamstress until her death, then dies at peace, seeing the future.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Brave and generous friend",
+        "Evrémonde",
+        "dear stranger",
+        "the supposed Evrémonde"
+      ],
+      "blurb": "Dies on the guillotine in Darnay's place, at peace",
+      "onPage": true
+    },
+    {
+      "id": "seamstress",
+      "name": "The little seamstress",
+      "aliases": [
+        "a mere girl",
+        "dear child",
+        "my gentle sister",
+        "the girl"
+      ],
+      "blurb": "Condemned girl comforted by Carton to the end; executed",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Barsad",
+        "prison-sheep",
+        "the Spy"
+      ],
+      "blurb": "Spy who watches the tumbrils to see Carton kept faith",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "Vengeance"
+      ],
+      "blurb": "Knitting at the guillotine, vainly calling for Thérèse",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Thérèse Defarge",
+      "aliases": [
+        "Thérèse",
+        "her friend"
+      ],
+      "blurb": "Dead avenger whose chair at the guillotine stays empty",
+      "onPage": false
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Her",
+        "her"
+      ],
+      "blurb": "Darnay's wife, in Carton's vision of her happy future",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "her husband"
+      ],
+      "blurb": "Saved husband, seen in Carton's final vision",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "In Carton's vision, restored and healing again",
+      "onPage": false
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "the good old man"
+      ],
+      "blurb": "In Carton's vision, enriching the family before dying peacefully",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "tumbril",
+      "name": "The third tumbril",
+      "lat": 48.866,
+      "lon": 2.33,
+      "kind": "vehicle"
+    },
+    {
+      "id": "rue-saint-honore",
+      "name": "Street of St. Honore, Paris",
+      "lat": 48.8655,
+      "lon": 2.333,
+      "kind": "landmark"
+    },
+    {
+      "id": "saint-honore-church",
+      "name": "Church steps on the tumbrils' route",
+      "lat": 48.8652,
+      "lon": 2.3315,
+      "kind": "building"
+    },
+    {
+      "id": "guillotine",
+      "name": "The Guillotine, place of execution",
+      "lat": 48.8656,
+      "lon": 2.3212,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "ceiling-gentleman",
+      "place": "tumbril",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "seamstress",
+      "place": "tumbril",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "rue-saint-honore",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "seamstress",
+      "place": "rue-saint-honore",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "john-barsad",
+      "place": "saint-honore-church",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-vengeance",
+      "place": "guillotine",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "guillotine",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "seamstress",
+      "place": "guillotine",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ceiling-gentleman",
+      "b": "seamstress",
+      "type": "friend",
+      "note": "He holds her hand and comforts her to death",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "john-barsad",
+      "type": "ally",
+      "note": "Barsad relieved Carton kept their bargain",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Dies for her loved ones; she will mourn him",
+      "status": "ongoing"
+    },
+    {
+      "a": "the-vengeance",
+      "b": "madame-defarge",
+      "type": "ally",
+      "note": "Keeps her empty chair, cries for her",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "rue-saint-honore",
+      "characters": [
+        "ceiling-gentleman",
+        "seamstress"
+      ],
+      "text": "Six tumbrils carry the condemned through Paris; Carton holds the seamstress's hand",
+      "weight": 2,
+      "quote": "Six tumbrils carry the day’s wine to La Guillotine."
+    },
+    {
+      "date": null,
+      "place": "saint-honore-church",
+      "characters": [
+        "john-barsad",
+        "ceiling-gentleman"
+      ],
+      "text": "Barsad checks the carts and finds Carton in the third",
+      "weight": 2,
+      "quote": "He already asks himself, “Has he sacrificed me?” when his face clears, as he looks into the third."
+    },
+    {
+      "date": null,
+      "place": "guillotine",
+      "characters": [
+        "the-vengeance"
+      ],
+      "text": "The Vengeance vainly calls for the missing Thérèse Defarge",
+      "weight": 2,
+      "quote": "Thérèse!” she cries, in her shrill tones. “Who has seen her? Thérèse Defarge!"
+    },
+    {
+      "date": null,
+      "place": "guillotine",
+      "characters": [
+        "ceiling-gentleman",
+        "seamstress"
+      ],
+      "text": "Carton comforts the seamstress; they kiss, and she is executed",
+      "weight": 3,
+      "quote": "She goes next before him—is gone; the knitting-women count Twenty-Two."
+    },
+    {
+      "date": null,
+      "place": "guillotine",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton is guillotined twenty-third, his face peaceful",
+      "weight": 3,
+      "quote": "They said of him, about the city that night, that it was the peacefullest man’s face ever beheld there."
+    },
+    {
+      "date": null,
+      "place": "guillotine",
+      "characters": [
+        "ceiling-gentleman",
+        "lucie-manette",
+        "charles-darnay",
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Carton's imagined prophecy foresees the family's happiness and his remembered name",
+      "weight": 3,
+      "quote": "It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to than I have ever known."
+    }
+  ],
+  "states": [
+    {
+      "character": "seamstress",
+      "state": "dead",
+      "note": "Guillotined, twenty-second victim"
+    },
+    {
+      "character": "ceiling-gentleman",
+      "state": "dead",
+      "note": "Guillotined as Evrémonde in Darnay's place"
+    }
+  ],
+  "reveals": []
+}

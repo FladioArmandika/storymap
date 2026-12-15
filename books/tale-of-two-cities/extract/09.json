@@ -1,0 +1,381 @@
+{
+  "chapter": 9,
+  "title": "A disappointment",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "At Darnay's treason trial, spies Barsad and Cly testify, Lucie testifies unwillingly, and Carton's likeness to Darnay helps win an acquittal.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Mr. Darnay",
+        "the accused",
+        "the prisoner"
+      ],
+      "blurb": "Young Frenchman acquitted of treason after a day-long trial",
+      "onPage": true
+    },
+    {
+      "id": "attorney-general",
+      "name": "Mr. Attorney-General",
+      "aliases": [],
+      "blurb": "Crown prosecutor demanding Darnay's head",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Barsad",
+        "the patriot",
+        "the unimpeachable patriot"
+      ],
+      "blurb": "Crown witness; exposed by the defence as a hired spy",
+      "onPage": true
+    },
+    {
+      "id": "roger-cly",
+      "name": "Roger Cly",
+      "aliases": [
+        "Cly",
+        "the prisoner's servant",
+        "the virtuous servant"
+      ],
+      "blurb": "Darnay's former servant, Barsad's friend, who swore against him",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Jarvis Lorry",
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's clerk, reluctant witness about the mail and packet",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Miss Manette",
+      "aliases": [
+        "the witness",
+        "the young lady"
+      ],
+      "blurb": "Doctor's daughter, tearful unwilling witness who faints in court",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father"
+      ],
+      "blurb": "Released prisoner who remembers nothing of his rescue",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Mr. Carton",
+      "aliases": [
+        "Carton",
+        "my learned friend",
+        "the wigged gentleman"
+      ],
+      "blurb": "Careless, slovenly lawyer who looks strikingly like Darnay",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "the prisoner's counsel",
+        "the wigged gentleman with the papers"
+      ],
+      "blurb": "Darnay's defence counsel who demolishes the prosecution witnesses",
+      "onPage": true
+    },
+    {
+      "id": "the-judge",
+      "name": "My Lord",
+      "aliases": [
+        "the Judge"
+      ],
+      "blurb": "Stern judge presiding over the treason trial",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher",
+        "the hoarse messenger"
+      ],
+      "blurb": "Tellson's messenger, carrying the verdict back to the bank",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "old-bailey",
+      "name": "The Old Bailey",
+      "lat": 51.5153,
+      "lon": -0.1019,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "old-bailey",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "attorney-general",
+      "place": "old-bailey",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "john-barsad",
+      "place": "old-bailey",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "roger-cly",
+      "place": "old-bailey",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "old-bailey",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "lucie-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "doctor-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "old-bailey",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "stryver",
+      "place": "old-bailey",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "the-judge",
+      "place": "old-bailey",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jerry",
+      "place": "old-bailey",
+      "date": null,
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "a": "attorney-general",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Prosecutes him for treason",
+      "status": "ongoing"
+    },
+    {
+      "a": "john-barsad",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Informer who swore against him; borrowed his money",
+      "status": "new"
+    },
+    {
+      "a": "roger-cly",
+      "b": "charles-darnay",
+      "type": "servant",
+      "note": "Former servant who took his papers and informed",
+      "status": "new"
+    },
+    {
+      "a": "john-barsad",
+      "b": "roger-cly",
+      "type": "ally",
+      "note": "Known each other for years; partners in false swearing",
+      "status": "new"
+    },
+    {
+      "a": "stryver",
+      "b": "charles-darnay",
+      "type": "ally",
+      "note": "Defence counsel who wins his acquittal",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "stryver",
+      "type": "colleague",
+      "note": "Carton assists Stryver in the defence",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "ally",
+      "note": "Lookalike who carries messages and reassures him",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "He was kind to her and her father aboard",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Father supports daughter through her testimony",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "jarvis-lorry",
+      "type": "servant",
+      "note": "Lorry sends him with the verdict",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "attorney-general",
+        "charles-darnay"
+      ],
+      "text": "Attorney-General accuses Darnay of passing lists of British forces to France",
+      "weight": 2,
+      "quote": "That, the evidence of these two witnesses, coupled with the documents of their discovering that would be produced, would show the prisoner to have been furnished with lists of his Majesty’s forces"
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "john-barsad",
+        "roger-cly",
+        "stryver"
+      ],
+      "text": "Barsad and Cly testify; cross-examination exposes their shady pasts",
+      "weight": 2,
+      "quote": "The virtuous servant, Roger Cly, swore his way through the case at a great rate."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "jarvis-lorry",
+        "charles-darnay"
+      ],
+      "text": "Lorry testifies Darnay boarded the Calais packet with him at midnight",
+      "weight": 1,
+      "quote": "I was returning from France a few days afterwards, and, at Calais, the prisoner came on board the packet-ship in which I returned, and made the voyage with me."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "Lucie tearfully recounts Darnay's kindness and his travel under an assumed name",
+      "weight": 3,
+      "quote": "He told me that he was travelling on business of a delicate and difficult nature, which might get people into trouble, and that he was therefore travelling under an assumed name."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "Doctor Manette says he remembers nothing of his release",
+      "weight": 2,
+      "quote": "He answered, in a tone that went to every heart, “A long imprisonment."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver",
+        "charles-darnay"
+      ],
+      "text": "Carton's likeness to Darnay destroys an identification witness",
+      "weight": 3,
+      "quote": "Allowing for my learned friend’s appearance being careless and slovenly if not debauched, they were sufficiently like each other to surprise, not only the witness, but everybody present, when they were thus brought into comparison."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "lucie-manette",
+        "ceiling-gentleman",
+        "doctor-manette"
+      ],
+      "text": "Lucie faints; Carton is first to notice and calls for help",
+      "weight": 2,
+      "quote": "Officer! look to that young lady. Help the gentleman to take her out. Don’t you see she will fall!"
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton brings Darnay news of Lucie while the jury deliberates",
+      "weight": 2,
+      "quote": "It’s the wisest thing to expect, and the likeliest. But I think their withdrawing is in your favour."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "charles-darnay",
+        "jarvis-lorry",
+        "jerry"
+      ],
+      "text": "Darnay is acquitted; Jerry carries the verdict to Tellson's",
+      "weight": 3,
+      "quote": "Hastily written on the paper was the word “ACQUITTED."
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "alive",
+      "note": "Acquitted of treason and freed"
+    }
+  ],
+  "reveals": []
+}

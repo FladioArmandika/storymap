@@ -1,0 +1,284 @@
+{
+  "chapter": 31,
+  "title": "In secret",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darnay is escorted under guard across France to Paris, where Defarge delivers him as the emigrant Evrémonde to solitary confinement in La Force.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Emigrant",
+        "Evrémonde",
+        "aristocrat",
+        "the emigrant Evrémonde",
+        "the escorted",
+        "the new-comer",
+        "the prisoner",
+        "the traveller"
+      ],
+      "blurb": "Emigrant Marquis held in secret in La Force prison",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Citizen Defarge",
+        "Defarge",
+        "his conductor"
+      ],
+      "blurb": "Wine-shop keeper and patriot who delivers Darnay to La Force",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Gabelle",
+        "the afflicted Gabelle",
+        "the prisoner in the Abbaye"
+      ],
+      "blurb": "Imprisoned steward whose letter drew Darnay to France",
+      "onPage": false
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry of Tellson's Bank"
+      ],
+      "blurb": "Tellson's man now in Paris, unaware of Darnay's arrest",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "his wife",
+        "the daughter of Doctor Manette"
+      ],
+      "blurb": "Darnay's wife in England",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [],
+      "blurb": "Lucie's father, once a Bastille prisoner who made shoes",
+      "onPage": false
+    },
+    {
+      "id": "king-and-queen",
+      "name": "The King and Queen",
+      "aliases": [
+        "the fallen and unfortunate King of France",
+        "the king",
+        "the royal family"
+      ],
+      "blurb": "French monarchs, now imprisoned",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "small-town-inn",
+      "name": "Small inn in a town on the high road",
+      "lat": 50.2,
+      "lon": 1.9,
+      "kind": "building"
+    },
+    {
+      "id": "beauvais",
+      "name": "Beauvais",
+      "lat": 49.4295,
+      "lon": 2.0807,
+      "kind": "town"
+    },
+    {
+      "id": "paris-barrier",
+      "name": "The Barrier, Paris city gate",
+      "lat": 48.884,
+      "lon": 2.359,
+      "kind": "landmark"
+    },
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    },
+    {
+      "id": "abbaye-prison",
+      "name": "Prison of the Abbaye, Paris",
+      "lat": 48.8536,
+      "lon": 2.3345,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "small-town-inn",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "charles-darnay",
+      "place": "beauvais",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "charles-darnay",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "defarge",
+      "place": "paris-barrier",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "charles-darnay",
+      "place": "la-force",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "defarge",
+      "place": "la-force",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "paris",
+      "date": null,
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Defarge refuses any help to the emigrant Evrémonde",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Darnay fears cruel separation from wife and child",
+      "status": "ongoing"
+    },
+    {
+      "a": "gabelle",
+      "b": "charles-darnay",
+      "type": "servant",
+      "note": "Gabelle's letter is Darnay's only passport",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "small-town-inn",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay is woken at night and sent to Paris under paid armed escort",
+      "weight": 2,
+      "quote": "Emigrant,” said the functionary, “I am going to send you on to Paris, under an escort."
+    },
+    {
+      "date": null,
+      "place": "beauvais",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "A Beauvais mob threatens Darnay; the postmaster shelters him and explains the decree",
+      "weight": 2,
+      "quote": "He lies!” cried the smith. “He is a traitor since the decree. His life is forfeit to the people. His cursed life is not his own!"
+    },
+    {
+      "date": null,
+      "place": "paris-barrier",
+      "characters": [
+        "charles-darnay",
+        "defarge"
+      ],
+      "text": "At the Paris barrier Darnay is registered as Evrémonde and consigned to La Force",
+      "weight": 3,
+      "quote": "Without doubt. You are consigned, Evrémonde, to the prison of La Force."
+    },
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "defarge",
+        "charles-darnay"
+      ],
+      "text": "Defarge identifies himself but refuses to tell Lorry of Darnay's arrest",
+      "weight": 3,
+      "quote": "I will do,” Defarge doggedly rejoined, “nothing for you. My duty is to my country and the People. I am the sworn servant of both, against you. I will do nothing for you."
+    },
+    {
+      "date": null,
+      "place": "paris",
+      "characters": [
+        "charles-darnay",
+        "king-and-queen"
+      ],
+      "text": "Darnay learns from a street orator that the king is in prison",
+      "weight": 1,
+      "quote": "The few words that he caught from this man’s lips, first made it known to Charles Darnay that the king was in prison, and that the foreign ambassadors had one and all left Paris."
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Courtly aristocrat prisoners welcome Darnay, then pity him for being held in secret",
+      "weight": 2,
+      "quote": "Ah, what a pity! We so much regret it! But take courage; several members of our society have been in secret, at first, and it has lasted but a short time."
+    },
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay is locked alone in a cell, pacing and counting its measure",
+      "weight": 2,
+      "quote": "Five paces by four and a half, five paces by four and a half, five paces by four and a half.” The prisoner walked to and fro in his cell, counting its measurement"
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "captive",
+      "note": "Held in secret, solitary cell in La Force"
+    },
+    {
+      "character": "king-and-queen",
+      "state": "captive",
+      "note": "King and royal family now in prison"
+    }
+  ],
+  "reveals": []
+}

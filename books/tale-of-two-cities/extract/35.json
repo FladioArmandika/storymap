@@ -1,0 +1,331 @@
+{
+  "chapter": 35,
+  "title": "The wood-sawyer",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lucie waits daily outside Darnay's prison, watched by a mocking wood-sawyer. In December the Doctor learns Darnay will be tried next day.",
+  "characters": [
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "citizeness",
+        "mamma",
+        "my darling",
+        "my dear",
+        "my love",
+        "my poor child",
+        "the Doctor's daughter"
+      ],
+      "blurb": "Darnay's wife, waiting daily below his prison window",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "her husband",
+        "one dear prisoner"
+      ],
+      "blurb": "La Force prisoner, now summoned before the Tribunal",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "citizen",
+        "my father",
+        "the Doctor"
+      ],
+      "blurb": "Prison physician confident he can save Darnay",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her child",
+        "my little citizeness"
+      ],
+      "blurb": "Darnay's daughter, who sometimes waits with her mother",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "a cutter of wood",
+        "citizen",
+        "the Samson of the firewood guillotine",
+        "the wood-sawyer"
+      ],
+      "blurb": "Former road-mender, now a wood-sawyer mocking with his 'Little Guillotine'",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [],
+      "blurb": "Madame Defarge's lieutenant, dancing the Carmagnole",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "citizeness"
+      ],
+      "blurb": "Knitting revolutionary who passes Lucie in the snow",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Lorry",
+        "Mr. Lorry",
+        "the staunch old gentleman"
+      ],
+      "blurb": "Tellson's man still guarding the bank's trust in Paris",
+      "onPage": true
+    },
+    {
+      "id": "riding-coat-stranger",
+      "name": "The owner of the riding-coat",
+      "aliases": [
+        "who must not be seen"
+      ],
+      "blurb": "Newly arrived, hidden visitor in Lorry's room",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "wood-sawyer-corner",
+      "name": "Wood-sawyer's corner by the prison wall",
+      "lat": 48.8562,
+      "lon": 2.3614,
+      "kind": "landmark"
+    },
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lucie-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "charles-darnay",
+      "place": "la-force",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "lucie-manette",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "little-lucie",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "the-vengeance",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "doctor-manette",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "madame-defarge",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "lucie-manette",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "doctor-manette",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "She keeps daily vigil below his prison",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Father on whom she solely relies",
+      "status": "ongoing"
+    },
+    {
+      "a": "mender-of-roads",
+      "b": "the-vengeance",
+      "type": "ally",
+      "note": "Dance the Carmagnole hand in hand",
+      "status": "new"
+    },
+    {
+      "a": "mender-of-roads",
+      "b": "lucie-manette",
+      "type": "enemy",
+      "note": "Watches and mocks her with his saw",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "lucie-manette",
+      "type": "enemy",
+      "note": "Passes her coldly at the prison corner",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "jarvis-lorry",
+      "type": "friend",
+      "note": "Doctor seeks Lorry's help before the trial",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "Doctor shows Lucie a spot where Charles may glimpse her",
+      "weight": 2,
+      "quote": "From that time, in all weathers, she waited there two hours. As the clock struck two, she was there, and at four she turned resignedly away."
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "mender-of-roads",
+        "lucie-manette",
+        "little-lucie"
+      ],
+      "text": "The wood-sawyer mocks them with his 'Little Guillotine'",
+      "weight": 2,
+      "quote": "See my saw! I call it my Little Guillotine. La, la, la; La, la, la! And off his head comes!"
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "mender-of-roads",
+        "the-vengeance",
+        "lucie-manette"
+      ],
+      "text": "A Carmagnole mob dances wildly around the frightened Lucie",
+      "weight": 2,
+      "quote": "This was the Carmagnole."
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette",
+        "madame-defarge"
+      ],
+      "text": "Lucie kisses her hand to the prison; Madame Defarge passes",
+      "weight": 2,
+      "quote": "A footstep in the snow. Madame Defarge."
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "Doctor reveals Charles is summoned before the Tribunal tomorrow",
+      "weight": 3,
+      "quote": "That was well done;” they had left the spot; “it shall not be in vain. Charles is summoned for to-morrow."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "doctor-manette",
+        "riding-coat-stranger"
+      ],
+      "text": "At Tellson's, Lorry hides a newly arrived, unseen visitor",
+      "weight": 2,
+      "quote": "Who could that be with Mr. Lorry—the owner of the riding-coat upon the chair—who must not be seen?"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

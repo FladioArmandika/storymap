@@ -1,0 +1,388 @@
+{
+  "chapter": 30,
+  "title": "Drawn to the loadstone rock",
+  "narrators": [],
+  "dateStart": "08-14",
+  "dateEnd": "08-15",
+  "summary": "In August 1792, Gabelle's plea from a Paris prison reaches Darnay at Tellson's. Lorry leaves for Paris, and Darnay secretly follows.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Darnay",
+        "Marquis St. Evrémonde",
+        "Monsieur heretofore the Marquis",
+        "Mr. Darnay",
+        "a Frenchman born"
+      ],
+      "blurb": "Secretly the Marquis St. Evrémonde; leaves for Paris to save Gabelle",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Lorry",
+        "Mr. Lorry",
+        "my dear Mr. Lorry"
+      ],
+      "blurb": "Elderly Tellson's man sent to Paris to save the bank's papers",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Bully Stryver",
+        "Stryver",
+        "the blatant Stryver"
+      ],
+      "blurb": "Loud barrister who reviles the absent Marquis",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "an English bull-dog"
+      ],
+      "blurb": "Lorry's bodyguard on the journey to Paris",
+      "onPage": true
+    },
+    {
+      "id": "monseigneur",
+      "name": "Monseigneur",
+      "aliases": [
+        "This, That, and The Other",
+        "plotting and indignant refugee"
+      ],
+      "blurb": "French noble émigrés crowding Tellson's in London",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Gabelle",
+        "an old servant",
+        "the poor prisoner",
+        "the unfortunate Gabelle"
+      ],
+      "blurb": "Darnay's faithful steward, imprisoned in the Abbaye, Paris",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "his wife"
+      ],
+      "blurb": "Darnay's wife, kept unaware of his departure",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her scarcely less dear namesake",
+        "little Lucie"
+      ],
+      "blurb": "Darnay and Lucie's daughter",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father",
+        "the Doctor"
+      ],
+      "blurb": "Lucie's father, sole sharer of Darnay's secret name",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "fleet-street",
+      "name": "Fleet Street",
+      "lat": 51.5141,
+      "lon": -0.1065,
+      "kind": "landmark"
+    },
+    {
+      "id": "the-temple",
+      "name": "The Temple, London",
+      "lat": 51.5125,
+      "lon": -0.1095,
+      "kind": "landmark"
+    },
+    {
+      "id": "lorry-carriage",
+      "name": "Lorry's post-carriage to Paris",
+      "lat": 51.4,
+      "lon": 0.4,
+      "kind": "vehicle"
+    },
+    {
+      "id": "abbaye-prison",
+      "name": "Prison of the Abbaye, Paris",
+      "lat": 48.8536,
+      "lon": 2.3345,
+      "kind": "building"
+    },
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 1
+    },
+    {
+      "character": "charles-darnay",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 2
+    },
+    {
+      "character": "stryver",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 3
+    },
+    {
+      "character": "monseigneur",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 4
+    },
+    {
+      "character": "stryver",
+      "place": "fleet-street",
+      "date": "08-14",
+      "order": 5
+    },
+    {
+      "character": "charles-darnay",
+      "place": "the-temple",
+      "date": "08-14",
+      "order": 6
+    },
+    {
+      "character": "gabelle",
+      "place": "abbaye-prison",
+      "date": "06-21",
+      "order": 7
+    },
+    {
+      "character": "charles-darnay",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 8
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": "08-14",
+      "order": 9
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lorry-carriage",
+      "date": "08-14",
+      "order": 10
+    },
+    {
+      "character": "jerry",
+      "place": "lorry-carriage",
+      "date": "08-14",
+      "order": 11
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": "08-15",
+      "order": 12
+    },
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": "08-15",
+      "order": 13
+    },
+    {
+      "character": "little-lucie",
+      "place": "manette-lodgings",
+      "date": "08-15",
+      "order": 14
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": "08-15",
+      "order": 15
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles-darnay",
+      "b": "gabelle",
+      "type": "servant",
+      "note": "Faithful steward imprisoned for serving Darnay",
+      "status": "changed"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "stryver",
+      "type": "rival",
+      "note": "Stryver insults the Marquis, unaware it's Darnay",
+      "status": "changed"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "Darnay sees Lorry off, hiding his own plan",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "jerry",
+      "type": "servant",
+      "note": "Jerry goes to Paris as Lorry's bodyguard",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "He leaves her secretly, with a letter",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Only they share Darnay's secret name",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "08-14",
+      "place": "tellsons-bank",
+      "characters": [
+        "jarvis-lorry",
+        "charles-darnay",
+        "jerry"
+      ],
+      "text": "Lorry tells Darnay he leaves for Paris tonight, taking Jerry",
+      "weight": 2,
+      "quote": "I really go to-night, for the case has become too pressing to admit of delay."
+    },
+    {
+      "date": "08-14",
+      "place": "tellsons-bank",
+      "characters": [
+        "charles-darnay",
+        "jarvis-lorry"
+      ],
+      "text": "A letter for the Marquis St. Evrémonde, Darnay's real name, arrives",
+      "weight": 3,
+      "quote": "The House laid the letter down so close to Darnay that he saw the direction—the more quickly because it was his own right name."
+    },
+    {
+      "date": "08-14",
+      "place": "tellsons-bank",
+      "characters": [
+        "stryver",
+        "monseigneur",
+        "charles-darnay"
+      ],
+      "text": "Stryver and émigrés revile the absent Marquis; Darnay defends him",
+      "weight": 2,
+      "quote": "Darnay, unable to restrain himself any longer, touched Mr. Stryver on the shoulder, and said"
+    },
+    {
+      "date": "08-14",
+      "place": "the-temple",
+      "characters": [
+        "charles-darnay",
+        "gabelle"
+      ],
+      "text": "Darnay reads Gabelle's plea for rescue from the Abbaye prison",
+      "weight": 3,
+      "quote": "For the love of Heaven, of justice, of generosity, of the honour of your noble name, I supplicate you, Monsieur heretofore the Marquis, to succour and release me."
+    },
+    {
+      "date": "08-14",
+      "place": "the-temple",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay secretly resolves to go to Paris",
+      "weight": 3,
+      "quote": "His resolution was made. He must go to Paris."
+    },
+    {
+      "date": "08-14",
+      "place": "tellsons-bank",
+      "characters": [
+        "jarvis-lorry",
+        "jerry",
+        "charles-darnay"
+      ],
+      "text": "Lorry departs for Paris carrying Darnay's message to Gabelle",
+      "weight": 2,
+      "quote": "Simply, ‘that he has received the letter, and will come.’"
+    },
+    {
+      "date": "08-14",
+      "place": null,
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay writes farewell letters to Lucie and the Doctor",
+      "weight": 2,
+      "quote": "That night—it was the fourteenth of August—he sat up late, and wrote two fervent letters"
+    },
+    {
+      "date": "08-15",
+      "place": "manette-lodgings",
+      "characters": [
+        "charles-darnay",
+        "lucie-manette",
+        "little-lucie"
+      ],
+      "text": "Darnay embraces his family, then secretly rides for Dover",
+      "weight": 3,
+      "quote": "He left his two letters with a trusty porter, to be delivered half an hour before midnight, and no sooner; took horse for Dover; and began his journey."
+    }
+  ],
+  "states": [
+    {
+      "character": "gabelle",
+      "state": "captive",
+      "note": "Imprisoned in the Abbaye, Paris, facing trial"
+    }
+  ],
+  "reveals": []
+}

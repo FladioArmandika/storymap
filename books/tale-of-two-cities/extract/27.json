@@ -1,0 +1,552 @@
+{
+  "chapter": 27,
+  "title": "Echoing footsteps",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": "07-14",
+  "summary": "Years pass happily for Lucie in Soho. In July 1789, Saint Antoine storms the Bastille, Defarge searches Manette's old cell, and Madame Defarge beheads the governor.",
+  "characters": [
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "Lucie Darnay",
+        "Mrs. Darnay",
+        "my darling",
+        "my wise pet",
+        "the young mother"
+      ],
+      "blurb": "Darnay's wife and mother, the golden thread of the household",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Darnay",
+        "her husband",
+        "my dear Darnay",
+        "that tutor-fellow"
+      ],
+      "blurb": "Lucie's husband, a tutor, uneasy about France",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "A. M.",
+        "Alexandre Manette",
+        "Manette",
+        "a poor physician",
+        "her father",
+        "the Doctor"
+      ],
+      "blurb": "Lucie's father, firm and well; once prisoner in North Tower",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man, harried by a run of French business",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [],
+      "blurb": "Lucie's devoted companion, playing horse for the child",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Poor Carton",
+        "Sydney",
+        "lion's jackal"
+      ],
+      "blurb": "Rare, sober visitor, beloved by little Lucie",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her little daughter",
+        "little Lucie",
+        "the precious child"
+      ],
+      "blurb": "Lucie and Darnay's daughter, now six",
+      "onPage": true
+    },
+    {
+      "id": "darnay-son",
+      "name": "The Darnays' little boy",
+      "aliases": [
+        "a little boy"
+      ],
+      "blurb": "Lucie's son, who died young asking them to kiss Carton",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver"
+      ],
+      "blurb": "Rich, pompous barrister, married to a widow",
+      "onPage": true
+    },
+    {
+      "id": "mrs-stryver",
+      "name": "Mrs. Stryver",
+      "aliases": [
+        "a florid widow"
+      ],
+      "blurb": "Stryver's wife, a propertied widow with three boys",
+      "onPage": false
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge",
+        "Defarge of the wine-shop",
+        "my husband"
+      ],
+      "blurb": "Wine-shop keeper leading Saint Antoine against the Bastille",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "madame",
+        "my wife"
+      ],
+      "blurb": "Armed leader of the women; beheaded the Bastille governor",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques One",
+        "Jacques Three",
+        "Jacques Two"
+      ],
+      "blurb": "Defarge's comrades in the Bastille assault",
+      "onPage": true
+    },
+    {
+      "id": "bastille-turnkey",
+      "name": "The Bastille turnkey",
+      "aliases": [
+        "a man with a grey head",
+        "the turnkey"
+      ],
+      "blurb": "Prison officer forced to show Defarge cell 105",
+      "onPage": true
+    },
+    {
+      "id": "bastille-governor",
+      "name": "The Bastille governor",
+      "aliases": [
+        "grim old officer",
+        "the governor"
+      ],
+      "blurb": "Defender of the Bastille, killed by the mob",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "saint-antoine",
+      "name": "Saint Antoine, Paris",
+      "lat": 48.853,
+      "lon": 2.372,
+      "kind": "region"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "bastille",
+      "name": "The Bastille",
+      "lat": 48.8532,
+      "lon": 2.3692,
+      "kind": "building"
+    },
+    {
+      "id": "hotel-de-ville",
+      "name": "Hotel de Ville, Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "building"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "little-lucie",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "stryver",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-lodgings",
+      "date": "07-14",
+      "order": 6
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-bank",
+      "date": "07-14",
+      "order": 7
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": "07-14",
+      "order": 8
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": "07-14",
+      "order": 9
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-14",
+      "order": 10
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-14",
+      "order": 11
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "defarge-wine-shop",
+      "date": "07-14",
+      "order": 12
+    },
+    {
+      "character": "defarge",
+      "place": "bastille",
+      "date": "07-14",
+      "order": 13
+    },
+    {
+      "character": "madame-defarge",
+      "place": "bastille",
+      "date": "07-14",
+      "order": 14
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "bastille",
+      "date": "07-14",
+      "order": 15
+    },
+    {
+      "character": "bastille-turnkey",
+      "place": "bastille",
+      "date": "07-14",
+      "order": 16
+    },
+    {
+      "character": "bastille-governor",
+      "place": "bastille",
+      "date": "07-14",
+      "order": 17
+    },
+    {
+      "character": "bastille-governor",
+      "place": "hotel-de-ville",
+      "date": "07-14",
+      "order": 18
+    },
+    {
+      "character": "defarge",
+      "place": "hotel-de-ville",
+      "date": "07-14",
+      "order": 19
+    },
+    {
+      "character": "madame-defarge",
+      "place": "hotel-de-ville",
+      "date": "07-14",
+      "order": 20
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Happy marriage over the years",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "little-lucie",
+      "type": "family",
+      "note": "Mother and daughter",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "little-lucie",
+      "type": "family",
+      "note": "Father and daughter",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "little-lucie",
+      "type": "family",
+      "note": "Grandfather and granddaughter",
+      "status": "new"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "darnay-son",
+      "type": "family",
+      "note": "Mother of the dead little boy",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "little-lucie",
+      "type": "friend",
+      "note": "Child reached out to him first; bond endures",
+      "status": "new"
+    },
+    {
+      "a": "stryver",
+      "b": "mrs-stryver",
+      "type": "married",
+      "note": "Married a florid propertied widow",
+      "status": "new"
+    },
+    {
+      "a": "stryver",
+      "b": "ceiling-gentleman",
+      "type": "colleague",
+      "note": "Carton still towed along as jackal",
+      "status": "ongoing"
+    },
+    {
+      "a": "stryver",
+      "b": "charles-darnay",
+      "type": "rival",
+      "note": "Offended when Darnay refused his stepsons",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Fight side by side at the Bastille",
+      "status": "ongoing"
+    },
+    {
+      "a": "defarge",
+      "b": "the-three-jacques",
+      "type": "ally",
+      "note": "Lead patriots together in the assault",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "bastille-governor",
+      "type": "enemy",
+      "note": "She beheads him",
+      "status": "new"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Evening visit and tea",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "little-lucie"
+      ],
+      "text": "Lucie gives birth to a daughter, little Lucie",
+      "weight": 2,
+      "quote": "That time passed, and her little Lucie lay on her bosom."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "darnay-son",
+        "lucie-manette",
+        "charles-darnay"
+      ],
+      "text": "The Darnays' little son dies young",
+      "weight": 2,
+      "quote": "Dear papa and mamma, I am very sorry to leave you both, and to leave my pretty sister; but I am called, and I must go!"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "ceiling-gentleman",
+        "little-lucie",
+        "darnay-son"
+      ],
+      "text": "Carton visits rarely, sober, and is loved by the children",
+      "weight": 2,
+      "quote": "Carton was the first stranger to whom little Lucie held out her chubby arms, and he kept his place with her as she grew."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "stryver",
+        "charles-darnay"
+      ],
+      "text": "Stryver offers his stepsons as pupils; Darnay politely declines",
+      "weight": 1,
+      "quote": "Halloa! here are three lumps of bread-and-cheese towards your matrimonial picnic, Darnay!"
+    },
+    {
+      "date": "07-14",
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry",
+        "charles-darnay",
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lorry reports French clients rushing property to England",
+      "weight": 2,
+      "quote": "There is such an uneasiness in Paris, that we have actually a run of confidence upon us!"
+    },
+    {
+      "date": "07-14",
+      "place": "bastille",
+      "characters": [
+        "defarge",
+        "madame-defarge",
+        "the-three-jacques"
+      ],
+      "text": "Defarge leads Saint Antoine to storm the Bastille",
+      "weight": 3,
+      "quote": "Come, then!” cried Defarge, in a resounding voice. “Patriots and friends, we are ready! The Bastille!"
+    },
+    {
+      "date": "07-14",
+      "place": "bastille",
+      "characters": [
+        "defarge",
+        "the-three-jacques",
+        "bastille-turnkey"
+      ],
+      "text": "Defarge searches cell 105 North Tower, finds Manette's initials, burns it",
+      "weight": 3,
+      "quote": "Alexandre Manette,” said Defarge in his ear, following the letters with his swart forefinger, deeply engrained with gunpowder."
+    },
+    {
+      "date": "07-14",
+      "place": "hotel-de-ville",
+      "characters": [
+        "madame-defarge",
+        "bastille-governor",
+        "defarge"
+      ],
+      "text": "The mob kills the governor; Madame Defarge hacks off his head",
+      "weight": 3,
+      "quote": "was so close to him when he dropped dead under it, that, suddenly animated, she put her foot upon his neck, and with her cruel knife—long ready—hewed off his head."
+    },
+    {
+      "date": "07-14",
+      "place": "paris",
+      "characters": [],
+      "text": "Seven prisoners freed; seven heads paraded on pikes",
+      "weight": 2,
+      "quote": "Seven prisoners released, seven gory heads on pikes, the keys of the accursed fortress of the eight strong towers"
+    }
+  ],
+  "states": [
+    {
+      "character": "darnay-son",
+      "state": "dead",
+      "note": "Died as a small child"
+    },
+    {
+      "character": "bastille-governor",
+      "state": "dead",
+      "note": "Killed by mob, beheaded by Madame Defarge"
+    }
+  ],
+  "reveals": []
+}

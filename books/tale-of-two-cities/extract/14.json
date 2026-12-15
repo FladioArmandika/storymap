@@ -1,0 +1,259 @@
+{
+  "chapter": 14,
+  "title": "Monseigneur in the country",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "The Marquis drives through his starving village, hears of a ghostly stranger under his carriage, rebuffs a widow, and asks after Monsieur Charles.",
+  "characters": [
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "Monseigneur",
+        "the traveller"
+      ],
+      "blurb": "Haughty noble returning to his country chateau",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "Dolt",
+        "a grizzled mender of the roads",
+        "pig",
+        "that fellow",
+        "the accursed",
+        "the examined"
+      ],
+      "blurb": "Village road-mender who saw a man under the carriage",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Gabelle",
+        "the Postmaster"
+      ],
+      "blurb": "Obsequious village postmaster and tax official",
+      "onPage": true
+    },
+    {
+      "id": "forester-widow",
+      "name": "The forester's widow",
+      "aliases": [
+        "a woman"
+      ],
+      "blurb": "Young-old widow begging a marker for her starved husband's grave",
+      "onPage": true
+    },
+    {
+      "id": "spectre-man",
+      "name": "The man under the carriage",
+      "aliases": [
+        "a thief",
+        "man like a spectre",
+        "the man",
+        "this stranger"
+      ],
+      "blurb": "Dusty white stranger who rode clinging under the Marquis's carriage",
+      "onPage": false
+    },
+    {
+      "id": "monsieur-charles",
+      "name": "Monsieur Charles",
+      "aliases": [],
+      "blurb": "Expected guest of the Marquis, coming from England",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "marquis-carriage",
+      "name": "The Marquis's carriage",
+      "lat": 48.75,
+      "lon": 2.5,
+      "kind": "vehicle"
+    },
+    {
+      "id": "marquis-village",
+      "name": "The Marquis's village",
+      "lat": 48.7,
+      "lon": 2.55,
+      "kind": "town"
+    },
+    {
+      "id": "village-posting-house",
+      "name": "Village posting-house by the fountain",
+      "lat": 48.7002,
+      "lon": 2.5503,
+      "kind": "building"
+    },
+    {
+      "id": "hill-burial-ground",
+      "name": "Hillside burial-ground",
+      "lat": 48.695,
+      "lon": 2.56,
+      "kind": "landmark"
+    },
+    {
+      "id": "marquis-chateau",
+      "name": "The Marquis's chateau",
+      "lat": 48.69,
+      "lon": 2.58,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "the-marquis",
+      "place": "marquis-carriage",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-marquis",
+      "place": "village-posting-house",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "village-posting-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "gabelle",
+      "place": "village-posting-house",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "forester-widow",
+      "place": "hill-burial-ground",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "the-marquis",
+      "place": "hill-burial-ground",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "marquis-village",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "the-marquis",
+      "place": "marquis-chateau",
+      "date": null,
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "a": "gabelle",
+      "b": "the-marquis",
+      "type": "servant",
+      "note": "Postmaster eagerly serving the Marquis's orders",
+      "status": "new"
+    },
+    {
+      "a": "mender-of-roads",
+      "b": "the-marquis",
+      "type": "servant",
+      "note": "Peasant of the Marquis's village, abused by him",
+      "status": "new"
+    },
+    {
+      "a": "the-marquis",
+      "b": "spectre-man",
+      "type": "enemy",
+      "note": "Marquis orders the stranger seized as a thief",
+      "status": "new"
+    },
+    {
+      "a": "the-marquis",
+      "b": "monsieur-charles",
+      "type": "ally",
+      "note": "Marquis expects Charles from England",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "marquis-carriage",
+      "characters": [
+        "the-marquis"
+      ],
+      "text": "Marquis's carriage tops a hill at sunset, steeped in crimson",
+      "weight": 1,
+      "quote": "The sunset struck so brilliantly into the travelling carriage when it gained the hill-top, that its occupant was steeped in crimson."
+    },
+    {
+      "date": null,
+      "place": "village-posting-house",
+      "characters": [
+        "the-marquis"
+      ],
+      "text": "Marquis halts at the posting-house among his starving, overtaxed peasants",
+      "weight": 1,
+      "quote": "It was hard by the fountain, and the peasants suspended their operations to look at him."
+    },
+    {
+      "date": null,
+      "place": "village-posting-house",
+      "characters": [
+        "mender-of-roads",
+        "the-marquis",
+        "spectre-man"
+      ],
+      "text": "Mender of roads describes a white man swinging under the carriage",
+      "weight": 3,
+      "quote": "Monseigneur, he was whiter than the miller. All covered with dust, white as a spectre, tall as a spectre!"
+    },
+    {
+      "date": null,
+      "place": "village-posting-house",
+      "characters": [
+        "the-marquis",
+        "gabelle",
+        "spectre-man"
+      ],
+      "text": "Marquis orders Gabelle to seize the stranger if he lodges there",
+      "weight": 2,
+      "quote": "Lay hands on this stranger if he seeks to lodge in your village to-night, and be sure that his business is honest, Gabelle."
+    },
+    {
+      "date": null,
+      "place": "hill-burial-ground",
+      "characters": [
+        "forester-widow",
+        "the-marquis"
+      ],
+      "text": "Widow begs a grave marker for her starved husband; Marquis drives on",
+      "weight": 2,
+      "quote": "My petition is, that a morsel of stone or wood, with my husband’s name, may be placed over him to show where he lies."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "the-marquis",
+        "monsieur-charles"
+      ],
+      "text": "At his chateau, the Marquis asks whether Monsieur Charles has arrived",
+      "weight": 2,
+      "quote": "Monsieur Charles, whom I expect; is he arrived from England?"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

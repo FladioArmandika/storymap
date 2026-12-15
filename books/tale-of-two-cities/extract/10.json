@@ -1,0 +1,287 @@
+{
+  "chapter": 10,
+  "title": "Congratulatory",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "After the acquittal, friends congratulate Darnay; Carton takes him to dine, toasts Lucie bitterly, and privately admits he hates his double.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Mr. Darnay",
+        "his late client",
+        "the acquitted prisoner"
+      ],
+      "blurb": "Acquitted Frenchman, dazed and grateful after his trial",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father",
+        "my father"
+      ],
+      "blurb": "Restored doctor, prone to dark brooding; eyes Darnay with distrust",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Miss Lucie",
+        "Miss Manette",
+        "his daughter",
+        "the golden thread"
+      ],
+      "blurb": "Doctor's daughter, who alone can lift his gloom",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "man of business"
+      ],
+      "blurb": "Tellson's man of business, nettled by Carton",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver",
+        "the counsel learned in the law"
+      ],
+      "blurb": "Loud, pushing barrister who won Darnay's acquittal",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Mr. Carton",
+      "aliases": [
+        "Carton",
+        "his counterpart",
+        "this Double",
+        "this strange being"
+      ],
+      "blurb": "Drunken, self-loathing barrister who secretly hates his double Darnay",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "old-bailey",
+      "name": "The Old Bailey",
+      "lat": 51.5153,
+      "lon": -0.1019,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "fleet-street-tavern",
+      "name": "Tavern off Fleet Street",
+      "lat": 51.5143,
+      "lon": -0.1068,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "old-bailey",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "lucie-manette",
+      "place": "old-bailey",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "old-bailey",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "stryver",
+      "place": "old-bailey",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "old-bailey",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "charles-darnay",
+      "place": "fleet-street-tavern",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "fleet-street-tavern",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stryver",
+      "b": "charles-darnay",
+      "type": "ally",
+      "note": "Defence counsel thanked for winning acquittal",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "rival",
+      "note": "Carton resents his double and admits hating him",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Kisses her hand gratefully; toasts her",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "She alone charms away his brooding",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "ceiling-gentleman",
+      "type": "rival",
+      "note": "Lorry irritated by Carton's mockery of business",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "charles-darnay",
+        "lucie-manette",
+        "stryver",
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "Friends gather to congratulate the freed Darnay; he thanks Stryver",
+      "weight": 2,
+      "quote": "Mr. Darnay had kissed her hand fervently and gratefully, and had turned to Mr. Stryver, whom he warmly thanked."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "doctor-manette",
+        "charles-darnay",
+        "lucie-manette"
+      ],
+      "text": "Manette stares at Darnay with dislike, distrust and fear",
+      "weight": 2,
+      "quote": "His face had become frozen, as it were, in a very curious look at Darnay: an intent look, deepening into a frown of dislike and distrust, not even unmixed with fear."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Father and daughter leave by hackney-coach",
+      "weight": 1,
+      "quote": "A hackney-coach was called, and the father and daughter departed in it."
+    },
+    {
+      "date": null,
+      "place": "old-bailey",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry",
+        "charles-darnay"
+      ],
+      "text": "Carton needles Lorry, who leaves angrily for Tellson's",
+      "weight": 1,
+      "quote": "Perhaps a little angry with himself, as well as with the barrister, Mr. Lorry bustled into the chair, and was carried off to Tellson’s."
+    },
+    {
+      "date": null,
+      "place": "fleet-street-tavern",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton takes Darnay to dine at a Fleet Street tavern",
+      "weight": 2,
+      "quote": "Drawing his arm through his own, he took him down Ludgate-hill to Fleet-street, and so, up a covered way, into a tavern."
+    },
+    {
+      "date": null,
+      "place": "fleet-street-tavern",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "They toast Miss Manette; Carton smashes his glass",
+      "weight": 2,
+      "quote": "Looking his companion full in the face while he drank the toast, Carton flung his glass over his shoulder against the wall, where it shivered to pieces; then, rang the bell, and ordered in another."
+    },
+    {
+      "date": null,
+      "place": "fleet-street-tavern",
+      "characters": [
+        "ceiling-gentleman",
+        "charles-darnay"
+      ],
+      "text": "Carton calls himself a disappointed drudge whom nobody cares for",
+      "weight": 2,
+      "quote": "I am a disappointed drudge, sir. I care for no man on earth, and no man on earth cares for me."
+    },
+    {
+      "date": null,
+      "place": "fleet-street-tavern",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Alone at the mirror, Carton admits he hates Darnay",
+      "weight": 3,
+      "quote": "Come on, and have it out in plain words! You hate the fellow."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

@@ -1,0 +1,318 @@
+{
+  "chapter": 41,
+  "title": "Dusk",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lucie embraces the condemned Darnay and faints. Carton carries her home, kisses her, and urges Manette to try his influence, though he and Lorry hold no hope.",
+  "characters": [
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "her unconscious mother",
+        "his wife",
+        "mamma"
+      ],
+      "blurb": "Darnay's wife, collapses after his death sentence",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "her husband",
+        "papa",
+        "the prisoner"
+      ],
+      "blurb": "Condemned Evrémonde, bids farewell to wife and father-in-law",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "Doctor Manette",
+        "her father"
+      ],
+      "blurb": "Anguished father-in-law, vows to plead again for Darnay",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Sydney",
+        "dear Carton"
+      ],
+      "blurb": "Carries Lucie home, kisses her, quietly set on his plan",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "their old friend"
+      ],
+      "blurb": "Tellson's man, sees no hope for Darnay",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Barsad"
+      ],
+      "blurb": "Spy who lets Lucie embrace Darnay in court",
+      "onPage": true
+    },
+    {
+      "id": "red-cap-arresters",
+      "name": "The four men in red caps",
+      "aliases": [
+        "two of the four men who had taken him last night"
+      ],
+      "blurb": "Darnay's arresters; two remain guarding him in court",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [],
+      "blurb": "Lucie's companion, weeps over her at the lodging",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her child",
+        "our child",
+        "the child"
+      ],
+      "blurb": "Darnay's daughter, begs Carton to save her papa",
+      "onPage": true
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "my poor mother"
+      ],
+      "blurb": "Marchioness whose trust first drew Darnay to the Manettes",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lucie-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "doctor-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "conciergerie",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "conciergerie",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "john-barsad",
+      "place": "conciergerie",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "red-cap-arresters",
+      "place": "conciergerie",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "lucie-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "little-lucie",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Tender farewell after his death sentence",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Darnay thanks and forgives his father-in-law",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Carries her home; kisses her, murmuring 'A life you love'",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "little-lucie",
+      "type": "friend",
+      "note": "Child clings to Carton, begs him to help",
+      "status": "ongoing"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "jarvis-lorry",
+      "type": "ally",
+      "note": "Share their despair; Carton arranges to call at nine",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "lucie-manette",
+        "charles-darnay",
+        "john-barsad",
+        "red-cap-arresters"
+      ],
+      "text": "Barsad lets Lucie embrace the condemned Darnay in court",
+      "weight": 2,
+      "quote": "Barsad proposed to the rest, “Let her embrace him then; it is but a moment."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "Darnay stops Manette kneeling, thanks and forgives him",
+      "weight": 2,
+      "quote": "No, no! What have you done, what have you done, that you should kneel to us! We know now, what a struggle you made of old."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "lucie-manette",
+        "ceiling-gentleman",
+        "doctor-manette",
+        "jarvis-lorry"
+      ],
+      "text": "Lucie faints; Carton carries her to a coach and home",
+      "weight": 2,
+      "quote": "Then, issuing from the obscure corner from which he had never moved, Sydney Carton came and took her up."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "little-lucie",
+        "ceiling-gentleman",
+        "lucie-manette"
+      ],
+      "text": "Little Lucie begs Carton to help; he kisses Lucie, whispering",
+      "weight": 3,
+      "quote": "The child, who was nearest to him, told them afterwards, and told her grandchildren when she was a handsome old lady, that she heard him say, “A life you love."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "ceiling-gentleman",
+        "doctor-manette"
+      ],
+      "text": "Carton urges Manette to plead with the powers again",
+      "weight": 2,
+      "quote": "Try them again. The hours between this and to-morrow afternoon are few and short, but try."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry"
+      ],
+      "text": "Carton and Lorry agree there is no real hope",
+      "weight": 2,
+      "quote": "Yes. He will perish: there is no real hope,” echoed Carton."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

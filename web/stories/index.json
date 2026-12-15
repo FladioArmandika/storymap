@@ -42,6 +42,13 @@
     "chapters": 10
   },
   {
+    "slug": "tale-of-two-cities",
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "year": 1859,
+    "chapters": 45
+  },
+  {
     "slug": "war-of-the-worlds",
     "title": "The War of the Worlds",
     "author": "H. G. Wells",

@@ -1,0 +1,564 @@
+{
+  "chapter": 39,
+  "title": "The game made",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Carton wins prison access from Barsad, buys drugs, and walks all night. At Darnay's retrial, Defarge reveals a hidden paper written by Doctor Manette.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Englishman",
+        "Mr. Carton",
+        "Sydney",
+        "citizen"
+      ],
+      "blurb": "Secretly preparing a plan for Darnay, buys packets from a chemist",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "a solitary old bachelor",
+        "the good old man",
+        "the old gentleman"
+      ],
+      "blurb": "Tellson's man, aged seventy-eight, grieving Darnay's rearrest",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher",
+        "that honest tradesman"
+      ],
+      "blurb": "Lorry's odd-job man, confessing grave-robbing and vowing to reform",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "Mr. Barsad",
+        "My Spy",
+        "the Sheep of the prisons",
+        "the black sheep",
+        "the spy"
+      ],
+      "blurb": "Spy forced to give Carton access to Darnay",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Her",
+        "She",
+        "her",
+        "his wife"
+      ],
+      "blurb": "Darnay's wife, supporting him at his second trial",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Alexandre Manette",
+        "Citizen Manette",
+        "her father",
+        "the Doctor"
+      ],
+      "blurb": "Named as Darnay's third denouncer; protests it is forgery",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles Evrémonde",
+        "her husband",
+        "poor Darnay",
+        "the Accused",
+        "the prisoner"
+      ],
+      "blurb": "Retried as an aristocrat enemy of the Republic",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge",
+        "citizen",
+        "wine-vendor of St. Antoine"
+      ],
+      "blurb": "Denouncer who produces a paper from Manette's old cell",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Thérèse Defarge",
+      "aliases": [
+        "Madame Defarge",
+        "his feasting wife",
+        "his wife"
+      ],
+      "blurb": "Denouncer staring fixedly at Darnay in court",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "an excited woman"
+      ],
+      "blurb": "Shrieks praise of Defarge's Bastille deeds in court",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques Three",
+        "one man with a craving face",
+        "the craving man"
+      ],
+      "blurb": "Jacques Three sits as a bloodthirsty juror",
+      "onPage": true
+    },
+    {
+      "id": "tribunal-president",
+      "name": "The President",
+      "aliases": [],
+      "blurb": "Presiding judge who rebukes Doctor Manette",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "citizen",
+        "little wood-sawyer",
+        "the grinning little man"
+      ],
+      "blurb": "Wood-sawyer gloating over the guillotine's daily count",
+      "onPage": true
+    },
+    {
+      "id": "paris-chemist",
+      "name": "The chemist",
+      "aliases": [
+        "citizen",
+        "small, dim, crooked man"
+      ],
+      "blurb": "Chemist who sells Carton certain small packets",
+      "onPage": true
+    },
+    {
+      "id": "young-jerry",
+      "name": "Young Jerry Cruncher",
+      "aliases": [
+        "that there boy of mine"
+      ],
+      "blurb": "Cruncher's son, offered to take his father's place",
+      "onPage": false
+    },
+    {
+      "id": "mrs-cruncher",
+      "name": "Mrs. Cruncher",
+      "aliases": [],
+      "blurb": "Jerry's wife, whose praying he still complains of",
+      "onPage": false
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her child"
+      ],
+      "blurb": "Darnay's daughter, who would weep for Lorry",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "wood-sawyer-corner",
+      "name": "Wood-sawyer's corner by the prison wall",
+      "lat": 48.8562,
+      "lon": 2.3614,
+      "kind": "landmark"
+    },
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    },
+    {
+      "id": "chemist-shop",
+      "name": "Chemist's shop, Paris",
+      "lat": 48.855,
+      "lon": 2.355,
+      "kind": "building"
+    },
+    {
+      "id": "pont-neuf",
+      "name": "Pont-Neuf, Paris",
+      "lat": 48.8572,
+      "lon": 2.3414,
+      "kind": "landmark"
+    },
+    {
+      "id": "seine-bank",
+      "name": "Bank of the Seine, away from houses",
+      "lat": 48.845,
+      "lon": 2.375,
+      "kind": "landmark"
+    },
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    },
+    {
+      "id": "bastille",
+      "name": "The Bastille",
+      "lat": 48.8532,
+      "lon": 2.3692,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "ceiling-gentleman",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "john-barsad",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "chemist-shop",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "paris-chemist",
+      "place": "chemist-shop",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "pont-neuf",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "seine-bank",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "conciergerie",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "john-barsad",
+      "place": "conciergerie",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "conciergerie",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "doctor-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "lucie-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 18
+    },
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 19
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "conciergerie",
+      "date": null,
+      "order": 20
+    },
+    {
+      "character": "tribunal-president",
+      "place": "conciergerie",
+      "date": null,
+      "order": 21
+    },
+    {
+      "character": "defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 22
+    },
+    {
+      "character": "madame-defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 23
+    },
+    {
+      "character": "the-vengeance",
+      "place": "conciergerie",
+      "date": null,
+      "order": 24
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jarvis-lorry",
+      "b": "jerry",
+      "type": "servant",
+      "note": "Lorry suspects Jerry's grave-robbing, may still befriend him",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "john-barsad",
+      "type": "ally",
+      "note": "Barsad coerced into giving Carton prison access",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "jarvis-lorry",
+      "type": "friend",
+      "note": "Lorry sees Carton's better side for the first time",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Still loves her silently; follows her steps",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Her look sustains him at trial",
+      "status": "ongoing"
+    },
+    {
+      "a": "defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Openly denounces Darnay before the Tribunal",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Denounces him and watches him fixedly",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "family",
+      "note": "Named as denouncer of his son-in-law; protests",
+      "status": "changed"
+    },
+    {
+      "a": "the-three-jacques",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Jacques Three sits on his jury",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry",
+        "jerry"
+      ],
+      "text": "Lorry rebukes Jerry for grave-robbing; Jerry pleads and promises reform",
+      "weight": 2,
+      "quote": "It may be that I shall yet stand your friend, if you deserve it, and repent in action—not in words."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "john-barsad",
+        "jarvis-lorry"
+      ],
+      "text": "Carton has secured one visit to Darnay through Barsad",
+      "weight": 3,
+      "quote": "Not much. If it should go ill with the prisoner, I have ensured access to him, once."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry"
+      ],
+      "text": "Carton talks with Lorry about his life and walks him to Lucie's gate",
+      "weight": 1,
+      "quote": "I’ll walk with you to her gate. You know my vagabond and restless habits."
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "ceiling-gentleman",
+        "mender-of-roads"
+      ],
+      "text": "At La Force, the wood-sawyer boasts sixty-three were guillotined today",
+      "weight": 1,
+      "quote": "You mean the Guillotine. Not ill. Sixty-three to-day. We shall mount to a hundred soon."
+    },
+    {
+      "date": null,
+      "place": "chemist-shop",
+      "characters": [
+        "ceiling-gentleman",
+        "paris-chemist"
+      ],
+      "text": "Carton buys certain small packets from a chemist",
+      "weight": 3,
+      "quote": "Certain small packets were made and given to him. He put them, one by one, in the breast of his inner coat, counted out the money for them, and deliberately left the shop."
+    },
+    {
+      "date": null,
+      "place": "seine-bank",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton walks all night repeating the resurrection words, sleeps by river",
+      "weight": 2,
+      "quote": "I am the resurrection and the life, saith the Lord: he that believeth in me, though he were dead, yet shall he live: and whosoever liveth and believeth in me, shall never die."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay",
+        "defarge",
+        "madame-defarge",
+        "doctor-manette",
+        "tribunal-president"
+      ],
+      "text": "Darnay retried; denouncers named as the Defarges and Doctor Manette",
+      "weight": 3,
+      "quote": "A great uproar took place in the court, and in the midst of it, Doctor Manette was seen, pale and trembling, standing where he had been seated."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "defarge",
+        "the-vengeance",
+        "tribunal-president",
+        "doctor-manette"
+      ],
+      "text": "Defarge produces a paper in Manette's hand found in cell 105",
+      "weight": 3,
+      "quote": "In a hole in the chimney, where a stone has been worked out and replaced, I find a written paper. This is that written paper."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

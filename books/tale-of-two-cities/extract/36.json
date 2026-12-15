@@ -1,0 +1,362 @@
+{
+  "chapter": 36,
+  "title": "Triumph",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Darnay is tried before the Revolutionary Tribunal. Gabelle and Manette testify for him, he is acquitted, and the crowd carries him home to Lucie.",
+  "characters": [
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Charles Evrémonde, called Darnay",
+        "the Accused",
+        "the citizen Evrémonde",
+        "the prisoner"
+      ],
+      "blurb": "Acquitted emigrant, carried home in triumph",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Alexandre Manette",
+        "her father",
+        "the Doctor",
+        "the good physician"
+      ],
+      "blurb": "Popular physician whose testimony saves Darnay",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Monsieur Lorry",
+        "Mr. Lorry",
+        "an English gentleman"
+      ],
+      "blurb": "Tellson's man, present at the trial as witness",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "My own",
+        "dearest"
+      ],
+      "blurb": "Darnay's wife, faints with joy at his return",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "little Lucie"
+      ],
+      "blurb": "Darnay's daughter, who hugs her freed father",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross"
+      ],
+      "blurb": "Lucie's faithful companion, holding little Lucie",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "his wife"
+      ],
+      "blurb": "Knitting woman watching the jury at Darnay's trial",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge"
+      ],
+      "blurb": "Wine-shop keeper watching the trial beside his wife",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Citizen Gabelle",
+        "Theophile Gabelle"
+      ],
+      "blurb": "Freed steward who confirms his letter for Darnay",
+      "onPage": true
+    },
+    {
+      "id": "tribunal-president",
+      "name": "The President",
+      "aliases": [
+        "the President"
+      ],
+      "blurb": "Presiding judge of the Revolutionary Tribunal",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    },
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "abbaye-prison",
+      "name": "Prison of the Abbaye, Paris",
+      "lat": 48.8536,
+      "lon": 2.3345,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "charles-darnay",
+      "place": "la-force",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "doctor-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "conciergerie",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "madame-defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "gabelle",
+      "place": "conciergerie",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "tribunal-president",
+      "place": "conciergerie",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "doctor-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "charles-darnay",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "lucie-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "little-lucie",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 14
+    }
+  ],
+  "relationships": [
+    {
+      "a": "charles-darnay",
+      "b": "gabelle",
+      "type": "ally",
+      "note": "Gabelle testifies to his letter, aiding Darnay",
+      "status": "changed"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "family",
+      "note": "Father-in-law whose testimony wins his freedom",
+      "status": "ongoing"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "lucie-manette",
+      "type": "married",
+      "note": "Reunited after his acquittal",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Watches his trial with dogged determination",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "Stands as corroborating witness at trial",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "la-force",
+      "characters": [
+        "charles-darnay"
+      ],
+      "text": "Darnay's name is read on La Force's evening list for trial",
+      "weight": 2,
+      "quote": "Charles Evrémonde, called Darnay!” So at last began the Evening Paper at La Force."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay",
+        "madame-defarge",
+        "defarge"
+      ],
+      "text": "At the Tribunal, the Defarges watch only the jury, never Darnay",
+      "weight": 2,
+      "quote": "They seemed to be waiting for something with a dogged determination, and they looked at the Jury, but at nothing else."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay",
+        "tribunal-president"
+      ],
+      "text": "Accused as an emigrant, Darnay claims he gave up his title",
+      "weight": 2,
+      "quote": "Charles Evrémonde, called Darnay, was accused by the public prosecutor as an emigrant, whose life was forfeit to the Republic, under the decree which banished all emigrants on pain of Death."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "gabelle",
+        "charles-darnay"
+      ],
+      "text": "Freed Gabelle confirms his letter begging Darnay to return",
+      "weight": 2,
+      "quote": "Citizen Gabelle was called to confirm it, and did so."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "doctor-manette",
+        "jarvis-lorry",
+        "charles-darnay"
+      ],
+      "text": "Manette's testimony wins over the jury; Darnay is acquitted",
+      "weight": 3,
+      "quote": "All the voices were in the prisoner’s favour, and the President declared him free."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "The crowd carries Darnay home on a chair in triumph",
+      "weight": 2,
+      "quote": "In this car of triumph, not even the Doctor’s entreaties could prevent his being carried to his home on men’s shoulders, with a confused sea of red caps heaving about him"
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "charles-darnay",
+        "lucie-manette",
+        "doctor-manette",
+        "little-lucie",
+        "strong-woman",
+        "jarvis-lorry"
+      ],
+      "text": "Lucie faints in Darnay's arms; Manette proudly declares he saved him",
+      "weight": 3,
+      "quote": "You must not be weak, my darling,” he remonstrated; “don’t tremble so. I have saved him."
+    }
+  ],
+  "states": [
+    {
+      "character": "charles-darnay",
+      "state": "alive",
+      "note": "Acquitted and freed by the Tribunal"
+    },
+    {
+      "character": "gabelle",
+      "state": "alive",
+      "note": "Released from the Abbaye three days ago"
+    }
+  ],
+  "reveals": []
+}

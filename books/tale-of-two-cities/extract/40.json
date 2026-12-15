@@ -1,0 +1,534 @@
+{
+  "chapter": 40,
+  "title": "The substance of the shadow",
+  "narrators": [
+    "doctor-manette"
+  ],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Manette's Bastille paper reveals the Evrémonde brothers' crimes and how they buried him alive in prison. The jury condemns Darnay to die.",
+  "characters": [
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "A. M.",
+        "Doctor",
+        "Doctor Manette",
+        "the denouncer",
+        "the good physician of the Republic",
+        "unhappy prisoner"
+      ],
+      "blurb": "Wrote the 1767 paper that now dooms his son-in-law",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Aristocrat",
+        "Evrémonde",
+        "little Charles",
+        "the doomed man"
+      ],
+      "blurb": "Son of the elder Evrémonde; condemned to die within a day",
+      "onPage": true
+    },
+    {
+      "id": "evremonde-elder",
+      "name": "The Marquis St. Evrémonde",
+      "aliases": [
+        "Marquis",
+        "that man",
+        "the Marquis",
+        "the elder brother"
+      ],
+      "blurb": "Elder twin, Darnay's father; had Manette secretly imprisoned",
+      "onPage": true
+    },
+    {
+      "id": "evremonde-younger",
+      "name": "The younger Evrémonde brother",
+      "aliases": [
+        "his brother",
+        "the brother",
+        "the worst of the bad race",
+        "the younger brother"
+      ],
+      "blurb": "Twin who abducted the peasant girl and killed her brother",
+      "onPage": true
+    },
+    {
+      "id": "peasant-boy",
+      "name": "The peasant boy",
+      "aliases": [
+        "a common dog",
+        "a serf",
+        "handsome peasant boy",
+        "the dying boy"
+      ],
+      "blurb": "Seventeen-year-old who cursed the Evrémondes before dying",
+      "onPage": true
+    },
+    {
+      "id": "peasant-sister",
+      "name": "The peasant boy's sister",
+      "aliases": [
+        "my patient",
+        "the girl",
+        "the patient",
+        "the young woman"
+      ],
+      "blurb": "Abducted, pregnant young wife who died raving",
+      "onPage": true
+    },
+    {
+      "id": "peasant-sister-husband",
+      "name": "The peasant girl's husband",
+      "aliases": [
+        "a tenant of his",
+        "her lover"
+      ],
+      "blurb": "Sickly tenant worked to death in harness by the brothers",
+      "onPage": false
+    },
+    {
+      "id": "peasant-younger-sister",
+      "name": "The peasant boy's younger sister",
+      "aliases": [
+        "a young sister",
+        "my young sister"
+      ],
+      "blurb": "Hidden away by her brother; whereabouts unknown",
+      "onPage": false
+    },
+    {
+      "id": "darnay-mother",
+      "name": "Darnay's mother",
+      "aliases": [
+        "a good, compassionate lady",
+        "the lady",
+        "the wife of the Marquis St. Evrémonde"
+      ],
+      "blurb": "Marchioness who sought to make amends to the wronged family",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "a youth",
+        "my servant"
+      ],
+      "blurb": "Manette's former youthful servant, kept the paper back for this trial",
+      "onPage": true
+    },
+    {
+      "id": "madame-manette",
+      "name": "Madame Manette",
+      "aliases": [
+        "My fair young English wife",
+        "my wife"
+      ],
+      "blurb": "Manette's beloved wife, of whom he never heard again",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Thérèse Defarge",
+      "aliases": [
+        "Madame Defarge"
+      ],
+      "blurb": "Taunts the Doctor as Darnay is condemned",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [],
+      "blurb": "Madame Defarge's companion in court",
+      "onPage": true
+    },
+    {
+      "id": "tribunal-president",
+      "name": "The President",
+      "aliases": [],
+      "blurb": "Praises Manette for rooting out an aristocrat family",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "his daughter"
+      ],
+      "blurb": "Darnay's wife, soon to be made a widow",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "seine-quay",
+      "name": "Retired quay by the Seine",
+      "lat": 48.857,
+      "lon": 2.335,
+      "kind": "landmark"
+    },
+    {
+      "id": "solitary-house",
+      "name": "Solitary house beyond the North Barrier",
+      "lat": 48.905,
+      "lon": 2.36,
+      "kind": "building"
+    },
+    {
+      "id": "manette-paris-residence",
+      "name": "Manette's residence, Street of the School of Medicine",
+      "lat": 48.8508,
+      "lon": 2.3408,
+      "kind": "building"
+    },
+    {
+      "id": "bastille",
+      "name": "The Bastille",
+      "lat": 48.8532,
+      "lon": 2.3692,
+      "kind": "building"
+    },
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "doctor-manette",
+      "place": "seine-quay",
+      "date": "12-22",
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "solitary-house",
+      "date": "12-22",
+      "order": 2
+    },
+    {
+      "character": "evremonde-elder",
+      "place": "solitary-house",
+      "date": "12-22",
+      "order": 3
+    },
+    {
+      "character": "evremonde-younger",
+      "place": "solitary-house",
+      "date": "12-22",
+      "order": 4
+    },
+    {
+      "character": "peasant-sister",
+      "place": "solitary-house",
+      "date": "12-22",
+      "order": 5
+    },
+    {
+      "character": "peasant-boy",
+      "place": "solitary-house",
+      "date": "12-22",
+      "order": 6
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-paris-residence",
+      "date": "12-31",
+      "order": 7
+    },
+    {
+      "character": "darnay-mother",
+      "place": "manette-paris-residence",
+      "date": "12-31",
+      "order": 8
+    },
+    {
+      "character": "charles-darnay",
+      "place": "manette-paris-residence",
+      "date": "12-31",
+      "order": 9
+    },
+    {
+      "character": "defarge",
+      "place": "manette-paris-residence",
+      "date": "12-31",
+      "order": 10
+    },
+    {
+      "character": "madame-manette",
+      "place": "manette-paris-residence",
+      "date": "12-31",
+      "order": 11
+    },
+    {
+      "character": "doctor-manette",
+      "place": "bastille",
+      "date": "12-31",
+      "order": 12
+    },
+    {
+      "character": "doctor-manette",
+      "place": "conciergerie",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "madame-defarge",
+      "place": "conciergerie",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "the-vengeance",
+      "place": "conciergerie",
+      "date": null,
+      "order": 17
+    },
+    {
+      "character": "tribunal-president",
+      "place": "conciergerie",
+      "date": null,
+      "order": 18
+    }
+  ],
+  "relationships": [
+    {
+      "a": "evremonde-elder",
+      "b": "evremonde-younger",
+      "type": "family",
+      "note": "Twin brothers of the Evrémonde house",
+      "status": "new"
+    },
+    {
+      "a": "evremonde-elder",
+      "b": "darnay-mother",
+      "type": "married",
+      "note": "Unhappy marriage; she dreads him",
+      "status": "new"
+    },
+    {
+      "a": "charles-darnay",
+      "b": "evremonde-elder",
+      "type": "family",
+      "note": "Darnay is the elder Marquis's son",
+      "status": "new"
+    },
+    {
+      "a": "peasant-boy",
+      "b": "peasant-sister",
+      "type": "family",
+      "note": "Brother who died avenging her",
+      "status": "new"
+    },
+    {
+      "a": "peasant-boy",
+      "b": "evremonde-younger",
+      "type": "enemy",
+      "note": "Fought him sword in hand; killed by him",
+      "status": "new"
+    },
+    {
+      "a": "peasant-sister",
+      "b": "evremonde-younger",
+      "type": "prey",
+      "note": "Abducted by him for his pleasure",
+      "status": "new"
+    },
+    {
+      "a": "peasant-sister",
+      "b": "peasant-sister-husband",
+      "type": "married",
+      "note": "Husband worked to death by the brothers",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "evremonde-elder",
+      "type": "enemy",
+      "note": "Had Manette secretly imprisoned; Manette denounces race",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "evremonde-younger",
+      "type": "enemy",
+      "note": "Distrusted Manette for knowing the truth",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "doctor-manette",
+      "type": "servant",
+      "note": "Was Manette's youthful servant in 1757",
+      "status": "new"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "madame-manette",
+      "type": "married",
+      "note": "Beloved young English wife, lost to him",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "charles-darnay",
+      "type": "enemy",
+      "note": "Gloats as he is condemned",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "bastille",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "In 1767, Manette writes his secret account in his Bastille cell",
+      "weight": 2,
+      "quote": "I, Alexandre Manette, unfortunate physician, native of Beauvais, and afterwards resident in Paris, write this melancholy paper in my doleful cell in the Bastille, during the last month of the year, 1767."
+    },
+    {
+      "date": "12-22",
+      "place": "seine-quay",
+      "characters": [
+        "doctor-manette",
+        "evremonde-elder",
+        "evremonde-younger"
+      ],
+      "text": "Twin noblemen force Manette into their carriage on the quay",
+      "weight": 2,
+      "quote": "The manner of both was imperious, and they both moved, as these words were spoken, so as to place me between themselves and the carriage door. They were armed. I was not."
+    },
+    {
+      "date": "12-22",
+      "place": "solitary-house",
+      "characters": [
+        "doctor-manette",
+        "peasant-sister"
+      ],
+      "text": "Manette treats a raving young woman bound with noble's scarves",
+      "weight": 2,
+      "quote": "Her eyes were dilated and wild, and she constantly uttered piercing shrieks, and repeated the words, ‘My husband, my father, and my brother!’ and then counted up to twelve, and said, ‘Hush!’"
+    },
+    {
+      "date": "12-22",
+      "place": "solitary-house",
+      "characters": [
+        "peasant-boy",
+        "evremonde-elder",
+        "evremonde-younger",
+        "doctor-manette"
+      ],
+      "text": "Dying peasant boy tells the brothers' crimes and curses their race",
+      "weight": 3,
+      "quote": "In the days when all these things are to be answered for, I summon your brother, the worst of the bad race, to answer for them separately."
+    },
+    {
+      "date": null,
+      "place": "solitary-house",
+      "characters": [
+        "peasant-sister",
+        "doctor-manette",
+        "evremonde-elder"
+      ],
+      "text": "The young woman dies after a week; Manette refuses the gold",
+      "weight": 2,
+      "quote": "‘Pray excuse me,’ said I. ‘Under the circumstances, no.’"
+    },
+    {
+      "date": "12-31",
+      "place": "manette-paris-residence",
+      "characters": [
+        "darnay-mother",
+        "charles-darnay",
+        "doctor-manette"
+      ],
+      "text": "The Marquis's wife visits Manette with little Charles, seeking amends",
+      "weight": 3,
+      "quote": "She kissed the boy, and said, caressing him, ‘It is for thine own dear sake. Thou wilt be faithful, little Charles?’"
+    },
+    {
+      "date": "12-31",
+      "place": "manette-paris-residence",
+      "characters": [
+        "doctor-manette",
+        "evremonde-elder",
+        "evremonde-younger",
+        "defarge"
+      ],
+      "text": "Brothers abduct Manette, burn his letter, and imprison him in the Bastille",
+      "weight": 3,
+      "quote": "The Marquis took from his pocket the letter I had written, showed it me, burnt it in the light of a lantern that was held, and extinguished the ashes with his foot."
+    },
+    {
+      "date": null,
+      "place": "bastille",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "Manette denounces the Evrémondes and their descendants to Heaven",
+      "weight": 3,
+      "quote": "I denounce them to Heaven and to earth."
+    },
+    {
+      "date": null,
+      "place": "conciergerie",
+      "characters": [
+        "charles-darnay",
+        "tribunal-president",
+        "madame-defarge",
+        "the-vengeance",
+        "doctor-manette"
+      ],
+      "text": "The jury unanimously condemns Darnay to die within twenty-four hours",
+      "weight": 3,
+      "quote": "Back to the Conciergerie, and Death within four-and-twenty hours!"
+    }
+  ],
+  "states": [
+    {
+      "character": "peasant-boy",
+      "state": "dead",
+      "note": "Killed by the younger brother's sword"
+    },
+    {
+      "character": "peasant-sister",
+      "state": "dead",
+      "note": "Died raving after a week"
+    },
+    {
+      "character": "peasant-sister-husband",
+      "state": "dead",
+      "note": "Died in harness, sobbing twelve times"
+    },
+    {
+      "character": "charles-darnay",
+      "state": "captive",
+      "note": "Condemned to death within twenty-four hours"
+    }
+  ],
+  "reveals": []
+}

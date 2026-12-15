@@ -1,0 +1,402 @@
+{
+  "chapter": 38,
+  "title": "A hand at cards",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Miss Pross finds her brother Solomon, who is the spy Barsad. Carton threatens to denounce him, Cruncher exposes Cly's sham burial, and Barsad gives in.",
+  "characters": [
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross",
+        "his sister",
+        "my dear Miss Pross",
+        "the woman"
+      ],
+      "blurb": "Lucie's companion, who finds her lost brother in Paris",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher",
+        "her cavalier",
+        "her protector",
+        "this man"
+      ],
+      "blurb": "Grave-robber who knows Cly's coffin held only stones",
+      "onPage": true
+    },
+    {
+      "id": "john-barsad",
+      "name": "John Barsad",
+      "aliases": [
+        "John Solomon",
+        "Mr. Barsad",
+        "Sheep of the Prisons",
+        "Solomon",
+        "Solomon Pross",
+        "dear Solomon",
+        "her brother Solomon",
+        "the official",
+        "the spy"
+      ],
+      "blurb": "Miss Pross's brother; spy and turnkey at the Conciergerie",
+      "onPage": true
+    },
+    {
+      "id": "solomon-pross",
+      "name": "Solomon Pross",
+      "aliases": [],
+      "blurb": "Miss Pross's brother, revealed as the spy Barsad",
+      "onPage": true
+    },
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Sydney"
+      ],
+      "blurb": "Secretly in Paris, forcing Barsad to help him",
+      "onPage": true
+    },
+    {
+      "id": "riding-coat-stranger",
+      "name": "The owner of the riding-coat",
+      "aliases": [],
+      "blurb": "Lorry's hidden visitor, revealed as Carton",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "the old gentleman"
+      ],
+      "blurb": "Tellson's man, shocked by news of Darnay's rearrest",
+      "onPage": true
+    },
+    {
+      "id": "roger-cly",
+      "name": "Roger Cly",
+      "aliases": [
+        "Cly",
+        "fellow-Sheep",
+        "friend and brother Sheep"
+      ],
+      "blurb": "Spy who faked his death, now a Paris prison sheep",
+      "onPage": true
+    },
+    {
+      "id": "lone-mourner",
+      "name": "The lone mourner",
+      "aliases": [],
+      "blurb": "Cly's mourner, implied to be Barsad",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Darnay",
+        "a friend in the Conciergerie"
+      ],
+      "blurb": "Rearrested, to face the Tribunal again tomorrow",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "the Doctor"
+      ],
+      "blurb": "Failed to prevent Darnay's rearrest",
+      "onPage": false
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "that terrible woman",
+        "the dreadful woman"
+      ],
+      "blurb": "Knitting denouncer whom Barsad fears",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "pont-neuf",
+      "name": "Pont-Neuf, Paris",
+      "lat": 48.8572,
+      "lon": 2.3414,
+      "kind": "landmark"
+    },
+    {
+      "id": "good-republican-brutus",
+      "name": "Wine-shop of the Good Republican Brutus of Antiquity",
+      "lat": 48.8625,
+      "lon": 2.334,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "conciergerie",
+      "name": "The Conciergerie and Tribunal, Paris",
+      "lat": 48.856,
+      "lon": 2.3455,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "strong-woman",
+      "place": "pont-neuf",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "jerry",
+      "place": "pont-neuf",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "good-republican-brutus",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jerry",
+      "place": "good-republican-brutus",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "john-barsad",
+      "place": "good-republican-brutus",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "roger-cly",
+      "place": "good-republican-brutus",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "good-republican-brutus",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "john-barsad",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "charles-darnay",
+      "place": "conciergerie",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "strong-woman",
+      "b": "john-barsad",
+      "type": "family",
+      "note": "Sister and the brother who robbed her",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "john-barsad",
+      "type": "enemy",
+      "note": "Carton blackmails Barsad with denunciation",
+      "status": "new"
+    },
+    {
+      "a": "jerry",
+      "b": "john-barsad",
+      "type": "enemy",
+      "note": "Jerry exposes Barsad's sham burial of Cly",
+      "status": "new"
+    },
+    {
+      "a": "john-barsad",
+      "b": "roger-cly",
+      "type": "colleague",
+      "note": "Fellow spies, still partners in Paris",
+      "status": "changed"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "jarvis-lorry",
+      "type": "ally",
+      "note": "Plotting together to save Darnay",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "friend",
+      "note": "Carton stakes all to save his friend",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "good-republican-brutus",
+      "characters": [
+        "strong-woman",
+        "jerry",
+        "john-barsad"
+      ],
+      "text": "Miss Pross finds her long-lost brother Solomon in a Paris wine-shop",
+      "weight": 3,
+      "quote": "Oh, Solomon, dear Solomon!” cried Miss Pross, clapping her hands again."
+    },
+    {
+      "date": null,
+      "place": "good-republican-brutus",
+      "characters": [
+        "jerry",
+        "john-barsad",
+        "ceiling-gentleman"
+      ],
+      "text": "Cruncher recognises Solomon as the Old Bailey spy; Carton names him Barsad",
+      "weight": 3,
+      "quote": "Barsad,” said another voice, striking in."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "jarvis-lorry",
+        "john-barsad"
+      ],
+      "text": "Carton tells Lorry that Darnay has been arrested again",
+      "weight": 2,
+      "quote": "I pass to worse news. Darnay has been arrested again."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "john-barsad"
+      ],
+      "text": "Carton threatens to denounce Barsad as an English spy",
+      "weight": 2,
+      "quote": "I play my Ace, Denunciation of Mr. Barsad to the nearest Section Committee."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "john-barsad",
+        "roger-cly"
+      ],
+      "text": "Carton realises Barsad's fellow spy is Cly, supposedly dead",
+      "weight": 3,
+      "quote": "Cly! Disguised, but the same man. We had that man before us at the Old Bailey."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "jerry",
+        "john-barsad",
+        "roger-cly"
+      ],
+      "text": "Cruncher reveals Cly's coffin held only paving-stones and earth",
+      "weight": 3,
+      "quote": "I tell you,” said Jerry, “that you buried paving-stones and earth in that there coffin."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "ceiling-gentleman",
+        "john-barsad"
+      ],
+      "text": "Barsad gives in; Carton takes the turnkey aside to talk alone",
+      "weight": 3,
+      "quote": "Come into the dark room here, and let us have one final word alone."
+    }
+  ],
+  "states": [
+    {
+      "character": "roger-cly",
+      "state": "alive",
+      "note": "Faked death; alive as a prison spy"
+    }
+  ],
+  "reveals": [
+    {
+      "from": "solomon-pross",
+      "into": "john-barsad",
+      "text": "Miss Pross's brother Solomon is the spy John Barsad."
+    },
+    {
+      "from": "riding-coat-stranger",
+      "into": "ceiling-gentleman",
+      "text": "Lorry's hidden visitor in the riding-coat is Sydney Carton."
+    },
+    {
+      "from": "lone-mourner",
+      "into": "john-barsad",
+      "text": "Barsad was the mourner who fled the mob at Cly's funeral."
+    }
+  ]
+}

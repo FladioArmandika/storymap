@@ -1,0 +1,205 @@
+{
+  "chapter": 18,
+  "title": "The fellow of delicacy",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Stryver tells Lorry he will propose to Lucie; Lorry advises against it, checks in Soho, and Stryver loftily drops the plan.",
+  "characters": [
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver",
+        "Stryver of the King's Bench bar",
+        "Stryver, C. J.",
+        "the barrister"
+      ],
+      "blurb": "Pompous barrister who drops his plan to propose to Lucie",
+      "onPage": true
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry",
+        "that good-natured emissary",
+        "the banker",
+        "the man of business"
+      ],
+      "blurb": "Tellson's man who talks Stryver out of proposing to Lucie",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Miss Manette",
+        "the Doctor's daughter",
+        "the young lady"
+      ],
+      "blurb": "The Doctor's daughter, whom Stryver meant to propose to",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "the Doctor",
+        "the poor father"
+      ],
+      "blurb": "Lucie's father, Lorry's trusted friend",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "stryver-chambers",
+      "name": "Stryver's chambers, the Temple",
+      "lat": 51.5128,
+      "lon": -0.108,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "stryver",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "stryver",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "stryver",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 6
+    }
+  ],
+  "relationships": [
+    {
+      "a": "stryver",
+      "b": "lucie-manette",
+      "type": "suitor",
+      "note": "Planned to propose, then abandoned the idea",
+      "status": "changed"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Protective old friend who carried her as a child",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "stryver",
+      "type": "colleague",
+      "note": "Banker and customer; clash over Lucie",
+      "status": "new"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Trusted friend of the family",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "stryver",
+        "jarvis-lorry"
+      ],
+      "text": "Stryver tells Lorry he will offer marriage to Miss Manette",
+      "weight": 2,
+      "quote": "I am going to make an offer of myself in marriage to your agreeable little friend, Miss Manette, Mr. Lorry."
+    },
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "stryver",
+        "jarvis-lorry"
+      ],
+      "text": "Lorry advises Stryver not to go, doubting his success",
+      "weight": 2,
+      "quote": "Then I think I wouldn’t, if I was you."
+    },
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "jarvis-lorry",
+        "stryver",
+        "lucie-manette"
+      ],
+      "text": "Lorry angrily defends Lucie against Stryver's disrespect",
+      "weight": 1,
+      "quote": "that I will hear no disrespectful word of that young lady from any lips"
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "jarvis-lorry"
+      ],
+      "text": "Lorry visits Soho and confirms his opinion",
+      "weight": 1,
+      "quote": "I have been to Soho."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "stryver",
+        "jarvis-lorry"
+      ],
+      "text": "Stryver claims he never meant to propose and dismisses Lorry",
+      "weight": 2,
+      "quote": "I have not proposed to the young lady, and, between ourselves, I am by no means certain, on reflection, that I ever should have committed myself to that extent."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

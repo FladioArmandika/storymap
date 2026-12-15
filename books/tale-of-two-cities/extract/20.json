@@ -1,0 +1,341 @@
+{
+  "chapter": 20,
+  "title": "The honest tradesman",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Jerry joins a mob burying the spy Roger Cly. That night Young Jerry follows him and sees him dig up a coffin.",
+  "characters": [
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher",
+        "Mr. Jeremiah Cruncher",
+        "father",
+        "honest tradesman",
+        "the elder gentleman",
+        "the honoured parent"
+      ],
+      "blurb": "Tellson's messenger, secretly a body-snatching Resurrection-Man",
+      "onPage": true
+    },
+    {
+      "id": "young-jerry",
+      "name": "Young Jerry Cruncher",
+      "aliases": [
+        "Young Jerry",
+        "his grisly urchin",
+        "his son",
+        "the artless boy",
+        "the young gentleman",
+        "young Rip"
+      ],
+      "blurb": "Cruncher's son, who spies on his father's grave-robbing",
+      "onPage": true
+    },
+    {
+      "id": "mrs-cruncher",
+      "name": "Mrs. Cruncher",
+      "aliases": [
+        "his decent wife",
+        "his wife",
+        "mother"
+      ],
+      "blurb": "Jerry's pious wife, beaten for supposedly praying against him",
+      "onPage": true
+    },
+    {
+      "id": "roger-cly",
+      "name": "Roger Cly",
+      "aliases": [
+        "Cly",
+        "Old Bailey spy",
+        "the deceased Roger Cly"
+      ],
+      "blurb": "Old Bailey spy, now dead; his funeral is mobbed",
+      "onPage": false
+    },
+    {
+      "id": "lone-mourner",
+      "name": "The lone mourner",
+      "aliases": [
+        "the one mourner"
+      ],
+      "blurb": "Sole mourner at Cly's funeral, who flees the mob",
+      "onPage": true
+    },
+    {
+      "id": "cruncher-partners",
+      "name": "Cruncher's fellow fishermen",
+      "aliases": [
+        "another disciple of Izaak Walton",
+        "partners",
+        "the second fisherman",
+        "the third"
+      ],
+      "blurb": "Two men who rob graves with Jerry by night",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    },
+    {
+      "id": "fleet-street",
+      "name": "Fleet Street",
+      "lat": 51.5141,
+      "lon": -0.1065,
+      "kind": "landmark"
+    },
+    {
+      "id": "strand",
+      "name": "The Strand",
+      "lat": 51.5106,
+      "lon": -0.1205,
+      "kind": "landmark"
+    },
+    {
+      "id": "saint-pancras-church",
+      "name": "Old Saint Pancras church",
+      "lat": 51.5345,
+      "lon": -0.1305,
+      "kind": "building"
+    },
+    {
+      "id": "cruncher-lodging",
+      "name": "Cruncher's lodging, Hanging-sword-alley, Whitefriars",
+      "lat": 51.5135,
+      "lon": -0.1065,
+      "kind": "building"
+    },
+    {
+      "id": "night-churchyard",
+      "name": "Large churchyard north of London",
+      "lat": 51.545,
+      "lon": -0.115,
+      "kind": "landmark"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "young-jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "lone-mourner",
+      "place": "fleet-street",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jerry",
+      "place": "fleet-street",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jerry",
+      "place": "strand",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jerry",
+      "place": "saint-pancras-church",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "young-jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "mrs-cruncher",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "jerry",
+      "place": "night-churchyard",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "cruncher-partners",
+      "place": "night-churchyard",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "young-jerry",
+      "place": "night-churchyard",
+      "date": null,
+      "order": 13
+    },
+    {
+      "character": "young-jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 14
+    },
+    {
+      "character": "jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 15
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 16
+    },
+    {
+      "character": "young-jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 17
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jerry",
+      "b": "young-jerry",
+      "type": "family",
+      "note": "Father and son; boy hopes to follow his trade",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "mrs-cruncher",
+      "type": "married",
+      "note": "He beats her, blaming her prayers for failures",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "cruncher-partners",
+      "type": "colleague",
+      "note": "Partners in night grave-robbing",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "fleet-street",
+      "characters": [
+        "jerry",
+        "young-jerry",
+        "roger-cly"
+      ],
+      "text": "A jeering mob surrounds the funeral of the spy Roger Cly",
+      "weight": 2,
+      "quote": "At length, a person better informed on the merits of the case, tumbled against him, and from this person he learned that the funeral was the funeral of one Roger Cly."
+    },
+    {
+      "date": null,
+      "place": "fleet-street",
+      "characters": [
+        "lone-mourner"
+      ],
+      "text": "The lone mourner escapes the mob, shedding his mourning clothes",
+      "weight": 2,
+      "quote": "that in another moment he was scouring away up a bye-street, after shedding his cloak, hat, long hatband, white pocket-handkerchief, and other symbolical tears."
+    },
+    {
+      "date": null,
+      "place": "saint-pancras-church",
+      "characters": [
+        "jerry",
+        "roger-cly"
+      ],
+      "text": "The mob, Jerry among them, escorts Cly's coffin to burial",
+      "weight": 2,
+      "quote": "Its destination was the old church of Saint Pancras, far off in the fields."
+    },
+    {
+      "date": null,
+      "place": "cruncher-lodging",
+      "characters": [
+        "jerry",
+        "mrs-cruncher"
+      ],
+      "text": "Jerry sets out at one o'clock with sack, crowbar and rope",
+      "weight": 1,
+      "quote": "took a key out of his pocket, opened a locked cupboard, and brought forth a sack, a crowbar of convenient size, a rope and chain, and other fishing tackle of that nature."
+    },
+    {
+      "date": null,
+      "place": "night-churchyard",
+      "characters": [
+        "jerry",
+        "young-jerry",
+        "cruncher-partners"
+      ],
+      "text": "Young Jerry watches his father and partners dig up a coffin",
+      "weight": 3,
+      "quote": "Young Jerry very well knew what it would be; but, when he saw it, and saw his honoured parent about to wrench it open, he was so frightened, being new to the sight, that he made off again"
+    },
+    {
+      "date": null,
+      "place": "cruncher-lodging",
+      "characters": [
+        "jerry",
+        "mrs-cruncher"
+      ],
+      "text": "At dawn Jerry beats his wife after the night goes wrong",
+      "weight": 2,
+      "quote": "Something had gone wrong with him; at least, so Young Jerry inferred, from the circumstance of his holding Mrs. Cruncher by the ears, and knocking the back of her head against the head-board of the bed."
+    },
+    {
+      "date": null,
+      "place": "fleet-street",
+      "characters": [
+        "jerry",
+        "young-jerry"
+      ],
+      "text": "Young Jerry asks about Resurrection-Men and wants to become one",
+      "weight": 2,
+      "quote": "Oh, father, I should so like to be a Resurrection-Man when I’m quite growed up!"
+    }
+  ],
+  "states": [
+    {
+      "character": "roger-cly",
+      "state": "dead",
+      "note": "Dead and buried at Saint Pancras"
+    }
+  ],
+  "reveals": []
+}

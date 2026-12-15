@@ -1,0 +1,286 @@
+{
+  "chapter": 32,
+  "title": "The grindstone",
+  "narrators": [],
+  "dateStart": "09-03",
+  "dateEnd": "09-04",
+  "summary": "Lucie and Manette reach Lorry at Tellson's Paris during the September massacres; Manette, hailed as a Bastille prisoner, leaves with the mob to save Darnay.",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Jarvis Lorry",
+        "Mr. Lorry",
+        "my dear friend",
+        "the old man",
+        "the true-hearted old gentleman"
+      ],
+      "blurb": "Tellson's man living in the Paris branch, sheltering Lucie",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "my child",
+        "my dear",
+        "my love",
+        "the poor wife"
+      ],
+      "blurb": "Darnay's wife, come to Paris after his arrest",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "Manette",
+        "her father",
+        "the Bastille prisoner",
+        "the Doctor"
+      ],
+      "blurb": "Former Bastille prisoner using his fame to save Darnay",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "her child",
+        "her pretty charge",
+        "the child"
+      ],
+      "blurb": "Darnay and Lucie's daughter, brought to Paris",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [],
+      "blurb": "Lucie's devoted companion, watching the child in Paris",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "Evrémonde",
+        "My husband",
+        "the prisoner Evrémonde"
+      ],
+      "blurb": "Emigrant imprisoned in La Force as prisoners are massacred",
+      "onPage": false
+    },
+    {
+      "id": "monseigneur",
+      "name": "Monseigneur",
+      "aliases": [
+        "a great nobleman"
+      ],
+      "blurb": "Noble who fled France in his cook's dress",
+      "onPage": false
+    },
+    {
+      "id": "grindstone-mob",
+      "name": "The grindstone mob",
+      "aliases": [
+        "frantic wielders",
+        "such awful workers",
+        "these devils"
+      ],
+      "blurb": "Bloodstained crowd sharpening weapons to murder prisoners",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 1
+    },
+    {
+      "character": "lucie-manette",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 2
+    },
+    {
+      "character": "doctor-manette",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 3
+    },
+    {
+      "character": "little-lucie",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 4
+    },
+    {
+      "character": "strong-woman",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 5
+    },
+    {
+      "character": "grindstone-mob",
+      "place": "tellsons-paris",
+      "date": "09-03",
+      "order": 6
+    },
+    {
+      "character": "doctor-manette",
+      "place": "la-force",
+      "date": "09-03",
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Lucie rushes to Paris for her imprisoned husband",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "lucie-manette",
+      "type": "family",
+      "note": "Father and daughter come to Paris together",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "family",
+      "note": "Manette goes to La Force to save his son-in-law",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Lorry shelters and comforts Lucie through the night",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "doctor-manette",
+      "type": "friend",
+      "note": "Lorry urges Manette to use his power",
+      "status": "ongoing"
+    },
+    {
+      "a": "strong-woman",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Pross accompanies Lucie and minds the child",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": "09-03",
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry"
+      ],
+      "text": "Lorry sits in dread at Tellson's Paris, a grindstone set in the courtyard",
+      "weight": 1,
+      "quote": "Against two of the pillars were fastened two great flaring flambeaux, and in the light of these, standing out in the open air, was a large grindstone"
+    },
+    {
+      "date": "09-03",
+      "place": "tellsons-paris",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette",
+        "jarvis-lorry",
+        "charles-darnay"
+      ],
+      "text": "Lucie and Manette arrive; Darnay is imprisoned in La Force",
+      "weight": 3,
+      "quote": "An errand of generosity brought him here unknown to us; he was stopped at the barrier, and sent to prison."
+    },
+    {
+      "date": "09-03",
+      "place": "tellsons-paris",
+      "characters": [
+        "doctor-manette"
+      ],
+      "text": "Manette claims his Bastille past gives him a charmed life in Paris",
+      "weight": 2,
+      "quote": "My dear friend, I have a charmed life in this city. I have been a Bastille prisoner."
+    },
+    {
+      "date": "09-03",
+      "place": "tellsons-paris",
+      "characters": [
+        "grindstone-mob",
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "A bloodstained mob sharpens weapons at the grindstone to murder prisoners",
+      "weight": 3,
+      "quote": "They are,” Mr. Lorry whispered the words, glancing fearfully round at the locked room, “murdering the prisoners."
+    },
+    {
+      "date": "09-03",
+      "place": "tellsons-paris",
+      "characters": [
+        "doctor-manette",
+        "grindstone-mob",
+        "charles-darnay"
+      ],
+      "text": "Hailed as Bastille prisoner, Manette is swept off to save Evrémonde",
+      "weight": 3,
+      "quote": "Room for the Bastille prisoner in front there! Save the prisoner Evrémonde at La Force!"
+    },
+    {
+      "date": "09-04",
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "strong-woman",
+        "little-lucie"
+      ],
+      "text": "Long night passes with no news from Manette",
+      "weight": 2,
+      "quote": "O the long, long night, with the moans of the poor wife! And O the long, long night, with no return of her father and no tidings!"
+    },
+    {
+      "date": "09-04",
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry"
+      ],
+      "text": "At dawn the grindstone stands alone, stained red",
+      "weight": 1,
+      "quote": "But, the lesser grindstone stood alone there in the calm morning air, with a red upon it that the sun had never given, and would never take away."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

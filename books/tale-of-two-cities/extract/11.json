@@ -1,0 +1,191 @@
+{
+  "chapter": 11,
+  "title": "The jackal",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Carton works through the night boiling down Stryver's cases, recalls their school days, scorns Lucie's beauty, then walks home at dawn to weep.",
+  "characters": [
+    {
+      "id": "ceiling-gentleman",
+      "name": "Sydney Carton",
+      "aliases": [
+        "Carton",
+        "Memory",
+        "Mr. Carton",
+        "Sydney",
+        "the jackal",
+        "the old seesaw Sydney"
+      ],
+      "blurb": "Gifted, dissipated barrister who secretly does Stryver's legal work",
+      "onPage": true
+    },
+    {
+      "id": "stryver",
+      "name": "Mr. Stryver",
+      "aliases": [
+        "Stryver",
+        "the Stryver principal",
+        "the lion"
+      ],
+      "blurb": "Rising, bullying barrister who profits from Carton's labour",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Miss Manette",
+        "the golden-haired doll",
+        "the picturesque doctor's daughter",
+        "the pretty witness"
+      ],
+      "blurb": "Doctor's daughter, admired at the trial",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "the day's client"
+      ],
+      "blurb": "Acquitted Frenchman, Carton's handsome double",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "fleet-street-tavern",
+      "name": "Tavern off Fleet Street",
+      "lat": 51.5143,
+      "lon": -0.1068,
+      "kind": "building"
+    },
+    {
+      "id": "stryver-chambers",
+      "name": "Stryver's chambers, the Temple",
+      "lat": 51.5128,
+      "lon": -0.108,
+      "kind": "building"
+    },
+    {
+      "id": "carton-lodgings",
+      "name": "Carton's lodgings",
+      "lat": 51.514,
+      "lon": -0.109,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "ceiling-gentleman",
+      "place": "fleet-street-tavern",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "stryver",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "stryver-chambers",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "ceiling-gentleman",
+      "place": "carton-lodgings",
+      "date": null,
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "a": "ceiling-gentleman",
+      "b": "stryver",
+      "type": "ally",
+      "note": "Jackal to Stryver's lion; old Shrewsbury schoolfellows",
+      "status": "new"
+    },
+    {
+      "a": "ceiling-gentleman",
+      "b": "charles-darnay",
+      "type": "rival",
+      "note": "Envies the handsome double's luck",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "fleet-street-tavern",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "Carton is woken at ten at the tavern and walks to Stryver's",
+      "weight": 1,
+      "quote": "He turned into the Temple, and, having revived himself by twice pacing the pavements of King’s Bench-walk and Paper-buildings, turned into the Stryver chambers."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver"
+      ],
+      "text": "Carton, wet towels on head, boils down Stryver's cases until three",
+      "weight": 3,
+      "quote": "At length the jackal had got together a compact repast for the lion, and proceeded to offer it to him."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver",
+        "charles-darnay"
+      ],
+      "text": "Carton explains his likeness point came from envying Darnay",
+      "weight": 2,
+      "quote": "I thought he was rather a handsome fellow, and I thought I should have been much the same sort of fellow, if I had had any luck."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver"
+      ],
+      "text": "They recall Shrewsbury and Paris; Carton was always behind Stryver",
+      "weight": 2,
+      "quote": "Even when we were fellow-students in the Student-Quarter of Paris, picking up French, and French law, and other French crumbs that we didn’t get much good of, you were always somewhere, and I was always nowhere."
+    },
+    {
+      "date": null,
+      "place": "stryver-chambers",
+      "characters": [
+        "ceiling-gentleman",
+        "stryver",
+        "lucie-manette"
+      ],
+      "text": "Stryver toasts Lucie; Carton scorns her as a golden-haired doll",
+      "weight": 2,
+      "quote": "Rot the admiration of the whole Court! Who made the Old Bailey a judge of beauty? She was a golden-haired doll!"
+    },
+    {
+      "date": null,
+      "place": "carton-lodgings",
+      "characters": [
+        "ceiling-gentleman"
+      ],
+      "text": "At dawn Carton glimpses a lost better life, then weeps in bed",
+      "weight": 2,
+      "quote": "Climbing to a high chamber in a well of houses, he threw himself down in his clothes on a neglected bed, and its pillow was wet with wasted tears."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

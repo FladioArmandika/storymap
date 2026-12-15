@@ -1,0 +1,226 @@
+{
+  "chapter": 29,
+  "title": "Fire rises",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "A shaggy wayfarer meets the mender of roads; that night four figures burn the Marquis's chateau while villagers watch and besiege Gabelle.",
+  "characters": [
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "Jacques",
+        "the little man",
+        "the road-mender"
+      ],
+      "blurb": "Village road-mender, now red-capped, abetting the chateau's burning",
+      "onPage": true
+    },
+    {
+      "id": "shaggy-wayfarer",
+      "name": "The shaggy wayfarer",
+      "aliases": [
+        "Jacques",
+        "a shaggy-haired man",
+        "the man",
+        "the sleeper",
+        "the traveller",
+        "the wayfarer"
+      ],
+      "blurb": "Footsore, barbarous-looking stranger who comes to fire the chateau",
+      "onPage": true
+    },
+    {
+      "id": "four-fierce-figures",
+      "name": "The four fierce figures",
+      "aliases": [
+        "four heavy-treading, unkempt figures"
+      ],
+      "blurb": "Arsonists who burn the chateau, then move on",
+      "onPage": true
+    },
+    {
+      "id": "gabelle",
+      "name": "Monsieur Gabelle",
+      "aliases": [
+        "Gabelle",
+        "chief functionary of the place",
+        "that functionary"
+      ],
+      "blurb": "Village postmaster and tax-collector, besieged by villagers",
+      "onPage": true
+    },
+    {
+      "id": "monseigneur",
+      "name": "Monseigneur",
+      "aliases": [],
+      "blurb": "The noble class, now running away from France",
+      "onPage": false
+    },
+    {
+      "id": "the-marquis",
+      "name": "Monsieur the Marquis",
+      "aliases": [
+        "the cruel Marquis",
+        "the last Marquis"
+      ],
+      "blurb": "Murdered noble whose chateau now burns",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "marquis-village",
+      "name": "The Marquis's village",
+      "lat": 48.7,
+      "lon": 2.55,
+      "kind": "town"
+    },
+    {
+      "id": "village-posting-house",
+      "name": "Village posting-house by the fountain",
+      "lat": 48.7002,
+      "lon": 2.5503,
+      "kind": "building"
+    },
+    {
+      "id": "marquis-chateau",
+      "name": "The Marquis's chateau",
+      "lat": 48.69,
+      "lon": 2.58,
+      "kind": "building"
+    },
+    {
+      "id": "village-prison",
+      "name": "Prison on the crag",
+      "lat": 48.702,
+      "lon": 2.548,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "mender-of-roads",
+      "place": "marquis-village",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "shaggy-wayfarer",
+      "place": "marquis-village",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "gabelle",
+      "place": "village-posting-house",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "shaggy-wayfarer",
+      "place": "marquis-chateau",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "four-fierce-figures",
+      "place": "marquis-chateau",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "mender-of-roads",
+      "b": "shaggy-wayfarer",
+      "type": "ally",
+      "note": "Fellow Jacques; shows him the way to the chateau",
+      "status": "new"
+    },
+    {
+      "a": "mender-of-roads",
+      "b": "gabelle",
+      "type": "enemy",
+      "note": "Once submissive, now threatens the functionary",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "marquis-village",
+      "characters": [
+        "shaggy-wayfarer",
+        "mender-of-roads"
+      ],
+      "text": "A shaggy stranger greets the mender of roads as Jacques",
+      "weight": 2,
+      "quote": "Such a man came upon him, like a ghost, at noon in the July weather, as he sat on his heap of stones under a bank, taking such shelter as he could get from a shower of hail."
+    },
+    {
+      "date": null,
+      "place": "marquis-village",
+      "characters": [
+        "shaggy-wayfarer",
+        "mender-of-roads"
+      ],
+      "text": "They agree on tonight; the wayfarer sleeps on the stone heap",
+      "weight": 2,
+      "quote": "The wayfarer smoked his pipe out, put it in his breast, slipped off his great wooden shoes, and lay down on his back on the heap of stones. He was fast asleep directly."
+    },
+    {
+      "date": null,
+      "place": "village-posting-house",
+      "characters": [
+        "gabelle",
+        "mender-of-roads"
+      ],
+      "text": "Village whispers and watches the sky; Gabelle grows uneasy",
+      "weight": 1,
+      "quote": "A curious contagion of whispering was upon it, and also, when it gathered together at the fountain in the dark, another curious contagion of looking expectantly at the sky in one direction only."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "four-fierce-figures"
+      ],
+      "text": "Four figures set the Marquis's chateau ablaze",
+      "weight": 3,
+      "quote": "Soon, from a score of the great windows, flames burst forth, and the stone faces awakened, stared out of fire."
+    },
+    {
+      "date": null,
+      "place": "village-prison",
+      "characters": [],
+      "text": "Officers and soldiers refuse to help save the chateau",
+      "weight": 2,
+      "quote": "The officers looked towards the soldiers who looked at the fire; gave no orders; and answered, with shrugs and biting of lips, “It must burn."
+    },
+    {
+      "date": null,
+      "place": "village-posting-house",
+      "characters": [
+        "gabelle",
+        "mender-of-roads"
+      ],
+      "text": "Villagers besiege Gabelle; he waits on his roof until dawn",
+      "weight": 2,
+      "quote": "Whereupon, Monsieur Gabelle did heavily bar his door, and retire to hold counsel with himself."
+    },
+    {
+      "date": null,
+      "place": "marquis-chateau",
+      "characters": [
+        "four-fierce-figures"
+      ],
+      "text": "The four figures trudge away toward their next destination",
+      "weight": 1,
+      "quote": "But, the fierce figures were steadily wending East, West, North, and South, be that as it would; and whosoever hung, fire burned."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

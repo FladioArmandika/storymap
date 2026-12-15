@@ -1,0 +1,294 @@
+{
+  "chapter": 28,
+  "title": "The sea still rises",
+  "narrators": [],
+  "dateStart": "07-21",
+  "dateEnd": "07-22",
+  "summary": "A week after the Bastille, Saint Antoine seizes old Foulon at the Hotel de Ville and hangs him, then kills his son-in-law.",
+  "characters": [
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "madame",
+        "madame his wife",
+        "my dear",
+        "the leader of the Saint Antoine women"
+      ],
+      "blurb": "Leader of Saint Antoine's women; drags Foulon to the lamp",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Defarge",
+        "Monsieur Defarge",
+        "my husband"
+      ],
+      "blurb": "Wine-shop keeper who brings news of Foulon and seizes him",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "custodian of the drum",
+        "this lieutenant"
+      ],
+      "blurb": "Grocer's wife, Madame Defarge's lieutenant and drummer",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques Three"
+      ],
+      "blurb": "Defarge's comrades; Jacques Three joins the Foulon mob",
+      "onPage": true
+    },
+    {
+      "id": "foulon",
+      "name": "Foulon",
+      "aliases": [
+        "Miscreant Foulon",
+        "Villain Foulon",
+        "old Foulon",
+        "the old prisoner",
+        "this old man"
+      ],
+      "blurb": "Hated official who said the starving might eat grass; hanged",
+      "onPage": true
+    },
+    {
+      "id": "foulon-son-in-law",
+      "name": "Foulon's son-in-law",
+      "aliases": [
+        "the son-in-law of the despatched"
+      ],
+      "blurb": "Another enemy of the people, seized and killed by the mob",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "saint-antoine",
+      "name": "Saint Antoine, Paris",
+      "lat": 48.853,
+      "lon": 2.372,
+      "kind": "region"
+    },
+    {
+      "id": "defarge-wine-shop",
+      "name": "Defarge's wine-shop",
+      "lat": 48.8525,
+      "lon": 2.3745,
+      "kind": "building"
+    },
+    {
+      "id": "hotel-de-ville",
+      "name": "Hotel de Ville, Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "building"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "kind": "city"
+    }
+  ],
+  "movements": [
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-21",
+      "order": 1
+    },
+    {
+      "character": "the-vengeance",
+      "place": "defarge-wine-shop",
+      "date": "07-21",
+      "order": 2
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-21",
+      "order": 3
+    },
+    {
+      "character": "foulon",
+      "place": "hotel-de-ville",
+      "date": "07-21",
+      "order": 4
+    },
+    {
+      "character": "defarge",
+      "place": "hotel-de-ville",
+      "date": "07-21",
+      "order": 5
+    },
+    {
+      "character": "madame-defarge",
+      "place": "hotel-de-ville",
+      "date": "07-21",
+      "order": 6
+    },
+    {
+      "character": "the-vengeance",
+      "place": "hotel-de-ville",
+      "date": "07-21",
+      "order": 7
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "hotel-de-ville",
+      "date": "07-21",
+      "order": 8
+    },
+    {
+      "character": "foulon-son-in-law",
+      "place": "paris",
+      "date": "07-21",
+      "order": 9
+    },
+    {
+      "character": "defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-22",
+      "order": 10
+    },
+    {
+      "character": "madame-defarge",
+      "place": "defarge-wine-shop",
+      "date": "07-22",
+      "order": 11
+    },
+    {
+      "character": "the-vengeance",
+      "place": "saint-antoine",
+      "date": "07-22",
+      "order": 12
+    }
+  ],
+  "relationships": [
+    {
+      "a": "madame-defarge",
+      "b": "the-vengeance",
+      "type": "ally",
+      "note": "The Vengeance is her lieutenant",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Lead the mob together",
+      "status": "ongoing"
+    },
+    {
+      "a": "foulon",
+      "b": "madame-defarge",
+      "type": "prey",
+      "note": "She plays with him like a cat with a mouse",
+      "status": "new"
+    },
+    {
+      "a": "foulon",
+      "b": "foulon-son-in-law",
+      "type": "family",
+      "note": "Father-in-law and son-in-law, both killed",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": "07-21",
+      "place": "defarge-wine-shop",
+      "characters": [
+        "defarge",
+        "madame-defarge",
+        "the-vengeance",
+        "foulon"
+      ],
+      "text": "Defarge brings news that Foulon, who faked his death, is captured",
+      "weight": 2,
+      "quote": "He feared us so much—and with reason—that he caused himself to be represented as dead, and had a grand mock-funeral. But they have found him alive, hiding in the country, and have brought him in."
+    },
+    {
+      "date": "07-21",
+      "place": "saint-antoine",
+      "characters": [
+        "the-vengeance",
+        "madame-defarge"
+      ],
+      "text": "The Vengeance drums and rouses the women; Saint Antoine empties",
+      "weight": 2,
+      "quote": "The Vengeance, uttering terrific shrieks, and flinging her arms about her head like all the forty Furies at once, was tearing from house to house, rousing the women."
+    },
+    {
+      "date": "07-21",
+      "place": "hotel-de-ville",
+      "characters": [
+        "madame-defarge",
+        "defarge",
+        "the-vengeance",
+        "the-three-jacques",
+        "foulon"
+      ],
+      "text": "The mob packs the Hall of Examination where Foulon is bound with grass",
+      "weight": 2,
+      "quote": "See the old villain bound with ropes. That was well done to tie a bunch of grass upon his back."
+    },
+    {
+      "date": "07-21",
+      "place": "hotel-de-ville",
+      "characters": [
+        "defarge",
+        "madame-defarge",
+        "foulon"
+      ],
+      "text": "Defarge seizes Foulon; the mob hangs him at a lamp",
+      "weight": 3,
+      "quote": "then, the rope was merciful, and held him, and his head was soon upon a pike, with grass enough in the mouth for all Saint Antoine to dance at the sight of."
+    },
+    {
+      "date": "07-21",
+      "place": "paris",
+      "characters": [
+        "foulon-son-in-law"
+      ],
+      "text": "Foulon's son-in-law is seized and killed, his head and heart piked",
+      "weight": 2,
+      "quote": "Saint Antoine wrote his crimes on flaring sheets of paper, seized him—would have torn him out of the breast of an army to bear Foulon company—set his head and heart on pikes"
+    },
+    {
+      "date": "07-22",
+      "place": "defarge-wine-shop",
+      "characters": [
+        "defarge",
+        "madame-defarge"
+      ],
+      "text": "At dawn Defarge says the day has come; Madame says almost",
+      "weight": 1,
+      "quote": "At last it is come, my dear!” “Eh well!” returned madame. “Almost."
+    }
+  ],
+  "states": [
+    {
+      "character": "foulon",
+      "state": "dead",
+      "note": "Hanged at a lamp, head on a pike"
+    },
+    {
+      "character": "foulon-son-in-law",
+      "state": "dead",
+      "note": "Killed by the mob, head and heart piked"
+    }
+  ],
+  "reveals": []
+}

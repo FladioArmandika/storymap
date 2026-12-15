@@ -1,0 +1,197 @@
+{
+  "chapter": 23,
+  "title": "One night",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "On the eve of Lucie's wedding, Doctor Manette tells her of his prison visions, blesses her, and she prays over him as he sleeps.",
+  "characters": [
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "my child",
+        "my darling",
+        "my dear"
+      ],
+      "blurb": "Doctor's daughter, to marry Charles Darnay tomorrow",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "dear father",
+        "my father",
+        "the Doctor",
+        "the Doctor of Beauvais"
+      ],
+      "blurb": "Lucie's father, recalling his imprisonment and blessing her marriage",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "the gaunt Miss Pross"
+      ],
+      "blurb": "Lucie's devoted companion, to be her only bridesmaid",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles"
+      ],
+      "blurb": "Lucie's bridegroom, kept away the night before the wedding",
+      "onPage": false
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man, the only guest invited to the wedding",
+      "onPage": false
+    },
+    {
+      "id": "madame-manette",
+      "name": "Madame Manette",
+      "aliases": [
+        "her mother",
+        "the poor mother"
+      ],
+      "blurb": "Doctor's dead wife, whom Lucie resembles",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "manette-lodgings",
+      "name": "Doctor Manette's lodgings, near Soho Square",
+      "lat": 51.5148,
+      "lon": -0.1325,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "lucie-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "doctor-manette",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "strong-woman",
+      "place": "manette-lodgings",
+      "date": null,
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "a": "lucie-manette",
+      "b": "doctor-manette",
+      "type": "family",
+      "note": "Devoted daughter and father on her wedding eve",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "engaged",
+      "note": "To be married tomorrow",
+      "status": "ongoing"
+    },
+    {
+      "a": "strong-woman",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Companion, sole bridesmaid",
+      "status": "ongoing"
+    },
+    {
+      "a": "jarvis-lorry",
+      "b": "lucie-manette",
+      "type": "friend",
+      "note": "Only guest bidden to the wedding",
+      "status": "ongoing"
+    },
+    {
+      "a": "doctor-manette",
+      "b": "charles-darnay",
+      "type": "ally",
+      "note": "Doctor toasts his future son-in-law affectionately",
+      "status": "ongoing"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "Lucie spends her last unmarried evening with her father under the plane-tree",
+      "weight": 2,
+      "quote": "Lucie was to be married to-morrow. She had reserved this last evening for her father, and they sat alone under the plane-tree."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Doctor assures Lucie her marriage brightens his future",
+      "weight": 2,
+      "quote": "my future is far brighter, Lucie, seen through your marriage, than it could have been—nay, than it ever was—without it."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette"
+      ],
+      "text": "Doctor recalls prison moon-gazing and imagining his unborn child",
+      "weight": 3,
+      "quote": "I have looked at her, speculating thousands of times upon the unborn child from whom I had been rent."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "doctor-manette",
+        "lucie-manette",
+        "strong-woman"
+      ],
+      "text": "At supper the Doctor drinks affectionately to the absent Charles",
+      "weight": 1,
+      "quote": "He regretted that Charles was not there; was more than half disposed to object to the loving little plot that kept him away; and drank to him affectionately."
+    },
+    {
+      "date": null,
+      "place": "manette-lodgings",
+      "characters": [
+        "lucie-manette",
+        "doctor-manette"
+      ],
+      "text": "At 3 a.m. Lucie steals in and prays over her sleeping father",
+      "weight": 2,
+      "quote": "She timidly laid her hand on his dear breast, and put up a prayer that she might ever be as true to him as her love aspired to be, and as his sorrows deserved."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

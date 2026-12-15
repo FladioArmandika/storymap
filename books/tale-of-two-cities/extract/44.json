@@ -1,0 +1,377 @@
+{
+  "chapter": 44,
+  "title": "The knitting done",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Madame Defarge plots to denounce Lucie and goes to her lodging. Miss Pross holds her off, and Madame dies when her own pistol fires. Pross is left deaf.",
+  "characters": [
+    {
+      "id": "madame-defarge",
+      "name": "Thérèse Defarge",
+      "aliases": [
+        "Citizeness Defarge",
+        "Madame Defarge",
+        "citizeness",
+        "madame",
+        "my Chief",
+        "the wife of Lucifer",
+        "wicked foreign woman"
+      ],
+      "blurb": "Pitiless avenger, killed by her own pistol struggling with Pross",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "her lieutenant",
+        "little Vengeance"
+      ],
+      "blurb": "Madame's devoted lieutenant, keeps her chair at the guillotine",
+      "onPage": true
+    },
+    {
+      "id": "the-three-jacques",
+      "name": "The three Jacques",
+      "aliases": [
+        "Jacques Three",
+        "the Juryman"
+      ],
+      "blurb": "Jacques Three, bloodthirsty juror who promises a guilty verdict",
+      "onPage": true
+    },
+    {
+      "id": "mender-of-roads",
+      "name": "The mender of roads",
+      "aliases": [
+        "little citizen",
+        "the sawyer",
+        "wood-sawyer"
+      ],
+      "blurb": "Frightened wood-sawyer ready to swear to Lucie's signals",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross",
+        "a Briton",
+        "an Englishwoman",
+        "miss"
+      ],
+      "blurb": "Lucie's companion; kills Madame Defarge in a struggle, left deaf",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry",
+        "Mr. Cruncher"
+      ],
+      "blurb": "Lorry's odd-job man, vows to reform, escorts Pross out",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "my husband",
+        "our Defarge"
+      ],
+      "blurb": "Wine-shop keeper whose pity for the Doctor his wife distrusts",
+      "onPage": false
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Alexandre Manette",
+      "aliases": [
+        "Citizen Doctor",
+        "this Doctor"
+      ],
+      "blurb": "Doctor whom Madame Defarge resolves to denounce too",
+      "onPage": false
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "my Ladybird",
+        "my darling",
+        "wife of Evrémonde"
+      ],
+      "blurb": "Darnay's wife, Madame Defarge's target, already fled",
+      "onPage": false
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "Child of Evrémonde",
+        "the child"
+      ],
+      "blurb": "Darnay's daughter, also marked by Madame Defarge",
+      "onPage": false
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Evrémonde",
+        "the husband and father"
+      ],
+      "blurb": "Condemned man Madame believes will die today",
+      "onPage": false
+    },
+    {
+      "id": "mrs-cruncher",
+      "name": "Mrs. Cruncher",
+      "aliases": [],
+      "blurb": "Jerry's wife, whose praying he now vows not to hinder",
+      "onPage": false
+    },
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Planned Pross and Jerry's separate departure",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "wood-sawyer-corner",
+      "name": "Wood-sawyer's corner by the prison wall",
+      "lat": 48.8562,
+      "lon": 2.3614,
+      "kind": "landmark"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "notre-dame",
+      "name": "Notre-Dame cathedral, Paris",
+      "lat": 48.853,
+      "lon": 2.3499,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "madame-defarge",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "the-vengeance",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "the-three-jacques",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "mender-of-roads",
+      "place": "wood-sawyer-corner",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "jerry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "madame-defarge",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "strong-woman",
+      "place": "notre-dame",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "jerry",
+      "place": "notre-dame",
+      "date": null,
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "a": "madame-defarge",
+      "b": "defarge",
+      "type": "married",
+      "note": "She no longer trusts him with her plans",
+      "status": "changed"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "the-vengeance",
+      "type": "ally",
+      "note": "Lieutenant who keeps her knitting and chair",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "the-three-jacques",
+      "type": "ally",
+      "note": "Juror promises a guilty verdict",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "mender-of-roads",
+      "type": "ally",
+      "note": "Fearful witness she enlists to denounce Lucie",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "lucie-manette",
+      "type": "prey",
+      "note": "Hunts Evrémonde's wife and child to annihilation",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "strong-woman",
+      "type": "enemy",
+      "note": "Deadly struggle at the lodging door",
+      "status": "new"
+    },
+    {
+      "a": "jerry",
+      "b": "strong-woman",
+      "type": "ally",
+      "note": "Fellow escapees; he escorts her from cathedral",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "mrs-cruncher",
+      "type": "married",
+      "note": "Vows never again to hinder her praying",
+      "status": "changed"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "madame-defarge",
+        "the-vengeance",
+        "the-three-jacques",
+        "mender-of-roads"
+      ],
+      "text": "Madame Defarge plots to denounce Lucie, her child and the Doctor",
+      "weight": 3,
+      "quote": "But, the Evrémonde people are to be exterminated, and the wife and child must follow the husband and father."
+    },
+    {
+      "date": null,
+      "place": "wood-sawyer-corner",
+      "characters": [
+        "madame-defarge",
+        "the-vengeance"
+      ],
+      "text": "She gives The Vengeance her knitting and sets off for Lucie's lodging",
+      "weight": 2,
+      "quote": "Take you my knitting,” said Madame Defarge, placing it in her lieutenant’s hands, “and have it ready for me in my usual seat. Keep me my usual chair."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "jerry",
+        "strong-woman",
+        "mrs-cruncher"
+      ],
+      "text": "Jerry vows to quit grave-robbing and stop hindering his wife's praying",
+      "weight": 1,
+      "quote": "Second: them poor things well out o’ this, and never no more will I interfere with Mrs. Cruncher’s flopping, never no more!"
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "jerry",
+        "strong-woman"
+      ],
+      "text": "Pross sends Jerry ahead to pick her up at the cathedral",
+      "weight": 1,
+      "quote": "Take me in at the cathedral, at Three o’Clock, or as near it as you can, and I am sure it will be better than our going from here."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "madame-defarge",
+        "strong-woman"
+      ],
+      "text": "Madame Defarge confronts Pross, who guards Lucie's door",
+      "weight": 2,
+      "quote": "Madame Defarge looked coldly at her, and said, “The wife of Evrémonde; where is she?"
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "madame-defarge",
+        "strong-woman"
+      ],
+      "text": "In the struggle Madame's pistol fires, killing her",
+      "weight": 3,
+      "quote": "Madame Defarge’s hands were at her bosom. Miss Pross looked up, saw what it was, struck at it, struck out a flash and a crash, and stood alone—blinded with smoke."
+    },
+    {
+      "date": null,
+      "place": "notre-dame",
+      "characters": [
+        "strong-woman",
+        "jerry"
+      ],
+      "text": "Pross flees to the cathedral; Jerry finds her permanently deaf",
+      "weight": 2,
+      "quote": "If she don’t hear the roll of those dreadful carts, now very nigh their journey’s end,” said Mr. Cruncher, glancing over his shoulder, “it’s my opinion that indeed she never will hear anything else in this world."
+    }
+  ],
+  "states": [
+    {
+      "character": "madame-defarge",
+      "state": "dead",
+      "note": "Shot by her own pistol in struggle"
+    },
+    {
+      "character": "strong-woman",
+      "state": "injured",
+      "note": "Face torn; permanently deafened by the shot"
+    }
+  ],
+  "reveals": []
+}

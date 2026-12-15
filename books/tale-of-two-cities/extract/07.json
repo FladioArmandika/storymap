@@ -1,0 +1,186 @@
+{
+  "chapter": 7,
+  "title": "Five years later",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "In 1780, Tellson's odd-job man Jerry Cruncher rages at his praying wife, then takes his post outside the bank with his son.",
+  "characters": [
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Cruncher",
+        "Jerry",
+        "Mr. Cruncher",
+        "father",
+        "honest tradesman",
+        "the mature Jerry",
+        "the odd-job-man"
+      ],
+      "blurb": "Tellson's odd-job man and porter; boots mysteriously muddy, fingers rusty",
+      "onPage": true
+    },
+    {
+      "id": "mrs-cruncher",
+      "name": "Mrs. Cruncher",
+      "aliases": [
+        "Aggerawayter",
+        "his wife",
+        "mother"
+      ],
+      "blurb": "Jerry Cruncher's pious, browbeaten wife",
+      "onPage": true
+    },
+    {
+      "id": "young-jerry",
+      "name": "Young Jerry Cruncher",
+      "aliases": [
+        "Master Cruncher",
+        "his son",
+        "the youthful Jerry",
+        "young Jerry"
+      ],
+      "blurb": "Cruncher's twelve-year-old son, his father's spiky-haired image",
+      "onPage": true
+    }
+  ],
+  "places": [
+    {
+      "id": "cruncher-lodging",
+      "name": "Cruncher's lodging, Hanging-sword-alley, Whitefriars",
+      "lat": 51.5135,
+      "lon": -0.1065,
+      "kind": "building"
+    },
+    {
+      "id": "tellsons-bank",
+      "name": "Tellson's Bank, Temple Bar",
+      "lat": 51.5136,
+      "lon": -0.1115,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "mrs-cruncher",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "young-jerry",
+      "place": "cruncher-lodging",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "young-jerry",
+      "place": "tellsons-bank",
+      "date": null,
+      "order": 5
+    }
+  ],
+  "relationships": [
+    {
+      "a": "jerry",
+      "b": "mrs-cruncher",
+      "type": "married",
+      "note": "He bullies her for praying",
+      "status": "new"
+    },
+    {
+      "a": "jerry",
+      "b": "young-jerry",
+      "type": "family",
+      "note": "Father and son, alike as monkeys",
+      "status": "new"
+    },
+    {
+      "a": "mrs-cruncher",
+      "b": "young-jerry",
+      "type": "family",
+      "note": "Mother and son; he spies on her",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [],
+      "text": "Tellson's Bank described as proudly dark, cramped and old-fashioned",
+      "weight": 1,
+      "quote": "Thus it had come to pass, that Tellson’s was the triumphant perfection of inconvenience."
+    },
+    {
+      "date": null,
+      "place": "cruncher-lodging",
+      "characters": [
+        "jerry",
+        "mrs-cruncher"
+      ],
+      "text": "Cruncher wakes and throws a muddy boot at his praying wife",
+      "weight": 2,
+      "quote": "After hailing the morn with this second salutation, he threw a boot at the woman as a third."
+    },
+    {
+      "date": null,
+      "place": "cruncher-lodging",
+      "characters": [
+        "jerry"
+      ],
+      "text": "His boots are often clay-covered by morning despite clean evenings",
+      "weight": 2,
+      "quote": "whereas he often came home after banking hours with clean boots, he often got up next morning to find the same boots covered with clay."
+    },
+    {
+      "date": null,
+      "place": "cruncher-lodging",
+      "characters": [
+        "jerry",
+        "mrs-cruncher",
+        "young-jerry"
+      ],
+      "text": "Cruncher blames his bad luck on wife's prayers; son set to watch her",
+      "weight": 2,
+      "quote": "Young Jerry, dress yourself, my boy, and while I clean my boots keep a eye upon your mother now and then, and if you see any signs of more flopping, give me a call."
+    },
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "jerry",
+        "young-jerry"
+      ],
+      "text": "Father and son take their stool post outside Tellson's",
+      "weight": 1,
+      "quote": "Encamped at a quarter before nine, in good time to touch his three-cornered hat to the oldest of men as they passed in to Tellson’s, Jerry took up his station on this windy March morning"
+    },
+    {
+      "date": null,
+      "place": "tellsons-bank",
+      "characters": [
+        "jerry",
+        "young-jerry"
+      ],
+      "text": "Cruncher called as porter; young Jerry wonders at his rusty fingers",
+      "weight": 2,
+      "quote": "Al-ways rusty! His fingers is al-ways rusty!” muttered young Jerry. “Where does my father get all that iron rust from? He don’t get no iron rust here!"
+    }
+  ],
+  "states": [],
+  "reveals": []
+}

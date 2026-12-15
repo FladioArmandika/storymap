@@ -1,0 +1,360 @@
+{
+  "chapter": 33,
+  "title": "The shadow",
+  "narrators": [],
+  "dateStart": null,
+  "dateEnd": null,
+  "summary": "Lorry moves Lucie into a lodging. Defarge brings a note from Darnay, and Madame Defarge comes to see Lucie and her child, coldly refusing her pleas.",
+  "characters": [
+    {
+      "id": "jarvis-lorry",
+      "name": "Jarvis Lorry",
+      "aliases": [
+        "Mr. Lorry"
+      ],
+      "blurb": "Tellson's man who finds Lucie a lodging in Paris",
+      "onPage": true
+    },
+    {
+      "id": "lucie-manette",
+      "name": "Lucie Manette",
+      "aliases": [
+        "Lucie",
+        "her mother",
+        "my dear Lucie",
+        "the suppliant"
+      ],
+      "blurb": "Darnay's wife, who begs Madame Defarge for mercy",
+      "onPage": true
+    },
+    {
+      "id": "little-lucie",
+      "name": "Little Lucie",
+      "aliases": [
+        "his child",
+        "our poor prisoner's darling daughter",
+        "the child",
+        "the dear child"
+      ],
+      "blurb": "Darnay's daughter, marked by Madame Defarge's gaze",
+      "onPage": true
+    },
+    {
+      "id": "strong-woman",
+      "name": "Miss Pross",
+      "aliases": [
+        "Pross",
+        "an English lady",
+        "our good Pross"
+      ],
+      "blurb": "Lucie's companion, who defies the Frenchwomen in English",
+      "onPage": true
+    },
+    {
+      "id": "jerry",
+      "name": "Jerry Cruncher",
+      "aliases": [
+        "Jerry"
+      ],
+      "blurb": "Lorry's man, left to guard Lucie's door",
+      "onPage": true
+    },
+    {
+      "id": "defarge",
+      "name": "Ernest Defarge",
+      "aliases": [
+        "Citizen Defarge",
+        "Defarge",
+        "her husband",
+        "the bearer"
+      ],
+      "blurb": "Wine-shop keeper carrying notes from the Doctor and Darnay",
+      "onPage": true
+    },
+    {
+      "id": "madame-defarge",
+      "name": "Madame Defarge",
+      "aliases": [
+        "his wife",
+        "madame",
+        "that dreadful woman"
+      ],
+      "blurb": "Knitting revolutionary who coldly inspects Lucie and her child",
+      "onPage": true
+    },
+    {
+      "id": "the-vengeance",
+      "name": "The Vengeance",
+      "aliases": [
+        "Boldface"
+      ],
+      "blurb": "Madame Defarge's companion and lieutenant",
+      "onPage": true
+    },
+    {
+      "id": "doctor-manette",
+      "name": "Doctor Manette",
+      "aliases": [
+        "her father",
+        "the Doctor"
+      ],
+      "blurb": "Former Bastille prisoner with influence at La Force",
+      "onPage": true
+    },
+    {
+      "id": "charles-darnay",
+      "name": "Charles Darnay",
+      "aliases": [
+        "Charles",
+        "her husband",
+        "our poor prisoner"
+      ],
+      "blurb": "Emigrant prisoner in La Force, safe for now",
+      "onPage": false
+    }
+  ],
+  "places": [
+    {
+      "id": "tellsons-paris",
+      "name": "Tellson's Bank, Saint Germain Quarter, Paris",
+      "lat": 48.8545,
+      "lon": 2.326,
+      "kind": "building"
+    },
+    {
+      "id": "lucie-paris-lodging",
+      "name": "Lucie's lodging near Tellson's, Paris",
+      "lat": 48.8538,
+      "lon": 2.3285,
+      "kind": "building"
+    },
+    {
+      "id": "la-force",
+      "name": "Prison of La Force, Paris",
+      "lat": 48.8565,
+      "lon": 2.3605,
+      "kind": "building"
+    }
+  ],
+  "movements": [
+    {
+      "character": "jarvis-lorry",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 1
+    },
+    {
+      "character": "lucie-manette",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 2
+    },
+    {
+      "character": "little-lucie",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 3
+    },
+    {
+      "character": "strong-woman",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 4
+    },
+    {
+      "character": "jerry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 5
+    },
+    {
+      "character": "doctor-manette",
+      "place": "la-force",
+      "date": null,
+      "order": 6
+    },
+    {
+      "character": "defarge",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 7
+    },
+    {
+      "character": "madame-defarge",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 8
+    },
+    {
+      "character": "the-vengeance",
+      "place": "tellsons-paris",
+      "date": null,
+      "order": 9
+    },
+    {
+      "character": "jarvis-lorry",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 10
+    },
+    {
+      "character": "defarge",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 11
+    },
+    {
+      "character": "madame-defarge",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 12
+    },
+    {
+      "character": "the-vengeance",
+      "place": "lucie-paris-lodging",
+      "date": null,
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "a": "madame-defarge",
+      "b": "lucie-manette",
+      "type": "enemy",
+      "note": "Coldly marks Lucie as the Doctor's daughter",
+      "status": "new"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "little-lucie",
+      "type": "enemy",
+      "note": "Points her needle at the child like Fate",
+      "status": "new"
+    },
+    {
+      "a": "defarge",
+      "b": "madame-defarge",
+      "type": "married",
+      "note": "Defarge uneasy, defers to his stern wife",
+      "status": "ongoing"
+    },
+    {
+      "a": "madame-defarge",
+      "b": "the-vengeance",
+      "type": "ally",
+      "note": "Vengeance echoes Madame's bitterness",
+      "status": "ongoing"
+    },
+    {
+      "a": "lucie-manette",
+      "b": "charles-darnay",
+      "type": "married",
+      "note": "Sends note of courage from prison",
+      "status": "ongoing"
+    },
+    {
+      "a": "jerry",
+      "b": "lucie-manette",
+      "type": "servant",
+      "note": "Left to guard her lodging door",
+      "status": "new"
+    },
+    {
+      "a": "strong-woman",
+      "b": "the-vengeance",
+      "type": "enemy",
+      "note": "Pross scornfully greets her as Boldface",
+      "status": "new"
+    }
+  ],
+  "events": [
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette",
+        "little-lucie",
+        "strong-woman",
+        "jerry"
+      ],
+      "text": "Lorry moves Lucie, child and Pross to a lodging, leaving Jerry on guard",
+      "weight": 2,
+      "quote": "To this lodging he at once removed Lucie and her child, and Miss Pross: giving them what comfort he could, and much more than he had himself."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "defarge",
+        "jarvis-lorry",
+        "doctor-manette"
+      ],
+      "text": "Defarge brings the Doctor's note: Charles is safe",
+      "weight": 3,
+      "quote": "Charles is safe, but I cannot safely leave this place yet. I have obtained the favour that the bearer has a short note from Charles to his wife. Let the bearer see his wife."
+    },
+    {
+      "date": null,
+      "place": "tellsons-paris",
+      "characters": [
+        "jarvis-lorry",
+        "madame-defarge",
+        "the-vengeance",
+        "defarge"
+      ],
+      "text": "Madame Defarge and The Vengeance join them to identify the family",
+      "weight": 2,
+      "quote": "Yes. That she may be able to recognise the faces and know the persons. It is for their safety."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "lucie-manette",
+        "madame-defarge",
+        "charles-darnay"
+      ],
+      "text": "Lucie reads Darnay's note and kisses Madame Defarge's cold hand",
+      "weight": 2,
+      "quote": "It was a passionate, loving, thankful, womanly action, but the hand made no response—dropped cold and heavy, and took to its knitting again."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "madame-defarge",
+        "little-lucie",
+        "lucie-manette"
+      ],
+      "text": "Madame Defarge points her needle at little Lucie, casting a shadow",
+      "weight": 3,
+      "quote": "Is that his child?” said Madame Defarge, stopping in her work for the first time, and pointing her knitting-needle at little Lucie as if it were the finger of Fate."
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "lucie-manette",
+        "madame-defarge",
+        "the-vengeance"
+      ],
+      "text": "Lucie begs for mercy; Madame Defarge coldly refuses and leaves",
+      "weight": 3,
+      "quote": "We have borne this a long time,” said Madame Defarge, turning her eyes again upon Lucie. “Judge you! Is it likely that the trouble of one wife and mother would be much to us now?"
+    },
+    {
+      "date": null,
+      "place": "lucie-paris-lodging",
+      "characters": [
+        "jarvis-lorry",
+        "lucie-manette"
+      ],
+      "text": "Lorry comforts Lucie but is secretly troubled by the Defarges",
+      "weight": 1,
+      "quote": "But the shadow of the manner of these Defarges was dark upon himself, for all that, and in his secret mind it troubled him greatly."
+    }
+  ],
+  "states": [],
+  "reveals": []
+}
