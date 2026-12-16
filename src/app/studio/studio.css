@@ -310,7 +310,7 @@ a.stat:hover { border-color: var(--line-2); }
   border-radius: 6px; background: var(--bg-3); box-shadow: inset 2px 0 0 var(--blood); pointer-events: none; opacity: 0;
 }
 .side-ind.ready { opacity: 1; }
-.side-ind.ready.moves { transition: translate .32s var(--ease-out), width .32s var(--ease-out), height .32s var(--ease-out); }
+.side-ind.ready.moves { transition: translate .32s var(--ease-out); }
 .sidebar ul.has-ind li a { position: relative; z-index: 1; }
 .sidebar ul.has-ind li a.on { background: transparent; box-shadow: none; }
 /* a count that changes flashes gold and settles, so the bible visibly fills as Claude reads */
