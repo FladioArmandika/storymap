@@ -133,6 +133,28 @@ export interface LoreEntry {
   tags: string[];
 }
 
+export type ThreadKind = "mystery" | "subplot" | "setup" | "arc";
+
+/** a question the book asks or a promise it makes: where it opens, moves on, and is paid off. Private: never published */
+export interface Thread {
+  id: Id;
+  title: string;
+  kind: ThreadKind;
+  /** what it is: the question readers want answered, the promise made */
+  description: string;
+  notes: string;
+  characters: Id[];
+  /** the chapter it opens in */
+  opened: Id;
+  /** where it moves on */
+  beats: { id: Id; chapter: Id; text: string; quote?: string }[];
+  /** the chapter that pays it off, and how */
+  resolved?: Id;
+  resolution?: string;
+  /** the writer means it to stay open: a sequel hook, a deliberate ambiguity */
+  leaveOpen?: boolean;
+}
+
 /** how each state is drawn: normal, marked (outlined), or gone (greyed, with a dagger) */
 export type StateStyle = "normal" | "marked" | "gone";
 
@@ -156,6 +178,10 @@ export interface Project {
   stateChanges: StateChange[];
   reveals: Reveal[];
   lore: LoreEntry[];
+  /** plot threads; projects made before threads existed have none */
+  threads?: Thread[];
+  /** chapters Claude has read into the bible, so reading the whole book skips them */
+  aiReads?: { chapter: Id; at: number; textLength: number }[];
   /** set once published: where, and the secret that lets this browser update it */
   publication?: {
     id: string; token: string; url: string; publishedAt: number;
@@ -184,7 +210,7 @@ export interface AiCheck {
 export interface Suggestion {
   id: Id;
   chapter: Id;
-  kind: "character" | "place" | "relationship" | "event" | "presence" | "state" | "reveal" | "summary";
+  kind: "character" | "place" | "relationship" | "event" | "presence" | "state" | "reveal" | "summary" | "thread";
   /** what would be added: the shape of the matching Project list item, without its id where one is made on accept */
   data: Record<string, unknown>;
   /** why Claude suggests it, or the passage it rests on */
@@ -202,6 +228,12 @@ export const DEFAULT_STATES: Record<string, StateStyle> = {
 
 export const REL_TYPES: RelType[] = ["love", "engaged", "married", "suitor", "family", "friend", "ally", "mentor", "colleague", "servant", "rival", "enemy", "prey"];
 export const ROLES: Role[] = ["protagonist", "antagonist", "main", "supporting", "minor"];
+export const THREAD_KINDS: { kind: ThreadKind; label: string; line: string }[] = [
+  { kind: "mystery", label: "Mystery", line: "A question readers want answered: who, why, what really happened." },
+  { kind: "subplot", label: "Subplot", line: "A story running beside the main one, with its own turns and ending." },
+  { kind: "setup", label: "Set-up", line: "Something planted that must pay off: a gun on the wall, a prophecy, a promise." },
+  { kind: "arc", label: "Character arc", line: "How someone changes: what they want, what it costs, who they become." },
+];
 export const PLACE_KINDS: PlaceKind[] = ["region", "city", "town", "building", "landmark", "vessel", "other"];
 
 /** the palette principal characters are given, in order */

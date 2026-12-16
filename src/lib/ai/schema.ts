@@ -5,6 +5,7 @@ export const MODEL = "claude-opus-5-5";
 
 const RoleZ = z.enum(["protagonist", "antagonist", "main", "supporting", "minor"]);
 const KindZ = z.enum(["region", "city", "town", "building", "landmark", "vessel", "other"]);
+const ThreadKindZ = z.enum(["mystery", "subplot", "setup", "arc"]);
 const RelZ = z.enum(["love", "engaged", "married", "suitor", "family", "friend", "ally", "mentor", "colleague", "servant", "rival", "enemy", "prey"]);
 
 /** Claude's reading of one chapter: what it adds to the bible */
@@ -31,6 +32,12 @@ export const AnalysisZ = z.object({
   })),
   states: z.array(z.object({ character: z.string(), state: z.string(), note: z.string() })),
   reveals: z.array(z.object({ from: z.string(), to: z.string(), text: z.string() })),
+  threads: z.array(z.object({
+    id: z.string(), title: z.string().describe("At most 8 words, the question or promise itself"), kind: ThreadKindZ,
+    move: z.enum(["opens", "develops", "resolves"]),
+    text: z.string().describe("At most 16 words: what this chapter does to the thread"),
+    characters: z.array(z.string()), quote: z.string(),
+  })),
 });
 export type Analysis = z.infer<typeof AnalysisZ>;
 
@@ -51,6 +58,8 @@ export interface RosterIn {
   characters: { id: string; name: string; aliases: string[]; description: string; state?: string; lastPlace?: string }[];
   places: { id: string; name: string; kind: string }[];
   relationships: { a: string; b: string; type: string }[];
+  /** threads still open at that point */
+  threads?: { id: string; title: string; kind: string; opened: number; last: string }[];
   summaries: { number: number; label?: string; summary: string }[];
   lore?: { title: string; category: string; body: string }[];
 }

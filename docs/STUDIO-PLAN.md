@@ -24,6 +24,8 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 - `states[]`: character, chapter, state, note.
 - `reveals[]`: chapter, from, to, text.
 - `lore[]`: id, title, category, body, tags.
+- `threads[]`: id, title, kind (mystery, subplot, setup, arc), description, notes, characters[], opened (chapter id), beats[] (chapter, text, quote), resolved, resolution, leaveOpen. Private: never published.
+- `aiReads[]`: the chapters Claude has read into the bible, so reading the whole book skips them.
 - `suggestions[]`: AI proposals waiting for review.
 
 `toViewerStory(project)` converts a project to the viewer's per-chapter format (web/stories/*.json). `fromViewerStory(story)` converts the other way, for importing a classic as a demo.
@@ -36,3 +38,5 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 4. [x] AI: analyse a chapter and review its suggestions; a continuity check (AI plus rule-based checks: someone on the map after their death, the same day told in two places, a relationship ending before it begins, one person entered twice); ask the bible a question.
 5. [x] Publish: Vercel Blob, the `/read/<id>` reader, chapter visibility, update and unpublish.
 6. [x] Polish, tests (unit and Playwright), README, deploy.
+7. [x] Read the whole book: Claude reads every unread chapter in order, straight into the bible, resumable and undoable in one step.
+8. [x] Plot threads: a section with a chart across the book, Claude finding threads as it reads, and continuity checks for threads gone quiet or out of order.

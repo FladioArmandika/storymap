@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
+import { ReadBookPanel } from "@/components/studio/ai/BookReader";
 import { SaveText, sortCharacters } from "@/components/studio/fields";
 import { publishedChapters } from "@/lib/convert";
 import { issuesOf } from "@/lib/continuity";
@@ -24,6 +25,8 @@ export default function Overview() {
   const pendingChapters = [...new Set(pending.map((s) => s.chapter))];
   const cast = sortCharacters(p.characters).filter((c) => c.role === "protagonist" || c.role === "antagonist" || c.role === "main").slice(0, 8);
   const turning = p.events.filter((e) => e.weight === 3).length;
+  const threads = p.threads || [];
+  const openThreads = threads.filter((t) => !t.resolved && !t.leaveOpen).length;
 
   const steps = [
     { done: total > 0, label: "Write or paste your chapters", href: "manuscript/" },
@@ -45,6 +48,8 @@ export default function Overview() {
         </div>
         <SaveText multiline rows={2} className="textarea bare ov-logline" value={p.logline} placeholder="The story in a sentence or two. Readers see it on the published map." onSave={(v) => update((d) => { d.logline = v; })} aria-label="Logline" />
       </header>
+
+      <ReadBookPanel />
 
       {fresh && (
         <section className="ov-steps card" aria-labelledby="ov-start">
@@ -90,6 +95,7 @@ export default function Overview() {
           <Link className="stat" href={`${base}places/`}><b>{p.places.length}</b><span>places</span></Link>
           <Link className="stat" href={`${base}relationships/`}><b>{p.relationships.length}</b><span>relationships</span></Link>
           <Link className="stat" href={`${base}timeline/`}><b>{p.events.length}</b><span>events{turning ? ` · ${turning} turning points` : ""}</span></Link>
+          <Link className="stat" href={`${base}threads/`}><b>{threads.length}</b><span>plot threads{openThreads ? ` · ${openThreads} open` : ""}</span></Link>
           <Link className="stat" href={`${base}lore/`}><b>{p.lore.length}</b><span>lore entries</span></Link>
         </div>
       </section>

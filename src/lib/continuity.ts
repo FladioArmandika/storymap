@@ -12,6 +12,7 @@ export interface Issue {
   chapter?: Id;
   characters?: Id[];
   places?: Id[];
+  threads?: Id[];
 }
 
 const ISO = /^\d{4}-\d{2}-\d{2}/;
@@ -160,6 +161,44 @@ export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
     const prev = p.chapters[i - 1].dateEnd || p.chapters[i - 1].dateStart, cur = p.chapters[i].dateStart;
     if (prev && cur && ISO.test(prev) && ISO.test(cur) && cur < prev) {
       out.push({ key: `time-back:${p.chapters[i].id}`, level: "info", kind: "Time runs backwards", message: `Chapter ${label(p.chapters[i].id)} starts on ${cur}, before chapter ${label(p.chapters[i - 1].id)} ends (${prev}). A flashback? Dismiss this if so.`, chapter: p.chapters[i].id });
+    }
+  }
+
+  // plot threads: paid off before they open, beats outside their span, and threads left hanging
+  const written = p.chapters.map((c, i) => (c.text.trim() ? i : -1)).filter((i) => i >= 0);
+  const lastWritten = written.at(-1) ?? -1;
+  // a thread untouched for this many written chapters has gone quiet: a quarter of the book, and never fewer than 5
+  const quiet = Math.max(5, Math.ceil(written.length / 4));
+  for (const t of p.threads || []) {
+    const open = idx.get(t.opened);
+    if (open == null) {
+      out.push({ key: `thread-orphan:${t.id}`, level: "error", kind: "Thread in a deleted chapter", message: `“${t.title}” opens in a chapter that no longer exists. Choose where it opens.`, threads: [t.id] });
+      continue;
+    }
+    const end = t.resolved ? idx.get(t.resolved) : undefined;
+    if (end != null && end < open) {
+      out.push({ key: `thread-backwards:${t.id}`, level: "error", kind: "Paid off before it opens", message: `“${t.title}” is paid off in chapter ${label(t.resolved!)}, before it opens in chapter ${label(t.opened)}.`, chapter: t.resolved, threads: [t.id] });
+      continue;
+    }
+    const stray = t.beats.find((b) => { const i = idx.get(b.chapter); return i == null || i < open || (end != null && i > end); });
+    if (stray) {
+      const i = idx.get(stray.chapter);
+      out.push({
+        key: `thread-stray:${t.id}:${stray.id}`, level: "warning", kind: "Thread out of order",
+        message: i == null ? `A step in “${t.title}” belongs to a chapter that no longer exists.`
+          : `“${t.title}” moves on in chapter ${label(stray.chapter)}, ${i < open ? `before it opens in chapter ${label(t.opened)}` : `after it was paid off in chapter ${label(t.resolved!)}`}.`,
+        chapter: i == null ? undefined : stray.chapter, threads: [t.id],
+      });
+    }
+    if (t.resolved || t.leaveOpen) continue;
+    const touched = [t.opened, ...t.beats.map((b) => b.chapter)].reduce((m, ch) => (idx.get(ch) ?? -1) > (idx.get(m) ?? -1) ? ch : m, t.opened);
+    const since = written.filter((i) => i > idx.get(touched)!).length;
+    if (since >= quiet) {
+      out.push({
+        key: `thread-quiet:${t.id}:${touched}`, level: "warning", kind: "Thread gone quiet",
+        message: `“${t.title}” was last touched in chapter ${label(touched)}, ${since} chapters ago${lastWritten >= 0 ? `, and is still open at chapter ${label(p.chapters[lastWritten].id)}` : ""}. Move it on, pay it off, or mark it as meant to stay open.`,
+        chapter: touched, threads: [t.id],
+      });
     }
   }
 

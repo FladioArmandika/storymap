@@ -6,6 +6,7 @@ import { snapshot } from "@/lib/db";
 import { AiError, analyseChapter, applySuggestions, describeSuggestion, toSuggestions } from "@/lib/ai/client";
 import type { Suggestion } from "@/lib/types";
 import { chapterLabel, useStudio } from "../ProjectContext";
+import { useBookReader } from "./BookReader";
 import "./ai.css";
 
 const GROUPS: { kind: Suggestion["kind"]; label: string }[] = [
@@ -17,6 +18,7 @@ const GROUPS: { kind: Suggestion["kind"]; label: string }[] = [
   { kind: "relationship", label: "Relationships" },
   { kind: "state", label: "Changes of state" },
   { kind: "reveal", label: "Reveals" },
+  { kind: "thread", label: "Plot threads" },
 ];
 
 export function AnalyseChapter({ chapterId }: { chapterId: string }) {
@@ -26,6 +28,8 @@ export function AnalyseChapter({ chapterId }: { chapterId: string }) {
   const [elapsed, setElapsed] = useState(0);
   const [off, setOff] = useState<Set<string>>(new Set());
   const abort = useRef<AbortController | null>(null);
+  // one read at a time: while Claude reads the whole book, it reads this chapter in turn
+  const bookRun = useBookReader().run?.phase === "running";
   const chapter = project.chapters.find((c) => c.id === chapterId);
   const pending = useMemo(() => (project.suggestions || []).filter((s) => s.chapter === chapterId), [project.suggestions, chapterId]);
 
@@ -91,10 +95,11 @@ export function AnalyseChapter({ chapterId }: { chapterId: string }) {
         </div>
       ) : (
         <div className="row" style={{ marginTop: 12 }}>
-          <button className="btn small primary" onClick={run} disabled={!chapter.text.trim()} title={chapter.text.trim() ? undefined : "Add the chapter’s text first"}>
+          <button className="btn small primary" onClick={run} disabled={!chapter.text.trim() || bookRun} title={chapter.text.trim() ? undefined : "Add the chapter’s text first"}>
             {pending.length ? "Read it again" : `Read ${named}`}
           </button>
           {!chapter.text.trim() && <span className="faint" style={{ fontSize: 13 }}>Add the chapter’s text first.</span>}
+          {bookRun && chapter.text.trim() && <span className="faint" style={{ fontSize: 13 }}>Claude is reading the whole book.</span>}
         </div>
       )}
 
@@ -124,7 +129,7 @@ export function AnalyseChapter({ chapterId }: { chapterId: string }) {
                         <span>
                           {describeSuggestion(project, s, pending)}
                           {s.kind === "character" && !s.data.existing && <span className="ai-new">new</span>}
-                          {s.kind === "place" && <span className="ai-new">new</span>}
+                          {(s.kind === "place" || (s.kind === "thread" && s.data.move === "opens")) && <span className="ai-new">new</span>}
                           {typeof s.data.quote === "string" && <q className="ai-quote">{s.data.quote}</q>}
                         </span>
                       </label>

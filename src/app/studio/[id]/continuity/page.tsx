@@ -65,7 +65,7 @@ function IssueRow({ issue, project, base, dismissed, onDismiss }: { issue: Issue
       <div>
         <div className="kind">{issue.kind}{issue.chapter && <> · <Link href={`${base}manuscript/?ch=${issue.chapter}`}>chapter {chapterLabel(project, issue.chapter)}</Link></>}</div>
         <div style={{ marginTop: 2 }}>{issue.message}</div>
-        {(issue.characters?.length || issue.places?.length) ? (
+        {(issue.characters?.length || issue.places?.length || issue.threads?.length) ? (
           <div className="chips" style={{ marginTop: 8 }}>
             {issue.characters?.filter((id) => chars.has(id)).map((id) => (
               <Link key={id} className="chip" href={`${base}characters/?c=${id}`}><span className="dot" style={{ "--c": chars.get(id)!.color } as React.CSSProperties} />{chars.get(id)!.name}</Link>
@@ -73,6 +73,10 @@ function IssueRow({ issue, project, base, dismissed, onDismiss }: { issue: Issue
             {issue.places?.map((id) => {
               const pl = project.places.find((x) => x.id === id);
               return pl ? <Link key={id} className="chip" href={`${base}places/?pl=${id}`}>{pl.name}</Link> : null;
+            })}
+            {issue.threads?.map((id) => {
+              const t = project.threads?.find((x) => x.id === id);
+              return t ? <Link key={id} className="chip" href={`${base}threads/?t=${id}`}>Thread: {t.title}</Link> : null;
             })}
           </div>
         ) : null}

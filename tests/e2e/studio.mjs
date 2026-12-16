@@ -56,13 +56,64 @@ try {
 
   await check("every section of the bible opens", async () => {
     for (const [path, heading] of [["", /Hound/], ["manuscript/", /Manuscript/], ["characters/", /Characters/], ["places/", /Places/],
-      ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["lore/", /Lore/], ["continuity/", /Continuity/],
+      ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["threads/", /Plot threads/], ["lore/", /Lore/], ["continuity/", /Continuity/],
       ["ask/", /Ask the bible/], ["publish/", /Publish/], ["settings/", /Settings/]]) {
       await page.goto(project + path);
       await page.locator(".studio-main").waitFor();
       const text = path ? await page.locator("h1").first().innerText() : await page.locator(".ov-title").inputValue();
       assert.match(text, heading, `${path || "overview"} shows its heading`);
     }
+  });
+
+  await check("Claude reads a new book into the bible, and the read can be undone", async () => {
+    // Claude is stood in for: each chapter's reading is made up here, and what the studio sends is kept to check
+    const book = await profile.newPage();
+    watch(book, "book");
+    const sent = [];
+    await book.route("**/api/ai/", async (route) => {
+      const req = route.request().postDataJSON();
+      sent.push(req);
+      const n = req.chapter.number;
+      const mara = { id: "mara", name: "Mara", aliases: [], description: "A cartographer", role: "protagonist", isNew: n === 1 };
+      await route.fulfill({ json: { result: {
+        title: null, summary: `What happens in chapter ${n}.`, pov: ["mara"], dateStart: null, dateEnd: null,
+        characters: [mara, ...(n > 1 ? [{ id: `guest-${n}`, name: `Guest ${n}`, aliases: [], description: "", role: "minor", isNew: true }] : [])],
+        places: [{ id: "harbour", name: "The harbour", kind: "town", description: "", lat: null, lon: null, isNew: n === 1 }],
+        presence: [{ character: "mara", place: "harbour", date: null }], relationships: [], states: [], reveals: [],
+        events: [{ text: `Something happens in chapter ${n}`, characters: ["mara"], place: "harbour", date: null, weight: 2, quote: "" }],
+        threads: n === 1 ? [{ id: "the-map", title: "Who drew the map", kind: "mystery", move: "opens", text: "A map with no maker", characters: ["mara"], quote: "" }]
+          : n === 3 ? [{ id: "the-map", title: "Who drew the map", kind: "mystery", move: "resolves", text: "Her mother drew it", characters: ["mara"], quote: "" }] : [],
+      } } });
+    });
+    await book.goto(`${BASE}/studio/`);
+    await book.getByRole("button", { name: "New story" }).click();
+    await book.waitForURL(/\/studio\/[a-z0-9]+\/$/);
+    const mine = book.url();
+    await book.goto(mine + "manuscript/");
+    await book.getByRole("button", { name: "Import" }).click();
+    await book.getByLabel("Manuscript text").fill(["Chapter 1", "Mara finds a map with no maker's mark.", "Chapter 2", "A guest arrives at the harbour.", "Chapter 3", "Her mother's hand is on every line."].join("\n\n"));
+    await book.getByRole("button", { name: "Import 3 chapters" }).click();
+    await book.waitForURL(/manuscript\/\?ch=/);
+    await book.goto(mine);
+    await book.getByRole("button", { name: "Read 3 chapters" }).click();
+    await book.getByRole("heading", { name: "Claude has read the book" }).waitFor({ timeout: 30000 });
+    assert.equal(sent.length, 3, "one request a chapter");
+    // each chapter is read knowing what the ones before it added
+    assert.ok(sent[1].roster.characters.some((c) => c.id === "mara"), "chapter 2 is read knowing Mara");
+    assert.deepEqual(sent[1].roster.threads.map((t) => t.id), ["the-map"], "chapter 2 is read knowing the open thread");
+    assert.match(await book.locator(".rb").innerText(), /Added 3 characters, 1 place, 3 events and 1 plot thread/);
+    // moving between sections keeps the run's card: it lives in the project's layout
+    await book.locator(".sidebar").getByRole("link", { name: /Plot threads/ }).click();
+    await book.locator(".th-row").first().waitFor();
+    assert.match(await book.locator(".th-row").first().getAttribute("aria-label"), /Who drew the map.*paid off in chapter 3/);
+    await book.locator(".sidebar").getByRole("link", { name: /Overview/ }).click();
+    book.once("dialog", (d) => d.accept());
+    await book.getByRole("button", { name: "Undo the whole read" }).click();
+    await book.getByRole("heading", { name: "The read was undone" }).waitFor();
+    await book.locator(".sidebar").getByRole("link", { name: /Plot threads/ }).click();
+    await book.getByRole("heading", { name: "Every promise your book makes" }).waitFor();
+    assert.match(await book.locator(".sidebar").innerText(), /Characters\s*0/);
+    await book.close();
   });
 
   await check("the story map draws this project, not a classic", async () => {
@@ -113,7 +164,7 @@ try {
     const phone = await profile.newPage();
     await phone.setViewportSize({ width: 390, height: 844 });
     watch(phone, "phone");
-    for (const path of ["", "characters/", "timeline/", "publish/"]) {
+    for (const path of ["", "characters/", "timeline/", "threads/", "publish/"]) {
       await phone.goto(project + path);
       await phone.locator(".studio-main").waitFor();
       const over = await phone.evaluate(() => document.documentElement.scrollWidth - innerWidth);

@@ -5,7 +5,7 @@ import { getSetting } from "../db";
 import { firstAppearances } from "../continuity";
 import { knownAs } from "../convert";
 import { newId, slugId } from "../ids";
-import { PALETTE, REL_TYPES, ROLES, PLACE_KINDS, type Id, type Project, type Suggestion } from "../types";
+import { PALETTE, REL_TYPES, ROLES, PLACE_KINDS, THREAD_KINDS, type Id, type Project, type Suggestion } from "../types";
 import type { AiRequest, Analysis, ContinuityResult, RosterIn } from "./schema";
 
 export class AiError extends Error {
@@ -45,9 +45,21 @@ export function rosterBefore(p: Project, index: number, withLore = false): Roste
     places: p.places.map((pl) => ({ id: pl.id, name: pl.name, kind: pl.kind })),
     // the ties standing at that point: begun, and not yet ended
     relationships: p.relationships.filter((r) => before.has(r.since) && !(r.until && before.has(r.until))).map((r) => ({ a: r.a, b: r.b, type: r.type })),
+    threads: openThreadsBefore(p, index, idx),
     summaries: p.chapters.slice(0, index).filter((c) => c.summary).map((c, i) => ({ number: i + 1, label: c.label, summary: c.summary })),
     ...(withLore && p.lore.length ? { lore: p.lore.map((l) => ({ title: l.title, category: l.category, body: l.body.slice(0, 2000) })) } : {}),
   };
+}
+
+/** threads opened before chapter `index` and not yet paid off by then, with the last thing that happened to each */
+function openThreadsBefore(p: Project, index: number, idx: Map<Id, number>): NonNullable<RosterIn["threads"]> {
+  const at = (ch: Id) => idx.get(ch) ?? Infinity;
+  return (p.threads || [])
+    .filter((t) => at(t.opened) < index && !(t.resolved && at(t.resolved) < index))
+    .map((t) => {
+      const beats = t.beats.filter((b) => at(b.chapter) < index).sort((a, b) => at(a.chapter) - at(b.chapter));
+      return { id: t.id, title: t.title, kind: t.kind, opened: at(t.opened) + 1, last: beats.at(-1)?.text || t.description };
+    });
 }
 
 function chapterIn(p: Project, index: number) {
@@ -116,7 +128,53 @@ export function toSuggestions(p: Project, chapterId: Id, a: Analysis): Suggestio
   }
   for (const s of a.states) if (s.state in p.states) add("state", { character: s.character, state: s.state, note: s.note });
   for (const r of a.reveals) if (r.from !== r.to) add("reveal", { from: r.from, to: r.to, text: r.text });
+  const threads = new Map((p.threads || []).map((t) => [t.id, t]));
+  const kinds = THREAD_KINDS.map((k) => k.kind);
+  for (const t of a.threads || []) {
+    const old = threads.get(t.id);
+    const quote = t.quote && ch.text.includes(t.quote) ? t.quote : "";
+    const base = { id: t.id, title: old?.title || t.title, text: t.text, ...(quote ? { quote } : {}) };
+    if (!old) {
+      // a question raised and answered in the same chapter isn't a thread; one Claude says "develops" but the bible
+      // hasn't got is opened here
+      if (t.move === "resolves") continue;
+      add("thread", { ...base, move: "opens", kind: kinds.includes(t.kind) ? t.kind : "subplot", characters: t.characters });
+      continue;
+    }
+    if (t.move === "resolves") {
+      if (old.resolved !== chapterId) add("thread", { ...base, move: "resolves", existing: true });
+    } else if (old.opened !== chapterId && !old.beats.some((b) => b.chapter === chapterId)) {
+      add("thread", { ...base, move: "develops", existing: true });
+    }
+  }
   return out;
+}
+
+// ---------- reading the whole book ----------
+
+/** chapters reading the whole book would read: those with text whose bible is still empty and that Claude hasn't read */
+export function chaptersToRead(p: Project): Id[] {
+  const read = new Set((p.aiReads || []).map((r) => r.chapter));
+  const filled = new Set([...p.events.map((e) => e.chapter), ...p.presence.map((x) => x.chapter)]);
+  return p.chapters.filter((c) => c.text.trim() && !read.has(c.id) && !filled.has(c.id)).map((c) => c.id);
+}
+
+/**
+ * Puts Claude's reading of a chapter straight into the bible, as reading the whole book does: everything it found,
+ * except that a summary the writer already wrote stays theirs. Returns what was added.
+ */
+export function applyReading(p: Project, chapterId: Id, a: Analysis): Suggestion[] {
+  const ch = p.chapters.find((c) => c.id === chapterId);
+  if (!ch) return [];
+  const found = toSuggestions(p, chapterId, a).flatMap((s) => {
+    if (s.kind !== "summary" || !ch.summary.trim()) return [s];
+    const { summary: _summary, ...rest } = s.data;
+    return Object.keys(rest).length ? [{ ...s, data: rest }] : [];
+  });
+  p.suggestions = (p.suggestions || []).filter((s) => s.chapter !== chapterId);
+  applySuggestions(p, found);
+  p.aiReads = [...(p.aiReads || []).filter((r) => r.chapter !== chapterId), { chapter: chapterId, at: Date.now(), textLength: ch.text.length }];
+  return found;
 }
 
 /** what a suggestion says, in a line */
@@ -135,6 +193,7 @@ export function describeSuggestion(p: Project, s: Suggestion, pending: Suggestio
     case "event": return d.text;
     case "state": return `${name(d.character)} is now ${d.state}${d.note ? ` — ${d.note}` : ""}`;
     case "reveal": return `${name(d.from)} is ${name(d.to)}: ${d.text}`;
+    case "thread": return d.move === "opens" ? `Opens “${d.title}”: ${d.text}` : d.move === "resolves" ? `Pays off “${d.title}”: ${d.text}` : `“${d.title}” moves on: ${d.text}`;
   }
 }
 
@@ -154,6 +213,7 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       case "state": return [d.character];
       case "reveal": return [d.from, d.to];
       case "summary": return d.pov || [];
+      case "thread": return d.characters || [];
       default: return [];
     }
   };
@@ -163,7 +223,7 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       if (dep) chosen.set(dep.id, dep);
     }
   }
-  const order: Suggestion["kind"][] = ["character", "place", "summary", "presence", "relationship", "event", "state", "reveal"];
+  const order: Suggestion["kind"][] = ["character", "place", "summary", "presence", "relationship", "event", "state", "reveal", "thread"];
   const list = [...chosen.values()].sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
   // ids Claude coined may clash with ones the writer made since: map them
   const remap = new Map<string, string>();
@@ -225,6 +285,23 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       case "reveal":
         p.reveals.push({ id: newId(), chapter: ch.id, from: id(d.from), to: id(d.to), text: d.text });
         break;
+      case "thread": {
+        p.threads ||= [];
+        if (d.move === "opens") {
+          const nid = p.threads.some((t) => t.id === d.id) ? slugId(d.title, p.threads.map((t) => t.id)) : d.id;
+          remap.set(d.id, nid);
+          p.threads.push({
+            id: nid, title: d.title, kind: d.kind || "subplot", description: d.text || "", notes: "", opened: ch.id, beats: [],
+            characters: (d.characters || []).map(id).filter((x: string) => p.characters.some((c) => c.id === x)),
+          });
+          break;
+        }
+        const t = p.threads.find((x) => x.id === d.id);
+        if (!t) break;
+        if (d.move === "resolves") { t.resolved = ch.id; t.resolution = d.text; t.leaveOpen = false; }
+        else t.beats.push({ id: newId(), chapter: ch.id, text: d.text, ...(d.quote ? { quote: d.quote } : {}) });
+        break;
+      }
     }
   }
   const done = new Set(chosen.keys());
@@ -249,6 +326,14 @@ export function bibleText(p: Project): string {
   lines.push("## Whereabouts", ...p.presence.map((x) => `- ch ${label(x.chapter)}: ${name(x.character)} at ${place(x.place)}${x.date ? ` (${x.date})` : ""}`));
   if (p.stateChanges.length) lines.push("## Changes of state", ...p.stateChanges.map((s) => `- ch ${label(s.chapter)}: ${name(s.character)} ${s.state}${s.note ? ` (${s.note})` : ""}`));
   if (p.reveals.length) lines.push("## Reveals", ...p.reveals.map((r) => `- ch ${label(r.chapter)}: ${name(r.from)} is ${name(r.to)}. ${r.text}`));
+  if (p.threads?.length) {
+    lines.push("## Plot threads", ...p.threads.map((t) => [
+      `- ${t.title} (${t.kind}), opened in ch ${label(t.opened)}: ${t.description}`,
+      ...t.beats.map((b) => `  - ch ${label(b.chapter)}: ${b.text}`),
+      t.resolved ? `  - paid off in ch ${label(t.resolved)}: ${t.resolution || ""}` : t.leaveOpen ? "  - left open on purpose" : "  - still open",
+      ...(t.notes ? [`  Notes: ${t.notes}`] : []),
+    ].join("\n")));
+  }
   if (p.lore.length) lines.push("## Lore", ...p.lore.map((l) => `### ${l.title} (${l.category})\n${l.body}`));
   let text = lines.join("\n");
   if (text.length > 230_000) text = text.slice(0, 230_000) + "\n(…the bible continues, cut for length)";

@@ -12,6 +12,7 @@ function rosterText(r: RosterIn): string {
   }
   if (r.places.length) parts.push("## Places in the bible\n" + r.places.map((p) => `- ${p.id}: ${p.name} (${p.kind})`).join("\n"));
   if (r.relationships.length) parts.push("## Relationships so far\n" + r.relationships.map((x) => `- ${x.a} / ${x.b}: ${x.type}`).join("\n"));
+  if (r.threads?.length) parts.push("## Open plot threads\n" + r.threads.map((t) => `- ${t.id}: ${t.title} (${t.kind}, opened in chapter ${t.opened}). Last: ${t.last}`).join("\n"));
   if (r.lore?.length) parts.push("## Lore\n" + r.lore.map((l) => `### ${l.title} (${l.category})\n${l.body}`).join("\n\n"));
   return parts.join("\n\n") || "The bible is empty: this is the first chapter read.";
 }
@@ -37,6 +38,7 @@ Fields
 - relationships: only bonds this chapter establishes or shows for the first time and that aren't in the bible yet. type: love, family, friend, ally, enemy, rival, servant or colleague. note at most 10 words.
 - events: the chapter's plot beats in story order, usually 3 to 8. text at most 14 words. weight 3 for a turning point, 2 notable, 1 minor. quote: one or two sentences of this chapter that show the event, copied word for word, at most 40 words, or "" if no single passage does.
 - states: only when a character's condition changes in this chapter, using one of: ${states.join(", ")}. Include a return to alive when someone recovers or turns up again.
+- threads: the book's open questions and promises. kind: mystery (a question readers want answered), subplot (a story beside the main one), setup (something planted that must pay off: a weapon shown, a prophecy, a vow), arc (how a main character changes). move: opens when this chapter raises it, develops when it moves on in a way that matters, resolves when it is answered or paid off. Reuse the ids of the open threads in the bible, exactly. Usually 0 to 4 per chapter: a thread spans chapters, so don't make every event a thread, and leave out questions this same chapter answers. text: at most 16 words. quote: one sentence of this chapter that shows it, copied word for word, or "".
 - reveals: when this chapter shows that someone in the bible is really someone else already in it (the stranger was the brother in disguise), give from (the old id), to (the true id) and one short sentence.
 
 Keep every text field short and plain: they are labels on a map, not prose.`;

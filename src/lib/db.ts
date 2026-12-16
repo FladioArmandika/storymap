@@ -30,7 +30,7 @@ export function blankProject(title = "Untitled story"): Project {
     id: newId(), title, author: "", logline: "", genre: "", createdAt: now, updatedAt: now,
     mapMode: "image", states: { ...DEFAULT_STATES },
     chapters: [{ id: newId(), title: "", text: "", summary: "", pov: [], published: false }],
-    characters: [], places: [], relationships: [], events: [], presence: [], stateChanges: [], reveals: [], lore: [],
+    characters: [], places: [], relationships: [], events: [], presence: [], stateChanges: [], reveals: [], lore: [], threads: [],
   };
 }
 
@@ -68,13 +68,14 @@ export async function duplicateProject(id: string): Promise<string | undefined> 
 }
 
 /** saves the project as it is now, so the writer can go back to it (before an AI change, before a big edit) */
-export async function snapshot(id: string, label: string): Promise<void> {
+export async function snapshot(id: string, label: string): Promise<number | undefined> {
   const p = await db.projects.get(id);
   if (!p) return;
-  await db.snapshots.add({ projectId: id, at: Date.now(), label, data: p });
+  const key = await db.snapshots.add({ projectId: id, at: Date.now(), label, data: p });
   // keep the last 30
   const old = await db.snapshots.where("projectId").equals(id).sortBy("at");
   if (old.length > 30) await db.snapshots.bulkDelete(old.slice(0, old.length - 30).map((s) => s.id!));
+  return key;
 }
 
 export async function restoreSnapshot(snapshotId: number): Promise<void> {

@@ -1,7 +1,9 @@
 "use client";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { useStudio } from "@/components/studio/ProjectContext";
+import { chaptersToRead } from "@/lib/ai/client";
 import { countWords, readingMinutes } from "@/lib/manuscript";
 import { ChapterBible, bibleCount } from "./ChapterBible";
 import { ChapterEditor } from "./ChapterEditor";
@@ -37,6 +39,7 @@ export default function ManuscriptPage() {
     return () => window.removeEventListener("keydown", key);
   }, [focus, modal]);
 
+  const toRead = useMemo(() => chaptersToRead(project).length, [project]);
   if (!selected) return null;
   const n = bibleCount(project, selected.id);
   const at = params.get("at");
@@ -54,6 +57,7 @@ export default function ManuscriptPage() {
           </p>
         </div>
         <div className="page-actions">
+          {toRead > 1 && <Link className="btn" href={`/studio/${project.id}/#read-book`}>Read the book with Claude</Link>}
           <button className="btn" onClick={() => setModal("find")}>Find</button>
           <button className="btn" onClick={() => setModal("import")}>Import</button>
           <button className="btn" onClick={() => setFocus(true)} aria-pressed={focus}>Focus mode</button>
