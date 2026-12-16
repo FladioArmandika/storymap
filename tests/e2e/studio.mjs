@@ -11,13 +11,19 @@ import { spawn } from "node:child_process";
 import { createServer } from "node:net";
 import { chromium } from "playwright";
 
-const port = await new Promise((resolve) => { const s = createServer().listen(0, () => { const p = s.address().port; s.close(() => resolve(p)); }); });
-const server = spawn("npx", ["next", "start", "-p", String(port)], { env: { ...process.env, STORYMAP_LOCAL_PUBLISH: "1", BLOB_READ_WRITE_TOKEN: "" }, stdio: ["ignore", "pipe", "inherit"] });
-await new Promise((resolve, reject) => {
-  server.stdout.on("data", (d) => { if (/Ready|started server/i.test(String(d))) resolve(); });
-  server.on("exit", (code) => reject(new Error(`next start exited (${code})`)));
-});
-const BASE = `http://localhost:${port}`;
+// STUDIO_URL=https://… runs the same checks against a deployed studio (publishing to its real storage) instead
+// of a local `next start`.
+let server = null;
+let BASE = process.env.STUDIO_URL?.replace(/\/$/, "");
+if (!BASE) {
+  const port = await new Promise((resolve) => { const s = createServer().listen(0, () => { const p = s.address().port; s.close(() => resolve(p)); }); });
+  server = spawn("npx", ["next", "start", "-p", String(port)], { env: { ...process.env, STORYMAP_LOCAL_PUBLISH: "1", BLOB_READ_WRITE_TOKEN: "" }, stdio: ["ignore", "pipe", "inherit"] });
+  await new Promise((resolve, reject) => {
+    server.stdout.on("data", (d) => { if (/Ready|started server/i.test(String(d))) resolve(); });
+    server.on("exit", (code) => reject(new Error(`next start exited (${code})`)));
+  });
+  BASE = `http://localhost:${port}`;
+}
 const browser = await chromium.launch();
 const errors = [];
 let failed = false;
@@ -119,7 +125,7 @@ try {
   await check("nothing logged an error", async () => { assert.deepEqual(errors, []); });
 } finally {
   await browser.close();
-  server.kill();
+  server?.kill();
 }
 console.log(failed ? "\nsome checks failed" : "\nall passed");
 process.exit(failed ? 1 : 0);

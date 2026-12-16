@@ -1,7 +1,7 @@
 // Publish, update or unpublish a story. The studio sends the spoiler-safe viewer story (only the chapters the
 // writer marked published, no private notes); a first publish returns a public id and a secret token, which the
 // writer's browser keeps and sends to update or unpublish.
-import { MAX_BYTES, checkStory, hashToken, load, newPublicId, newToken, remove, save, storageReady, tokenMatches, validId } from "@/lib/published";
+import { MAX_BYTES, checkStory, hashToken, load, newPublicId, newToken, purge, remove, save, storageReady, tokenMatches, validId } from "@/lib/published";
 import type { ViewerStory } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -38,6 +38,7 @@ export async function POST(req: Request) {
     // published from this browser, then deleted from the server: publish again under the same address
     if (old && !tokenMatches(body.token, old.tokenHash)) return fail(403, "not-yours", "This browser can’t update that story.");
     await save(body.id, { story: { ...story, slug: body.id }, tokenHash: old?.tokenHash || hashToken(body.token), publishedAt: old?.publishedAt || now, updatedAt: now });
+    await purge(body.id);
     return Response.json({ id: body.id, token: body.token, url: `/read/${body.id}/`, updatedAt: now });
   }
 
@@ -45,6 +46,7 @@ export async function POST(req: Request) {
   while (await load(id)) id = newPublicId();
   const token = newToken();
   await save(id, { story: { ...story, slug: id }, tokenHash: hashToken(token), publishedAt: now, updatedAt: now });
+  await purge(id); // in case someone looked at the address before it existed
   return Response.json({ id, token, url: `/read/${id}/`, updatedAt: now });
 }
 
@@ -56,5 +58,6 @@ export async function DELETE(req: Request) {
   if (!old) return Response.json({ ok: true });
   if (!tokenMatches(body.token, old.tokenHash)) return fail(403, "not-yours", "This browser can’t unpublish that story.");
   await remove(body.id);
+  await purge(body.id);
   return Response.json({ ok: true });
 }

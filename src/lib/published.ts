@@ -3,6 +3,7 @@
 // the browser that published it keeps the token, and only it can update or unpublish the story.
 // Without BLOB_READ_WRITE_TOKEN, outside production (or with STORYMAP_LOCAL_PUBLISH=1), stories are kept in
 // .data/published/ so publishing works locally.
+import { dangerouslyDeleteByTag } from "@vercel/functions";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -33,6 +34,14 @@ export function storageReady(): boolean {
 }
 const useBlob = () => !!process.env.BLOB_READ_WRITE_TOKEN;
 const blobPath = (id: string) => `stories/${id}.json`;
+
+/** the CDN cache tag on every response that shows a story, so publishing again or unpublishing takes effect at once */
+export const cacheTag = (id: string) => `story-${id}`;
+
+/** drop a story's cached pages from Vercel's CDN (a no-op off Vercel) */
+export async function purge(id: string): Promise<void> {
+  await dangerouslyDeleteByTag(cacheTag(id)).catch(() => {});
+}
 
 export async function load(id: string): Promise<Stored | null> {
   if (!validId(id)) return null;
