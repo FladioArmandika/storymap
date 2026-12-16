@@ -24,7 +24,7 @@ export default function Home() {
       <header className="land-top">
         <Link href="/" className="land-brand" aria-label="Storymap"><Mark size={24} /><span>Storymap</span></Link>
         <nav aria-label="Site">
-          <Link href="/classics/">The classics</Link>
+          <a href="/classics/">The classics</a>
           <a href={REPO} rel="noopener">Source</a>
           <Link href="/studio/" className="btn small primary">Open the studio</Link>
         </nav>
@@ -98,7 +98,7 @@ export default function Home() {
             <h2 id="l-pub">Give readers the map. Never the ending.</h2>
             <p>Publish the chapters that are out and readers get a living map of your book: where everyone is, who knows whom, what just happened. It stops at the chapter they’ve reached. A character introduced in chapter 9 doesn’t exist for them until they get there.</p>
             <p>Private notes, lore and the manuscript itself are never published.</p>
-            <p><Link href="/classics/call-of-the-wild/1/" className="text-link">See a published map →</Link></p>
+            <p><a href="/classics/call-of-the-wild/1/" className="text-link">See a published map →</a></p>
           </div>
           <figure className="shot">
             <img src="/classics/preview/viewer-1440.jpg" width={1440} height={900} loading="lazy"
@@ -115,11 +115,12 @@ export default function Home() {
           <ul className="classics">
             {classics.map((c) => (
               <li key={c.slug}>
-                <Link href={`/classics/${c.slug}/`} className="classic-card">
+                {/* the classics are a static site beside the app, so a plain link, not a prefetching <Link> */}
+                <a href={`/classics/${c.slug}/`} className="classic-card">
                   <img src={`/classics/${c.slug}/preview.jpg`} width={1440} height={900} loading="lazy" alt="" />
                   <span className="cc-title">{c.title}</span>
                   <span className="cc-meta">{[c.author, c.year].filter(Boolean).join(" · ")}{c.chapters ? ` · ${c.chapters} chapters` : ""}</span>
-                </Link>
+                </a>
                 <Link href={`/studio/?try=${c.slug}`} className="cc-open">Open its bible in the studio</Link>
               </li>
             ))}
