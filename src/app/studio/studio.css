@@ -292,3 +292,36 @@ a.stat:hover { border-color: var(--line-2); }
 .known-as b { font-weight: 400; color: var(--ink); }
 .known-as .chips { list-style: none; margin: 0; padding: 0; }
 .linkish { border: 0; padding: 0; background: none; color: var(--gold); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; font-size: 13px; }
+
+/* ---------- motion in the studio ---------- */
+/* a section arrives, quickly, so moving around the bible reads as moving, not as a reload */
+.page { animation: rise-in .28s var(--ease-out); }
+/* the selected thing, when it changes */
+.detail { animation: fade-in .2s ease-out; }
+.modal-back { animation: fade-in .15s ease-out; }
+.modal { animation: rise-in .22s var(--ease-out); }
+.menu { transform-origin: top center; animation: menu-in .14s var(--ease-out); }
+@keyframes menu-in { from { opacity: 0; scale: .98; translate: 0 -4px; } }
+
+/* the sidebar's highlight slides to the section you open */
+.sidebar ul { position: relative; }
+.side-ind {
+  position: absolute; left: 0; top: 0; z-index: 0; width: var(--w, 0); height: var(--h, 0); translate: var(--x, 0) var(--y, 0);
+  border-radius: 6px; background: var(--bg-3); box-shadow: inset 2px 0 0 var(--blood); pointer-events: none; opacity: 0;
+}
+.side-ind.ready { opacity: 1; }
+.side-ind.ready.moves { transition: translate .32s var(--ease-out), width .32s var(--ease-out), height .32s var(--ease-out); }
+.sidebar ul.has-ind li a { position: relative; z-index: 1; }
+.sidebar ul.has-ind li a.on { background: transparent; box-shadow: none; }
+/* a count that changes flashes gold and settles, so the bible visibly fills as Claude reads */
+.side-count.bump { animation: count-bump .7s var(--ease-out); }
+@keyframes count-bump { 0% { color: var(--gold); scale: 1.35; } 40% { color: var(--gold); scale: 1; } }
+
+@media (max-width: 980px) {
+  .side-ind { box-shadow: inset 0 -2px 0 var(--blood); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page, .modal, .menu { animation: fade-in .15s ease-out; }
+  .side-ind.ready.moves { transition: none; }
+  @keyframes count-bump { 0%, 40% { color: var(--gold); } }
+}

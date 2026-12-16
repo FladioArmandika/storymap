@@ -145,16 +145,20 @@ function ThreadChart({ project, threads, quiet, selected, filter, setFilter, onS
           </span>
         </div>
         {threads.length === 0 && <p className="th-none">No threads here.</p>}
-        {threads.map((t) => {
+        {threads.map((t, row) => {
           const s = statusOf(t, quiet);
           const o = at(t.opened);
           const r = t.resolved ? at(t.resolved) : -1;
           const beats = t.beats.map((b) => at(b.chapter)).filter((i) => i >= 0);
           const last = Math.max(o, ...beats);
           const stop = r >= 0 ? r : Math.max(last, end);
+          const spanEnd = Math.max(o, r >= 0 ? r : last);
+          // each thread draws itself from where it opens; marks land as the line reaches them
+          const len = Math.max(stop - o, 1);
+          const along = (i: number, to = i) => ({ "--a": (i - o) / len, "--b": (to - i) / len }) as React.CSSProperties;
           const describe = `${kindLabel(t.kind)}: ${t.title}. Opens in chapter ${chapterLabel(project, t.opened)}${t.beats.length ? `, moves on ${t.beats.length} ${t.beats.length === 1 ? "time" : "times"}` : ""}, ${t.resolved ? `paid off in chapter ${chapterLabel(project, t.resolved)}` : STATUS_LABEL[s]}.`;
           return (
-            <button key={t.id} type="button" className={`th-row k-${t.kind} s-${s}${t.id === selected ? " on" : ""}`} aria-current={t.id === selected ? "true" : undefined} aria-label={describe} onClick={() => onSelect(t.id)}>
+            <button key={t.id} type="button" style={{ "--r": `${Math.min(row, 10) * 45}ms` } as React.CSSProperties} className={`th-row k-${t.kind} s-${s}${t.id === selected ? " on" : ""}`} aria-current={t.id === selected ? "true" : undefined} aria-label={describe} onClick={() => onSelect(t.id)}>
               <span className="th-row-label">
                 <span className="th-row-title"><span className="th-dot" aria-hidden /><span className="th-row-text">{t.title || "Untitled thread"}</span></span>
                 <span className="th-row-sub">{kindLabel(t.kind)} · {STATUS_LABEL[s]}</span>
@@ -162,11 +166,11 @@ function ThreadChart({ project, threads, quiet, selected, filter, setFilter, onS
               <span className="th-track" aria-hidden>
                 {o >= 0 && (
                   <>
-                    <span className={`th-span${r < 0 ? " running" : ""}`} style={{ left: x(o), width: `${((Math.max(o, r >= 0 ? r : last) - o) / n) * 100}%` }} />
-                    {r < 0 && stop > last && <span className={`th-tail${s === "quiet" ? " quiet" : ""}`} style={{ left: x(last), width: `${((stop - last) / n) * 100}%` }} />}
-                    <span className="th-mark m-open" style={{ left: x(o) }} title={`Opens, chapter ${chapterLabel(project, t.opened)}`} />
-                    {t.beats.map((b) => at(b.chapter) >= 0 && <span key={b.id} className="th-mark m-beat" style={{ left: x(at(b.chapter)) }} title={`Chapter ${chapterLabel(project, b.chapter)}: ${b.text}`} />)}
-                    {r >= 0 && <span className="th-mark m-paid" style={{ left: x(r) }} title={`Pays off, chapter ${chapterLabel(project, t.resolved)}`} />}
+                    <span className={`th-span${r < 0 ? " running" : ""}`} style={{ left: x(o), width: `${((spanEnd - o) / n) * 100}%`, ...along(o, spanEnd) }} />
+                    {r < 0 && stop > last && <span className={`th-tail${s === "quiet" ? " quiet" : ""}`} style={{ left: x(last), width: `${((stop - last) / n) * 100}%`, ...along(last, stop) }} />}
+                    <span className="th-mark m-open" style={{ left: x(o), ...along(o) }} title={`Opens, chapter ${chapterLabel(project, t.opened)}`} />
+                    {t.beats.map((b) => at(b.chapter) >= 0 && <span key={b.id} className="th-mark m-beat" style={{ left: x(at(b.chapter)), ...along(at(b.chapter)) }} title={`Chapter ${chapterLabel(project, b.chapter)}: ${b.text}`} />)}
+                    {r >= 0 && <span className="th-mark m-paid" style={{ left: x(r), ...along(r) }} title={`Pays off, chapter ${chapterLabel(project, t.resolved)}`} />}
                   </>
                 )}
               </span>

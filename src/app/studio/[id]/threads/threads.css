@@ -102,3 +102,20 @@
   .th-step { grid-template-columns: minmax(0, 1fr) auto; }
   .th-step .select { grid-column: 1 / -1; }
 }
+
+/* ---------- the chart draws itself ---------- */
+/* Each thread is drawn from the chapter it opens in, at one speed across the book;
+   its marks land as the line reaches them. Rows follow one another, briefly. */
+.th-grid { --D: 700ms; }
+.th-span, .th-tail { transform-origin: left center; animation: th-draw linear backwards; animation-delay: calc(var(--r, 0ms) + var(--a, 0) * var(--D)); animation-duration: max(1ms, calc(var(--b, 1) * var(--D))); }
+.th-mark { animation: th-land .36s var(--ease-out) backwards; animation-delay: calc(var(--r, 0ms) + var(--a, 0) * var(--D)); }
+@keyframes th-draw { from { scale: 0 1; } }
+@keyframes th-land { from { opacity: 0; scale: .2; } 60% { scale: 1.25; } }
+/* the selected thread's opening mark answers the click */
+.th-mark.m-open { transition: box-shadow .2s; }
+.th-row.on .th-mark.m-open { box-shadow: 0 0 0 3px color-mix(in srgb, var(--k) 22%, transparent); }
+.th-filter { transition: background .15s, color .15s; }
+.th-row { transition: background .15s, color .15s; }
+@media (prefers-reduced-motion: reduce) {
+  .th-span, .th-tail, .th-mark { animation: fade-in .2s ease-out backwards; animation-delay: 0ms; }
+}

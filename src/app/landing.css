@@ -88,3 +88,34 @@
   .sections li:nth-child(2n) { padding-left: 0; border-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .classic-card img { transition: none; } }
+
+/* ---------- the one authored moment: Claude reads chapter 7 ----------
+   When the mock first scrolls into view it plays what the studio does: a moment of reading,
+   then the suggestions arrive in order, one is left unticked, and the button to add them appears.
+   Without script, or with reduced motion, it is simply the finished panel. */
+.mock-status { display: grid; }
+.mock-status > span { grid-area: 1 / 1; }
+.mock-reading { display: inline-flex; align-items: center; gap: 8px; visibility: hidden; }
+.mock-reading i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); animation: mock-pulse 1.1s ease-in-out infinite; }
+@keyframes mock-pulse { 0%, 100% { opacity: .3; scale: .8; } 50% { opacity: 1; scale: 1; } }
+
+.mock.armed .mock-reading { visibility: visible; }
+.mock.armed .mock-found,
+.mock.armed .mock-group, .mock.armed .mock-item, .mock.armed .mock-actions { opacity: 0; }
+
+.mock.play .mock-reading { animation: mock-out .25s ease-in 1.1s forwards; }
+.mock.play .mock-found { opacity: 1; animation: fade-in .3s ease-out 1.25s backwards; }
+.mock.play .mock-group, .mock.play .mock-item, .mock.play .mock-actions {
+  opacity: 1; animation: mock-in .5s var(--ease-out) backwards; animation-delay: calc(1.3s + var(--i, 0) * 120ms);
+}
+.mock.play .mock-item em { animation: mock-pop .4s var(--ease-out) backwards; animation-delay: calc(1.5s + var(--i, 0) * 120ms); }
+/* the writer's decision: one suggestion arrives ticked and is struck out */
+.mock.play .mock-item.off { animation: mock-in .5s var(--ease-out) backwards, mock-untick .45s ease-out forwards; animation-delay: calc(1.3s + var(--i) * 120ms), 2.6s; color: var(--ink); text-decoration-color: transparent; }
+.mock.play .mock-actions .primary { animation: mock-ready .9s var(--ease-out) 2.9s; }
+
+@keyframes mock-out { to { opacity: 0; visibility: hidden; } }
+@keyframes mock-in { from { opacity: 0; translate: 0 8px; } }
+@keyframes mock-pop { from { opacity: 0; scale: .6; } }
+@keyframes mock-untick { to { color: var(--ink-3); text-decoration-color: var(--line-2); } }
+@keyframes mock-ready { 0% { box-shadow: 0 0 0 0 rgba(200,50,60,.55); } 100% { box-shadow: 0 0 0 10px rgba(200,50,60,0); } }
+@media (prefers-reduced-motion: reduce) { .mock-reading i { animation: none; } }

@@ -176,7 +176,7 @@ export function ReadBookPanel() {
   const current = run.current ? project.chapters.find((c) => c.id === run.current) : undefined;
 
   return (
-    <section className="ai-panel rb" id="read-book" aria-labelledby="rb-title">
+    <section className={`ai-panel rb${run.phase === "running" ? " running" : ""}`} id="read-book" aria-labelledby="rb-title">
       <div className="ai-head">
         <span className="ai-mark" aria-hidden="true">✦</span>
         <div className="grow">
@@ -185,7 +185,7 @@ export function ReadBookPanel() {
           </h2>
           {run.phase === "running" ? (
             <p className="ai-sub" role="status">
-              Chapter {chapterLabel(project, run.current)} of {project.chapters.length}{current?.title ? `: ${current.title}` : ""}
+              <span key={run.current} className="rb-now">Chapter {chapterLabel(project, run.current)} of {project.chapters.length}{current?.title ? `: ${current.title}` : ""}</span>
               <span className="faint"> · {run.done} of {run.total} read · {minutes(left)} left</span>
             </p>
           ) : (
@@ -197,7 +197,7 @@ export function ReadBookPanel() {
       </div>
 
       <div className="rb-bar" role="progressbar" aria-label="Chapters read" aria-valuemin={0} aria-valuemax={run.total} aria-valuenow={run.done}>
-        <span style={{ width: `${pct}%` }} />
+        <span style={{ transform: `scaleX(${pct / 100})` }} />
       </div>
 
       {run.error && (

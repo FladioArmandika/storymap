@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import { Mark } from "@/components/Mark";
+import { PlayOnView } from "@/components/PlayOnView";
 import "./landing.css";
 
 interface Classic { slug: string; title: string; author?: string; year?: number; chapters?: number }
@@ -82,18 +83,27 @@ export default function Home() {
               <li><b>Ask the bible.</b> “What does Beryl know by chapter 9?” Answers come from your book, with the chapters to look in.</li>
             </ul>
           </div>
-          <div className="mock" aria-label="An example: Claude’s suggestions for chapter 7 of The Hound of the Baskervilles">
-            <div className="mock-head"><span className="mock-mark">✦</span><div><b>Read with Claude</b><span>9 suggestions from chapter 7 to review.</span></div></div>
-            <div className="mock-group">Characters</div>
-            <label className="mock-item"><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Jack Stapleton <i>naturalist, neighbour of the Hall</i><em>new</em></span></label>
-            <label className="mock-item"><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Beryl Stapleton <i>introduced as his sister</i><em>new</em></span></label>
-            <div className="mock-group">Events</div>
-            <label className="mock-item"><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Stapleton warns Watson of the Grimpen Mire<q>A false step yonder means death to man or beast.</q></span></label>
-            <label className="mock-item off"><input type="checkbox" tabIndex={-1} /> <span>A pony is lost in the bog</span></label>
-            <div className="mock-group">Relationships</div>
-            <label className="mock-item"><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Beryl Stapleton is family of Jack Stapleton</span></label>
-            <div className="mock-actions"><span className="btn small primary">Add 4 to the bible</span><span className="btn small ghost">Dismiss all</span></div>
-          </div>
+          <PlayOnView className="mock" aria-label="An example: Claude’s suggestions for chapter 7 of The Hound of the Baskervilles">
+            <div className="mock-head">
+              <span className="mock-mark">✦</span>
+              <div>
+                <b>Read with Claude</b>
+                <span className="mock-status">
+                  <span className="mock-reading" aria-hidden="true"><i /> Reading chapter 7…</span>
+                  <span className="mock-found">9 suggestions from chapter 7 to review.</span>
+                </span>
+              </div>
+            </div>
+            <div className="mock-group" style={{ "--i": 0 } as React.CSSProperties}>Characters</div>
+            <label className="mock-item" style={{ "--i": 1 } as React.CSSProperties}><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Jack Stapleton <i>naturalist, neighbour of the Hall</i><em>new</em></span></label>
+            <label className="mock-item" style={{ "--i": 2 } as React.CSSProperties}><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Beryl Stapleton <i>introduced as his sister</i><em>new</em></span></label>
+            <div className="mock-group" style={{ "--i": 3 } as React.CSSProperties}>Events</div>
+            <label className="mock-item" style={{ "--i": 4 } as React.CSSProperties}><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Stapleton warns Watson of the Grimpen Mire<q>A false step yonder means death to man or beast.</q></span></label>
+            <label className="mock-item off" style={{ "--i": 5 } as React.CSSProperties}><input type="checkbox" tabIndex={-1} /> <span>A pony is lost in the bog</span></label>
+            <div className="mock-group" style={{ "--i": 6 } as React.CSSProperties}>Relationships</div>
+            <label className="mock-item" style={{ "--i": 7 } as React.CSSProperties}><input type="checkbox" defaultChecked tabIndex={-1} /> <span>Beryl Stapleton is family of Jack Stapleton</span></label>
+            <div className="mock-actions" style={{ "--i": 8 } as React.CSSProperties}><span className="btn small primary">Add 4 to the bible</span><span className="btn small ghost">Dismiss all</span></div>
+          </PlayOnView>
         </section>
 
         <section className="band split-band flip" aria-labelledby="l-pub">
