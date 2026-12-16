@@ -11,7 +11,7 @@ const REPO = "https://github.com/FladioArmandika/storymap";
 const DEMO = "/studio/?try=hound-of-the-baskervilles";
 
 const SECTIONS = [
-  { name: "Manuscript", text: "Paste a whole draft and it splits into chapters. Write in a quiet editor; find anything across the book." },
+  { name: "Manuscript", text: "Bring in a Word file or paste a draft, and it splits into chapters. Write in a quiet editor; find anything across the book." },
   { name: "Characters", text: "Who they are to readers, and the notes only you see. Aliases, colours, every scene they’re in." },
   { name: "Places", text: "Pinned on a real map, or on your own map of an invented world. Who was where, chapter by chapter." },
   { name: "Relationships", text: "A graph of who is what to whom, and when each bond begins and ends." },
@@ -145,7 +145,7 @@ export default function Home() {
           <h2 id="l-private">Your book is yours.</h2>
           <p>
             Projects live in your browser, not on a server. Nothing leaves it until you ask Claude something or publish, and then only what that needs.
-            Bring your own Anthropic key, or use the few requests an hour this site lends. Download a backup any time.
+            Bring your own Anthropic key, or use the few requests an hour this site lends. Export the bible to Word or PDF, or download a backup, any time.
           </p>
           <div className="hero-cta">
             <Link href="/studio/" className="btn primary">Start a story</Link>

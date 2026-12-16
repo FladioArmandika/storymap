@@ -8,6 +8,7 @@
 // and unpublishes. Nothing may log an error. Claude isn't called: that needs a key.
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { createServer } from "node:net";
 import { chromium } from "playwright";
 
@@ -57,12 +58,50 @@ try {
   await check("every section of the bible opens", async () => {
     for (const [path, heading] of [["", /Hound/], ["manuscript/", /Manuscript/], ["characters/", /Characters/], ["places/", /Places/],
       ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["threads/", /Plot threads/], ["lore/", /Lore/], ["continuity/", /Continuity/],
-      ["ask/", /Ask the bible/], ["publish/", /Publish/], ["settings/", /Settings/]]) {
+      ["ask/", /Ask the bible/], ["publish/", /Publish/], ["export/", /Export/], ["settings/", /Settings/]]) {
       await page.goto(project + path);
       await page.locator(".studio-main").waitFor();
       const text = path ? await page.locator("h1").first().innerText() : await page.locator(".ov-title").inputValue();
       assert.match(text, heading, `${path || "overview"} shows its heading`);
     }
+  });
+
+  await check("the bible exports as Word and Markdown, and the manuscript goes out to Word and back in", async () => {
+    await page.goto(project + "export/");
+    const paper = page.locator(".paper");
+    await paper.locator(".doc-h1").first().waitFor();
+    assert.match(await paper.innerText(), /Sherlock Holmes/);
+    const sections = () => paper.locator(".doc-h1").allInnerTexts();
+    assert.ok((await sections()).includes("Timeline"));
+    await page.getByRole("checkbox", { name: /Timeline/ }).uncheck();
+    assert.ok(!(await sections()).includes("Timeline"), "an unticked section leaves the document");
+
+    const fetch = async (button) => {
+      const [download] = await Promise.all([page.waitForEvent("download"), button.click()]);
+      const file = await download.path();
+      return { name: download.suggestedFilename(), file, bytes: readFileSync(file) };
+    };
+    const bible = await fetch(page.getByRole("button", { name: "Download for Word" }));
+    assert.match(bible.name, /Story bible\.docx$/);
+    assert.equal(bible.bytes.subarray(0, 2).toString(), "PK", "a zip, as .docx files are");
+    const md = await fetch(page.getByRole("button", { name: "Markdown" }));
+    assert.match(md.bytes.toString(), /^# The Hound of the Baskervilles/);
+
+    const chapters = Number((await page.locator(".exp-block").nth(1).innerText()).match(/All (\d+) chapters/)[1]);
+    const ms = await fetch(page.locator(".exp-block").nth(1).getByRole("button", { name: "Word" }));
+    // into a new story, through the manuscript's import
+    await page.goto(`${BASE}/studio/`);
+    await page.getByRole("button", { name: "New story" }).click();
+    await page.waitForURL(/\/studio\/[a-z0-9]+\/$/);
+    const fresh = page.url();
+    await page.goto(fresh + "manuscript/");
+    await page.getByRole("button", { name: "Import" }).click();
+    await page.locator(".ms-drop input[type=file]").setInputFiles({ name: ms.name, mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", buffer: ms.bytes });
+    await page.getByText(`${chapters} chapters found`).waitFor();
+    assert.match(await page.locator(".ms-preview-list li").first().innerText(), /Mr\. Sherlock Holmes/);
+    await page.getByRole("button", { name: `Import ${chapters} chapters` }).click();
+    await page.waitForURL(/manuscript\/\?ch=/);
+    assert.match(await page.locator(".sidebar").innerText(), new RegExp(`Manuscript\\s*${chapters}`));
   });
 
   await check("Claude reads a new book into the bible, and the read can be undone", async () => {
@@ -164,7 +203,7 @@ try {
     const phone = await profile.newPage();
     await phone.setViewportSize({ width: 390, height: 844 });
     watch(phone, "phone");
-    for (const path of ["", "characters/", "timeline/", "threads/", "publish/"]) {
+    for (const path of ["", "characters/", "timeline/", "threads/", "publish/", "export/"]) {
       await phone.goto(project + path);
       await phone.locator(".studio-main").waitFor();
       const over = await phone.evaluate(() => document.documentElement.scrollWidth - innerWidth);

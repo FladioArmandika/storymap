@@ -40,3 +40,4 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 6. [x] Polish, tests (unit and Playwright), README, deploy.
 7. [x] Read the whole book: Claude reads every unread chapter in order, straight into the bible, resumable and undoable in one step.
 8. [x] Plot threads: a section with a chart across the book, Claude finding threads as it reads, and continuity checks for threads gone quiet or out of order.
+9. [x] Word in and out: import .docx and .odt manuscripts; export the bible as Word, PDF or Markdown and the manuscript as Word or text.

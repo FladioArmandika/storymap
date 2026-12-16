@@ -1,5 +1,6 @@
 "use client";
 import { useLiveQuery } from "dexie-react-hooks";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
 import { useStudio } from "@/components/studio/ProjectContext";
@@ -177,7 +178,10 @@ export default function SettingsPage() {
       <section className="set-block" aria-labelledby="s-backup">
         <h2 id="s-backup" className="section-label">Backup</h2>
         <p className="set-help">Everything lives in this browser. Download a copy now and then; import it from the studio’s front page to bring it back, or to move to another computer.</p>
-        <button className="btn small" onClick={download}>Download this story</button>
+        <div className="row">
+          <button className="btn small" onClick={download}>Download this story</button>
+          <Link className="btn small ghost" href={`/studio/${project.id}/export/`}>Export the bible as Word or PDF</Link>
+        </div>
       </section>
 
       <section className="set-block" aria-labelledby="s-versions">

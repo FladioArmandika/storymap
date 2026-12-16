@@ -21,6 +21,7 @@ const NAV: { href: string; label: string; count?: (p: ReturnType<typeof useStudi
   { href: "continuity", label: "Continuity", count: (p) => issuesOf(p, p.dismissed).filter((i) => i.level !== "info").length || "" },
   { href: "ask", label: "Ask the bible" },
   { href: "publish", label: "Publish" },
+  { href: "export", label: "Export" },
   { href: "settings", label: "Settings" },
 ];
 

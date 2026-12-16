@@ -1,0 +1,73 @@
+/* ---------- Export ---------- */
+.exp { max-width: 1400px; }
+.exp-layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 36px; align-items: start; }
+.exp-controls { position: sticky; top: 20px; display: grid; gap: 14px; }
+.exp-block { padding: 18px 18px 20px; border: 1px solid var(--line); border-radius: var(--radius); }
+.exp-title { margin: 0 0 14px; font-size: 24px; }
+.exp-sections { margin: 0; padding: 0; border: 0; display: grid; gap: 2px; }
+.exp-sections legend { padding: 0; margin-bottom: 8px; }
+.exp-check { display: flex; align-items: flex-start; gap: 10px; padding: 5px 6px; margin: 0 -6px; border-radius: 5px; font-size: 15px; cursor: pointer; transition: background .15s; }
+.exp-check:hover { background: var(--bg-2); }
+.exp-check input { margin: 4px 0 0; accent-color: var(--blood); }
+.exp-check > span:nth-of-type(1) { flex: 1; }
+.exp-check.none { color: var(--ink-3); cursor: default; }
+.exp-check.none:hover { background: none; }
+.exp-n { font-family: var(--mono); font-size: 11px; color: var(--ink-3); padding-top: 3px; font-variant-numeric: tabular-nums; }
+.exp-notes { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); border-radius: 0; }
+.exp-notes small { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.45; color: var(--ink-3); }
+.exp-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.exp-help { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+.exp-help.faint { color: var(--ink-3); }
+
+/* the document, on paper: what the PDF is, and close to what Word shows */
+.exp-preview { min-width: 0; padding: 28px; border-radius: 12px; background: #15110f; border: 1px solid var(--line); }
+.paper {
+  --paper-ink: #221d19; --paper-2: #5f5750; --paper-line: #d9cfbf;
+  max-width: 780px; margin: 0 auto; padding: 72px 80px 88px; background: #f7f2e8; color: var(--paper-ink);
+  border-radius: 3px; box-shadow: 0 2px 3px rgba(0,0,0,.4), 0 24px 60px -20px rgba(0,0,0,.85);
+  font-family: var(--body); font-size: 15px; line-height: 1.6;
+  animation: rise-in .3s var(--ease-out);
+}
+.paper ::selection { background: rgba(200, 50, 60, .22); }
+.paper p { margin: 0 0 10px; max-width: 68ch; }
+.paper .doc-title { margin: 40px 0 6px; font-family: var(--display); font-size: 54px; font-weight: 500; line-height: 1.02; letter-spacing: -.01em; text-wrap: balance; }
+.paper .doc-sub { margin: 0 0 18px; font-family: var(--display); font-style: italic; font-size: 22px; color: var(--paper-2); }
+.paper .doc-lede { margin: 26px 0 0; font-size: 18px; font-style: italic; line-height: 1.55; text-wrap: pretty; }
+.paper .doc-meta { margin-bottom: 8px; font-size: 13px; color: var(--paper-2); }
+.paper .doc-h1 { margin: 64px 0 18px; padding-top: 22px; border-top: 1px solid var(--paper-line); font-family: var(--display); font-size: 36px; font-weight: 500; color: #8a1f28; }
+.paper .doc-h2 { margin: 30px 0 4px; font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--paper-2); }
+.paper .doc-h3 { margin: 24px 0 4px; font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.2; }
+.paper .doc-note { padding-left: 12px; border-left: 1px solid #c9a15a; font-size: 14px; color: #4a433d; }
+.paper .doc-quote { padding-left: 24px; font-style: italic; }
+.paper ul { margin: 4px 0 12px; padding-left: 18px; }
+.paper li { margin: 0 0 4px; max-width: 68ch; }
+.paper li::marker { color: var(--paper-2); }
+.paper strong { font-weight: 600; }
+.paper em { color: var(--paper-2); }
+.paper-empty { margin: 0; text-align: center; font-style: italic; color: var(--paper-2); }
+
+@media (max-width: 1100px) {
+  .exp-layout { grid-template-columns: 1fr; }
+  .exp-controls { position: static; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
+}
+@media (max-width: 700px) {
+  .exp-preview { padding: 0; border: 0; background: none; }
+  .paper { padding: 36px 22px 44px; }
+  .paper .doc-title { font-size: 40px; }
+}
+
+/* ---------- printing: only the paper, as a document ---------- */
+@media print {
+  @page { margin: 22mm 20mm; }
+  html, body { background: #fff !important; color: #000; }
+  .sidebar, .exp-head, .exp-controls { display: none !important; }
+  .studio { display: block; }
+  .page.exp { padding: 0; max-width: none; animation: none; }
+  .exp-layout { display: block; }
+  .exp-preview { padding: 0; border: 0; background: none; }
+  .paper { max-width: none; padding: 0; background: none; box-shadow: none; border-radius: 0; animation: none; font-size: 11pt; }
+  .paper .doc-title { margin-top: 30vh; }
+  .paper .doc-h1 { break-before: page; margin-top: 0; padding-top: 0; border-top: 0; }
+  .paper .doc-h3, .paper .doc-h2 { break-after: avoid; }
+  .paper li, .paper p { break-inside: avoid; }
+}

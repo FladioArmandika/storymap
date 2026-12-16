@@ -4,6 +4,7 @@ import { useStudio } from "@/components/studio/ProjectContext";
 import { snapshot } from "@/lib/db";
 import { newId } from "@/lib/ids";
 import { splitManuscript } from "@/lib/manuscript";
+import { readWordFile } from "@/lib/wordfile";
 import { chapterHeading, fmt, Modal } from "./shared";
 
 const SHOWN = 6;
@@ -15,6 +16,9 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
   const [error, setError] = useState("");
   const [over, setOver] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [reading, setReading] = useState(false);
+  /** what a Word file's headings said, to tell the writer how the book was split */
+  const [styled, setStyled] = useState<number | null>(null);
   const deferred = useDeferredValue(text);
   const result = useMemo(() => splitManuscript(deferred), [deferred]);
   const words = result.chapters.reduce((n, c) => n + c.words, 0);
@@ -27,10 +31,27 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
   const read = async (f: File | undefined) => {
     if (!f) return;
     setError("");
-    if (!/\.(txt|md|markdown|text)$/i.test(f.name) && !/^text\//.test(f.type)) { setError("That file isn’t plain text. Save it as .txt or .md and try again."); return; }
-    if (f.size > 20_000_000) { setError("That file is over 20 MB, which is more than a manuscript should be."); return; }
+    if (f.size > 60_000_000) { setError("That file is over 60 MB, which is more than a manuscript should be."); return; }
+    if (/\.(docx|odt)$/i.test(f.name)) {
+      setReading(true);
+      try {
+        const w = await readWordFile(await f.arrayBuffer());
+        if (!w.text.trim()) { setError("That file has no text in it."); return; }
+        setText(w.text);
+        setFile(f.name);
+        setStyled(w.chapterHeadings);
+      } catch (e) {
+        setError(e instanceof Error ? e.message : "That file couldn’t be read.");
+      } finally {
+        setReading(false);
+      }
+      return;
+    }
+    if (/\.(doc|rtf|pages)$/i.test(f.name)) { setError(`Storymap can’t read .${f.name.split(".").pop()} files. Save it as .docx (Word, Pages and Google Docs all can) and try again.`); return; }
+    if (!/\.(txt|md|markdown|text)$/i.test(f.name) && !/^text\//.test(f.type)) { setError("Storymap reads Word (.docx), OpenDocument (.odt), plain text and Markdown files."); return; }
     setText(await f.text());
     setFile(f.name);
+    setStyled(null);
   };
 
   const run = async () => {
@@ -62,7 +83,8 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
   return (
     <Modal title="Import a manuscript" onClose={onClose} wide>
       <p className="muted ms-modal-lede">
-        Paste the book or choose a .txt or .md file. It’s split into chapters at heading lines such as “Chapter 12”, “CHAPTER IV”, “Chapter Twelve”, “# A title”, Prologue, Epilogue and “Part One”.
+        Choose a Word file (.docx, as Word, Google Docs and Pages save), an .odt, a .txt or .md file, or paste the book.
+        It’s split into chapters at headings: the ones styled as headings in Word, and lines such as “Chapter 12”, “CHAPTER IV”, “Chapter Twelve”, Prologue, Epilogue and “Part One”. It’s read here, in your browser.
       </p>
 
       <label
@@ -71,9 +93,9 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
         onDragLeave={() => setOver(false)}
         onDrop={(e) => { e.preventDefault(); setOver(false); read(e.dataTransfer.files[0]); }}
       >
-        <input type="file" accept=".txt,.md,.markdown,text/plain,text/markdown" className="sr-only" onChange={(e) => read(e.target.files?.[0])} />
-        <span className="ms-drop-main">{file ? file : "Choose a file"}</span>
-        <span className="faint">{file ? "Choose another, or drop one here" : "or drop it here"}</span>
+        <input type="file" accept=".docx,.odt,.txt,.md,.markdown,text/plain,text/markdown,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.oasis.opendocument.text" className="sr-only" onChange={(e) => { read(e.target.files?.[0]); e.target.value = ""; }} />
+        <span className="ms-drop-main">{reading ? "Reading…" : file ? file : "Choose a file"}</span>
+        <span className="faint">{file ? "Choose another, or drop one here" : "Word, OpenDocument, text or Markdown · or drop it here"}</span>
       </label>
       {error && <p className="ms-error" role="alert">{error}</p>}
 
@@ -81,7 +103,7 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
         <span>Or paste the text</span>
         <textarea
           className="textarea ms-paste" rows={7} value={text} spellCheck={false} aria-label="Manuscript text"
-          onChange={(e) => { setText(e.target.value); setFile(null); }}
+          onChange={(e) => { setText(e.target.value); setFile(null); setStyled(null); }}
           placeholder={"Chapter 1\nThe Stick\n\nMr. Sherlock Holmes, who was usually very late in the mornings…"}
         />
       </div>
@@ -95,6 +117,7 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
                   ? <>No chapter headings found, so it comes in as <b>one chapter</b> of {fmt(words)} words.</>
                   : <><b>{n} {n === 1 ? "chapter" : "chapters"}</b> found · {fmt(words)} words</>}
               </p>
+              {styled !== null && <p className="faint ms-preview-note">{styled > 0 ? "Split at the headings styled in the file. " : ""}Italics and other formatting aren’t kept; the words are.</p>}
               <ol className="ms-preview-list">
                 {result.chapters.slice(0, SHOWN).map((c, k) => (
                   <li key={k}>

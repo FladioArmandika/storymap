@@ -8,13 +8,14 @@
 
 ## What it does
 
-- **The bible:** a manuscript editor that splits a pasted draft into chapters, plus characters, places on a real map or your own picture of an invented one, a relationship graph you can scrub through by chapter, a timeline in story time (flashbacks and gaps show), and lore that links to the rest with `[[Name]]`.
+- **The bible:** a manuscript editor that splits a pasted draft or a Word file into chapters, plus characters, places on a real map or your own picture of an invented one, a relationship graph you can scrub through by chapter, a timeline in story time (flashbacks and gaps show), and lore that links to the rest with `[[Name]]`.
 - **Claude reads along.** Ask it to read a chapter and it proposes who appears, where they go, what happens and who learns what. Nothing goes in until you tick it, and the bible is saved first so you can undo it. Quotes are kept only if they really are in the chapter.
 - **Or the whole book at once.** Paste a draft and let Claude build the bible: it reads every chapter whose bible is still empty, in order, each one knowing what the earlier ones added, and fills in the cast, places, events, relationships and plot threads. It carries on while you work in other sections, stops cleanly at a limit and picks up where it left off, and the whole read can be undone in one step.
 - **Plot threads.** The mysteries, subplots, set-ups and character arcs, each with where it opens, moves on and pays off, drawn across the book on one chart. Continuity flags a thread that has gone quiet, one paid off before it opens, and steps outside a thread's span. Claude finds threads as it reads. They're private and never published.
 - **Continuity, two ways.** Rules catch the bible contradicting itself: someone on the map after their death, a relationship that ends before it begins, one person entered twice, the same day told chapters apart in two places, a plot thread left hanging. Claude, reading a chapter against everything before it, catches what only a reader would.
 - **Ask the bible.** Questions about your own book, answered from the bible and the chapters that match, with links to the chapters it names.
 - **Publish without spoilers.** Readers get the same viewer as the classics: the map, who knows whom, and what happened, up to the chapter they've reached. Everything in the published story is placed in the chapter that introduces it. That covers characters, places, the cast's colours, and even the aliases and names a character goes by, so a disguise revealed in chapter 14 stays hidden before then. Private notes, lore and the manuscript are never sent.
+- **Word in, Word out.** Import a manuscript from Word (.docx, which Google Docs and Pages save too) or OpenDocument (.odt): it splits at the headings styled in the file, leaves out deleted tracked changes and text boxes, and is read in the browser, with no upload. Export the bible as a Word document with real heading styles, a PDF, or Markdown, with or without your private notes; and the manuscript as Word or plain text, which imports back as it was.
 - **Yours.** Projects live in the browser (IndexedDB), with version history and file backups. Nothing leaves the device until you ask Claude or publish.
 
 ## Why it's interesting
@@ -25,11 +26,11 @@
 
 ## How it's built
 
-- **Studio:** Next.js 16 (App Router), React 19 and TypeScript. Dexie for IndexedDB, D3 for the maps, the graph and the timeline. `src/app/studio/`, `src/lib/`.
+- **Studio:** Next.js 16 (App Router), React 19 and TypeScript. Dexie for IndexedDB, D3 for the maps, the graph and the timeline. Word files are read and written with a small zip and XML layer on the platform's compression streams, with no library. `src/app/studio/`, `src/lib/`.
 - **AI:** one route, `/api/ai`, calling Claude Opus 5.5 through the Anthropic SDK: structured output for chapter reading and continuity, streaming with prompt caching for questions. It uses the writer's own key when they give one (it stays in their browser), otherwise the site's key within an hourly allowance.
 - **Publishing:** the reader-safe story goes to a private Vercel Blob, served only through `/read/<id>/` by the classics' viewer. A secret token kept in the writer's browser is the only way to update or unpublish.
 - **Classics:** a Python pipeline (standard library only): Project Gutenberg, then `fetch.py`, `extract.py` (Claude), `build.py` and `sitegen.py`, writing a static site served at `/classics/`.
-- **Tests:** Vitest (142 unit tests), Playwright for both the studio and the classics, Python unittest for the pipeline. All run in GitHub Actions on every push.
+- **Tests:** Vitest (177 unit tests), Playwright for both the studio and the classics, Python unittest for the pipeline. All run in GitHub Actions on every push.
 
 **Licences:** code MIT (`LICENSE`), story data CC BY 4.0, novels public domain; see `DATA-LICENSE.md`.
 
