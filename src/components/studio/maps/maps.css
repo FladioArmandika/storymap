@@ -1,0 +1,81 @@
+/* The studio's maps and graph: the same ink-on-dark drawing as the reader's viewer (web/style.css). */
+
+/* ---------- place map ---------- */
+.pm {
+  position: relative; overflow: hidden; height: 380px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg);
+}
+.pm > svg { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.pm > svg:active { cursor: grabbing; }
+.pm.picking > svg { cursor: crosshair; }
+.pm-sphere { fill: #0d0a09; stroke: var(--line); stroke-width: .8; vector-effect: non-scaling-stroke; }
+.pm-grat { fill: none; stroke: #1c1714; stroke-width: .5; vector-effect: non-scaling-stroke; }
+.pm-land { fill: #1d1814; stroke: #3a302a; stroke-width: .6; vector-effect: non-scaling-stroke; }
+.pm-image { opacity: .92; }
+.pm-frame { fill: none; stroke: var(--line-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+.pm-place .pm-dot { fill: var(--ink-3); stroke: var(--bg); stroke-width: 1; transition: fill .15s; }
+.pm-place .pm-hit { fill: transparent; }
+.pm-place .pm-ring { fill: none; stroke: var(--gold); stroke-width: 1.2; opacity: 0; }
+.pm.picking .pm-place { pointer-events: none; }
+.pm.selecting .pm-place { cursor: pointer; }
+.pm.selecting .pm-place:hover .pm-dot { fill: var(--ink); }
+.pm-place.on .pm-dot { fill: var(--blood); stroke: var(--ink); stroke-width: 1.2; }
+.pm-place.on .pm-ring { opacity: .75; }
+.pm-place:focus { outline: none; }
+.pm-place:focus-visible .pm-ring { opacity: 1; stroke-width: 2; }
+.pm-place:focus-visible .pm-dot { fill: var(--gold); }
+.pm-label {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .03em; fill: var(--ink-3); pointer-events: none;
+  paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round;
+}
+.pm-label.on { fill: var(--ink); font-size: 12px; }
+
+.pm-zoom { position: absolute; top: 10px; right: 10px; display: grid; gap: 4px; }
+.pm-zbtn {
+  display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid var(--line-2); border-radius: 6px;
+  background: rgba(21, 17, 15, .88); color: var(--ink-2); font-family: var(--mono); font-size: 16px; line-height: 1; cursor: pointer;
+}
+.pm-zbtn:hover { color: var(--ink); border-color: var(--ink-3); }
+.pm-readout {
+  position: absolute; left: 12px; bottom: 10px; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; color: var(--ink-2);
+  pointer-events: none; text-shadow: 0 0 4px var(--bg), 0 0 8px var(--bg);
+}
+.pm-status {
+  position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center;
+  color: var(--ink-3); font-style: italic; pointer-events: none;
+}
+
+/* ---------- relationship graph ---------- */
+.rg { position: relative; height: 560px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); overflow: hidden; }
+.rg > svg { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; }
+.rg-link { fill: none; stroke-width: 1.4; transition: opacity .2s, stroke-width .2s; }
+.rg-link.fresh { stroke-width: 2.4; }
+.rg.focused .rg-link { opacity: .07; }
+.rg.focused .rg-link.lit { opacity: 1; stroke-width: 2.2; }
+.rg-node { cursor: pointer; transition: opacity .2s; }
+.rg.focused .rg-node { opacity: .2; }
+.rg.focused .rg-node.lit { opacity: 1; }
+.rg-node .body { stroke: var(--bg); stroke-width: 1.5; }
+.rg-node .ring { fill: none; stroke: var(--ink); stroke-width: 1.4; opacity: 0; }
+.rg-node.on .ring { opacity: 1; }
+.rg-node:focus { outline: none; }
+.rg-node:focus-visible .ring { opacity: 1; stroke: var(--gold); stroke-width: 2.2; }
+.rg-node text {
+  font-family: var(--mono); font-size: 11px; fill: var(--ink-2); pointer-events: none;
+  paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round;
+}
+.rg-node.major text { fill: var(--ink); font-size: 11.5px; }
+.rg-empty { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 32px; text-align: center; color: var(--ink-3); font-style: italic; pointer-events: none; }
+
+.rg-legend {
+  position: absolute; left: 14px; bottom: 10px; right: 14px; display: flex; flex-wrap: wrap; gap: 4px 16px; pointer-events: none;
+  font-family: var(--mono); font-size: 11px; color: var(--ink-3);
+}
+.rg-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.rg-legend span.off { opacity: .4; }
+.rg-legend i { display: inline-block; width: 18px; height: 0; border-top: 1.6px solid var(--c); }
+.rg-legend i.dashed { border-top-style: dashed; }
+.pm-hint { position: absolute; left: 10px; bottom: 8px; font-family: var(--mono); font-size: 10px; color: var(--ink-3); opacity: 0; transition: opacity .2s; pointer-events: none; }
+.pm:hover .pm-hint { opacity: .8; }
+@media (hover: none) { .pm-hint { display: none; } }

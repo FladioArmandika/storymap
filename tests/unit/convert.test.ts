@@ -27,6 +27,33 @@ describe.each(classics.map((s) => [s.slug, s] as const))("%s, through the studio
     }
   });
 
+  it("never calls a character by a name or alias before the book does", () => {
+    // what the book has called each character by chapter n: its names and aliases so far
+    const called = (s: ViewerStory, n: number) => {
+      const m = new Map<string, Set<string>>();
+      for (const c of s.chapters.slice(0, n)) for (const k of c.characters) {
+        const set = m.get(k.id) || new Set<string>();
+        [k.name, ...(k.aliases || [])].forEach((x) => set.add(x));
+        m.set(k.id, set);
+      }
+      return m;
+    };
+    back.chapters.forEach((c, i) => {
+      const book = called(story, i + 1);
+      for (const k of c.characters) {
+        for (const x of [k.name, ...(k.aliases || [])]) expect(book.get(k.id), `${k.id} as “${x}” in chapter ${i + 1}`).toContain(x);
+      }
+    });
+  });
+
+  it("never says what two people are to each other before the book does", () => {
+    const told = new Set<string>();
+    back.chapters.forEach((c, i) => {
+      for (const r of story.chapters[i].relationships) told.add(`${[r.a, r.b].sort().join("|")}:${r.type}`);
+      for (const r of c.relationships) expect(told, `${r.a} ${r.type} ${r.b} in chapter ${i + 1}`).toContain(`${[r.a, r.b].sort().join("|")}:${r.type}`);
+    });
+  });
+
   it("keeps the reveals and the cast colours", () => {
     expect(back.reveals).toEqual(story.reveals.map(({ chapter, from, into, text }) => ({ chapter, from, into, text })));
     for (const c of story.cast) expect(back.cast.find((k) => k.id === c.id)?.color).toBe(c.color);
@@ -49,5 +76,20 @@ describe("publishing", () => {
     expect(out).not.toContain("SECRET-PLAN");
     const later = classics[0].chapters.slice(2).flatMap((c) => c.events.map((e) => e.text)).filter((t) => !classics[0].chapters.slice(0, 2).some((c) => c.events.some((e) => e.text === t)));
     for (const t of later.slice(0, 20)) expect(out).not.toContain(JSON.stringify(t).slice(1, -1));
+  });
+
+  it.each(classics.map((s) => [s.slug, s] as const))("%s: three chapters published say nothing of anyone met later", (_, story) => {
+    const p = fromViewerStory(story);
+    p.chapters.forEach((c, i) => (c.published = i < 3));
+    const out = toViewerStory(p, { publishedOnly: true });
+    const sent = JSON.stringify(out);
+    const early = knownThrough(story, 3);
+    const later = new Map(story.chapters.slice(3).flatMap((c) => c.characters).filter((k) => !early.has(k.id)).map((k) => [k.id, k]));
+    for (const k of later.values()) {
+      expect(sent, k.id).not.toContain(`"${k.id}"`);
+      // a later character's name may be an ordinary word or another's name too: only check the distinctive ones
+      if (k.name.length > 6 && !story.chapters.slice(0, 3).some((c) => JSON.stringify(c).includes(k.name))) expect(sent, k.name).not.toContain(k.name);
+    }
+    for (const c of out.cast) expect(early, c.id).toContain(c.id);
   });
 });

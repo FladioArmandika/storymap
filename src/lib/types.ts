@@ -45,6 +45,12 @@ export interface Character {
   /** private: never published */
   notes: string;
   tags: string[];
+  /** the chapter readers learn an alias in ("the bearded man in the cab", chapter 14); an alias not listed here is
+   *  shown from the character's first chapter */
+  aliasFrom?: Record<string, Id>;
+  /** what readers call them, when that changes: "Miss Stapleton" from chapter 7, "Beryl Stapleton" from 14.
+   *  Without it, readers see `name` throughout */
+  names?: { chapter: Id; name: string }[];
 }
 
 export type PlaceKind = "region" | "city" | "town" | "building" | "landmark" | "vessel" | "other";
@@ -63,7 +69,7 @@ export interface Place {
   y?: number;
 }
 
-export type RelType = "love" | "family" | "friend" | "ally" | "enemy" | "rival" | "servant" | "colleague";
+export type RelType = "love" | "engaged" | "married" | "suitor" | "family" | "friend" | "ally" | "mentor" | "colleague" | "servant" | "rival" | "enemy" | "prey";
 
 export interface Relationship {
   id: Id;
@@ -151,13 +157,27 @@ export interface Project {
   reveals: Reveal[];
   lore: LoreEntry[];
   /** set once published: where, and the secret that lets this browser update it */
-  publication?: { id: string; token: string; url: string; publishedAt: number };
+  publication?: {
+    id: string; token: string; url: string; publishedAt: number;
+    /** when it was last sent, and a fingerprint of what was sent, so the studio can tell there are changes to publish */
+    updatedAt?: number; fingerprint?: string;
+  };
   /** which classic this demo was made from */
   demoOf?: string;
   /** continuity issues the writer has said are fine */
   dismissed?: string[];
   /** AI suggestions waiting for the writer's review */
   suggestions?: Suggestion[];
+  /** Claude's continuity reads, one per chapter checked */
+  aiChecks?: AiCheck[];
+}
+
+export interface AiCheck {
+  chapter: Id;
+  at: number;
+  /** the chapter text was this long when checked: a changed chapter can be checked again */
+  textLength: number;
+  issues: { level: "error" | "warning" | "info"; kind: string; message: string; quote: string }[];
 }
 
 /** something Claude proposes adding to or changing in the bible; nothing changes until the writer accepts it */
@@ -180,7 +200,7 @@ export const DEFAULT_STATES: Record<string, StateStyle> = {
   dead: "gone",
 };
 
-export const REL_TYPES: RelType[] = ["love", "family", "friend", "ally", "enemy", "rival", "servant", "colleague"];
+export const REL_TYPES: RelType[] = ["love", "engaged", "married", "suitor", "family", "friend", "ally", "mentor", "colleague", "servant", "rival", "enemy", "prey"];
 export const ROLES: Role[] = ["protagonist", "antagonist", "main", "supporting", "minor"];
 export const PLACE_KINDS: PlaceKind[] = ["region", "city", "town", "building", "landmark", "vessel", "other"];
 

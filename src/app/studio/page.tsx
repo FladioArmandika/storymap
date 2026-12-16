@@ -27,6 +27,17 @@ export default function Dashboard() {
     finally { setBusy(null); }
   };
 
+  // /studio/?try=<book>: the front page's "try a finished bible" opens that demo, made once per browser
+  const tried = useRef(false);
+  useEffect(() => {
+    const slug = new URLSearchParams(location.search).get("try");
+    if (!slug || tried.current || projects === undefined || !classics.length) return;
+    tried.current = true;
+    if (!classics.some((c) => c.slug === slug)) return;
+    const have = projects.find((p) => p.demoOf === slug);
+    run(slug, async () => have?.id ?? importClassic(slug));
+  }, [projects, classics]); // eslint-disable-line react-hooks/exhaustive-deps
+
   return (
     <div className="dash">
       <header className="dash-top">

@@ -1,0 +1,125 @@
+#!/usr/bin/env node
+// Browser smoke test for the studio: runs the built app (npm run build first) and drives it in headless Chromium.
+//
+//   npm run build && npm run test:studio
+//
+// It opens a classic as a demo project, visits every section of its bible, checks the live reader preview draws
+// the project, then publishes the first chapters, reads them as a reader would (and nothing past them), updates
+// and unpublishes. Nothing may log an error. Claude isn't called: that needs a key.
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { createServer } from "node:net";
+import { chromium } from "playwright";
+
+const port = await new Promise((resolve) => { const s = createServer().listen(0, () => { const p = s.address().port; s.close(() => resolve(p)); }); });
+const server = spawn("npx", ["next", "start", "-p", String(port)], { env: { ...process.env, STORYMAP_LOCAL_PUBLISH: "1", BLOB_READ_WRITE_TOKEN: "" }, stdio: ["ignore", "pipe", "inherit"] });
+await new Promise((resolve, reject) => {
+  server.stdout.on("data", (d) => { if (/Ready|started server/i.test(String(d))) resolve(); });
+  server.on("exit", (code) => reject(new Error(`next start exited (${code})`)));
+});
+const BASE = `http://localhost:${port}`;
+const browser = await chromium.launch();
+const errors = [];
+let failed = false;
+
+async function check(name, fn) {
+  const t = Date.now();
+  try { await fn(); console.log(`ok    ${name} (${((Date.now() - t) / 1000).toFixed(1)}s)`); }
+  catch (e) { failed = true; console.log(`FAIL  ${name}\n      ${e.message.split("\n").join("\n      ")}`); }
+}
+const watch = (page, who) => {
+  page.on("pageerror", (e) => errors.push(`${who}: ${e.message}`));
+  page.on("console", (m) => { if (m.type() === "error") errors.push(`${who}: ${m.text()}`); });
+};
+
+try {
+  // one browser profile throughout: the project lives in its IndexedDB
+  const profile = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await profile.newPage();
+  watch(page, "studio");
+  let project = "";
+
+  await check("the front page leads to the studio", async () => {
+    await page.goto(`${BASE}/`);
+    assert.match(await page.locator("h1").innerText(), /whole book/);
+    await page.getByRole("link", { name: "Open a finished bible" }).first().click();
+    await page.waitForURL(/\/studio\/[a-z0-9]+\/$/, { timeout: 30000 });
+    project = page.url();
+    assert.match(await page.locator(".sidebar").innerText(), /The Hound of the Baskervilles/);
+  });
+
+  await check("every section of the bible opens", async () => {
+    for (const [path, heading] of [["", /Hound/], ["manuscript/", /Manuscript/], ["characters/", /Characters/], ["places/", /Places/],
+      ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["lore/", /Lore/], ["continuity/", /Continuity/],
+      ["ask/", /Ask the bible/], ["publish/", /Publish/], ["settings/", /Settings/]]) {
+      await page.goto(project + path);
+      await page.locator(".studio-main").waitFor();
+      const text = path ? await page.locator("h1").first().innerText() : await page.locator(".ov-title").inputValue();
+      assert.match(text, heading, `${path || "overview"} shows its heading`);
+    }
+  });
+
+  await check("the story map draws this project, not a classic", async () => {
+    await page.goto(project + "map/");
+    const frame = page.frameLocator("iframe");
+    await page.locator(".map-frame.ready").waitFor({ timeout: 15000 });
+    await assert.doesNotReject(frame.locator("#bookTitle", { hasText: "Hound" }).waitFor({ timeout: 15000 }));
+  });
+
+  await check("continuity is quiet on a finished book", async () => {
+    await page.goto(project + "continuity/");
+    const n = Number(await page.locator(".cont-tab").first().locator(".cont-n").innerText());
+    assert.ok(n <= 3, `${n} open issues`);
+  });
+
+  await check("publish, read without spoilers, update, unpublish", async () => {
+    await page.goto(project + "publish/");
+    await page.locator("select").first().selectOption("3");
+    await page.getByRole("button", { name: "Publish", exact: true }).click();
+    const url = await page.locator(".pub-url").getAttribute("href", { timeout: 15000 });
+    const reader = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    watch(reader, "reader");
+    await reader.goto(url);
+    await reader.locator("#track").waitFor();
+    await reader.waitForFunction(() => document.body.classList.contains("ready"));
+    assert.equal(await reader.locator("#track").getAttribute("aria-valuemax"), "3", "readers get 3 chapters");
+    const story = await (await fetch(url.replace("/read/", "/api/stories/"))).json();
+    assert.equal(story.chapters.length, 3);
+    // everyone the book introduces after chapter 3 is missing from what readers were sent
+    const classic = await (await fetch(`${BASE}/classics/stories/hound-of-the-baskervilles.json`)).json();
+    const early = new Set(classic.chapters.slice(0, 3).flatMap((c) => c.characters.map((x) => x.id)));
+    const later = classic.chapters.slice(3).flatMap((c) => c.characters).filter((x) => !early.has(x.id));
+    assert.ok(later.length > 5, "the book has characters still to come");
+    const sent = JSON.stringify(story);
+    for (const c of later) assert.ok(!sent.includes(`"${c.id}"`) && !sent.includes(c.name), `${c.name} is in the published story`);
+    await reader.close();
+
+    await page.locator("select").first().selectOption("4");
+    await page.getByRole("button", { name: /Update the published story/ }).click();
+    await page.locator(".pub-live:not(.behind)").waitFor();
+    page.once("dialog", (d) => d.accept());
+    await page.getByRole("button", { name: "Unpublish" }).click();
+    await page.locator(".pub-live").waitFor({ state: "detached" });
+    assert.equal((await fetch(url)).status, 404);
+  });
+
+  await check("a phone gets the studio without sideways scrolling", async () => {
+    const phone = await profile.newPage();
+    await phone.setViewportSize({ width: 390, height: 844 });
+    watch(phone, "phone");
+    for (const path of ["", "characters/", "timeline/", "publish/"]) {
+      await phone.goto(project + path);
+      await phone.locator(".studio-main").waitFor();
+      const over = await phone.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      assert.ok(over <= 1, `${path || "overview"} is ${over}px too wide`);
+    }
+    await phone.close();
+  });
+
+  await check("nothing logged an error", async () => { assert.deepEqual(errors, []); });
+} finally {
+  await browser.close();
+  server.kill();
+}
+console.log(failed ? "\nsome checks failed" : "\nall passed");
+process.exit(failed ? 1 : 0);

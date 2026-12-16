@@ -95,7 +95,13 @@ export async function importClassic(slug: string): Promise<string> {
       fetch(`/classics/texts/${slug}/${String(c.chapter).padStart(2, "0")}.txt`).then((r) => (r.ok ? r.text() : "")).catch(() => ""),
     ),
   );
-  return createProject(fromViewerStory(story, texts.map(tidyText)));
+  return createProject(fromViewerStory(story, texts.map((t) => dropHeading(tidyText(t)))));
+}
+
+/** a chapter file's own heading ("Chapter 3. The Problem", "Letter 1"): the studio keeps it in the chapter's title */
+export function dropHeading(text: string): string {
+  const [first, ...rest] = text.split("\n\n");
+  return first.length < 90 && /^(chapter|letter|stave|book|part|section|canto)\b|^[ivxlc]+\.?(\s|$)/i.test(first) && rest.length ? rest.join("\n\n") : text;
 }
 
 /** Gutenberg chapter files start with the heading and wrap at 70 columns; the editor wants paragraphs */

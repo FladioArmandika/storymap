@@ -13,3 +13,9 @@ next-env.d.ts
 *.tsbuildinfo
 public/classics/
 .vercel/
+
+# local secrets and settings
+.env*.local
+
+# stories published while developing without Vercel Blob
+.data/

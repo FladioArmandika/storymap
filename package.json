@@ -7,14 +7,16 @@
     "dev": "node scripts/copy-classics.mjs && next dev",
     "build": "node scripts/copy-classics.mjs && next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "node tests/e2e/smoke.mjs"
+    "test:e2e": "node tests/e2e/smoke.mjs",
+    "test:studio": "node tests/e2e/studio.mjs"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
     "@vercel/blob": "^2.9.0",
     "d3": "^7.9.2",
     "dexie": "^4.4.7",
@@ -23,7 +25,8 @@
     "next": "^16.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "topojson-client": "^3.1.0"
+    "topojson-client": "^3.1.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/d3": "^7.4.3",

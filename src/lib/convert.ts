@@ -5,8 +5,8 @@
 // and nothing the bible knows but the story hasn't told yet reaches a reader.
 import { newId } from "./ids";
 import {
-  DEFAULT_STATES, PALETTE,
-  type Character, type Chapter, type Id, type Project, type Role, type ViewerChapter, type ViewerStory,
+  DEFAULT_STATES, PALETTE, PLACE_KINDS,
+  type Character, type Chapter, type Id, type PlaceKind, type Project, type Role, type ViewerChapter, type ViewerStory,
 } from "./types";
 
 const PRINCIPAL: Role[] = ["protagonist", "antagonist", "main"];
@@ -36,8 +36,10 @@ export function toViewerStory(project: Project, opts: { publishedOnly?: boolean;
   const seen = new Set<Id>();
   const placed = new Set<Id>();
 
+  const at = new Map(project.chapters.map((c, i) => [c.id, i]));
   const out: ViewerChapter[] = chapters.map((ch, i) => {
     const n = i + 1;
+    const here = at.get(ch.id)!;
     const events = project.events.filter((e) => e.chapter === ch.id).sort((a, b) => a.order - b.order);
     const presence = project.presence.filter((p) => p.chapter === ch.id).sort((a, b) => a.order - b.order);
     const rels = project.relationships.filter((r) => r.since === ch.id);
@@ -51,9 +53,10 @@ export function toViewerStory(project: Project, opts: { publishedOnly?: boolean;
       .map((c) => {
         const first = !seen.has(c.id);
         seen.add(c.id);
+        const { name, aliases } = knownAs(c, here, at);
         return {
-          id: c.id, name: c.name,
-          ...(c.aliases.length ? { aliases: c.aliases } : {}),
+          id: c.id, name,
+          ...(aliases.length ? { aliases } : {}),
           ...(first && c.description ? { blurb: c.description } : {}),
           onPage: onPage.has(c.id),
         };
@@ -95,14 +98,33 @@ export function toViewerStory(project: Project, opts: { publishedOnly?: boolean;
     title: project.title || "Untitled",
     ...(project.author ? { author: project.author } : {}),
     ...(project.logline ? { blurb: project.logline } : {}),
-    cast: castOf(project),
-    states: { ...DEFAULT_STATES, ...project.states },
+    // only who readers can meet in these chapters: a colour, or a short label, would give the rest away
+    cast: castOf(project).filter((c) => seen.has(c.id)),
+    // the conditions these chapters use: a custom one nobody has reached yet ("turned") would be a hint
+    states: Object.fromEntries(Object.entries({ ...DEFAULT_STATES, ...project.states })
+      .filter(([k]) => k in DEFAULT_STATES || out.some((c) => c.states.some((x) => x.state === k)))),
     map: { mode: project.mapMode, ...(project.mapMode === "image" && project.mapImage ? { image: project.mapImage } : {}) },
     chapters: out,
     reveals: project.reveals
       .filter((r) => index.has(r.chapter))
       .map((r) => ({ chapter: index.get(r.chapter)!, from: r.from, into: r.to, text: r.text })),
   };
+}
+
+/** the classics call a ship a ship; the studio has one kind for anything that moves */
+function placeKind(k: string | undefined): PlaceKind {
+  if (k === "ship" || k === "vehicle" || k === "train") return "vessel";
+  return PLACE_KINDS.includes(k as PlaceKind) ? (k as PlaceKind) : "other";
+}
+
+/** a character as readers know them in the chapter at `index`: the name in use then, and only the aliases learned by then */
+export function knownAs(c: Character, index: number, at: Map<Id, number>): { name: string; aliases: string[] } {
+  const by = (ch: Id) => at.get(ch) ?? Infinity;
+  const names = (c.names || []).filter((x) => at.has(x.chapter)).sort((a, b) => by(a.chapter) - by(b.chapter));
+  const now = [...names].reverse().find((x) => by(x.chapter) <= index) || names[0];
+  const name = now?.name || c.name;
+  const aliases = c.aliases.filter((a) => a !== name && (!c.aliasFrom?.[a] || by(c.aliasFrom[a]) <= index));
+  return { name, aliases };
 }
 
 /** a studio project from a classic's viewer story: the ready-made demo */
@@ -134,21 +156,23 @@ export function fromViewerStory(story: ViewerStory, texts: string[] = []): Proje
       const cc = cast.get(c.id);
       if (!k) {
         chars.set(c.id, {
-          id: c.id, name: c.name, aliases: c.aliases || [],
+          id: c.id, name: c.name, aliases: c.aliases || [], aliasFrom: {}, names: [{ chapter: id, name: c.name }],
           role: cc ? (cc.i === 0 ? "protagonist" : "main") : "minor",
           ...(cc ? { color: cc.color } : {}), ...(cc?.short ? { short: cc.short } : {}),
           description: c.blurb || "", notes: "", tags: [],
         });
       } else {
-        k.name = c.name;
-        k.aliases = [...new Set([...k.aliases, ...(c.aliases || [])])];
+        if (c.name !== k.name) { k.name = c.name; k.names!.push({ chapter: id, name: c.name }); }
+        for (const a of c.aliases || []) {
+          if (!k.aliases.includes(a)) { k.aliases.push(a); k.aliasFrom![a] = id; }
+        }
         if (!k.description && c.blurb) k.description = c.blurb;
       }
     }
     for (const pl of ch.places) {
       if (!places.has(pl.id)) {
         places.set(pl.id, {
-          id: pl.id, name: pl.name, kind: (pl.kind as Project["places"][number]["kind"]) || "other", description: "", notes: "",
+          id: pl.id, name: pl.name, kind: placeKind(pl.kind), description: "", notes: "",
           ...(pl.lat != null ? { lat: pl.lat, lon: pl.lon } : {}), ...(pl.x != null ? { x: pl.x, y: pl.y } : {}),
         });
       }
@@ -157,8 +181,10 @@ export function fromViewerStory(story: ViewerStory, texts: string[] = []): Proje
     for (const r of ch.relationships) {
       const key = [r.a, r.b].sort().join("|");
       const k = rels.get(key);
-      if (k) { k.type = r.type as typeof k.type; if (r.note) k.note = r.note; }
-      else rels.set(key, { id: newId(), a: r.a, b: r.b, type: r.type as Project["relationships"][number]["type"], note: r.note || "", since: id });
+      if (k && k.type === r.type) { if (!k.note && r.note) k.note = r.note; continue; }
+      // what they are to each other changes ("sister" turns out to be "wife"): the old tie ends where the new one starts
+      if (k) { k.until = id; rels.set(`${key}@${id}`, k); }
+      rels.set(key, { id: newId(), a: r.a, b: r.b, type: r.type as Project["relationships"][number]["type"], note: r.note || "", since: id });
     }
     ch.events.forEach((e, i) => p.events.push({
       id: newId(), chapter: id, order: i + 1, text: e.text, characters: e.characters,
@@ -166,6 +192,12 @@ export function fromViewerStory(story: ViewerStory, texts: string[] = []): Proje
       ...(e.date ? { date: e.date } : {}), ...(e.place ? { place: e.place } : {}), ...(e.quote ? { quote: e.quote } : {}),
     }));
     for (const s of ch.states) p.stateChanges.push({ id: newId(), character: s.character, chapter: id, state: s.state, note: s.note || "" });
+  }
+  for (const c of chars.values()) {
+    // earlier names stay searchable in the bible, as aliases readers learned when the name was in use
+    for (const n of c.names!.slice(0, -1)) if (n.name !== c.name && !c.aliases.includes(n.name)) { c.aliases.push(n.name); c.aliasFrom![n.name] = n.chapter; }
+    if (c.names!.length < 2) delete c.names;
+    if (!Object.keys(c.aliasFrom!).length) delete c.aliasFrom;
   }
   p.characters = [...chars.values()];
   p.places = [...places.values()];

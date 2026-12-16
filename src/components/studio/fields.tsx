@@ -18,26 +18,47 @@ export function SaveText({
   id?: string;
   spellCheck?: boolean;
   style?: React.CSSProperties;
+  title?: string;
+  list?: string;
+  onKeyDown?: (e: React.KeyboardEvent<HTMLElement>) => void;
+  onInput?: (e: React.SyntheticEvent<HTMLElement>) => void;
+  onFocus?: (e: React.FocusEvent<HTMLElement>) => void;
 }) {
   const [v, setV] = useState(value);
   const dirty = useRef(false);
+  const focused = useRef(false);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const latest = useRef(onSave);
   latest.current = onSave;
-  // take outside changes (another tab, an AI suggestion accepted) unless the writer is mid-edit
-  useEffect(() => { if (!dirty.current) setV(value); }, [value]);
+  const current = useRef(v);
+  current.current = v;
+  const outside = useRef(value);
+  outside.current = value;
+  // take outside changes (another tab, an AI suggestion accepted) unless the writer is in the field: a save that
+  // tidies the text (a trimmed name) mustn't eat the space they just typed
+  useEffect(() => { if (!dirty.current && !focused.current) setV(value); }, [value]);
   const flush = (next: string) => {
     clearTimeout(timer.current);
     if (dirty.current) { dirty.current = false; latest.current(next); }
   };
-  useEffect(() => () => clearTimeout(timer.current), []);
+  // leaving the page or the chapter mid-pause still saves
+  useEffect(() => () => flush(current.current), []); // eslint-disable-line react-hooks/exhaustive-deps
   const change = (next: string) => {
     setV(next);
     dirty.current = true;
     clearTimeout(timer.current);
     timer.current = setTimeout(() => flush(next), delay);
   };
-  const common = { value: v, onBlur: () => flush(v), className, ...rest };
+  const { onFocus, ...pass } = rest;
+  const common = {
+    value: v, className, ...pass,
+    onFocus: (e: React.FocusEvent<HTMLElement>) => { focused.current = true; onFocus?.(e); },
+    onBlur: () => {
+      focused.current = false;
+      if (dirty.current) flush(v);
+      else if (v !== outside.current) setV(outside.current);
+    },
+  };
   return multiline
     ? <textarea {...common} onChange={(e) => change(e.target.value)} className={className ?? "textarea"} />
     : <input {...common} onChange={(e) => change(e.target.value)} className={className ?? "input"} />;

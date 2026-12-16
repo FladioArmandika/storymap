@@ -26,6 +26,16 @@ export function firstAppearances(p: Project): Map<Id, number> {
   return first;
 }
 
+/** the chapter where readers first hear of each character: on the page, or named in a relationship or a change of state */
+export function firstMentions(p: Project): Map<Id, number> {
+  const first = firstAppearances(p);
+  const at = (id: Id, i: number | undefined) => { if (i != null && (!first.has(id) || first.get(id)! > i)) first.set(id, i); };
+  const idx = new Map(p.chapters.map((c, i) => [c.id, i]));
+  for (const r of p.relationships) { at(r.a, idx.get(r.since)); at(r.b, idx.get(r.since)); }
+  for (const s of p.stateChanges) at(s.character, idx.get(s.chapter));
+  return first;
+}
+
 export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
   const out: Issue[] = [];
   const chars = new Map(p.characters.map((c) => [c.id, c]));
@@ -33,61 +43,70 @@ export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
   const idx = new Map(p.chapters.map((c, i) => [c.id, i]));
   const name = (id: Id) => chars.get(id)?.name || id;
   const label = (chapter: Id) => { const i = idx.get(chapter); return i == null ? "?" : p.chapters[i].label || String(i + 1); };
-  const first = firstAppearances(p);
   const gone = new Set(Object.entries(p.states).filter(([, s]) => s === "gone").map(([k]) => k));
 
-  // someone acts after their death
+  // someone still moving about the map, or telling the story, after they are gone from it
   const states = [...p.stateChanges].filter((s) => idx.has(s.chapter)).sort((a, b) => idx.get(a.chapter)! - idx.get(b.chapter)!);
   for (const c of p.characters) {
     const mine = states.filter((s) => s.character === c.id);
     for (let k = 0; k < mine.length; k++) {
       if (!gone.has(mine[k].state)) continue;
-      const diedAt = idx.get(mine[k].chapter)!;
+      const goneAt = idx.get(mine[k].chapter)!;
       const back = mine.slice(k + 1).find((s) => !gone.has(s.state));
       const until = back ? idx.get(back.chapter)! : Infinity;
-      const acts = p.events.filter((e) => e.characters.includes(c.id) && (idx.get(e.chapter) ?? -1) > diedAt && (idx.get(e.chapter) ?? -1) < until);
-      for (const e of acts.slice(0, 3)) {
-        out.push({
-          key: `dead-acts:${c.id}:${e.id}`, level: "error", kind: "Acts after death",
-          message: `${c.name} is ${mine[k].state} from chapter ${label(mine[k].chapter)}, but takes part in “${e.text}” in chapter ${label(e.chapter)}.`,
-          chapter: e.chapter, characters: [c.id],
-        });
-      }
+      const after = (chapter: Id) => { const i = idx.get(chapter) ?? -1; return i > goneAt && i < until; };
+      const moves = p.presence.filter((x) => x.character === c.id && after(x.chapter));
+      const tells = p.chapters.filter((ch) => ch.pov.includes(c.id) && after(ch.id));
+      const first = [...moves.map((x) => x.chapter), ...tells.map((ch) => ch.id)].sort((a, b) => idx.get(a)! - idx.get(b)!)[0];
+      if (!first) continue;
+      out.push({
+        key: `gone-moves:${c.id}:${mine[k].chapter}`, level: "error", kind: "Moves after death",
+        message: `${c.name} is ${mine[k].state} from chapter ${label(mine[k].chapter)}, yet ${moves.length ? `is placed on the map` : `narrates`} in chapter ${label(first)}${moves.length + tells.length > 1 ? ` and ${moves.length + tells.length - 1} more` : ""}. The map hides them once ${mine[k].state}: record a new state if they come back.`,
+        chapter: first, characters: [c.id],
+      });
     }
   }
 
-  // someone in two places at the same moment
-  const byKey = new Map<string, Set<Id>>();
+  // the same day told twice, chapters apart, with the character somewhere else entirely: chapter 4 has her in Whitby
+  // on 10 August, chapter 9 in London. A day's journey told in one chapter, or carried into the next, is just travel.
+  const days = new Map<string, Map<Id, Set<Id>>>(); // character|date -> chapter -> places
   for (const x of p.presence) {
-    if (!x.date) continue;
-    const k = `${x.character}|${x.chapter}|${x.date}`;
-    byKey.set(k, (byKey.get(k) || new Set()).add(x.place));
+    if (!x.date || !idx.has(x.chapter)) continue;
+    const k = `${x.character}|${x.date}`;
+    const m = days.get(k) || new Map<Id, Set<Id>>();
+    m.set(x.chapter, (m.get(x.chapter) || new Set()).add(x.place));
+    days.set(k, m);
   }
-  for (const [k, set] of byKey) {
-    if (set.size < 2) continue;
-    const [character, chapter, date] = k.split("|");
+  for (const [k, m] of days) {
+    const chs = [...m.keys()].sort((a, b) => idx.get(a)! - idx.get(b)!);
+    let hit: [Id, Id] | undefined;
+    for (let i = 0; i < chs.length && !hit; i++) {
+      for (let j = i + 1; j < chs.length && !hit; j++) {
+        if (idx.get(chs[j])! - idx.get(chs[i])! < 2) continue;
+        const A = m.get(chs[i])!, B = m.get(chs[j])!;
+        // "British consulate, Suez" is in Suez: a place named inside another counts as the same place
+        const nm = (pl: Id) => (places.get(pl)?.name || pl).toLowerCase();
+        const near = (x: Id, y: Id) => x === y || nm(x).includes(nm(y)) || nm(y).includes(nm(x));
+        if (![...A].some((x) => [...B].some((y) => near(x, y)))) hit = [chs[i], chs[j]];
+      }
+    }
+    if (!hit) continue;
+    const [character, date] = k.split("|");
+    const at = (ch: Id) => [...m.get(ch)!].map((pl) => places.get(pl)?.name || pl).join(", ");
     out.push({
-      key: `two-places:${k}`, level: "warning", kind: "In two places at once",
-      message: `${name(character)} is at ${[...set].map((id) => places.get(id)?.name || id).join(" and ")} on ${date}, in chapter ${label(chapter)}.`,
-      chapter, characters: [character], places: [...set],
+      key: `two-places:${k}`, level: "info", kind: "Same day, somewhere else",
+      message: `On ${date}, ${name(character)} is at ${at(hit[0])} in chapter ${label(hit[0])}, and at ${at(hit[1])} in chapter ${label(hit[1])}. A day’s journey, or a slip?`,
+      chapter: hit[1], characters: [character],
     });
   }
 
-  // a relationship readers learn of before they meet one of the two
+  // a relationship that ends before it begins
   for (const r of p.relationships) {
-    const at = idx.get(r.since);
-    if (at == null) continue;
-    for (const id of [r.a, r.b]) {
-      if (!chars.has(id)) continue;
-      const f = first.get(id);
-      if (f == null || f > at) {
-        out.push({
-          key: `rel-early:${r.id}:${id}`, level: "warning", kind: "Relationship before a meeting",
-          message: `The ${r.type} between ${name(r.a)} and ${name(r.b)} starts in chapter ${label(r.since)}, but ${name(id)} ${f == null ? "never appears" : `first appears in chapter ${p.chapters[f].label || f + 1}`}. Readers won’t see it until then.`,
-          chapter: r.since, characters: [r.a, r.b],
-        });
-      }
+    const from = idx.get(r.since), to = r.until ? idx.get(r.until) : undefined;
+    if (from != null && to != null && to < from) {
+      out.push({ key: `rel-backwards:${r.id}`, level: "error", kind: "Ends before it begins", message: `The ${r.type} between ${name(r.a)} and ${name(r.b)} ends in chapter ${label(r.until!)}, before it starts in chapter ${label(r.since)}.`, chapter: r.since, characters: [r.a, r.b] });
     }
+    if (!chars.has(r.a) || !chars.has(r.b)) out.push({ key: `dangling-rel:${r.id}`, level: "error", kind: "Missing character", message: `A ${r.type} relationship points to someone who has been deleted.`, chapter: r.since });
   }
 
   // references to things that are gone
@@ -108,26 +127,31 @@ export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
   }
 
   // a reveal of someone readers haven't met
+  const named = firstMentions(p);
   for (const r of p.reveals) {
     const at = idx.get(r.chapter);
     for (const id of [r.from, r.to]) {
-      const f = first.get(id);
+      const f = named.get(id);
       if (at != null && (f == null || f > at)) {
-        out.push({ key: `reveal-early:${r.id}:${id}`, level: "warning", kind: "Reveal before a meeting", message: `Chapter ${label(r.chapter)} reveals “${r.text}”, but ${name(id)} hasn’t appeared by then.`, chapter: r.chapter, characters: [id] });
+        out.push({ key: `reveal-early:${r.id}:${id}`, level: "warning", kind: "Reveal before a meeting", message: `Chapter ${label(r.chapter)} reveals “${r.text}”, but ${name(id)} hasn’t been mentioned by then, so readers can’t follow it.`, chapter: r.chapter, characters: [id] });
       }
     }
   }
 
-  // two entries for one person
-  const seen = new Map<string, Id>();
+  // two entries for one person: one's name is the other's name or alias, and no reveal joins them yet
+  const joined = new Set(p.reveals.map((r) => [r.from, r.to].sort().join("|")));
+  const owner = new Map<string, Id[]>();
   for (const c of p.characters) {
-    for (const n of [c.name, ...c.aliases].map((s) => s.trim().toLowerCase()).filter((s) => s.length > 2)) {
-      const other = seen.get(n);
-      if (other && other !== c.id) {
-        out.push({ key: `dup:${[other, c.id].sort().join(":")}`, level: "warning", kind: "Possible duplicate", message: `${name(other)} and ${c.name} share the name “${n}”. Is it one person? Merge them, or record a reveal.`, characters: [other, c.id] });
-        break;
-      }
-      seen.set(n, c.id);
+    for (const n of new Set([c.name, ...c.aliases].map((s) => s.trim().toLowerCase()).filter((s) => s.length > 2))) owner.set(n, [...(owner.get(n) || []), c.id]);
+  }
+  const flagged = new Set<string>();
+  for (const c of p.characters) {
+    const n = c.name.trim().toLowerCase();
+    for (const other of owner.get(n) || []) {
+      const pair = [c.id, other].sort().join("|");
+      if (other === c.id || joined.has(pair) || flagged.has(pair)) continue;
+      flagged.add(pair);
+      out.push({ key: `dup:${pair.replace("|", ":")}`, level: "warning", kind: "Possible duplicate", message: `${name(other)} is also called “${c.name}”, which is another character’s name. One person? Merge them, or record a reveal.`, characters: [other, c.id] });
     }
   }
 

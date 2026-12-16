@@ -1,0 +1,22 @@
+.ai-panel { padding: 14px 16px 16px; border: 1px solid var(--line-2); border-radius: var(--radius); background: linear-gradient(180deg, rgba(212,165,90,.05), transparent 60%), var(--bg-2); }
+.ai-head { display: flex; gap: 10px; align-items: flex-start; }
+.ai-mark { color: var(--gold); font-size: 16px; line-height: 1.4; }
+.ai-title { font-family: var(--display); font-size: 21px; line-height: 1.2; }
+.ai-sub { margin: 2px 0 0; font-size: 13px; color: var(--ink-2); }
+.ai-running { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 14px; color: var(--ink-2); }
+.ai-pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); animation: ai-pulse 1.2s ease-in-out infinite; }
+@keyframes ai-pulse { 0%, 100% { opacity: .3; transform: scale(.8); } 50% { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .ai-pulse { animation: none; } }
+.ai-error { margin: 12px 0 0; padding: 10px 12px; border-left: 2px solid var(--blood); background: rgba(200,50,60,.07); font-size: 13px; color: var(--ink-2); border-radius: 0 6px 6px 0; }
+.ai-error a { color: var(--ink); }
+.ai-review { margin-top: 14px; }
+.ai-group + .ai-group { margin-top: 12px; }
+.ai-group-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+.ai-group ul { list-style: none; margin: 0; padding: 0; }
+.ai-item { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 8px; padding: 5px 4px; border-radius: 5px; font-size: 13.5px; line-height: 1.45; color: var(--ink); cursor: pointer; }
+.ai-item:hover { background: var(--bg-3); }
+.ai-item.off { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line-2); }
+.ai-item input { margin: 3px 0 0; accent-color: var(--blood); }
+.ai-new { margin-left: 6px; padding: 0 6px; border-radius: 999px; border: 1px solid rgba(212,165,90,.5); font-family: var(--mono); font-size: 10px; color: var(--gold); vertical-align: 1px; }
+.ai-quote { display: block; margin-top: 3px; padding-left: 8px; border-left: 1px solid var(--line-2); font-style: italic; font-size: 12.5px; color: var(--ink-3); quotes: "“" "”"; }
+.ai-actions { display: flex; gap: 8px; margin-top: 14px; position: sticky; bottom: 0; padding: 8px 0 0; background: var(--bg-2); }

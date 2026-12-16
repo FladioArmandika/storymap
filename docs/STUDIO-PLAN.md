@@ -30,9 +30,9 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 
 ## Phases
 
-1. [ ] Next.js app at the repo root: classics under `/classics/` (old URLs redirect), a new landing page, deploy.
-2. [ ] Studio core: project list, create/import/export, the manuscript editor, characters, places, relationships, events/timeline, lore; open a classic as a demo.
-3. [ ] Studio views: the map (world and image), the relationship graph and the timeline, each with a chapter slider, and a live reader preview.
-4. [ ] AI: analyse a chapter and review its suggestions; a continuity check (AI plus rule-based checks: dead characters acting, someone in two places at once, relationships before a meeting); ask the bible a question.
-5. [ ] Publish: Vercel Blob, the `/read/<id>` reader, chapter visibility, update and unpublish.
-6. [ ] Polish, tests (unit and Playwright), README, deploy.
+1. [x] Next.js app at the repo root: classics under `/classics/` (old URLs redirect), a new landing page, deploy.
+2. [x] Studio core: project list, create/import/export, the manuscript editor, characters, places, relationships, events/timeline, lore; open a classic as a demo.
+3. [x] Studio views: the map (world and image), the relationship graph and the timeline, each with a chapter slider, and a live reader preview.
+4. [x] AI: analyse a chapter and review its suggestions; a continuity check (AI plus rule-based checks: someone on the map after their death, the same day told in two places, a relationship ending before it begins, one person entered twice); ask the bible a question.
+5. [x] Publish: Vercel Blob, the `/read/<id>` reader, chapter visibility, update and unpublish.
+6. [x] Polish, tests (unit and Playwright), README, deploy.

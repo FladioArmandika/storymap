@@ -96,7 +96,12 @@ function CharacterDetail({ c }: { c: Character }) {
     <article className="detail">
       <div className="row" style={{ alignItems: "center" }}>
         <span className="dot" style={{ "--c": c.color, width: 16, height: 16 } as React.CSSProperties} />
-        <SaveText className="input bare detail-title grow" value={c.name} onSave={(v) => set((x) => { x.name = v.trim() || x.name; })} aria-label="Name" />
+        <SaveText className="input bare detail-title grow" value={c.name} onSave={(v) => set((x) => {
+          const name = v.trim() || x.name;
+          // the name in the bible is the one readers end up knowing: the last of the names they learn
+          if (x.names?.length) x.names[x.names.length - 1].name = name;
+          x.name = name;
+        })} aria-label="Name" />
         <button className="btn small ghost danger" onClick={remove}>Delete</button>
       </div>
       <p className="faint" style={{ margin: "2px 0 24px", fontSize: 14 }}>
@@ -114,9 +119,16 @@ function CharacterDetail({ c }: { c: Character }) {
           <SaveText value={c.short || ""} onSave={(v) => set((x) => { x.short = v.trim() || undefined; })} placeholder={c.name.split(" ").slice(-1)[0]} />
         </Field>
       </div>
-      <Field label="Also known as" hint="Comma-separated: nicknames, titles, what others call them">
-        <SaveText value={c.aliases.join(", ")} onSave={(v) => set((x) => { x.aliases = v.split(",").map((s) => s.trim()).filter(Boolean); })} />
+      <Field label="Also known as" hint="Comma-separated: nicknames, titles, what others call them. Readers see one from its first chapter.">
+        <SaveText value={c.aliases.join(", ")} onSave={(v) => set((x) => {
+          x.aliases = v.split(",").map((s) => s.trim()).filter(Boolean);
+          if (x.aliasFrom) for (const a of Object.keys(x.aliasFrom)) if (!x.aliases.includes(a)) delete x.aliasFrom[a];
+        })} />
       </Field>
+      <KnownAs c={c} project={project} onForget={(which) => set((x) => {
+        if (which === "names") delete x.names;
+        else if (x.aliasFrom) delete x.aliasFrom[which];
+      })} />
       <div className="field">
         <span>Colour on the map</span>
         <div className="swatches">
@@ -162,7 +174,10 @@ function CharacterDetail({ c }: { c: Character }) {
       </section>
 
       <section className="detail-block">
-        <h2 className="section-label">Their story</h2>
+        <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline" }}>
+          <h2 className="section-label">Their story</h2>
+          {facts.events.length > 0 && <Link className="ov-more" href={`/studio/${project.id}/timeline/?who=${c.id}`}>Follow them on the timeline →</Link>}
+        </div>
         {facts.events.length === 0 ? <p className="faint">No events yet.</p> : (
           <ul className="facts">
             {facts.events.map((e) => (
@@ -192,4 +207,32 @@ function factsAbout(p: Project, id: string) {
   const chapters = new Set([...events.map((e) => e.chapter), ...presence.map((x) => x.chapter), ...p.chapters.filter((c) => c.pov.includes(id)).map((c) => c.id)]);
   const idx = [...chapters].map(order).filter((i) => i >= 0);
   return { events, presence, rels, states, chapters, first: idx.length ? Math.min(...idx) : null, state: states.at(-1)?.state };
+}
+
+/** when readers learn each of a character's names: what publishing goes by */
+function KnownAs({ c, project, onForget }: { c: Character; project: Project; onForget: (which: string) => void }) {
+  const learned = Object.entries(c.aliasFrom || {}).filter(([a, ch]) => c.aliases.includes(a) && project.chapters.some((x) => x.id === ch));
+  const names = (c.names || []).filter((n) => project.chapters.some((x) => x.id === n.chapter));
+  if (!learned.length && names.length < 2) return null;
+  return (
+    <div className="known-as">
+      <span className="label">What readers know, and when</span>
+      {names.length > 1 && (
+        <p>
+          Called {names.map((n, i) => <span key={i}>{i > 0 && (i === names.length - 1 ? ", then " : ", ")}<b>{n.name}</b> from chapter {chapterLabel(project, n.chapter)}</span>)}.{" "}
+          <button className="linkish" onClick={() => onForget("names")}>Use “{c.name}” throughout</button>
+        </p>
+      )}
+      {learned.length > 0 && (
+        <ul className="chips">
+          {learned.map(([a, ch]) => (
+            <li key={a} className="chip" title="Readers aren’t told this name before this chapter">
+              {a} <span className="faint mono" style={{ fontSize: 11 }}>ch {chapterLabel(project, ch)}</span>
+              <button aria-label={`Show “${a}” from the first chapter`} onClick={() => onForget(a)}>×</button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
 }
