@@ -1,15 +1,38 @@
 {
   "name": "storymap",
   "private": true,
-  "description": "Browser test for the Storymap viewer. The viewer itself has no build step and no npm dependencies.",
+  "description": "Storymap: a story-bible studio for writers, and spoiler-free story maps for readers.",
   "type": "module",
   "scripts": {
+    "dev": "node scripts/copy-classics.mjs && next dev",
+    "build": "node scripts/copy-classics.mjs && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
     "test:e2e": "node tests/e2e/smoke.mjs"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "d3": "^7.9.2",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "nanoid": "^5.1.16",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "topojson-client": "^3.1.0"
   },
   "devDependencies": {
-    "playwright": "1.66.0"
+    "@types/d3": "^7.4.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "playwright": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
   }
 }

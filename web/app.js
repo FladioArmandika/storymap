@@ -18,6 +18,19 @@
     fail(err.forReader ? err.message : "Something went wrong drawing this story. Reload the page to try again.");
   });
 
+// the studio's preview frame: wait for the studio to send the story it is editing
+function previewStory() {
+  return new Promise((resolve) => {
+    window.addEventListener("message", function once(e) {
+      if (e.origin !== location.origin || e.data?.type !== "storymap:story") return;
+      window.removeEventListener("message", once);
+      if (e.data.chapter) history.replaceState(null, "", `#ch=${e.data.chapter}`);
+      resolve(e.data.story);
+    });
+    window.parent.postMessage({ type: "storymap:ready" }, location.origin);
+  });
+}
+
 async function main() {
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const NUMERALS = [[100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -37,16 +50,32 @@ async function main() {
   const page = document.body.dataset;
   const ROOT = page.root || "";
   const hashParams = () => new URLSearchParams(location.hash.slice(1));
-  const books = await load(`${ROOT}stories/index.json`, "its list of books");
+  // Three ways in: a classic's own page (web/<book>/<n>/), a single published story (data-story-src), or the
+  // studio's live preview (data-preview), which posts the story it is editing to this page.
+  const SINGLE = page.storySrc || page.preview;
+  const story0 = page.preview ? await previewStory()
+    : page.storySrc ? await load(page.storySrc, "this story") : null;
+  const books = story0 ? [{ slug: story0.slug, title: story0.title }] : await load(`${ROOT}stories/index.json`, "its list of books");
   if (!Array.isArray(books) || !books.length) throw readerError("There are no stories here yet.");
   const wanted = page.book || hashParams().get("book");
   const slug = books.some((b) => b.slug === wanted) ? wanted : books[0].slug;
-  const chapterUrl = (n) => `${ROOT}${slug}/${n}/`;
+  // a classic's chapters have pages of their own; a single story keeps its chapter in the address's #ch=
+  const chapterUrl = (n) => (SINGLE ? `#ch=${n}` : `${ROOT}${slug}/${n}/`);
 
+  const IMAGE = story0?.map?.mode === "image";
   const [story, world] = await Promise.all([
-    load(`${ROOT}stories/${encodeURIComponent(slug)}.json`, "this story"),
-    load(`${ROOT}vendor/world-atlas-2.0.2-countries-50m.json`, "its map"),
+    story0 || load(`${ROOT}stories/${encodeURIComponent(slug)}.json`, "this story"),
+    IMAGE ? null : load(`${ROOT}vendor/world-atlas-2.0.2-countries-50m.json`, "its map"),
   ]);
+  // An invented world's map is the writer's picture, its places pinned by x and y (0..1 across and down).
+  // They become stand-in coordinates on a flat projection: x across -150..150, y scaled to the picture's shape.
+  const MAP_IMG = IMAGE ? story.map.image : null;
+  const IMG_H = MAP_IMG ? 300 * (MAP_IMG.height / MAP_IMG.width) : 0;
+  if (IMAGE) {
+    for (const ch of story.chapters || []) {
+      for (const p of ch.places || []) { p.lon = -150 + 300 * (p.x ?? 0.5); p.lat = (0.5 - (p.y ?? 0.5)) * IMG_H; }
+    }
+  }
   const chapters = story.chapters || [];
   if (!chapters.length) throw readerError(`${story.title || "This story"} has no chapters yet.`);
   const LAST = chapters.length;
@@ -166,7 +195,7 @@ async function main() {
       if (p) drawn.push(p);
     }
   }
-  const lons = [...new Set(drawn.map((p) => ((p.lon % 360) + 540) % 360 - 180))].sort((a, b) => a - b);
+  const lons = IMAGE ? [] : [...new Set(drawn.map((p) => ((p.lon % 360) + 540) % 360 - 180))].sort((a, b) => a - b);
   let gap = -1, cut = 180;
   lons.forEach((l, i) => {
     const next = i + 1 < lons.length ? lons[i + 1] : lons[0] + 360;
@@ -176,18 +205,20 @@ async function main() {
   const rel = (lon) => ((lon - CENTER + 540) % 360) - 180; // longitude measured from the map's centre
   const [latMin, latMax] = drawn.length ? d3.extent(drawn, (p) => p.lat) : [35, 60];
   const [relMin, relMax] = drawn.length ? d3.extent(drawn, (p) => rel(p.lon)) : [-20, 20];
-  const WORLD = relMax - relMin > 120 || latMax - latMin > 70;
-  const projection = WORLD ? d3.geoNaturalEarth1()
+  const WORLD = !IMAGE && (relMax - relMin > 120 || latMax - latMin > 70);
+  const projection = IMAGE ? d3.geoIdentity().reflectY(true)
+    : WORLD ? d3.geoNaturalEarth1()
     : latMin < 0 && latMax > 0 ? d3.geoMercator()
     : d3.geoConicConformal().parallels([latMin + (latMax - latMin) / 6, latMax - (latMax - latMin) / 6]);
-  projection.rotate([-CENTER, 0]);
+  if (!IMAGE) projection.rotate([-CENTER, 0]);
   const padLon = Math.max(3, (relMax - relMin) * 0.08), padLat = Math.max(2, (latMax - latMin) * 0.12);
-  const FIT = WORLD ? { type: "Sphere" } : {
+  const FIT = IMAGE ? { type: "MultiPoint", coordinates: [[-150, IMG_H / 2], [150, -IMG_H / 2]] }
+    : WORLD ? { type: "Sphere" } : {
     type: "MultiPoint", coordinates: [[relMin - padLon, latMax + padLat], [relMax + padLon, latMax + padLat],
       [relMin - padLon, latMin - padLat], [relMax + padLon, latMin - padLat]].map(([x, y]) => [x + CENTER, y]),
   };
   const geoPath = d3.geoPath(projection);
-  const land = topojson.feature(world, world.objects.countries);
+  const land = IMAGE ? { features: [] } : topojson.feature(world, world.objects.countries);
   let mapW = 0, mapH = 0, zt = d3.zoomIdentity;
 
   const zoom = d3.zoom().scaleExtent([0.6, 1000]).on("zoom", (e) => {
@@ -202,6 +233,13 @@ async function main() {
     const r = mapSvg.node().getBoundingClientRect();
     mapW = r.width; mapH = r.height;
     projection.fitExtent([[30, 30], [mapW - 30, mapH - 30]], FIT);
+    if (IMAGE) {
+      const [x0, y0] = projection([-150, IMG_H / 2]), [x1, y1] = projection([150, -IMG_H / 2]);
+      landG.selectAll("image.world-image").data([MAP_IMG]).join("image").attr("class", "world-image")
+        .attr("href", (d) => d.src).attr("x", x0).attr("y", y0).attr("width", x1 - x0).attr("height", y1 - y0)
+        .attr("preserveAspectRatio", "none");
+      return;
+    }
     landG.selectAll("path.sphere").data(WORLD ? [{ type: "Sphere" }] : []).join("path")
       .attr("class", "sphere").attr("d", geoPath);
     landG.selectAll("path.graticule").data([d3.geoGraticule().step(WORLD ? [15, 15] : [5, 5])()]).join("path")
@@ -222,12 +260,12 @@ async function main() {
     let [x0, x1] = d3.extent(pts, (p) => rel(p.lon));
     let [y0, y1] = d3.extent(pts, (p) => p.lat);
     // keep some geography around the action: wide for a lone place, tighter for a city cluster
-    const minSpan = x1 - x0 < 0.05 && y1 - y0 < 0.05 ? 3.2 : 1.1;
+    const minSpan = IMAGE ? (x1 - x0 < 1 && y1 - y0 < 1 ? 150 : 60) : x1 - x0 < 0.05 && y1 - y0 < 0.05 ? 3.2 : 1.1;
     if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
     if (y1 - y0 < minSpan / 2) { const c = (y0 + y1) / 2; y0 = c - minSpan / 4; y1 = c + minSpan / 4; }
     const a = projection([x0 + CENTER, y1]), b = projection([x1 + CENTER, y0]);
     const dx = Math.abs(b[0] - a[0]), dy = Math.abs(b[1] - a[1]);
-    const k = Math.max(0.9, Math.min(600, 0.7 * Math.min(mapW / dx, mapH / dy)));
+    const k = Math.max(0.9, Math.min(IMAGE ? 6 : 600, 0.7 * Math.min(mapW / dx, mapH / dy)));
     const cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
     return d3.zoomIdentity.translate(mapW / 2 - k * cx, mapH / 2 - k * cy).scale(k);
   }

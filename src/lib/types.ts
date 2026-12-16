@@ -1,0 +1,220 @@
+// A Storymap project: the story bible of one book, as the studio keeps it in the browser.
+// Ids are short random strings, except in projects imported from the classics, which keep the classics' ids.
+
+export type Id = string;
+
+export type MapMode = "world" | "image";
+
+export interface MapImage {
+  /** data: URL of the writer's own map picture, for an invented world */
+  src: string;
+  width: number;
+  height: number;
+}
+
+export interface Chapter {
+  id: Id;
+  /** how the book numbers it, when not 1..N ("Prologue", "II.3") */
+  label?: string;
+  title: string;
+  text: string;
+  /** one sentence: what happens */
+  summary: string;
+  /** whose point of view the chapter is told from */
+  pov: Id[];
+  /** story time the chapter covers, as the writer writes dates ("1893-05-03", "Year 3, spring") */
+  dateStart?: string;
+  dateEnd?: string;
+  /** readers see it once the story is published */
+  published: boolean;
+}
+
+export type Role = "protagonist" | "antagonist" | "main" | "supporting" | "minor";
+
+export interface Character {
+  id: Id;
+  name: string;
+  aliases: string[];
+  role: Role;
+  /** colour on the map and graph; principal characters get one */
+  color?: string;
+  /** short label for the map and graph ("Holmes") */
+  short?: string;
+  /** what readers may know: shown in the published map */
+  description: string;
+  /** private: never published */
+  notes: string;
+  tags: string[];
+}
+
+export type PlaceKind = "region" | "city" | "town" | "building" | "landmark" | "vessel" | "other";
+
+export interface Place {
+  id: Id;
+  name: string;
+  kind: PlaceKind;
+  description: string;
+  notes: string;
+  /** on the world map */
+  lat?: number;
+  lon?: number;
+  /** on the writer's map image, 0..1 from the left and top */
+  x?: number;
+  y?: number;
+}
+
+export type RelType = "love" | "family" | "friend" | "ally" | "enemy" | "rival" | "servant" | "colleague";
+
+export interface Relationship {
+  id: Id;
+  a: Id;
+  b: Id;
+  type: RelType;
+  note: string;
+  /** chapter where readers learn of it */
+  since: Id;
+  /** chapter where it ends, if it does */
+  until?: Id;
+}
+
+export interface StoryEvent {
+  id: Id;
+  chapter: Id;
+  order: number;
+  text: string;
+  date?: string;
+  place?: Id;
+  characters: Id[];
+  /** 1 minor, 2 notable, 3 turning point */
+  weight: 1 | 2 | 3;
+  /** a line from the manuscript it comes from */
+  quote?: string;
+}
+
+/** where a character is during a chapter; in order, these draw their trail on the map */
+export interface Presence {
+  id: Id;
+  character: Id;
+  chapter: Id;
+  place: Id;
+  order: number;
+  date?: string;
+}
+
+export interface StateChange {
+  id: Id;
+  character: Id;
+  chapter: Id;
+  /** a word from the project's states vocabulary: alive, injured, captive, missing, dead... */
+  state: string;
+  note: string;
+}
+
+/** "the stranger was Holmes all along": from this chapter, `from` is shown as `to` */
+export interface Reveal {
+  id: Id;
+  chapter: Id;
+  from: Id;
+  to: Id;
+  text: string;
+}
+
+export interface LoreEntry {
+  id: Id;
+  title: string;
+  category: string;
+  body: string;
+  tags: string[];
+}
+
+/** how each state is drawn: normal, marked (outlined), or gone (greyed, with a dagger) */
+export type StateStyle = "normal" | "marked" | "gone";
+
+export interface Project {
+  id: Id;
+  title: string;
+  author: string;
+  logline: string;
+  genre: string;
+  createdAt: number;
+  updatedAt: number;
+  mapMode: MapMode;
+  mapImage?: MapImage;
+  states: Record<string, StateStyle>;
+  chapters: Chapter[];
+  characters: Character[];
+  places: Place[];
+  relationships: Relationship[];
+  events: StoryEvent[];
+  presence: Presence[];
+  stateChanges: StateChange[];
+  reveals: Reveal[];
+  lore: LoreEntry[];
+  /** set once published: where, and the secret that lets this browser update it */
+  publication?: { id: string; token: string; url: string; publishedAt: number };
+  /** which classic this demo was made from */
+  demoOf?: string;
+  /** continuity issues the writer has said are fine */
+  dismissed?: string[];
+  /** AI suggestions waiting for the writer's review */
+  suggestions?: Suggestion[];
+}
+
+/** something Claude proposes adding to or changing in the bible; nothing changes until the writer accepts it */
+export interface Suggestion {
+  id: Id;
+  chapter: Id;
+  kind: "character" | "place" | "relationship" | "event" | "presence" | "state" | "reveal" | "summary";
+  /** what would be added: the shape of the matching Project list item, without its id where one is made on accept */
+  data: Record<string, unknown>;
+  /** why Claude suggests it, or the passage it rests on */
+  reason?: string;
+  createdAt: number;
+}
+
+export const DEFAULT_STATES: Record<string, StateStyle> = {
+  alive: "normal",
+  injured: "marked",
+  captive: "marked",
+  missing: "marked",
+  dead: "gone",
+};
+
+export const REL_TYPES: RelType[] = ["love", "family", "friend", "ally", "enemy", "rival", "servant", "colleague"];
+export const ROLES: Role[] = ["protagonist", "antagonist", "main", "supporting", "minor"];
+export const PLACE_KINDS: PlaceKind[] = ["region", "city", "town", "building", "landmark", "vessel", "other"];
+
+/** the palette principal characters are given, in order */
+export const PALETTE = ["#d4a55a", "#c8323c", "#8fa8d8", "#7fb8a4", "#e7a1b0", "#b48ad6", "#a9c46c", "#e08a4c", "#6cc4c4", "#d6c06c"];
+
+// ---------- the viewer's format (web/stories/<book>.json), what the classics and published stories use ----------
+
+export interface ViewerStory {
+  slug: string;
+  title: string;
+  author?: string;
+  year?: number | string;
+  blurb?: string;
+  checked?: boolean;
+  cast: { id: string; color: string; short?: string }[];
+  states: Record<string, StateStyle>;
+  map?: { mode: MapMode; image?: MapImage };
+  chapters: ViewerChapter[];
+  reveals: { chapter: number; from: string; into: string; text: string }[];
+}
+
+export interface ViewerChapter {
+  chapter: number;
+  label?: string;
+  title?: string | null;
+  narrators: string[];
+  dateStart?: string | null;
+  dateEnd?: string | null;
+  summary?: string;
+  characters: { id: string; name: string; aliases?: string[]; blurb?: string; onPage?: boolean }[];
+  places: { id: string; name: string; lat?: number; lon?: number; x?: number; y?: number; kind?: string }[];
+  movements: { character: string; place: string; date?: string | null; order: number }[];
+  relationships: { a: string; b: string; type: string; note?: string; status?: string }[];
+  events: { date?: string | null; place?: string | null; characters: string[]; text: string; weight?: number; quote?: string }[];
+  states: { character: string; state: string; note?: string }[];
+}

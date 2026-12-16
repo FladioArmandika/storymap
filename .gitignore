@@ -6,3 +6,10 @@ __pycache__/
 # scratch extraction used by scripts/compare.py (see README)
 books/dracula-auto/
 node_modules/
+
+# Next.js
+.next/
+next-env.d.ts
+*.tsbuildinfo
+public/classics/
+.vercel/
