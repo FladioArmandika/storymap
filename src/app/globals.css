@@ -61,6 +61,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; ma
   color: var(--ink); font-size: 15px; transition: border-color .15s;
 }
 .input, .select { height: 40px; }
+/* an example, not a value: hints read as hints */
+.input::placeholder, .textarea::placeholder { color: var(--ink-3); font-style: italic; opacity: 1; }
 .select { padding-top: 0; padding-bottom: 0; }
 .input:hover, .textarea:hover, .select:hover { border-color: var(--line-2); }
 .input:focus, .textarea:focus, .select:focus { outline: none; border-color: var(--gold); }

@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { fromViewerStory, publishedChapters, toViewerStory } from "../../src/lib/convert";
+import { addDemoExtras, fromViewerStory, publishedChapters, toViewerStory } from "../../src/lib/convert";
+import { DEMO_EXTRAS } from "../../src/lib/demo-extras";
 import type { ViewerStory } from "../../src/lib/types";
 
 const dir = new URL("../../web/stories/", import.meta.url);
@@ -91,5 +92,33 @@ describe("publishing", () => {
       if (k.name.length > 6 && !story.chapters.slice(0, 3).some((c) => JSON.stringify(c).includes(k.name))) expect(sent, k.name).not.toContain(k.name);
     }
     for (const c of out.cast) expect(early, c.id).toContain(c.id);
+  });
+});
+
+describe("demo extras", () => {
+  it("give a demo lore and plot threads that point at its own chapters and cast", () => {
+    const story = classics.find((s) => s.slug === "hound-of-the-baskervilles")!;
+    const p = fromViewerStory(story);
+    const chapters = new Set(p.chapters.map((c) => c.id));
+    const cast = new Set(p.characters.map((c) => c.id));
+    expect(p.lore.length).toBeGreaterThan(3);
+    expect(p.threads!.length).toBe(DEMO_EXTRAS[story.slug].threads.length);
+    for (const t of p.threads!) {
+      expect(chapters.has(t.opened), t.id).toBe(true);
+      expect(t.resolved && chapters.has(t.resolved), t.id).toBe(true);
+      expect(t.characters, t.id).toEqual(DEMO_EXTRAS[story.slug].threads.find((x) => x.id === t.id)!.characters);
+      for (const b of t.beats) expect(chapters.has(b.chapter), b.id).toBe(true);
+      for (const c of t.characters) expect(cast.has(c), c).toBe(true);
+    }
+  });
+
+  it("only fill sections a demo has left empty", () => {
+    const p = fromViewerStory(classics.find((s) => s.slug === "hound-of-the-baskervilles")!);
+    p.lore = [{ id: "mine", title: "Mine", category: "Other", body: "", tags: [] }];
+    p.threads = [];
+    expect(addDemoExtras(p)).toBe(true);
+    expect(p.lore.map((l) => l.id)).toEqual(["mine"]);
+    expect(p.threads.length).toBeGreaterThan(0);
+    expect(addDemoExtras(p)).toBe(false);
   });
 });

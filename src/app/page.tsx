@@ -50,7 +50,7 @@ export default function Home() {
           <figure className="hero-shot">
             <picture>
               <img src="/landing/studio-1440.jpg" srcSet="/landing/studio-1440.jpg 1440w, /landing/studio-2880.jpg 2880w" sizes="(max-width: 1240px) 100vw, 1180px" width={1440} height={900}
-                alt="The studio open on The Hound of the Baskervilles: chapter text in the middle, and beside it Claude’s suggestions for the bible, ready to accept." />
+                alt="The studio open on chapter 7 of The Hound of the Baskervilles: the chapter list, the chapter’s text, and beside it what the bible records as happening in it." />
             </picture>
           </figure>
         </section>

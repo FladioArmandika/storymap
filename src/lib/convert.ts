@@ -3,6 +3,7 @@
 // The viewer is spoiler-safe by construction: chapter n of a ViewerStory holds only what that chapter adds.
 // So toViewerStory puts each character, place, relationship and event in the chapter that introduces it,
 // and nothing the bible knows but the story hasn't told yet reaches a reader.
+import { DEMO_EXTRAS } from "./demo-extras";
 import { newId } from "./ids";
 import {
   DEFAULT_STATES, PALETTE, PLACE_KINDS,
@@ -203,5 +204,28 @@ export function fromViewerStory(story: ViewerStory, texts: string[] = []): Proje
   p.places = [...places.values()];
   p.relationships = [...rels.values()];
   p.reveals = story.reveals.map((r) => ({ id: newId(), chapter: chId(r.chapter), from: r.from, to: r.into, text: r.text }));
+  addDemoExtras(p);
   return p;
+}
+
+/** a demo's hand-written lore and plot threads; only ever fills sections the demo has left empty */
+export function addDemoExtras(p: Project): boolean {
+  const extra = p.demoOf ? DEMO_EXTRAS[p.demoOf] : undefined;
+  if (!extra) return false;
+  const chapters = new Set(p.chapters.map((c) => c.id));
+  const cast = new Set(p.characters.map((c) => c.id));
+  let changed = false;
+  if (!p.lore.length && extra.lore.length) { p.lore = structuredClone(extra.lore); changed = true; }
+  if (!p.threads?.length && extra.threads.length) {
+    p.threads = structuredClone(extra.threads)
+      .filter((t) => chapters.has(t.opened))
+      .map((t) => ({
+        ...t,
+        characters: t.characters.filter((c) => cast.has(c)),
+        beats: t.beats.filter((b) => chapters.has(b.chapter)),
+        ...(t.resolved && !chapters.has(t.resolved) ? { resolved: undefined, resolution: undefined } : {}),
+      }));
+    changed = true;
+  }
+  return changed;
 }

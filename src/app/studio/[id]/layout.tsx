@@ -15,7 +15,7 @@ const NAV: { href: string; label: string; count?: (p: ReturnType<typeof useStudi
   { href: "places", label: "Places", count: (p) => p.places.length },
   { href: "relationships", label: "Relationships", count: (p) => p.relationships.length },
   { href: "timeline", label: "Timeline", count: (p) => p.events.length },
-  { href: "threads", label: "Plot threads", count: (p) => (p.threads || []).filter((t) => !t.resolved && !t.leaveOpen).length },
+  { href: "threads", label: "Plot threads", count: (p) => (p.threads || []).length },
   { href: "lore", label: "Lore", count: (p) => p.lore.length },
   { href: "map", label: "Story map" },
   { href: "continuity", label: "Continuity", count: (p) => issuesOf(p, p.dismissed).filter((i) => i.level !== "info").length || "" },

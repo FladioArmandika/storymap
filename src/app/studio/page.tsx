@@ -3,7 +3,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Mark } from "@/components/Mark";
-import { blankProject, createProject, deleteProject, duplicateProject, importClassic, importProjectFile, useProjects } from "@/lib/db";
+import { addDemoExtras } from "@/lib/convert";
+import { blankProject, createProject, deleteProject, duplicateProject, importClassic, importProjectFile, updateProject, useProjects } from "@/lib/db";
 import "./studio.css";
 
 interface Classic { slug: string; title: string; author?: string; year?: number; chapters?: number }
@@ -35,7 +36,12 @@ export default function Dashboard() {
     tried.current = true;
     if (!classics.some((c) => c.slug === slug)) return;
     const have = projects.find((p) => p.demoOf === slug);
-    run(slug, async () => have?.id ?? importClassic(slug));
+    run(slug, async () => {
+      if (!have) return importClassic(slug);
+      // demos made before they had lore and threads get them now
+      if (addDemoExtras(structuredClone(have))) await updateProject(have.id, (p) => { addDemoExtras(p); });
+      return have.id;
+    });
   }, [projects, classics]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
