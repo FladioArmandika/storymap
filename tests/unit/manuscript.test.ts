@@ -95,7 +95,7 @@ describe("splitManuscript", () => {
   });
 
   it("splits a real classic chapter file", () => {
-    const raw = ["01", "02", "03"].map((n) => readFileSync(new URL(`../../public/classics/texts/hound-of-the-baskervilles/${n}.txt`, import.meta.url), "utf8")).join("\n\n");
+    const raw = ["01", "02", "03"].map((n) => readFileSync(new URL(`../../books/hound-of-the-baskervilles/chapters/${n}.txt`, import.meta.url), "utf8")).join("\n\n");
     const r = splitManuscript(raw);
     expect(r.chapters.map((c) => c.title)).toEqual(["Mr. Sherlock Holmes", "The Curse of the Baskervilles", "The Problem"]);
     expect(r.chapters.every((c) => c.words > 2000)).toBe(true);

@@ -47,7 +47,12 @@ const config: NextConfig = {
   },
   async redirects() {
     return [
-      ...classics.map((b) => ({ source: `/${b.slug}/:rest*`, destination: `/classics/${b.slug}/:rest*`, permanent: true })),
+      // Each rule ends in a slash so the redirect lands on the final address in one hop.
+      ...classics.flatMap((b) => [
+        { source: `/${b.slug}/`, destination: `/classics/${b.slug}/`, permanent: true },
+        { source: `/${b.slug}/:rest+/`, destination: `/classics/${b.slug}/:rest+/`, permanent: true },
+        { source: `/${b.slug}/:file(.+\\.[a-z0-9]+)`, destination: `/classics/${b.slug}/:file`, permanent: true },
+      ]),
       { source: "/about/", destination: "/classics/about/", permanent: false },
     ];
   },
