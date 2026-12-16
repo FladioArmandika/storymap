@@ -7,7 +7,7 @@
 .ai-pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); animation: ai-pulse 1.2s ease-in-out infinite; }
 @keyframes ai-pulse { 0%, 100% { opacity: .3; transform: scale(.8); } 50% { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .ai-pulse { animation: none; } }
-.ai-error { margin: 12px 0 0; padding: 10px 12px; border-left: 2px solid var(--blood); background: rgba(200,50,60,.07); font-size: 13px; color: var(--ink-2); border-radius: 0 6px 6px 0; }
+.ai-error { margin: 12px 0 0; padding: 10px 12px; border: 1px solid rgba(200,50,60,.32); background: rgba(200,50,60,.07); font-size: 13px; color: var(--ink-2); border-radius: var(--radius); }
 .ai-error a { color: var(--ink); }
 .ai-review { margin-top: 14px; }
 .ai-group + .ai-group { margin-top: 12px; }

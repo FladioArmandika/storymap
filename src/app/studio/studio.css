@@ -85,7 +85,7 @@
 .issue.warning .lvl { background: var(--gold); }
 .issue .kind { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 
-.notice { padding: 12px 16px; border-left: 2px solid var(--gold); background: rgba(212,165,90,.06); color: var(--ink-2); font-size: 14px; border-radius: 0 6px 6px 0; }
+.notice { padding: 12px 16px; border: 1px solid rgba(212,165,90,.28); background: rgba(212,165,90,.06); color: var(--ink-2); font-size: 14px; border-radius: var(--radius); }
 
 .modal-back { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 24px; background: rgba(5,4,3,.72); }
 .modal { width: min(560px, 100%); max-height: calc(100vh - 48px); overflow-y: auto; padding: 26px 28px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg-2); box-shadow: 0 30px 80px -20px rgba(0,0,0,.9); }
@@ -131,7 +131,7 @@
 .classic .faint { font-size: 13px; }
 .classic-go { margin-top: 6px; font-family: var(--mono); font-size: 11px; color: var(--gold); }
 
-.form-error { margin: 12px 0 0; padding: 10px 12px; border-left: 2px solid var(--blood); background: rgba(200,50,60,.07); font-size: 13px; color: var(--ink-2); border-radius: 0 6px 6px 0; }
+.form-error { margin: 12px 0 0; padding: 10px 12px; border: 1px solid rgba(200,50,60,.32); background: rgba(200,50,60,.07); font-size: 13px; color: var(--ink-2); border-radius: var(--radius); }
 .form-error a { color: var(--ink); }
 
 /* ---------- settings ---------- */
