@@ -179,6 +179,7 @@ def feedback_href(site: dict, story: dict, ch: dict, page_url: str) -> str:
 def footer(root: str, site: dict) -> str:
     return (f'<footer class="site-foot"><p>Storymap · maps of the story so far, without spoilers.</p>'
             f'<p><a href="{root}">Books</a> · <a href="{root}about/">About</a> · '
+            f'<a href="{root}../">Map your own book</a> · '
             f'Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></p></footer>')
 
 

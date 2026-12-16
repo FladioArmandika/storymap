@@ -1,29 +1,33 @@
 # Storymap
 
-**Spoiler-free maps of classic novels, chapter by chapter.** Tell it the last chapter you finished and it shows where everyone is, who knows whom and what has happened so far, and nothing after that.
+**A story bible for novelists.** Storymap keeps the bible of your book: every character, place, relationship and event, chapter by chapter. Claude reads your chapters and fills it in, then checks the book against itself. When the book is ready, publish a map your readers follow without spoilers.
 
-**[storymap-iota.vercel.app](https://storymap-iota.vercel.app/)** · 11 novels · 301 chapters
+**[storymap-iota.vercel.app](https://storymap-iota.vercel.app/)** · [open a finished bible](https://storymap-iota.vercel.app/studio/?try=hound-of-the-baskervilles) · [the classics, mapped](https://storymap-iota.vercel.app/classics/)
 
-[![Storymap at chapter I of The Call of the Wild: a map of Buck's journey north, a graph of who he has met, and the chapter's events](web/preview/viewer-1440.jpg)](https://storymap-iota.vercel.app/call-of-the-wild/1/)
+[![The studio open on The Hound of the Baskervilles: the chapter list, the chapter's text, and what the bible records as happening in it](public/landing/studio-1440.jpg)](https://storymap-iota.vercel.app/studio/?try=hound-of-the-baskervilles)
+
+## What it does
+
+- **The bible:** a manuscript editor that splits a pasted draft into chapters, plus characters, places on a real map or your own picture of an invented one, a relationship graph you can scrub through by chapter, a timeline in story time (flashbacks and gaps show), and lore that links to the rest with `[[Name]]`.
+- **Claude reads along.** Ask it to read a chapter and it proposes who appears, where they go, what happens and who learns what. Nothing goes in until you tick it, and the bible is saved first so you can undo it. Quotes are kept only if they really are in the chapter.
+- **Continuity, two ways.** Rules catch the bible contradicting itself: someone on the map after their death, a relationship that ends before it begins, one person entered twice, the same day told chapters apart in two places. Claude, reading a chapter against everything before it, catches what only a reader would.
+- **Ask the bible.** Questions about your own book, answered from the bible and the chapters that match, with links to the chapters it names.
+- **Publish without spoilers.** Readers get the same viewer as the classics: the map, who knows whom, and what happened, up to the chapter they've reached. Everything in the published story is placed in the chapter that introduces it. That covers characters, places, the cast's colours, and even the aliases and names a character goes by, so a disguise revealed in chapter 14 stays hidden before then. Private notes, lore and the manuscript are never sent.
+- **Yours.** Projects live in the browser (IndexedDB), with version history and file backups. Nothing leaves the device until you ask Claude or publish.
 
 ## Why it's interesting
 
-- **Spoiler safety is designed in.** Claude reads each book one chapter at a time and only ever sees what came before, so the data for chapter 12 holds what a first-time reader knows after chapter 12. Identity twists ("the stranger was the Count") fold in only from the chapter that reveals them. A short name appears only once the book has used it, and a twist villain is never coloured as the villain.
-- **It's checked, not trusted.** A browser test turns through every chapter of every book and fails if anything from a later chapter is on screen. That includes a character label the book hasn't used yet. A comparison tool measures the automatic extraction against *Dracula*, which was checked by hand.
-- **Every claim has a source.** Each event on the page opens the passage of the novel it comes from.
-- **Small and fast.** The site is plain static HTML, CSS and one D3 script. There's no framework, no bundler and no requests to other sites, and the recap pages read without JavaScript. The map projection adapts to each book: a regional conic for Dartmoor, the whole globe for *Around the World in Eighty Days*.
+- **Spoiler safety is tested.** A unit test publishes the first chapters of each of the 11 classics and fails if anyone met later is named anywhere in the output, cast list included. The browser tests turn through every chapter of every classic and fail if anything from a later chapter is on screen, then publish a demo and read it as a reader would. Writing these tests found two real leaks in the studio before release: aliases learned late in the book, and colours for characters not yet met.
+- **Claude's output is suggestions, never edits.** Structured output (Zod schemas) becomes a reviewable list, and accepting one resolves dependencies: a new character, the place they go and the event they're in, all at once. A refused request falls back to another model on the server side.
+- **The classics are the proof.** The project began as spoiler-free maps of 11 classic novels (301 chapters), extracted by Claude one chapter at a time so it only ever saw what came before. Each one opens in the studio as a complete example bible.
 
 ## How it's built
 
-```
-Project Gutenberg text ─► fetch.py ─► chapters ─► extract.py (Claude, one chapter at a time)
-     ─► per-chapter JSON (people, places, movements, relationships, events, reveals)
-     ─► build.py (merge, validate, pick the cast) ─► sitegen.py ─► web/ (static site)
-```
-
-Python (standard library only) for the pipeline, D3 and TopoJSON for the viewer, Playwright for the browser tests, GitHub Actions for CI and Vercel for hosting. Extracting a whole novel costs a few dollars of Claude usage.
-
-Found a mistake in a book? Every chapter has a "Spotted a mistake?" link that opens an issue here.
+- **Studio:** Next.js 16 (App Router), React 19 and TypeScript. Dexie for IndexedDB, D3 for the maps, the graph and the timeline. `src/app/studio/`, `src/lib/`.
+- **AI:** one route, `/api/ai`, calling Claude Opus 5.5 through the Anthropic SDK: structured output for chapter reading and continuity, streaming with prompt caching for questions. It uses the writer's own key when they give one (it stays in their browser), otherwise the site's key within an hourly allowance.
+- **Publishing:** the reader-safe story goes to a private Vercel Blob, served only through `/read/<id>/` by the classics' viewer. A secret token kept in the writer's browser is the only way to update or unpublish.
+- **Classics:** a Python pipeline (standard library only): Project Gutenberg, then `fetch.py`, `extract.py` (Claude), `build.py` and `sitegen.py`, writing a static site served at `/classics/`.
+- **Tests:** Vitest (142 unit tests), Playwright for both the studio and the classics, Python unittest for the pipeline. All run in GitHub Actions on every push.
 
 **Licences:** code MIT (`LICENSE`), story data CC BY 4.0, novels public domain; see `DATA-LICENSE.md`.
 
@@ -31,11 +35,30 @@ Found a mistake in a book? Every chapter has a "Spotted a mistake?" link that op
 
 The rest of this file is for working on Storymap.
 
-## The site
+## The studio
+
+```sh
+npm ci
+npm run dev        # copies web/ to public/classics/, then next dev on http://localhost:3000
+npm run typecheck && npm test
+npm run build && npm run test:studio   # the built app in headless Chromium
+```
+
+Environment (`.env.local` locally, project settings on Vercel):
+
+- `ANTHROPIC_API_KEY`: the site's own key for Claude. Without it, writers add their own in Settings.
+- `AI_REQUESTS_PER_HOUR`: the allowance per visitor on the site's key (default 20).
+- `BLOB_READ_WRITE_TOKEN`: the Vercel Blob store for published stories. Without it, outside production, stories are kept in `.data/published/`.
+- `STORYMAP_DEV_CLAUDE_CODE=1`: in development only, call Claude through a local `claude -p` (your Claude Code login) instead of the API.
+- `NEXT_PUBLIC_SITE_URL`: the public address, for canonical links (default the Vercel one).
+
+`node scripts/studio-shots.mjs http://localhost:3000` retakes the front page's picture of the studio.
+
+## The classics
 
 `scripts/build.py` writes the whole site into `web/`, as static HTML from `templates/`:
 
-- `/`: the library. `/about/`: how it works, how the data is made, its limits, credits.
+- `/` (served at `/classics/`): the library. `/about/`: how it works, how the data is made, its limits, credits.
 - `/<book>/`: the book, whether its data has been checked, and "where are you in the book?" as a grid of chapter numbers. Only numbers: chapter titles can give the plot away.
 - `/<book>/<n>/`: the map and graph at chapter n, and under them a recap written into the page at build time: every chapter so far in a sentence and who's who as of chapter n. The recap reads without JavaScript (search engines, screen readers) and holds nothing from later chapters.
 - The viewer remembers the last chapter read in each book (in the browser, nowhere else), and the library and book pages offer to continue there.
@@ -56,7 +79,7 @@ The rest of this file is for working on Storymap.
 
 - Python 3.10 or newer. Building, checking and serving need nothing outside the standard library.
 - `pip install -r requirements.txt` only to run `extract.py` against the API.
-- Node 18 or newer only for the browser test.
+- Node 20.9 or newer for the studio (Next.js 16) and the browser tests.
 
 ## Run it
 
@@ -81,11 +104,11 @@ npm run test:e2e                           # every chapter of every book in head
 
 ## Deploy
 
-`web/` is the whole site: static files, no server code and no build step beyond `build.py`. Fill in `site.json`, run `python3 scripts/build.py` and `--check` (or let CI), and upload `web/` to any static host. Pages link to each other relatively, so the site works from a subfolder too; only `404.html` uses the address in `site.json`. Most hosts serve `404.html` for missing pages on their own.
+Vercel builds the Next.js app on every push to `main` (`vercel.json`, `next.config.ts`). `npm run build` first copies `web/` into `public/classics/`, so run `python3 scripts/build.py` and commit `web/` when the classics change. The old addresses (`/dracula/12/`) redirect to `/classics/dracula/12/`.
 
-- Everything the page loads is in `web/vendor`: D3, TopoJSON, the world map and the fonts. `web/vendor/NOTICE.md` lists their versions, sources and licenses. The page asks no other site for anything, and the Content-Security-Policy in every page holds it to that.
-- If the host lets you set headers, send the same policy as a `Content-Security-Policy` header, which also covers what a `<meta>` tag can't (`frame-ancestors 'none'`).
-- `web/vendor/` files carry their version in the name, so they can be cached for a long time. Everything else keeps its name between releases, so give it a short cache or revalidation.
+- The classics keep their strict Content-Security-Policy (no inline scripts, no other sites, no framing); `next.config.ts` sends it as a header for `/classics/`, and the viewer pages for published stories send the same. The studio's own policy allows Next's inline scripts and framing its preview by itself only.
+- `web/vendor/` files carry their version in the name and are cached for a year.
+- `web/` still works on its own on any static host: pages link to each other relatively.
 
 ## Add a book
 
