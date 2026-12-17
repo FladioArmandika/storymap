@@ -337,6 +337,7 @@ try {
     assert.deepEqual(await list.locator(".ms-ch-n").allInnerTexts(), ["1.1", "1.2", "2.1", "2.2", "2.3"]);
     // book 2's empty first chapter moved up becomes the last of book 1
     await list.locator(".ms-ch").nth(2).click();
+    await list.locator(".ms-ch").nth(2).and(tab.locator("[aria-current='true']")).waitFor();
     await tab.getByRole("button", { name: "Move chapter up" }).click();
     await tab.waitForFunction(() => [...document.querySelectorAll(".ms-ch-n")].map((x) => x.textContent).join() === "1.1,1.2,1.3,2.1,2.2");
     assert.match(await tab.locator(".ms-kicker").innerText(), /Chapter 1\.3 · Untitled story · 3 of 5/i);
