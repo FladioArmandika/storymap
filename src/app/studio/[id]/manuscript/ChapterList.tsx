@@ -1,9 +1,9 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { Fragment, useEffect, useRef } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { confirmDelete } from "@/components/studio/fields";
 import { snapshot } from "@/lib/db";
-import { newId } from "@/lib/ids";
+import { bookNumber, bookOf, bookStarts, insertChapter, isSeries, stepChapter } from "@/lib/books";
 import { countWords } from "@/lib/manuscript";
 import type { Chapter, Project } from "@/lib/types";
 import { chapterHeading, fmt } from "./shared";
@@ -24,21 +24,19 @@ export function ChapterList({ selected, go }: { selected: Chapter; go: (id: stri
   }, [selected.id]);
 
   const add = async () => {
-    const id = newId();
-    await update((p) => {
-      const at = p.chapters.findIndex((c) => c.id === selected.id);
-      p.chapters.splice(at + 1, 0, { id, title: "", text: "", summary: "", pov: [], published: false });
-    });
+    let id = "";
+    await update((p) => { id = insertChapter(p, selected.id).id; });
     go(id);
     setTimeout(() => document.querySelector<HTMLInputElement>(".ms-title")?.focus(), 120);
   };
 
-  const move = (dir: -1 | 1) => update((p) => {
-    const a = p.chapters.findIndex((c) => c.id === selected.id);
-    const b = a + dir;
-    if (a < 0 || b < 0 || b >= p.chapters.length) return;
-    [p.chapters[a], p.chapters[b]] = [p.chapters[b], p.chapters[a]];
-  });
+  // in a series, the first chapter of a book moves up into the book before it, and a last one down into the next
+  const move = (dir: -1 | 1) => update((p) => stepChapter(p, selected.id, dir));
+  const series = isSeries(project);
+  const starts = bookStarts(project);
+  const book = bookOf(project, selected);
+  const atTop = i <= 0 && (!series || book?.id === project.books![0].id);
+  const atBottom = i >= last && (!series || book?.id === project.books!.at(-1)!.id);
 
   const togglePublished = () => update((p) => {
     const c = p.chapters.find((x) => x.id === selected.id);
@@ -62,13 +60,16 @@ export function ChapterList({ selected, go }: { selected: Chapter; go: (id: stri
         <button className="btn small ghost" onClick={add} title="Add a chapter after the selected one">Add</button>
       </div>
       <ol className="ms-chapters" ref={listRef}>
-        {project.chapters.map((c) => {
+        {project.chapters.map((c, k) => {
           const words = countWords(c.text);
+          const head = series && (k === 0 || starts.has(k)) ? bookOf(project, c)! : null;
           const on = c.id === selected.id;
           // a long label ("Prologue", "Part Two") goes with the title rather than in the number column
           const n = chapterLabel(project, c.id);
           return (
-            <li key={c.id}>
+            <Fragment key={c.id}>
+            {head && <li className="ms-book-head"><span className="ms-book-n">Book {bookNumber(project, head.id)}</span> {head.title}</li>}
+            <li>
               <button className={`ms-ch${on ? " on" : ""}`} aria-current={on} onClick={() => go(c.id)}>
                 <span className="ms-ch-n">{n.length <= 4 ? n : ""}</span>
                 <span className="ms-ch-main">
@@ -80,12 +81,13 @@ export function ChapterList({ selected, go }: { selected: Chapter; go: (id: stri
                 </span>
               </button>
             </li>
+            </Fragment>
           );
         })}
       </ol>
       <div className="ms-list-tools" role="toolbar" aria-label={`Selected: ${chapterHeading(project, selected.id)}`}>
-        <button className="icon-btn" onClick={() => move(-1)} disabled={i <= 0} aria-label="Move chapter up" title="Move up">↑</button>
-        <button className="icon-btn" onClick={() => move(1)} disabled={i >= last} aria-label="Move chapter down" title="Move down">↓</button>
+        <button className="icon-btn" onClick={() => move(-1)} disabled={atTop} aria-label="Move chapter up" title="Move up">↑</button>
+        <button className="icon-btn" onClick={() => move(1)} disabled={atBottom} aria-label="Move chapter down" title="Move down">↓</button>
         <button className="btn small ghost grow" onClick={togglePublished} aria-pressed={selected.published}>
           {selected.published ? "Unpublish" : "Publish"}
         </button>

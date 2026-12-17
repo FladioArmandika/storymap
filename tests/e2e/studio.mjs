@@ -305,6 +305,57 @@ try {
     await plan.close();
   });
 
+  await check("a series: a second book shares the bible, numbered and exported on its own", async () => {
+    const tab = await profile.newPage();
+    watch(tab, "series");
+    await tab.goto(`${BASE}/studio/`);
+    await tab.getByRole("button", { name: "New story" }).click();
+    await tab.waitForURL(/\/studio\/[a-z0-9]+\/$/);
+    const mine = tab.url();
+    await tab.goto(mine + "manuscript/");
+    await tab.getByRole("button", { name: "Import" }).click();
+    await tab.getByLabel("Manuscript text").fill(["Chapter 1", "Mara finds a map.", "Chapter 2", "Oren lies to her."].join("\n\n"));
+    await tab.getByRole("button", { name: "Import 2 chapters" }).click();
+    await tab.waitForURL(/manuscript\/\?ch=/);
+
+    await tab.goto(mine);
+    await tab.getByRole("button", { name: "Start book 2" }).click();
+    const title = tab.getByLabel("Title of book 2");
+    await title.fill("The Return");
+    await title.blur();
+    await tab.locator(".bk-row").nth(1).getByText("1 chapter").waitFor();
+
+    // a second manuscript into book 2, after its empty first chapter
+    await tab.goto(mine + "manuscript/");
+    await tab.getByRole("button", { name: "Import" }).click();
+    await tab.getByLabel("Manuscript text").fill(["Chapter 1", "Mara comes home.", "Chapter 2", "The map burns."].join("\n\n"));
+    await tab.getByLabel("Where the chapters go").selectOption({ label: "At the end of book 2, The Return" });
+    await tab.getByRole("button", { name: "Import 2 chapters" }).click();
+    await tab.waitForURL(/manuscript\/\?ch=/);
+    const list = tab.locator(".ms-chapters");
+    await list.locator(".ms-book-head", { hasText: "The Return" }).waitFor();
+    assert.deepEqual(await list.locator(".ms-ch-n").allInnerTexts(), ["1.1", "1.2", "2.1", "2.2", "2.3"]);
+    // book 2's empty first chapter moved up becomes the last of book 1
+    await list.locator(".ms-ch").nth(2).click();
+    await tab.getByRole("button", { name: "Move chapter up" }).click();
+    await tab.waitForFunction(() => [...document.querySelectorAll(".ms-ch-n")].map((x) => x.textContent).join() === "1.1,1.2,1.3,2.1,2.2");
+    assert.match(await tab.locator(".ms-kicker").innerText(), /Chapter 1\.3 · Untitled story · 3 of 5/i);
+
+    await tab.goto(mine + "outline/");
+    await tab.locator(".ol-book").nth(1).waitFor();
+    assert.equal(await tab.locator(".ol-book").count(), 2);
+    assert.match(await tab.locator(".ol-book").nth(1).innerText(), /Book 2\s+The Return\s+2 chapters/i);
+
+    await tab.goto(mine + "export/");
+    await tab.getByLabel("Which book").selectOption({ label: "Book 2: The Return" });
+    await tab.getByText("All 2 chapters of The Return").waitFor();
+    const [download] = await Promise.all([tab.waitForEvent("download"), tab.getByRole("button", { name: "Plain text" }).click()]);
+    const text = readFileSync(await download.path(), "utf8");
+    assert.match(text, /^The Return\n\n\nChapter 1\n\nMara comes home\./);
+    assert.equal(download.suggestedFilename(), "The Return.txt");
+    await tab.close();
+  });
+
   await check("a phone gets the studio without sideways scrolling", async () => {
     const phone = await profile.newPage();
     await phone.setViewportSize({ width: 390, height: 844 });

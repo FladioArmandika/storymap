@@ -2,12 +2,12 @@
 // The book chapter by chapter as the writer plans it: chapters planned before they're written, moved around until the
 // order is right, each with the plot threads it carries and, once drafted, how the draft measures up to its plan.
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
 import { PlanCheck } from "@/components/studio/ai/PlanCheck";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { SaveText } from "@/components/studio/fields";
 import { issuesOf } from "@/lib/continuity";
-import { newId } from "@/lib/ids";
+import { bookParts, insertChapter, isSeries, placeChapter, stepChapter, tidyBooks } from "@/lib/books";
 import { countWords } from "@/lib/manuscript";
 import { chapterStage, planBeats, planCheckStale } from "@/lib/plan";
 import type { Chapter, Id, Project } from "@/lib/types";
@@ -50,21 +50,16 @@ export default function OutlinePage() {
   const short = p.chapters.filter((c) => c.planCheck && !planCheckStale(c) && c.planCheck.beats.some((b) => b.status === "missing")).length;
 
   const set = (id: Id, fn: (c: Chapter) => void) => update((q) => { const c = q.chapters.find((x) => x.id === id); if (c) fn(c); });
-  const moveTo = (id: Id, to: number) => update((q) => {
-    const from = q.chapters.findIndex((c) => c.id === id);
-    if (from < 0 || to < 0 || to >= q.chapters.length || from === to) return;
-    const [c] = q.chapters.splice(from, 1);
-    q.chapters.splice(to, 0, c);
-  });
+  const series = isSeries(p);
+  const parts = bookParts(p);
   const step = async (id: Id, dir: -1 | 1) => {
-    const at = p.chapters.findIndex((c) => c.id === id);
-    await moveTo(id, at + dir);
+    await update((q) => stepChapter(q, id, dir));
     // keep the keyboard on the same chapter's button as it moves
     requestAnimationFrame(() => document.querySelector<HTMLButtonElement>(`[data-ch="${id}"] [data-dir="${dir}"]:not(:disabled)`)?.focus());
   };
-  const add = async () => {
-    const id = newId();
-    await update((q) => { q.chapters.push({ id, title: "", text: "", summary: "", pov: [], published: false }); });
+  const add = async (book?: Id) => {
+    let id = "";
+    await update((q) => { id = insertChapter(q, undefined, book).id; });
     setTimeout(() => {
       const card = document.querySelector<HTMLElement>(`[data-ch="${id}"]`);
       card?.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -76,9 +71,13 @@ export default function OutlinePage() {
     const id = dragging;
     setDragging(null); setOver(null);
     if (!id || id === target) return;
-    const rest = p.chapters.filter((c) => c.id !== id);
-    const at = rest.findIndex((c) => c.id === target);
-    moveTo(id, at + (after ? 1 : 0));
+    update((q) => placeChapter(q, id, target, after));
+  };
+  /** dropped on a book's title: into that book */
+  const dropInto = (book: Id) => {
+    const id = dragging;
+    setDragging(null); setOver(null);
+    if (id) update((q) => { const c = q.chapters.find((x) => x.id === id); if (c) { c.book = book; tidyBooks(q); } });
   };
 
   return (
@@ -88,7 +87,7 @@ export default function OutlinePage() {
           <h1>Outline</h1>
           <p>The book chapter by chapter. Plan chapters before you write them, give each the beats it should have, and move them until the order is right. Once a chapter is drafted, Claude can check it against its plan.</p>
         </div>
-        <button className="btn primary" onClick={add}>Plan a chapter</button>
+        <button className="btn primary" onClick={() => add()}>Plan a chapter</button>
       </div>
 
       <p className="ol-sum" aria-live="polite">
@@ -97,7 +96,20 @@ export default function OutlinePage() {
       </p>
 
       <ol className="ol-list" onDragEnd={() => { setDragging(null); setOver(null); }}>
-        {p.chapters.map((c, i) => {
+        {parts.map(({ book, number, chapters }) => (
+          <Fragment key={book?.id ?? "book"}>
+          {series && book && (
+            <li
+              className={`ol-book${over?.id === book.id ? " drop-into" : ""}`}
+              onDragOver={(e) => { if (!dragging) return; e.preventDefault(); if (over?.id !== book.id) setOver({ id: book.id, after: false }); }}
+              onDrop={(e) => { e.preventDefault(); dropInto(book.id); }}
+            >
+              <h2 className="ol-book-title"><span className="ol-book-n">Book {number}</span> {book.title}</h2>
+              <span className="ol-book-meta">{chapters.length} {chapters.length === 1 ? "chapter" : "chapters"}</span>
+              <button className="btn small ghost" onClick={() => add(book.id)} aria-label={`Plan a chapter at the end of book ${number}`}>+ Plan a chapter</button>
+            </li>
+          )}
+          {chapters.map(({ c, i }) => {
           const stage = stages[i];
           const n = chapterLabel(p, c.id);
           const words = countWords(c.text);
@@ -166,10 +178,12 @@ export default function OutlinePage() {
               </div>
             </li>
           );
-        })}
+          })}
+          </Fragment>
+        ))}
       </ol>
 
-      <button className="ol-add" onClick={add}>+ Plan a chapter at the end</button>
+      <button className="ol-add" onClick={() => add()}>+ Plan a chapter at the end{series ? " of the last book" : ""}</button>
     </div>
   );
 }

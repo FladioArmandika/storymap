@@ -71,3 +71,4 @@
   .paper .doc-h3, .paper .doc-h2 { break-after: avoid; }
   .paper li, .paper p { break-inside: avoid; }
 }
+.exp-book { width: 100%; margin-top: 12px; }

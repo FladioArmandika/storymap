@@ -277,3 +277,9 @@
 }
 .ms-check { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 13.5px; color: var(--ink-2); cursor: pointer; }
 .ms-check input { accent-color: var(--gold); }
+/* in a series, each book's chapters under its title */
+.ms-book-head { padding: 12px 10px 4px; font-family: var(--display); font-size: 16px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ms-book-head:not(:first-child) { margin-top: 6px; border-top: 1px solid var(--line); }
+.ms-book-n { margin-right: 4px; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.ms-into { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.ms-into .select { width: auto; max-width: 100%; height: 32px; padding-top: 0; padding-bottom: 0; font-size: 13px; }

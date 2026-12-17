@@ -1,4 +1,5 @@
 "use client";
+import { chapterLabelAt } from "@/lib/books";
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useStudio } from "@/components/studio/ProjectContext";
@@ -24,7 +25,7 @@ function starters(p: Project): string[] {
 /** an answer's text, with paragraphs and lists, bold, and “chapter 4” linking to the chapter */
 function Answer({ text, project }: { text: string; project: Project }) {
   const base = `/studio/${project.id}/manuscript/`;
-  const byLabel = new Map(project.chapters.map((c, i) => [(c.label || String(i + 1)).toLowerCase(), c.id]));
+  const byLabel = new Map(project.chapters.map((c, i) => [chapterLabelAt(project, i).toLowerCase(), c.id]));
   const inline = (s: string, key: string) =>
     s.split(/(\*\*[^*]+\*\*|\bchapters? [\w.]+(?:(?:,| and| to|–|-) ?[\w.]+)*)/gi).map((part, k) => {
       if (/^\*\*.+\*\*$/.test(part)) return <strong key={`${key}-${k}`}>{part.slice(2, -2)}</strong>;

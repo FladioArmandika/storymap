@@ -61,3 +61,12 @@
   .ol-open { margin-left: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .ol-card { transition: none; } }
+
+/* in a series, each book's chapters under its title */
+.ol-book { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding: 18px 2px 2px; border-bottom: 1px solid var(--line); border-radius: 0; }
+.ol-book:first-child { padding-top: 0; }
+.ol-book.drop-into { border-bottom-color: var(--gold); }
+.ol-book-title { margin: 0; font-family: var(--display); font-size: 26px; font-weight: 500; line-height: 1.2; }
+.ol-book-n { margin-right: 6px; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); vertical-align: 4px; }
+.ol-book-meta { font-size: 13px; color: var(--ink-3); }
+.ol-book .btn { margin-left: auto; }

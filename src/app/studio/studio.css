@@ -325,3 +325,25 @@ a.stat:hover { border-color: var(--line-2); }
   .side-ind.ready.moves { transition: none; }
   @keyframes count-bump { 0%, 40% { color: var(--gold); } }
 }
+
+/* ---------- the books of a series ---------- */
+.bk-lede { margin: 0 0 12px; max-width: 46em; font-size: 14.5px; color: var(--ink-2); }
+.bk-single { padding: 16px 18px; border: 1px dashed var(--line-2); border-radius: var(--radius); }
+.bk-single .section-label { margin-bottom: 6px; }
+.bk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+.bk-or { font-size: 13px; }
+.bk-bring { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bk-bring .select { height: 30px; width: auto; max-width: 100%; padding-top: 0; padding-bottom: 0; font-size: 13px; }
+.bk-list { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.bk-row { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto auto; align-items: center; gap: 4px 14px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.bk-n { font-family: var(--display); font-size: 24px; color: var(--ink-3); text-align: center; }
+.bk-name { font-family: var(--display); font-size: 21px; height: 36px; min-width: 0; }
+.bk-meta { display: flex; gap: 14px; font-size: 13px; color: var(--ink-3); white-space: nowrap; }
+.bk-meta a { color: var(--ink-2); }
+.bk-tools { display: flex; gap: 2px; }
+.bk-done { margin: 12px 0 0; padding: 10px 12px; border: 1px solid rgba(127,184,164,.35); border-radius: var(--radius); background: rgba(127,184,164,.06); font-size: 13.5px; color: var(--ink-2); }
+@media (max-width: 640px) {
+  .bk-row { grid-template-columns: 28px minmax(0, 1fr) auto; }
+  .bk-meta { grid-column: 2 / -1; grid-row: 2; }
+}
+.ov-strip li.bk-start { margin-left: 8px; }

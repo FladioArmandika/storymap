@@ -1,5 +1,6 @@
 // Rule-based continuity checks: what the bible itself says is inconsistent. Claude's reading of the manuscript
 // (src/lib/ai.ts) adds the ones only a reader can catch. Each issue has a stable key, so the writer can dismiss it.
+import { chapterLabelAt } from "./books";
 import { appearances } from "./appearances";
 import { clashes } from "./facts";
 import type { Id, Project } from "./types";
@@ -45,7 +46,7 @@ export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
   const places = new Map(p.places.map((x) => [x.id, x]));
   const idx = new Map(p.chapters.map((c, i) => [c.id, i]));
   const name = (id: Id) => chars.get(id)?.name || id;
-  const label = (chapter: Id) => { const i = idx.get(chapter); return i == null ? "?" : p.chapters[i].label || String(i + 1); };
+  const label = (chapter: Id) => { const i = idx.get(chapter); return i == null ? "?" : chapterLabelAt(p, i); };
   const gone = new Set(Object.entries(p.states).filter(([, s]) => s === "gone").map(([k]) => k));
 
   // someone still moving about the map, or telling the story, after they are gone from it

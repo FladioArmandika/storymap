@@ -1,9 +1,10 @@
 "use client";
 // Taking the bible out of Storymap: as Word, as a PDF (the browser prints this page's document), or as Markdown;
 // and the manuscript itself as Word or plain text. Everything is made here, in the browser.
+import { isSeries } from "@/lib/books";
 import { Fragment, useMemo, useState } from "react";
 import { useStudio } from "@/components/studio/ProjectContext";
-import { BIBLE_SECTIONS, bibleDocument, manuscriptDocument, manuscriptText, toMarkdown, type BibleSection, type Block, type Run } from "@/lib/bible-doc";
+import { BIBLE_SECTIONS, bibleDocument, manuscriptDocument, manuscriptText, oneBook, toMarkdown, type BibleSection, type Block, type Run } from "@/lib/bible-doc";
 import { toDocx } from "@/lib/docx";
 import { countWords } from "@/lib/manuscript";
 import type { Project } from "@/lib/types";
@@ -36,8 +37,13 @@ export default function ExportPage() {
   const sections = BIBLE_SECTIONS.filter((s) => COUNT[s.key](project) > 0 && !off.has(s.key)).map((s) => s.key);
   const blocks = useMemo(() => bibleDocument(project, { sections, notes, date }), [project, sections.join(), notes, date]);
   const name = (project.title || "Untitled story").replace(/[\\/:*?"<>|]+/g, "").trim() || "Story";
-  const words = useMemo(() => project.chapters.reduce((n, c) => n + countWords(c.text), 0), [project.chapters]);
-  const written = project.chapters.filter((c) => c.text.trim()).length;
+  // in a series, the manuscript of the whole series or of one book
+  const series = isSeries(project);
+  const [book, setBook] = useState("");
+  const ms = book ? oneBook(project, book) : project;
+  const msName = book ? (ms.title.replace(/[\\/:*?"<>|]+/g, "").trim() || name) : name;
+  const words = useMemo(() => ms.chapters.reduce((n, c) => n + countWords(c.text), 0), [ms.chapters]);
+  const written = ms.chapters.filter((c) => c.text.trim()).length;
 
   const run = async (what: string, make: () => Promise<Blob> | Blob, file: string) => {
     setBusy(what);
@@ -95,13 +101,19 @@ export default function ExportPage() {
           <section className="exp-block" aria-labelledby="x-ms">
             <h2 id="x-ms" className="exp-title">The manuscript</h2>
             <p className="exp-help">
-              {written ? <>All {project.chapters.length} chapters, {words.toLocaleString("en")} words, each chapter on a new page. It imports back into Storymap as it was.</> : "Nothing is written yet."}
+              {written ? <>All {ms.chapters.length} chapters{book ? ` of ${ms.title}` : ""}, {words.toLocaleString("en")} words, each chapter on a new page. It imports back into Storymap as it was.</> : "Nothing is written yet."}
             </p>
+            {series && (
+              <select className="select exp-book" value={book} onChange={(e) => { const v = e.target.value; setBook(v); }} aria-label="Which book">
+                <option value="">The whole series</option>
+                {project.books!.map((b, k) => <option key={b.id} value={b.id}>Book {k + 1}: {b.title}</option>)}
+              </select>
+            )}
             <div className="exp-actions">
-              <button className="btn" disabled={!written || !!busy} onClick={() => run("ms-docx", () => toDocx(manuscriptDocument(project), { title: project.title || "Untitled story", author: project.author }), `${name}.docx`)}>
+              <button className="btn" disabled={!written || !!busy} onClick={() => run("ms-docx", () => toDocx(manuscriptDocument(project, book || undefined), { title: ms.title || "Untitled story", author: project.author }), `${msName}.docx`)}>
                 {busy === "ms-docx" ? "Making it…" : "Word"}
               </button>
-              <button className="btn ghost" disabled={!written} onClick={() => run("ms-txt", () => new Blob([manuscriptText(project)], { type: "text/plain;charset=utf-8" }), `${name}.txt`)}>Plain text</button>
+              <button className="btn ghost" disabled={!written} onClick={() => run("ms-txt", () => new Blob([manuscriptText(project, book || undefined)], { type: "text/plain;charset=utf-8" }), `${msName}.txt`)}>Plain text</button>
             </div>
           </section>
         </aside>

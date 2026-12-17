@@ -2,7 +2,9 @@
 import { useDeferredValue, useMemo, useState } from "react";
 import { useStudio } from "@/components/studio/ProjectContext";
 import { snapshot } from "@/lib/db";
+import { addBook, isSeries, tidyBooks } from "@/lib/books";
 import { newId } from "@/lib/ids";
+import type { Chapter } from "@/lib/types";
 import { splitManuscript } from "@/lib/manuscript";
 import { readWordFile } from "@/lib/wordfile";
 import { chapterHeading, fmt, Modal } from "./shared";
@@ -27,6 +29,9 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
   const only = project.chapters.length === 1 ? project.chapters[0] : null;
   const replace = !!only && !only.text.trim() && !only.title.trim() && !only.summary.trim();
   const last = project.chapters[project.chapters.length - 1];
+  // where the chapters go: the end of a book of the series, or a new book
+  const series = isSeries(project);
+  const [into, setInto] = useState<string>(series ? project.books!.at(-1)!.id : "");
 
   const read = async (f: File | undefined) => {
     if (!f) return;
@@ -58,7 +63,7 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
     if (!result.chapters.length) return;
     setBusy(true);
     await snapshot(project.id, `Before importing ${file ? file : "a manuscript"}`);
-    const made = result.chapters.map((c, k) => ({
+    const made: Chapter[] = result.chapters.map((c, k) => ({
       id: newId(), title: c.title, ...(labelOf(c.label, k) ? { label: labelOf(c.label, k) } : {}), text: c.text, summary: "", pov: [], published: false,
     }));
     await update((p) => {
@@ -68,8 +73,12 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
         // anything already recorded against the empty chapter moves to the first imported one
         for (const list of [p.events, p.presence, p.stateChanges, p.reveals, p.facts || []]) list.forEach((x) => { if (x.chapter === old) x.chapter = made[0].id; });
         p.relationships.forEach((r) => { if (r.since === old) r.since = made[0].id; });
+      } else if (into === "new") {
+        addBook(p, file ? file.replace(/\.[a-z]+$/i, "") : `Book ${(p.books?.length || 1) + 1}`, made);
       } else {
+        if (into && isSeries(p)) for (const c of made) c.book = into;
         p.chapters.push(...made);
+        tidyBooks(p);
       }
     });
     onClose();
@@ -78,7 +87,8 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
 
   const n = result.chapters.length;
   // the book's own number is kept only where it differs from where the chapter lands in this project
-  const offset = replace ? 0 : project.chapters.length;
+  const offset = replace || into === "new" ? 0 : series ? project.chapters.filter((c) => c.book === into).length : project.chapters.length;
+  const intoBook = series ? project.books!.find((b) => b.id === into) : undefined;
   const labelOf = (label: string | undefined, k: number) => (label && !(/^\d+$/.test(label) && Number(label) === offset + k + 1) ? label : undefined);
   return (
     <Modal title="Import a manuscript" onClose={onClose} wide>
@@ -136,7 +146,18 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
 
       <div className="ms-modal-foot">
         <span className="faint">
-          {replace ? "They replace the empty chapter this story starts with." : `They’re added after ${chapterHeading(project, last.id).replace(/^Chapter/, "chapter")}, as drafts.`}
+          {replace ? "They replace the empty chapter this story starts with." : (
+            <label className="ms-into">
+              <span className="sr-only">Where the chapters go</span>
+              <select className="select" value={into} onChange={(e) => { const v = e.target.value; setInto(v); }}>
+                {series
+                  ? project.books!.map((b, k) => <option key={b.id} value={b.id}>At the end of book {k + 1}, {b.title}</option>)
+                  : <option value="">After {chapterHeading(project, last.id).replace(/^Chapter/, "chapter")}</option>}
+                <option value="new">{series ? "As a new book" : "As book 2 of a series"}</option>
+              </select>
+              <span>{into === "new" ? "Characters, places and lore carry over." : intoBook ? `After ${intoBook.title}’s last chapter, as drafts.` : "As drafts."}</span>
+            </label>
+          )}
         </span>
         <div className="row">
           <button className="btn ghost" onClick={onClose}>Cancel</button>

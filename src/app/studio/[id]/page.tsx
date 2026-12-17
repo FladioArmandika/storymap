@@ -3,7 +3,9 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { ReadBookPanel } from "@/components/studio/ai/BookReader";
+import { Books } from "@/components/studio/Books";
 import { SaveText, sortCharacters } from "@/components/studio/fields";
+import { bookStarts } from "@/lib/books";
 import { publishedChapters } from "@/lib/convert";
 import { issuesOf } from "@/lib/continuity";
 import { useSetting } from "@/lib/db";
@@ -19,6 +21,7 @@ export default function Overview() {
   const total = counts.reduce((a, b) => a + b, 0);
   const most = Math.max(1, ...counts);
   const upTo = publishedChapters(p).length;
+  const starts = bookStarts(p);
   const issues = useMemo(() => issuesOf(p, p.dismissed).filter((i) => i.level !== "info"), [p]);
   const aiFound = (p.aiChecks || []).reduce((n, c) => n + c.issues.length, 0);
   const pending = p.suggestions || [];
@@ -79,7 +82,7 @@ export default function Overview() {
         </div>
         <ol className="ov-strip" aria-label="Chapters by length; published ones in red">
           {p.chapters.map((c, i) => (
-            <li key={c.id}>
+            <li key={c.id} className={starts.has(i) ? "bk-start" : undefined}>
               <Link href={`${base}manuscript/?ch=${c.id}`} className={i < upTo ? "pub" : ""} style={{ "--h": `${Math.max(6, (counts[i] / most) * 100)}%` } as React.CSSProperties}
                 title={`Chapter ${chapterLabel(p, c.id)}${c.title ? `: ${c.title}` : ""} · ${counts[i].toLocaleString()} words${i < upTo ? " · published" : ""}`}>
                 <span className="sr-only">Chapter {chapterLabel(p, c.id)}, {counts[i]} words</span>
@@ -88,6 +91,8 @@ export default function Overview() {
           ))}
         </ol>
       </section>
+
+      <Books />
 
       <section aria-label="The bible" className="ov-block">
         <div className="stat-row">

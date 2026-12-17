@@ -119,3 +119,6 @@
 @media (prefers-reduced-motion: reduce) {
   .th-span, .th-tail, .th-mark { animation: fade-in .2s ease-out backwards; animation-delay: 0ms; }
 }
+/* a series: where each book starts */
+.th-axis-track .th-book-label { transform: none; padding-left: 4px; max-width: 30%; overflow: hidden; text-overflow: ellipsis; color: var(--ink-2); }
+.th-bk { position: absolute; top: -6px; bottom: -6px; width: 1px; background: var(--line-2); pointer-events: none; }

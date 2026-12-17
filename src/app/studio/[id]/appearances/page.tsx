@@ -1,6 +1,7 @@
 "use client";
 // Who is on the page in each chapter, read from what the bible already records: events, whereabouts and points of
 // view. Along with chapter lengths and who tells each chapter, it shows the book's pacing at a glance.
+import { bookParts, bookStarts, isSeries } from "@/lib/books";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
@@ -42,6 +43,11 @@ export default function AppearancesPage() {
   // label every chapter while they fit, then every second or fifth
   const every = n <= 24 ? 1 : n <= 48 ? 2 : 5;
   const totalWords = lengths.reduce((a, b) => a + b, 0);
+  // in a series: a row of book titles, a line where each book starts, and chapters numbered within their book
+  const books = isSeries(p) ? bookParts(p).filter((b) => b.chapters.length) : [];
+  const starts = bookStarts(p);
+  const bk = (i: number) => (starts.has(i) ? "bk" : undefined);
+  const axis = (i: number) => { const l = chapterLabel(p, p.chapters[i].id); return books.length && !starts.has(i) && i > 0 ? l.replace(/^\d+\./, "") : l; };
 
   return (
     <div className="page ap-page">
@@ -76,20 +82,27 @@ export default function AppearancesPage() {
           <table className="ap-grid" style={{ "--n": n } as React.CSSProperties}>
             <caption className="sr-only">Characters by chapter: who tells each chapter, who is on the page, and who is only named</caption>
             <thead>
+              {books.length > 0 && (
+                <tr className="ap-books">
+                  <th />
+                  {books.map((b) => <th key={b.book!.id} scope="colgroup" colSpan={b.chapters.length} className={b.chapters[0].i > 0 ? "bk" : undefined} title={b.book!.title}><span>{b.number}. {b.book!.title}</span></th>)}
+                  <td />
+                </tr>
+              )}
               <tr className="ap-lengths" aria-hidden="true">
                 <th />
                 {p.chapters.map((c, i) => (
-                  <td key={c.id}><span className="ap-bar" style={{ "--h": `${Math.max(4, (lengths[i] / most) * 100)}%` } as React.CSSProperties} title={`${lengths[i].toLocaleString()} words`} /></td>
+                  <td key={c.id} className={bk(i)}><span className="ap-bar" style={{ "--h": `${Math.max(4, (lengths[i] / most) * 100)}%` } as React.CSSProperties} title={`${lengths[i].toLocaleString()} words`} /></td>
                 ))}
                 <td />
               </tr>
               <tr className="ap-axis">
                 <th scope="col"><span className="ap-axis-label">Chapter</span></th>
                 {p.chapters.map((c, i) => (
-                  <th key={c.id} scope="col">
+                  <th key={c.id} scope="col" className={bk(i)}>
                     <Link href={`${base}manuscript/?ch=${c.id}`} title={`Chapter ${chapterLabel(p, c.id)}${c.title ? `: ${c.title}` : ""} · ${lengths[i].toLocaleString()} words`}
-                      className={i % every === 0 || i === n - 1 ? "" : "ap-quiet-label"}>
-                      {chapterLabel(p, c.id)}
+                      className={i % every === 0 || i === n - 1 || starts.has(i) ? "" : "ap-quiet-label"}>
+                      {axis(i)}
                     </Link>
                   </th>
                 ))}
@@ -97,7 +110,7 @@ export default function AppearancesPage() {
               </tr>
             </thead>
             <tbody>
-              {shown.map((r) => <CastRow key={r.id} r={r} c={chars.get(r.id)!} n={n} quiet={quiet} href={`${base}characters/?c=${r.id}`} label={(i) => chapterLabel(p, p.chapters[i].id)} />)}
+              {shown.map((r) => <CastRow key={r.id} r={r} c={chars.get(r.id)!} n={n} quiet={quiet} href={`${base}characters/?c=${r.id}`} label={(i) => chapterLabel(p, p.chapters[i].id)} starts={starts} />)}
             </tbody>
           </table>
         </div>
@@ -127,7 +140,7 @@ export default function AppearancesPage() {
   );
 }
 
-function CastRow({ r, c, n, quiet, href, label }: { r: Row; c: Character; n: number; quiet: number; href: string; label: (i: number) => string }) {
+function CastRow({ r, c, n, quiet, href, label, starts }: { r: Row; c: Character; n: number; quiet: number; href: string; label: (i: number) => string; starts: Map<number, unknown> }) {
   const g = r.gap && r.gap.length >= quiet ? r.gap : null;
   const inGap = (i: number) => !!g && i > g.from && i < (g.to ?? n);
   return (
@@ -137,7 +150,7 @@ function CastRow({ r, c, n, quiet, href, label }: { r: Row; c: Character; n: num
         {g && <span className="ap-gap-note">off the page {g.to == null ? `since ch ${label(g.from)}` : `ch ${label(g.from + 1)}–${label(g.to - 1)}`}</span>}
       </th>
       {r.marks.map((m: Mark, i) => (
-        <td key={i} className={inGap(i) ? "gap" : undefined}>
+        <td key={i} className={[inGap(i) && "gap", starts.has(i) && "bk"].filter(Boolean).join(" ") || undefined}>
           {m > 0 && <i className={`ap-m ap-m${m}`} />}
           <span className="sr-only">{`Chapter ${label(i)}: ${MARK_TEXT[m]}`}</span>
         </td>

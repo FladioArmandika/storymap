@@ -2,6 +2,7 @@
 // Built once as a list of blocks, then drawn three ways: on screen (and printed to PDF), as Word, as Markdown.
 // Pure functions, so the studio and the tests share them.
 
+import { bookNumber, bookOf, bookStarts, chapterLabelAt, isSeries } from "./books";
 import { planBeats } from "./plan";
 import { factsOf, labelKey } from "./facts";
 import { countWords } from "./manuscript";
@@ -51,12 +52,12 @@ function namer(p: Project) {
   const index = new Map(p.chapters.map((c, i) => [c.id, i]));
   const people = new Map(p.characters.map((c) => [c.id, c]));
   const places = new Map(p.places.map((x) => [x.id, x]));
-  const label = (id?: Id) => { const i = id ? index.get(id) : undefined; return i === undefined ? "?" : p.chapters[i].label || String(i + 1); };
+  const label = (id?: Id) => { const i = id ? index.get(id) : undefined; return i === undefined ? "?" : chapterLabelAt(p, i); };
   /** "chapter 3", or "the Prologue" for chapters the book names */
   const ch = (id?: Id) => { const l = label(id); return /^[\divxlc.]+$/i.test(l) || l === "?" ? `chapter ${l}` : l; };
   const heading = (i: number) => {
     const c = p.chapters[i];
-    const l = c.label || String(i + 1);
+    const l = chapterLabelAt(p, i);
     const base = /^[\divxlc.]+$/i.test(l) ? `Chapter ${l}` : l;
     return c.title ? `${base}: ${c.title}` : base;
   };
@@ -78,7 +79,9 @@ export function bibleDocument(p: Project, opts: BibleOptions): Block[] {
 
   if (want.has("chapters") && p.chapters.length) {
     out.push({ t: "h1", text: "Chapters" });
+    const starts = bookStarts(p);
     p.chapters.forEach((c, i) => {
+      if (isSeries(p) && (i === 0 || starts.has(i))) { const b = bookOf(p, c)!; out.push({ t: "h2", text: `Book ${bookNumber(p, b.id)}: ${b.title}` }); }
       out.push({ t: "h3", text: n.heading(i) });
       const facts = [
         c.pov.length ? `Told by ${c.pov.map(n.who).join(" and ")}` : "",
@@ -227,8 +230,16 @@ function listOf(xs: string[], and = "and"): string {
 
 // ---------- the manuscript ----------
 
-/** the book itself, chapter by chapter, for Word */
-export function manuscriptDocument(p: Project): Block[] {
+/** one book of a series on its own, its chapters numbered from 1, as if it were a project of its own */
+export function oneBook(p: Project, book: Id): Project {
+  const b = p.books?.find((x) => x.id === book);
+  if (!b || !isSeries(p)) return p;
+  return { ...p, title: b.title, books: undefined, chapters: p.chapters.filter((c) => bookOf(p, c)!.id === book).map(({ book: _, ...c }) => c) };
+}
+
+/** the book itself, chapter by chapter, for Word; or one book of a series */
+export function manuscriptDocument(whole: Project, book?: Id): Block[] {
+  const p = book ? oneBook(whole, book) : whole;
   const n = namer(p);
   const out: Block[] = [{ t: "title", text: p.title || "Untitled story" }];
   if (p.author) out.push({ t: "subtitle", text: `by ${p.author}` });
@@ -240,7 +251,8 @@ export function manuscriptDocument(p: Project): Block[] {
 }
 
 /** the book as plain text, the way the studio imports it back */
-export function manuscriptText(p: Project): string {
+export function manuscriptText(whole: Project, book?: Id): string {
+  const p = book ? oneBook(whole, book) : whole;
   const n = namer(p);
   const head = [p.title || "Untitled story", p.author ? `by ${p.author}` : ""].filter(Boolean).join("\n");
   return [head, ...p.chapters.map((c, i) => `${n.heading(i)}\n\n${paras(c.text).join("\n\n")}`)].join("\n\n\n") + "\n";

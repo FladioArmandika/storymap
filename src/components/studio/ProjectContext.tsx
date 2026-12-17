@@ -1,4 +1,5 @@
 "use client";
+import { chapterLabelAt } from "@/lib/books";
 import { createContext, useCallback, useContext, useMemo } from "react";
 import { updateProject, useProject } from "@/lib/db";
 import type { Project } from "@/lib/types";
@@ -39,7 +40,7 @@ export function useStudio(): Ctx {
 export function chapterLabel(p: Project, chapterId: string | undefined): string {
   const i = p.chapters.findIndex((c) => c.id === chapterId);
   if (i < 0) return "–";
-  return p.chapters[i].label || String(i + 1);
+  return chapterLabelAt(p, i);
 }
 
 export function chapterIndex(p: Project, chapterId: string | undefined): number {

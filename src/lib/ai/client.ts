@@ -1,6 +1,7 @@
 "use client";
 // The studio's side of the AI features: what to send for a chapter, and how Claude's reading becomes
 // suggestions the writer reviews. Nothing in the bible changes until the writer accepts a suggestion.
+import { bookNumber, bookOf, bookStarts, chapterLabelAt, isSeries } from "../books";
 import { getSetting } from "../db";
 import { firstAppearances } from "../continuity";
 import { knownAs } from "../convert";
@@ -50,7 +51,7 @@ export function rosterBefore(p: Project, index: number, withLore = false): Roste
     // the ties standing at that point: begun, and not yet ended
     relationships: p.relationships.filter((r) => before.has(r.since) && !(r.until && before.has(r.until))).map((r) => ({ a: r.a, b: r.b, type: r.type })),
     threads: openThreadsBefore(p, index, idx),
-    summaries: p.chapters.slice(0, index).filter((c) => c.summary).map((c, i) => ({ number: i + 1, label: c.label, summary: c.summary })),
+    summaries: p.chapters.slice(0, index).map((c, i) => ({ number: i + 1, label: c.label || (isSeries(p) ? chapterLabelAt(p, i) : undefined), summary: c.summary })).filter((s) => s.summary),
     ...(withLore && p.lore.length ? { lore: p.lore.map((l) => ({ title: l.title, category: l.category, body: l.body.slice(0, 2000) })) } : {}),
   };
 }
@@ -66,21 +67,27 @@ function openThreadsBefore(p: Project, index: number, idx: Map<Id, number>): Non
     });
 }
 
+/** the book's title as Claude is told it: in a series, which book of it the chapter is in */
+function titleAt(p: Project, index: number): string {
+  const b = bookOf(p, p.chapters[index]);
+  return b ? `${p.title || "Untitled series"}, a series; this chapter is in book ${bookNumber(p, b.id)} of ${p.books!.length}, “${b.title}”` : p.title;
+}
+
 function chapterIn(p: Project, index: number) {
   const c = p.chapters[index];
-  return { number: index + 1, label: c.label, title: c.title, text: c.text };
+  return { number: index + 1, label: c.label || (isSeries(p) ? chapterLabelAt(p, index) : undefined), title: c.title, text: c.text };
 }
 
 export function analyseChapter(p: Project, chapterId: Id, signal?: AbortSignal): Promise<Analysis> {
   const i = p.chapters.findIndex((c) => c.id === chapterId);
   if (!p.chapters[i]?.text.trim()) return Promise.reject(new AiError("empty", "This chapter has no text yet. Write or paste it first."));
-  return post<Analysis>({ task: "analyse", mapMode: p.mapMode, states: Object.keys(p.states), chapter: chapterIn(p, i), roster: rosterBefore(p, i), storyTitle: p.title }, signal);
+  return post<Analysis>({ task: "analyse", mapMode: p.mapMode, states: Object.keys(p.states), chapter: chapterIn(p, i), roster: rosterBefore(p, i), storyTitle: titleAt(p, i) }, signal);
 }
 
 export function checkContinuity(p: Project, chapterId: Id, signal?: AbortSignal): Promise<ContinuityResult> {
   const i = p.chapters.findIndex((c) => c.id === chapterId);
   if (!p.chapters[i]?.text.trim()) return Promise.reject(new AiError("empty", "This chapter has no text yet."));
-  return post<ContinuityResult>({ task: "continuity", chapter: chapterIn(p, i), roster: rosterBefore(p, i, true), storyTitle: p.title }, signal);
+  return post<ContinuityResult>({ task: "continuity", chapter: chapterIn(p, i), roster: rosterBefore(p, i, true), storyTitle: titleAt(p, i) }, signal);
 }
 
 /** Claude reads a chapter's draft against its plan; the result, ready to keep on the chapter */
@@ -90,7 +97,7 @@ export async function checkPlan(p: Project, chapterId: Id, signal?: AbortSignal)
   if (!ch?.text.trim()) throw new AiError("empty", "This chapter has no draft yet.");
   const plan = planBeats(ch.plan);
   if (!plan.length) throw new AiError("empty", "This chapter has no plan to check against.");
-  const r = await post<PlanCheckResult>({ task: "plan", chapter: chapterIn(p, i), plan, roster: rosterBefore(p, i), storyTitle: p.title }, signal);
+  const r = await post<PlanCheckResult>({ task: "plan", chapter: chapterIn(p, i), plan, roster: rosterBefore(p, i), storyTitle: titleAt(p, i) }, signal);
   return {
     at: Date.now(), textLength: ch.text.length, plan: ch.plan || "",
     beats: r.beats.map((b) => ({ beat: b.beat, status: b.status, note: b.note, ...(b.quote && ch.text.includes(b.quote) ? { quote: b.quote } : {}) })),
@@ -351,14 +358,16 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
 
 /** the bible as text for "Ask the bible": compact, readable, everything but the manuscript */
 export function bibleText(p: Project): string {
-  const label = (cid: string) => { const i = p.chapters.findIndex((c) => c.id === cid); return i < 0 ? "?" : p.chapters[i].label || String(i + 1); };
+  const label = (cid: string) => { const i = p.chapters.findIndex((c) => c.id === cid); return i < 0 ? "?" : chapterLabelAt(p, i); };
   const name = (cid: string) => p.characters.find((c) => c.id === cid)?.name || cid;
   const place = (pid?: string) => (pid ? p.places.find((x) => x.id === pid)?.name || pid : "");
   const lines: string[] = [];
   if (p.logline) lines.push(`Logline: ${p.logline}`);
+  const starts = bookStarts(p);
   lines.push("## Chapters", ...p.chapters.map((c, i) => {
     const plan = planBeats(c.plan);
-    return `${c.label || i + 1}. ${c.title || "(untitled)"}${c.dateStart ? ` [${c.dateStart}${c.dateEnd && c.dateEnd !== c.dateStart ? ` – ${c.dateEnd}` : ""}]` : ""}: ${c.summary || "(no summary)"}${c.text.trim() ? "" : " (not written yet)"}${plan.length ? `\n  Plan: ${plan.join(" / ")}` : ""}`;
+    const book = isSeries(p) && (i === 0 || starts.has(i)) ? `### Book ${bookNumber(p, bookOf(p, c)!.id)}: ${bookOf(p, c)!.title}\n` : "";
+    return `${book}${chapterLabelAt(p, i)}. ${c.title || "(untitled)"}${c.dateStart ? ` [${c.dateStart}${c.dateEnd && c.dateEnd !== c.dateStart ? ` – ${c.dateEnd}` : ""}]` : ""}: ${c.summary || "(no summary)"}${c.text.trim() ? "" : " (not written yet)"}${plan.length ? `\n  Plan: ${plan.join(" / ")}` : ""}`;
   }));
   lines.push("## Characters", ...p.characters.map((c) => {
     const details = (p.facts || []).filter((f) => f.character === c.id && f.value.trim()).map((f) => `${f.label}: ${f.value} (ch ${label(f.chapter)}${f.change ? ", changed" : ""})`);
@@ -402,7 +411,7 @@ export function passagesFor(p: Project, question: string, max = 3): { chapter: s
     const c = p.chapters[i];
     const text = c.text.slice(0, Math.max(0, Math.min(c.text.length, budget)));
     budget -= text.length;
-    return { chapter: `Chapter ${c.label || i + 1}${c.title ? `: ${c.title}` : ""}`, text };
+    return { chapter: `Chapter ${chapterLabelAt(p, i)}${c.title ? `: ${c.title}` : ""}`, text };
   }).filter((x) => x.text);
 }
 

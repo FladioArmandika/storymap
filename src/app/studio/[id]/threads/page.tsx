@@ -1,6 +1,7 @@
 "use client";
 // Plot threads: the questions the book asks and the promises it makes, where each opens, moves on and pays off.
 // The chart shows them all across the book at once; the selected one is edited below it. Private: never published.
+import { bookParts, bookStarts, isSeries } from "@/lib/books";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
@@ -120,6 +121,9 @@ function ThreadChart({ project, threads, quiet, selected, filter, setFilter, onS
   const at = (ch: string | undefined) => chapterIndex(project, ch);
   const x = (i: number) => `${((i + 0.5) / n) * 100}%`;
   const every = Math.max(1, Math.ceil(n / 12));
+  // in a series, the axis names the books and a line marks where each one starts
+  const books = isSeries(project) ? bookParts(project).filter((b) => b.chapters.length) : [];
+  const breaks = [...bookStarts(project).keys()];
 
   return (
     <section className="th-chart card" aria-label="Threads across the book">
@@ -141,7 +145,9 @@ function ThreadChart({ project, threads, quiet, selected, filter, setFilter, onS
         <div className="th-axis" aria-hidden>
           <span className="th-axis-label">Chapter</span>
           <span className="th-axis-track">
-            {project.chapters.map((c, i) => (i % every === 0 || i === n - 1) && <span key={c.id} style={{ left: x(i) }}>{chapterLabel(project, c.id)}</span>)}
+            {books.length
+              ? books.map((b) => <span key={b.book!.id} className="th-book-label" style={{ left: `${(b.chapters[0].i / n) * 100}%` }} title={b.book!.title}>Book {b.number}</span>)
+              : project.chapters.map((c, i) => (i % every === 0 || i === n - 1) && <span key={c.id} style={{ left: x(i) }}>{chapterLabel(project, c.id)}</span>)}
           </span>
         </div>
         {threads.length === 0 && <p className="th-none">No threads here.</p>}
@@ -164,6 +170,7 @@ function ThreadChart({ project, threads, quiet, selected, filter, setFilter, onS
                 <span className="th-row-sub">{kindLabel(t.kind)} · {STATUS_LABEL[s]}</span>
               </span>
               <span className="th-track" aria-hidden>
+                {breaks.map((i) => <span key={`bk${i}`} className="th-bk" style={{ left: `${(i / n) * 100}%` }} />)}
                 {o >= 0 && (
                   <>
                     <span className={`th-span${r < 0 ? " running" : ""}`} style={{ left: x(o), width: `${((spanEnd - o) / n) * 100}%`, ...along(o, spanEnd) }} />

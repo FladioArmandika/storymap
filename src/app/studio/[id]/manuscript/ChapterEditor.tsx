@@ -3,6 +3,7 @@ import { useDeferredValue, useEffect, useRef, useState } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { CharacterPicker, Field, SaveText } from "@/components/studio/fields";
 import { PlanCheck } from "@/components/studio/ai/PlanCheck";
+import { bookOf, chapterLabelAt } from "@/lib/books";
 import { countWords, readingMinutes } from "@/lib/manuscript";
 import type { Chapter } from "@/lib/types";
 import { chapterHeading, fmt, minutesLabel } from "./shared";
@@ -14,6 +15,7 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
   const prev = project.chapters[i - 1];
   const next = project.chapters[i + 1];
   const firstDraft = project.chapters.slice(0, i).find((c) => !c.published);
+  const book = bookOf(project, chapter);
 
   // what's in the textarea now, before it's saved, for a live count
   const [live, setLive] = useState(chapter.text);
@@ -46,7 +48,7 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
       <div className="ms-kicker">
         <span>
           {chapterHeading(project, chapter.id)}{" "}
-          <span className="faint">{chapterLabel(project, chapter.id) === String(i + 1) ? `of ${project.chapters.length}` : `· ${i + 1} of ${project.chapters.length}`}</span>
+          <span className="faint">{book ? `· ${book.title} · ${i + 1} of ${project.chapters.length}` : chapterLabel(project, chapter.id) === String(i + 1) ? `of ${project.chapters.length}` : `· ${i + 1} of ${project.chapters.length}`}</span>
         </span>
         <span className="ms-pager-mini">
           <button className="icon-btn" disabled={!prev} onClick={() => prev && go(prev.id)} aria-label="Previous chapter" title="Previous chapter">‹</button>
@@ -61,7 +63,7 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
 
       <div className="ms-meta">
       <div className="ms-fields">
-        <Field label="Label" hint={`Leave empty to number it ${i + 1}`}>
+        <Field label="Label" hint={`Leave empty to number it ${chapterLabelAt({ books: project.books, chapters: project.chapters.map((c) => (c.id === chapter.id ? { ...c, label: undefined } : c)) }, i)}`}>
           <SaveText value={chapter.label || ""} onSave={(v) => set((c) => { if (v.trim()) c.label = v; else delete c.label; })} placeholder="Prologue, II.3" />
         </Field>
         <Field label="Story time from">
@@ -82,7 +84,7 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
       </Field>
 
       <Field label="Plan" hint="The beats you mean this chapter to have, one a line. Only you see it.">
-        <SaveText multiline rows={3} className="textarea ms-plan" value={chapter.plan || ""} onSave={(v) => set((c) => { if (v.trim()) c.plan = v; else delete c.plan; })} placeholder={"Holmes reads the stick\nMortimer tells the legend"} />
+        <SaveText multiline rows={3} className="textarea ms-plan" value={chapter.plan || ""} onSave={(v) => set((c) => { if (v.trim()) c.plan = v; else delete c.plan; })} placeholder={"She finds the letter\nHe lies about where he was"} />
       </Field>
       <PlanCheck chapter={chapter} />
 

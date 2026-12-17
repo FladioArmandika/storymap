@@ -1,4 +1,5 @@
 "use client";
+import { chapterLabelAt } from "@/lib/books";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
@@ -82,7 +83,7 @@ export default function TimelinePage() {
   const strip = useMemo<StripChapter[]>(() => project.chapters.map((c, i) => {
     const evs = byChapter.get(c.id) || [];
     return {
-      id: c.id, label: c.label || String(i + 1), title: c.title, events: evs.length,
+      id: c.id, label: chapterLabelAt(project, i), title: c.title, events: evs.length,
       turns: evs.flatMap((e, k) => (e.weight === 3 ? [(k + 0.5) / evs.length] : [])),
     };
   }), [project.chapters, byChapter]);
@@ -266,7 +267,7 @@ const ChapterBand = memo(function ChapterBand({
   actions: RowActions; onAdd: (chapter: string) => void;
 }) {
   const { c, i, all, shown, where, here } = v;
-  const label = c.label || String(i + 1);
+  const label = chapterLabelAt(project, i);
   const ms = `/studio/${project.id}/manuscript/?ch=${c.id}`;
   const chars = `/studio/${project.id}/characters/?c=`;
   const name = (id: string) => project.characters.find((k) => k.id === id);

@@ -11,7 +11,7 @@ const REPO = "https://github.com/FladioArmandika/storymap";
 const DEMO = "/studio/?try=hound-of-the-baskervilles";
 
 const SECTIONS = [
-  { name: "Manuscript", text: "Bring in a Word file or paste a draft, and it splits into chapters. Write in a quiet editor; find anything across the book." },
+  { name: "Manuscript", text: "Bring in a Word file or paste a draft, and it splits into chapters. Writing a series? Each book shares the one bible." },
   { name: "Outline", text: "Plan chapters before you write them and move them until the order is right. Claude tells you what a draft left out of its plan." },
   { name: "Characters", text: "Who they are to readers, and the notes only you see. Eyes, scars and ages, each from the chapter that states it." },
   { name: "Appearances", text: "Who is on the page in every chapter, who tells it, and who has been gone too long." },

@@ -184,7 +184,7 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      <section className="set-block" aria-labelledby="s-versions">
+      <section className="set-block" id="versions" aria-labelledby="s-versions">
         <h2 id="s-versions" className="section-label">Earlier versions</h2>
         <p className="set-help">Saved before anything big: Claude’s suggestions, deletions, restores. The last 30 are kept.</p>
         <div className="row" style={{ marginBottom: 12 }}>

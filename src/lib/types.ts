@@ -31,6 +31,14 @@ export interface Chapter {
   plan?: string;
   /** Claude's reading of the draft against the plan */
   planCheck?: PlanCheck;
+  /** in a series, the book it belongs to; a book's chapters are always together, in the books' order */
+  book?: Id;
+}
+
+/** one book of a series: the series shares one bible, and its chapters run on from book to book */
+export interface Book {
+  id: Id;
+  title: string;
 }
 
 export interface PlanCheck {
@@ -203,6 +211,8 @@ export interface Project {
   mapImage?: MapImage;
   states: Record<string, StateStyle>;
   chapters: Chapter[];
+  /** a series: two or more books, in order. Absent for a single book */
+  books?: Book[];
   characters: Character[];
   places: Place[];
   relationships: Relationship[];

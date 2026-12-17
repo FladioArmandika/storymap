@@ -3,6 +3,7 @@
 // The viewer is spoiler-safe by construction: chapter n of a ViewerStory holds only what that chapter adds.
 // So toViewerStory puts each character, place, relationship and event in the chapter that introduces it,
 // and nothing the bible knows but the story hasn't told yet reaches a reader.
+import { chapterLabelAt, isSeries } from "./books";
 import { DEMO_EXTRAS } from "./demo-extras";
 import { newId } from "./ids";
 import {
@@ -75,7 +76,7 @@ export function toViewerStory(project: Project, opts: { publishedOnly?: boolean;
 
     return {
       chapter: n,
-      ...(ch.label ? { label: ch.label } : {}),
+      ...(ch.label || isSeries(project) ? { label: chapterLabelAt(project, here) } : {}),
       title: ch.title || null,
       narrators: ch.pov.filter((id) => chars.has(id)),
       dateStart: ch.dateStart || null,
