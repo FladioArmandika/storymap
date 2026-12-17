@@ -103,7 +103,8 @@ export function chapterUses(p: Project, id: string): number {
     + p.presence.filter((x) => x.chapter === id).length
     + p.stateChanges.filter((s) => s.chapter === id).length
     + p.relationships.filter((r) => r.since === id).length
-    + p.reveals.filter((r) => r.chapter === id).length;
+    + p.reveals.filter((r) => r.chapter === id).length
+    + (p.facts || []).filter((f) => f.chapter === id).length;
 }
 
 /** removes a chapter and everything the bible records as happening in it */
@@ -115,5 +116,6 @@ export function deleteChapter(p: Project, id: string) {
   p.relationships = p.relationships.filter((r) => r.since !== id);
   p.relationships.forEach((r) => { if (r.until === id) delete r.until; });
   p.reveals = p.reveals.filter((r) => r.chapter !== id);
+  if (p.facts) p.facts = p.facts.filter((f) => f.chapter !== id);
   if (p.suggestions) p.suggestions = p.suggestions.filter((s) => s.chapter !== id);
 }

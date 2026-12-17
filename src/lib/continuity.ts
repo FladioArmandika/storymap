@@ -1,5 +1,7 @@
 // Rule-based continuity checks: what the bible itself says is inconsistent. Claude's reading of the manuscript
 // (src/lib/ai.ts) adds the ones only a reader can catch. Each issue has a stable key, so the writer can dismiss it.
+import { appearances } from "./appearances";
+import { clashes } from "./facts";
 import type { Id, Project } from "./types";
 
 export type Level = "error" | "warning" | "info";
@@ -200,6 +202,37 @@ export function issuesOf(p: Project, dismissed: string[] = []): Issue[] {
         chapter: touched, threads: [t.id],
       });
     }
+  }
+
+  // a detail that changes when the story doesn't change it: grey eyes in chapter 3, blue in chapter 12
+  for (const { earlier, later } of clashes(p)) {
+    out.push({
+      key: `fact-clash:${later.id}`, level: "warning", kind: "Detail changes",
+      message: `${name(later.character)}’s ${later.label.trim().toLowerCase()} is “${earlier.value.trim()}” in chapter ${label(earlier.chapter)}, and “${later.value.trim()}” in chapter ${label(later.chapter)}. If the story changes it, mark the change on ${name(later.character)}; if not, one of them is a slip.`,
+      chapter: later.chapter, characters: [later.character],
+    });
+  }
+  for (const f of p.facts || []) {
+    if (!chars.has(f.character)) out.push({ key: `fact-dangling:${f.id}`, level: "error", kind: "Missing character", message: `The detail “${f.label}: ${f.value}” belongs to someone who has been deleted.`, chapter: idx.has(f.chapter) ? f.chapter : undefined });
+    else if (!idx.has(f.chapter)) out.push({ key: `fact-orphan:${f.id}`, level: "warning", kind: "Detail in a deleted chapter", message: `${name(f.character)}’s “${f.label}: ${f.value}” was stated in a chapter that no longer exists. Choose the chapter that states it now.`, characters: [f.character] });
+  }
+
+  // someone at the heart of the book off the page for a long stretch: as long as a thread going quiet
+  // a long absence before someone comes back, for anyone in the main cast; still absent at the end only for the
+  // protagonist and antagonist, since in a finished book the rest of the cast may simply have left the story
+  const role = new Map(p.characters.map((c) => [c.id, c.role]));
+  for (const r of appearances(p)) {
+    const who = role.get(r.id);
+    if (!r.gap || r.gap.length < quiet || !(who === "protagonist" || who === "antagonist" || (who === "main" && r.gap.to != null))) continue;
+    const g = r.gap;
+    const back = g.to == null ? null : p.chapters[g.to].id;
+    out.push({
+      key: `off-page:${r.id}:${p.chapters[g.from].id}`, level: "info", kind: "Off the page",
+      message: back
+        ? `${name(r.id)} is off the page for ${g.length} chapters, between chapter ${label(p.chapters[g.from].id)} and chapter ${label(back)}. Fine if the book means it; readers may forget them.`
+        : `${name(r.id)} hasn’t been on the page since chapter ${label(p.chapters[g.from].id)}, ${g.length} chapters ago.`,
+      chapter: back ?? p.chapters[g.from].id, characters: [r.id],
+    });
   }
 
   // published chapters readers would find empty

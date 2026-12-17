@@ -274,3 +274,5 @@
   .ms-head .page-actions .btn { height: 34px; padding: 0 13px; font-size: 12px; }
   .ms-modal { padding: 22px 18px; }
 }
+.ms-check { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 13.5px; color: var(--ink-2); cursor: pointer; }
+.ms-check input { accent-color: var(--gold); }

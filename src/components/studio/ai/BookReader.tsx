@@ -12,7 +12,7 @@ import { chapterLabel, useStudio } from "../ProjectContext";
 import "./ai.css";
 
 type Phase = "running" | "done" | "stopped" | "error";
-type Tally = { characters: number; places: number; events: number; relationships: number; threads: number };
+type Tally = { characters: number; places: number; events: number; relationships: number; threads: number; facts: number };
 
 interface Run {
   phase: Phase;
@@ -34,7 +34,7 @@ interface Run {
 interface Ctx { run: Run | null; start: () => Promise<void>; stop: () => void; clear: () => void; undo: () => Promise<void> }
 const ReaderCtx = createContext<Ctx | null>(null);
 
-const tally = (p: Project): Tally => ({ characters: p.characters.length, places: p.places.length, events: p.events.length, relationships: p.relationships.length, threads: (p.threads || []).length });
+const tally = (p: Project): Tally => ({ characters: p.characters.length, places: p.places.length, events: p.events.length, relationships: p.relationships.length, threads: (p.threads || []).length, facts: (p.facts || []).length });
 // a chapter Claude can't read is skipped, and the rest are still read; anything else stops the run
 const SKIP = new Set(["too-large", "refused", "too-long", "unparsed", "empty"]);
 
@@ -118,7 +118,7 @@ function added(run: Run): string {
   const parts = [
     d("characters") && plural(d("characters"), "character"), d("places") && plural(d("places"), "place"),
     d("events") && plural(d("events"), "event"), d("relationships") && plural(d("relationships"), "relationship"),
-    d("threads") && plural(d("threads"), "plot thread"),
+    d("threads") && plural(d("threads"), "plot thread"), d("facts") && plural(d("facts"), "character detail"),
   ].filter(Boolean) as string[];
   if (!parts.length) return "Nothing new was added.";
   return `Added ${parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0]}.`;

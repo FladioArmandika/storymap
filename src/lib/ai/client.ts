@@ -4,6 +4,7 @@
 import { getSetting } from "../db";
 import { firstAppearances } from "../continuity";
 import { knownAs } from "../convert";
+import { factsAt, labelKey, valueKey } from "../facts";
 import { newId, slugId } from "../ids";
 import { PALETTE, REL_TYPES, ROLES, PLACE_KINDS, THREAD_KINDS, type Id, type Project, type Suggestion } from "../types";
 import type { AiRequest, Analysis, ContinuityResult, RosterIn } from "./schema";
@@ -40,7 +41,8 @@ export function rosterBefore(p: Project, index: number, withLore = false): Roste
     // as readers know them by the end of the previous chapter: the name then in use, the aliases learned so far
     characters: known.map((c) => {
       const { name, aliases } = index > 0 ? knownAs(c, index - 1, idx) : { name: c.name, aliases: c.aliases };
-      return { id: c.id, name, aliases, description: c.description, state: lastState(c.id), lastPlace: lastPlace(c.id) };
+      const details = index > 0 ? factsAt(p, c.id, index - 1).map((f) => `${f.label}: ${f.value} (chapter ${idx.get(f.chapter)! + 1})`) : [];
+      return { id: c.id, name, aliases, description: c.description, state: lastState(c.id), lastPlace: lastPlace(c.id), ...(details.length ? { details } : {}) };
     }),
     places: p.places.map((pl) => ({ id: pl.id, name: pl.name, kind: pl.kind })),
     // the ties standing at that point: begun, and not yet ended
@@ -128,6 +130,22 @@ export function toSuggestions(p: Project, chapterId: Id, a: Analysis): Suggestio
   }
   for (const s of a.states) if (s.state in p.states) add("state", { character: s.character, state: s.state, note: s.note });
   for (const r of a.reveals) if (r.from !== r.to) add("reveal", { from: r.from, to: r.to, text: r.text });
+  const at = p.chapters.findIndex((c) => c.id === chapterId);
+  const seen = new Set<string>();
+  for (const f of a.facts || []) {
+    if (!f.label.trim() || !f.value.trim()) continue;
+    const k = `${f.character}|${labelKey(f.label)}|${valueKey(f.value)}`;
+    if (seen.has(k)) continue;
+    seen.add(k);
+    // what the bible says by this chapter, this chapter's own details included
+    const now = factsAt(p, f.character, at).find((x) => labelKey(x.label) === labelKey(f.label));
+    if (now && valueKey(now.value) === valueKey(f.value)) continue;
+    const quote = f.quote && ch.text.includes(f.quote) ? f.quote : "";
+    add("fact", {
+      character: f.character, label: now?.label || f.label.trim(), value: f.value.trim(), ...(f.change ? { change: true } : {}), ...(quote ? { quote } : {}),
+      ...(now ? { was: now.value, wasChapter: now.chapter } : {}),
+    });
+  }
   const threads = new Map((p.threads || []).map((t) => [t.id, t]));
   const kinds = THREAD_KINDS.map((k) => k.kind);
   for (const t of a.threads || []) {
@@ -193,6 +211,7 @@ export function describeSuggestion(p: Project, s: Suggestion, pending: Suggestio
     case "event": return d.text;
     case "state": return `${name(d.character)} is now ${d.state}${d.note ? ` — ${d.note}` : ""}`;
     case "reveal": return `${name(d.from)} is ${name(d.to)}: ${d.text}`;
+    case "fact": return `${name(d.character)} · ${d.label}: ${d.value}${d.was ? (d.change ? ` (was ${d.was})` : ` (the bible has “${d.was}”)`) : ""}`;
     case "thread": return d.move === "opens" ? `Opens “${d.title}”: ${d.text}` : d.move === "resolves" ? `Pays off “${d.title}”: ${d.text}` : `“${d.title}” moves on: ${d.text}`;
   }
 }
@@ -214,6 +233,7 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       case "reveal": return [d.from, d.to];
       case "summary": return d.pov || [];
       case "thread": return d.characters || [];
+      case "fact": return [d.character];
       default: return [];
     }
   };
@@ -223,7 +243,7 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       if (dep) chosen.set(dep.id, dep);
     }
   }
-  const order: Suggestion["kind"][] = ["character", "place", "summary", "presence", "relationship", "event", "state", "reveal", "thread"];
+  const order: Suggestion["kind"][] = ["character", "place", "summary", "presence", "relationship", "event", "state", "reveal", "fact", "thread"];
   const list = [...chosen.values()].sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
   // ids Claude coined may clash with ones the writer made since: map them
   const remap = new Map<string, string>();
@@ -285,6 +305,10 @@ export function applySuggestions(p: Project, accepted: Suggestion[]): void {
       case "reveal":
         p.reveals.push({ id: newId(), chapter: ch.id, from: id(d.from), to: id(d.to), text: d.text });
         break;
+      case "fact":
+        p.facts ||= [];
+        p.facts.push({ id: newId(), character: id(d.character), chapter: ch.id, label: d.label, value: d.value, ...(d.change ? { change: true } : {}), ...(d.quote ? { quote: d.quote } : {}) });
+        break;
       case "thread": {
         p.threads ||= [];
         if (d.move === "opens") {
@@ -316,7 +340,10 @@ export function bibleText(p: Project): string {
   const lines: string[] = [];
   if (p.logline) lines.push(`Logline: ${p.logline}`);
   lines.push("## Chapters", ...p.chapters.map((c, i) => `${c.label || i + 1}. ${c.title || "(untitled)"}${c.dateStart ? ` [${c.dateStart}${c.dateEnd && c.dateEnd !== c.dateStart ? ` – ${c.dateEnd}` : ""}]` : ""}: ${c.summary || "(no summary)"}`));
-  lines.push("## Characters", ...p.characters.map((c) => `- ${c.name} (${c.role})${c.aliases.length ? `, also ${c.aliases.join(", ")}` : ""}: ${c.description}${c.notes ? ` Notes: ${c.notes}` : ""}`));
+  lines.push("## Characters", ...p.characters.map((c) => {
+    const details = (p.facts || []).filter((f) => f.character === c.id && f.value.trim()).map((f) => `${f.label}: ${f.value} (ch ${label(f.chapter)}${f.change ? ", changed" : ""})`);
+    return `- ${c.name} (${c.role})${c.aliases.length ? `, also ${c.aliases.join(", ")}` : ""}: ${c.description}${c.notes ? ` Notes: ${c.notes}` : ""}${details.length ? ` Details: ${details.join("; ")}` : ""}`;
+  }));
   lines.push("## Places", ...p.places.map((x) => `- ${x.name} (${x.kind})${x.description ? `: ${x.description}` : ""}${x.notes ? ` Notes: ${x.notes}` : ""}`));
   lines.push("## Relationships", ...p.relationships.map((r) => `- ${name(r.a)} & ${name(r.b)}: ${r.type} from ch ${label(r.since)}${r.until ? ` to ch ${label(r.until)}` : ""}${r.note ? ` (${r.note})` : ""}`));
   lines.push("## Events by chapter", ...p.chapters.flatMap((c) => {

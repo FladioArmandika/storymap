@@ -208,7 +208,7 @@ export function fromViewerStory(story: ViewerStory, texts: string[] = []): Proje
   return p;
 }
 
-/** a demo's hand-written lore and plot threads; only ever fills sections the demo has left empty */
+/** a demo's hand-written lore, plot threads and character details; only ever fills sections the demo has left empty */
 export function addDemoExtras(p: Project): boolean {
   const extra = p.demoOf ? DEMO_EXTRAS[p.demoOf] : undefined;
   if (!extra) return false;
@@ -216,6 +216,10 @@ export function addDemoExtras(p: Project): boolean {
   const cast = new Set(p.characters.map((c) => c.id));
   let changed = false;
   if (!p.lore.length && extra.lore.length) { p.lore = structuredClone(extra.lore); changed = true; }
+  if (!p.facts?.length && extra.facts?.length) {
+    p.facts = structuredClone(extra.facts).filter((f) => chapters.has(f.chapter) && cast.has(f.character));
+    changed = true;
+  }
   if (!p.threads?.length && extra.threads.length) {
     p.threads = structuredClone(extra.threads)
       .filter((t) => chapters.has(t.opened))

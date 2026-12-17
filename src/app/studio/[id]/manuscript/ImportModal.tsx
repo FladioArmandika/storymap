@@ -66,7 +66,7 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
         const old = p.chapters[0].id;
         p.chapters = made;
         // anything already recorded against the empty chapter moves to the first imported one
-        for (const list of [p.events, p.presence, p.stateChanges, p.reveals]) list.forEach((x) => { if (x.chapter === old) x.chapter = made[0].id; });
+        for (const list of [p.events, p.presence, p.stateChanges, p.reveals, p.facts || []]) list.forEach((x) => { if (x.chapter === old) x.chapter = made[0].id; });
         p.relationships.forEach((r) => { if (r.since === old) r.since = made[0].id; });
       } else {
         p.chapters.push(...made);

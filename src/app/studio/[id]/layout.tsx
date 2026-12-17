@@ -12,6 +12,7 @@ const NAV: { href: string; label: string; count?: (p: ReturnType<typeof useStudi
   { href: "", label: "Overview" },
   { href: "manuscript", label: "Manuscript", count: (p) => p.chapters.length },
   { href: "characters", label: "Characters", count: (p) => p.characters.length },
+  { href: "appearances", label: "Appearances" },
   { href: "places", label: "Places", count: (p) => p.places.length },
   { href: "relationships", label: "Relationships", count: (p) => p.relationships.length },
   { href: "timeline", label: "Timeline", count: (p) => p.events.length },

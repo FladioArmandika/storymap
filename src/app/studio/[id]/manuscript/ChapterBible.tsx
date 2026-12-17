@@ -2,17 +2,18 @@
 import Link from "next/link";
 import { useState } from "react";
 import { AnalyseChapter } from "@/components/studio/ai/AnalyseChapter";
-import { useStudio } from "@/components/studio/ProjectContext";
+import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { CharacterPicker, CharacterSelect, ChapterSelect, Field, PlaceSelect, SaveText, sortCharacters } from "@/components/studio/fields";
+import { clashes } from "@/lib/facts";
 import { newId } from "@/lib/ids";
-import { DEFAULT_STATES, REL_TYPES, type Chapter, type Id, type Presence, type Project, type RelType, type StoryEvent } from "@/lib/types";
+import { DEFAULT_STATES, REL_TYPES, type Chapter, type Fact, type Id, type Presence, type Project, type RelType, type StoryEvent } from "@/lib/types";
 import { chapterHeading } from "./shared";
 
 /** how many bible entries this chapter adds */
 export function bibleCount(p: Project, ch: Id): number {
   return p.events.filter((e) => e.chapter === ch).length + p.presence.filter((x) => x.chapter === ch).length
     + p.relationships.filter((r) => r.since === ch).length + p.stateChanges.filter((s) => s.chapter === ch).length
-    + p.reveals.filter((r) => r.chapter === ch).length;
+    + p.reveals.filter((r) => r.chapter === ch).length + (p.facts || []).filter((f) => f.chapter === ch).length;
 }
 
 type Ordered = "events" | "presence";
@@ -37,6 +38,9 @@ export function ChapterBible({ chapter }: { chapter: Chapter }) {
   const rels = project.relationships.filter((r) => r.since === ch);
   const states = project.stateChanges.filter((s) => s.chapter === ch);
   const reveals = project.reveals.filter((r) => r.chapter === ch);
+  const facts = (project.facts || []).filter((f) => f.chapter === ch);
+  const clash = new Map(clashes(project).filter((x) => x.later.chapter === ch).map((x) => [x.later.id, x.earlier]));
+  const editFact = (id: Id, fn: (f: Fact) => void) => update((p) => { const f = p.facts?.find((x) => x.id === id); if (f) fn(f); });
 
   // edits by id, on whichever list holds the item
   const edit = <K extends "events" | "presence" | "relationships" | "stateChanges" | "reveals">(key: K, id: Id, fn: (x: Project[K][number]) => void) =>
@@ -165,7 +169,7 @@ export function ChapterBible({ chapter }: { chapter: Chapter }) {
             </div>
             <div className="ms-two">
               <Field label="Kind">
-                <select className="select" value={r.type} onChange={(e) => edit("relationships", r.id, (y) => { y.type = e.target.value as RelType; })}>
+                <select className="select" value={r.type} onChange={(e) => { const v = e.target.value as RelType; edit("relationships", r.id, (y) => { y.type = v; }); }}>
                   {REL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
                 </select>
               </Field>
@@ -196,7 +200,7 @@ export function ChapterBible({ chapter }: { chapter: Chapter }) {
             <div className="ms-two">
               <Field label="Who"><CharacterSelect project={project} value={s.character} onChange={(v) => edit("stateChanges", s.id, (y) => { y.character = v; })} label="Character" /></Field>
               <Field label="Now">
-                <select className="select" value={s.state} onChange={(e) => edit("stateChanges", s.id, (y) => { y.state = e.target.value; })}>
+                <select className="select" value={s.state} onChange={(e) => { const v = e.target.value; edit("stateChanges", s.id, (y) => { y.state = v; }); }}>
                   {[...new Set([...stateNames, s.state])].map((st) => <option key={st} value={st}>{st}</option>)}
                 </select>
               </Field>
@@ -207,6 +211,36 @@ export function ChapterBible({ chapter }: { chapter: Chapter }) {
           </Item>
         ))}
       </Section>
+
+      <Section
+        title="Character details" count={facts.length} disabled={noPeople}
+        onAdd={() => add((p, id) => { (p.facts ||= []).push({ id, chapter: ch, character: lead, label: "", value: "" }); })}
+        empty={noPeople ? <>Needs <Link href={`${base}characters/`}>characters</Link> first.</> : "Eyes, a scar, an age, as this chapter states them. Continuity checks later chapters against them."}
+      >
+        {facts.map((f) => (
+          <Item
+            key={f.id} id={f.id} open={open === f.id} onToggle={() => toggle(f.id)}
+            onRemove={() => update((p) => { p.facts = (p.facts || []).filter((x) => x.id !== f.id); })}
+            summary={<>
+              <span className="ms-item-line"><span>{who(f.character)}</span><span className="faint">{f.label || "detail"}</span><span>{f.value || "…"}</span></span>
+              {clash.has(f.id) && <span className="ms-item-meta" style={{ color: "var(--gold)" }}>⚠ Chapter {chapterLabel(project, clash.get(f.id)!.chapter)} has “{clash.get(f.id)!.value}”</span>}
+            </>}
+          >
+            <div className="ms-two">
+              <Field label="Who"><CharacterSelect project={project} value={f.character} onChange={(v) => editFact(f.id, (y) => { y.character = v; })} label="Character" /></Field>
+              <Field label="Detail"><SaveText value={f.label} list="ms-fact-labels" placeholder="Eyes" onSave={(v) => editFact(f.id, (y) => { y.label = v.trim(); })} /></Field>
+            </div>
+            <Field label="As this chapter has it">
+              <SaveText value={f.value} placeholder="Grey, and very steady" onSave={(v) => editFact(f.id, (y) => { y.value = v.trim(); })} />
+            </Field>
+            <label className="ms-check">
+              <input type="checkbox" checked={!!f.change} onChange={(e) => { const on = e.target.checked; editFact(f.id, (y) => { if (on) y.change = true; else delete y.change; }); }} />
+              The story changes it in this chapter
+            </label>
+          </Item>
+        ))}
+      </Section>
+      <datalist id="ms-fact-labels">{[...new Set((project.facts || []).map((f) => f.label).filter(Boolean))].map((l) => <option key={l} value={l} />)}</datalist>
 
       <Section
         title="Reveals" count={reveals.length} disabled={project.characters.length < 2}

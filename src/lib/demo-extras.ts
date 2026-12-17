@@ -1,11 +1,29 @@
-import type { LoreEntry, Thread } from "./types";
+import type { Fact, LoreEntry, Thread } from "./types";
 
 /**
  * What a classic's viewer story doesn't carry, written by hand for the demo bibles so they show every section:
  * the world's lore and the book's plot threads. Chapter ids are the demo's own ("ch-7"); character ids are the story's cast.
  */
-export const DEMO_EXTRAS: Record<string, { lore: LoreEntry[]; threads: Thread[] }> = {
+export const DEMO_EXTRAS: Record<string, { lore: LoreEntry[]; threads: Thread[]; facts?: Fact[] }> = {
   "hound-of-the-baskervilles": {
+    facts: [
+      ...details("james-mortimer", "ch-1", "He was a very tall, thin man, with a long nose like a beak, which jutted out between two keen, grey eyes, set closely together and sparkling brightly from behind a pair of gold-rimmed glasses.",
+        [["Build", "very tall and thin"], ["Eyes", "keen and grey, set close together"], ["Wears", "gold-rimmed glasses"]]),
+      ...details("henry-baskerville", "ch-4", "The latter was a small, alert, dark-eyed man about thirty years of age, very sturdily built, with thick black eyebrows and a strong, pugnacious face.",
+        [["Age", "about thirty"], ["Eyes", "dark"], ["Build", "small and very sturdily built"], ["Eyebrows", "thick and black"]]),
+      ...details("barrymore", "ch-6", "He was a remarkable-looking man, tall, handsome, with a square black beard and pale, distinguished features.",
+        [["Build", "tall and handsome"], ["Beard", "square and black"]]),
+      ...details("stapleton", "ch-7", "He was a small, slim, clean-shaven, prim-faced man, flaxen-haired and lean-jawed, between thirty and forty years of age, dressed in a grey suit and wearing a straw hat.",
+        [["Build", "small and slim"], ["Hair", "flaxen"], ["Age", "between thirty and forty"], ["Face", "clean-shaven, prim, lean-jawed"]]),
+      ...details("stapleton-sister", "ch-7", "She had a proud, finely cut face, so regular that it might have seemed impassive were it not for the sensitive mouth and the beautiful dark, eager eyes.",
+        [["Eyes", "dark and eager"], ["Face", "proud and finely cut"]]),
+      ...details("selden", "ch-9", "Over the rocks, in the crevice of which the candle burned, there was thrust out an evil yellow face, a terrible animal face, all seamed and scored with vile passions.",
+        [["Face", "yellow, seamed and scored"]]),
+      ...details("laura-lyons", "ch-11", "Her eyes and hair were of the same rich hazel colour, and her cheeks, though considerably freckled, were flushed with the exquisite bloom of the brunette, the dainty pink which lurks at the heart of the sulphur rose.",
+        [["Eyes", "rich hazel"], ["Hair", "rich hazel"]]),
+      ...details("the-hound", "ch-14", "A hound it was, an enormous coal-black hound, but not such a hound as mortal eyes have ever seen.",
+        [["Size", "enormous"], ["Colour", "coal-black"]]),
+    ],
     lore: [
       {
         id: "lore-legend", title: "The legend of the hound", category: "History", tags: ["curse", "Hugo Baskerville"],
@@ -116,3 +134,8 @@ export const DEMO_EXTRAS: Record<string, { lore: LoreEntry[]; threads: Thread[] 
     ],
   },
 };
+
+/** several details one sentence of the book states */
+function details(character: string, chapter: string, quote: string, pairs: [string, string][]): Fact[] {
+  return pairs.map(([label, value], i) => ({ id: `fact-${character}-${chapter}-${i}`, character, chapter, label, value, quote }));
+}

@@ -18,6 +18,7 @@ const GROUPS: { kind: Suggestion["kind"]; label: string }[] = [
   { kind: "relationship", label: "Relationships" },
   { kind: "state", label: "Changes of state" },
   { kind: "reveal", label: "Reveals" },
+  { kind: "fact", label: "Character details" },
   { kind: "thread", label: "Plot threads" },
 ];
 

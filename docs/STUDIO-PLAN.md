@@ -24,6 +24,7 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 - `states[]`: character, chapter, state, note.
 - `reveals[]`: chapter, from, to, text.
 - `lore[]`: id, title, category, body, tags.
+- `facts[]`: id, character, label ("Eyes"), value ("grey"), chapter, quote, change (the story changes it here). Private: never published.
 - `threads[]`: id, title, kind (mystery, subplot, setup, arc), description, notes, characters[], opened (chapter id), beats[] (chapter, text, quote), resolved, resolution, leaveOpen. Private: never published.
 - `aiReads[]`: the chapters Claude has read into the bible, so reading the whole book skips them.
 - `suggestions[]`: AI proposals waiting for review.
@@ -41,3 +42,4 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 7. [x] Read the whole book: Claude reads every unread chapter in order, straight into the bible, resumable and undoable in one step.
 8. [x] Plot threads: a section with a chart across the book, Claude finding threads as it reads, and continuity checks for threads gone quiet or out of order.
 9. [x] Word in and out: import .docx and .odt manuscripts; export the bible as Word, PDF or Markdown and the manuscript as Word or text.
+10. [x] Character details and appearances: details (eyes, scars, age) that hold from the chapter that states them, recorded by Claude as it reads and checked by continuity; a chart of who is on the page in each chapter, with chapter lengths, point-of-view shares, and long absences.

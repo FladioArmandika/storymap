@@ -7,6 +7,7 @@ import { Field, SaveText, confirmDelete, sortCharacters } from "@/components/stu
 import { snapshot } from "@/lib/db";
 import { slugId } from "@/lib/ids";
 import { PALETTE, ROLES, type Character, type Project } from "@/lib/types";
+import { Details } from "./Details";
 
 export default function CharactersPage() {
   const { project, update } = useStudio();
@@ -86,6 +87,7 @@ function CharacterDetail({ c }: { c: Character }) {
       p.presence = p.presence.filter((x) => x.character !== c.id);
       p.stateChanges = p.stateChanges.filter((s) => s.character !== c.id);
       p.reveals = p.reveals.filter((r) => r.from !== c.id && r.to !== c.id);
+      if (p.facts) p.facts = p.facts.filter((f) => f.character !== c.id);
       p.events.forEach((e) => { e.characters = e.characters.filter((k) => k !== c.id); });
       p.chapters.forEach((ch) => { ch.pov = ch.pov.filter((k) => k !== c.id); });
     });
@@ -111,7 +113,7 @@ function CharacterDetail({ c }: { c: Character }) {
 
       <div className="detail-grid">
         <Field label="Role">
-          <select className="select" value={c.role} onChange={(e) => set((x) => { x.role = e.target.value as Character["role"]; })}>
+          <select className="select" value={c.role} onChange={(e) => { const v = e.target.value as Character["role"]; set((x) => { x.role = v; }); }}>
             {ROLES.map((r) => <option key={r} value={r}>{r}</option>)}
           </select>
         </Field>
@@ -149,6 +151,8 @@ function CharacterDetail({ c }: { c: Character }) {
       <Field label="Tags">
         <SaveText value={c.tags.join(", ")} onSave={(v) => set((x) => { x.tags = v.split(",").map((s) => s.trim()).filter(Boolean); })} placeholder="family, the crew, point of view" />
       </Field>
+
+      <Details c={c} firstChapter={facts.first != null ? project.chapters[facts.first].id : undefined} />
 
       <section className="detail-block">
         <h2 className="section-label">Relationships</h2>

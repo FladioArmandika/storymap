@@ -12,7 +12,8 @@ const DEMO = "/studio/?try=hound-of-the-baskervilles";
 
 const SECTIONS = [
   { name: "Manuscript", text: "Bring in a Word file or paste a draft, and it splits into chapters. Write in a quiet editor; find anything across the book." },
-  { name: "Characters", text: "Who they are to readers, and the notes only you see. Aliases, colours, every scene they’re in." },
+  { name: "Characters", text: "Who they are to readers, and the notes only you see. Eyes, scars and ages, each from the chapter that states it." },
+  { name: "Appearances", text: "Who is on the page in every chapter, who tells it, and who has been gone too long." },
   { name: "Places", text: "Pinned on a real map, or on your own map of an invented world. Who was where, chapter by chapter." },
   { name: "Relationships", text: "A graph of who is what to whom, and when each bond begins and ends." },
   { name: "Timeline", text: "Every event in story time, turning points marked, with the line from the text it rests on." },
@@ -79,7 +80,7 @@ export default function Home() {
             <p>Ask Claude to read a chapter and it proposes who appears, where they go, what happens and who learns what. Nothing changes until you tick it. Before anything is added, the bible is saved, so one click takes it back.</p>
             <ul className="ticks">
               <li><b>Or the whole book.</b> Paste a draft and let Claude build the bible, chapter after chapter, each read knowing what came before. One step undoes it all.</li>
-              <li><b>Continuity, checked twice.</b> Rules catch the bible contradicting itself: a dead man walking, a bond that ends before it begins. Claude catches what only a reader would: a scar on the wrong cheek, a letter answered before it was sent.</li>
+              <li><b>Continuity, checked twice.</b> Rules catch the bible contradicting itself: a dead man walking, a scar that moves to the other cheek. Claude catches what only a reader would: a letter answered before it was sent, a journey made too fast.</li>
               <li><b>Ask the bible.</b> “What does Beryl know by chapter 9?” Answers come from your book, with the chapters to look in.</li>
             </ul>
           </div>

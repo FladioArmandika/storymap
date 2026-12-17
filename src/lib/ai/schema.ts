@@ -32,6 +32,13 @@ export const AnalysisZ = z.object({
   })),
   states: z.array(z.object({ character: z.string(), state: z.string(), note: z.string() })),
   reveals: z.array(z.object({ from: z.string(), to: z.string(), text: z.string() })),
+  facts: z.array(z.object({
+    character: z.string(),
+    label: z.string().describe("What the detail is about, one or two words: 'Eyes', 'Hair', 'Scar', 'Age', 'Occupation'"),
+    value: z.string().describe("At most 8 words, as the chapter states it: 'grey', 'on the left cheek', '34'"),
+    change: z.boolean().describe("True when the story changes it in this chapter: a new wound, a birthday, a promotion"),
+    quote: z.string(),
+  })),
   threads: z.array(z.object({
     id: z.string(), title: z.string().describe("At most 8 words, the question or promise itself"), kind: ThreadKindZ,
     move: z.enum(["opens", "develops", "resolves"]),
@@ -55,7 +62,7 @@ export type ContinuityResult = z.infer<typeof ContinuityZ>;
 export interface ChapterIn { number: number; label?: string; title: string; text: string }
 
 export interface RosterIn {
-  characters: { id: string; name: string; aliases: string[]; description: string; state?: string; lastPlace?: string }[];
+  characters: { id: string; name: string; aliases: string[]; description: string; state?: string; lastPlace?: string; details?: string[] }[];
   places: { id: string; name: string; kind: string }[];
   relationships: { a: string; b: string; type: string }[];
   /** threads still open at that point */

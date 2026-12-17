@@ -133,6 +133,25 @@ export interface LoreEntry {
   tags: string[];
 }
 
+/**
+ * a lasting detail about a character, as the manuscript states it: eyes "grey", a scar "on the left cheek", age "34".
+ * It holds from its chapter until another detail with the same label; a different value later is a slip unless the
+ * writer marks it as a change in the story (a new scar, a birthday, dyed hair). Private: never published.
+ */
+export interface Fact {
+  id: Id;
+  character: Id;
+  /** what it's about: "Eyes", "Scar", "Age", "Occupation" */
+  label: string;
+  value: string;
+  /** the chapter that states it */
+  chapter: Id;
+  /** the line of the manuscript that states it */
+  quote?: string;
+  /** the story changes it here, so it differing from the earlier value is meant */
+  change?: boolean;
+}
+
 export type ThreadKind = "mystery" | "subplot" | "setup" | "arc";
 
 /** a question the book asks or a promise it makes: where it opens, moves on, and is paid off. Private: never published */
@@ -180,6 +199,8 @@ export interface Project {
   lore: LoreEntry[];
   /** plot threads; projects made before threads existed have none */
   threads?: Thread[];
+  /** lasting details about characters; projects made before details existed have none */
+  facts?: Fact[];
   /** chapters Claude has read into the bible, so reading the whole book skips them */
   aiReads?: { chapter: Id; at: number; textLength: number }[];
   /** set once published: where, and the secret that lets this browser update it */
@@ -210,7 +231,7 @@ export interface AiCheck {
 export interface Suggestion {
   id: Id;
   chapter: Id;
-  kind: "character" | "place" | "relationship" | "event" | "presence" | "state" | "reveal" | "summary" | "thread";
+  kind: "character" | "place" | "relationship" | "event" | "presence" | "state" | "reveal" | "summary" | "thread" | "fact";
   /** what would be added: the shape of the matching Project list item, without its id where one is made on accept */
   data: Record<string, unknown>;
   /** why Claude suggests it, or the passage it rests on */

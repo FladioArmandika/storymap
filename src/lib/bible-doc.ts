@@ -2,9 +2,10 @@
 // Built once as a list of blocks, then drawn three ways: on screen (and printed to PDF), as Word, as Markdown.
 // Pure functions, so the studio and the tests share them.
 
+import { factsOf, labelKey } from "./facts";
 import { countWords } from "./manuscript";
 import { formatStoryDate } from "./storytime";
-import { REL_TYPES, ROLES, THREAD_KINDS, type Character, type Id, type Project, type Role } from "./types";
+import { REL_TYPES, ROLES, THREAD_KINDS, type Character, type Fact, type Id, type Project, type Role } from "./types";
 
 export type Run = string | { text: string; b?: boolean; i?: boolean };
 
@@ -186,6 +187,13 @@ function character(p: Project, c: Character, n: ReturnType<typeof namer>, first:
   ].filter(Boolean);
   if (facts.length) out.push({ t: "p", style: "meta", runs: [cap(facts.join(" · "))] });
   for (const t of paras(c.description)) out.push({ t: "p", runs: [t] });
+  // details, one line a label: "Eyes: grey, chapter 3; blue from chapter 12"
+  const byLabel = new Map<string, Fact[]>();
+  for (const f of factsOf(p, c.id)) if (f.label.trim() && f.value.trim() && n.index.has(f.chapter)) byLabel.set(labelKey(f.label), [...(byLabel.get(labelKey(f.label)) || []), f]);
+  for (const list of byLabel.values()) {
+    const said = list.map((f, i) => i === 0 ? `${f.value}, ${n.ch(f.chapter)}` : `${f.value} ${f.change ? "from" : "in"} ${n.ch(f.chapter)}`).join("; ");
+    out.push({ t: "li", runs: [{ text: `${cap(list[0].label.trim())}: `, b: true }, said] });
+  }
   const bonds = p.relationships.filter((r) => r.a === c.id || r.b === c.id)
     .sort((a, b) => (n.index.get(a.since) ?? 0) - (n.index.get(b.since) ?? 0));
   for (const r of bonds) {

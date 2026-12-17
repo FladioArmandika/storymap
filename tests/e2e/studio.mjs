@@ -58,7 +58,7 @@ try {
   await check("every section of the bible opens", async () => {
     for (const [path, heading] of [["", /Hound/], ["manuscript/", /Manuscript/], ["characters/", /Characters/], ["places/", /Places/],
       ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["threads/", /Plot threads/], ["lore/", /Lore/], ["continuity/", /Continuity/],
-      ["ask/", /Ask the bible/], ["publish/", /Publish/], ["export/", /Export/], ["settings/", /Settings/]]) {
+      ["appearances/", /Appearances/], ["ask/", /Ask the bible/], ["publish/", /Publish/], ["export/", /Export/], ["settings/", /Settings/]]) {
       await page.goto(project + path);
       await page.locator(".studio-main").waitFor();
       const text = path ? await page.locator("h1").first().innerText() : await page.locator(".ov-title").inputValue();
@@ -120,6 +120,8 @@ try {
         places: [{ id: "harbour", name: "The harbour", kind: "town", description: "", lat: null, lon: null, isNew: n === 1 }],
         presence: [{ character: "mara", place: "harbour", date: null }], relationships: [], states: [], reveals: [],
         events: [{ text: `Something happens in chapter ${n}`, characters: ["mara"], place: "harbour", date: null, weight: 2, quote: "" }],
+        facts: n === 1 ? [{ character: "mara", label: "Eyes", value: "grey", change: false, quote: "" }]
+          : n === 3 ? [{ character: "mara", label: "Eye colour", value: "green", change: false, quote: "" }] : [],
         threads: n === 1 ? [{ id: "the-map", title: "Who drew the map", kind: "mystery", move: "opens", text: "A map with no maker", characters: ["mara"], quote: "" }]
           : n === 3 ? [{ id: "the-map", title: "Who drew the map", kind: "mystery", move: "resolves", text: "Her mother drew it", characters: ["mara"], quote: "" }] : [],
       } } });
@@ -140,7 +142,8 @@ try {
     // each chapter is read knowing what the ones before it added
     assert.ok(sent[1].roster.characters.some((c) => c.id === "mara"), "chapter 2 is read knowing Mara");
     assert.deepEqual(sent[1].roster.threads.map((t) => t.id), ["the-map"], "chapter 2 is read knowing the open thread");
-    assert.match(await book.locator(".rb").innerText(), /Added 3 characters, 1 place, 3 events and 1 plot thread/);
+    assert.match(await book.locator(".rb").innerText(), /Added 3 characters, 1 place, 3 events, 1 plot thread and 2 character details/);
+    assert.deepEqual(sent[2].roster.characters.find((c) => c.id === "mara").details, ["Eyes: grey (chapter 1)"], "chapter 3 is read knowing Mara's eyes");
     // moving between sections keeps the run's card: it lives in the project's layout
     await book.locator(".sidebar").getByRole("link", { name: /Plot threads/ }).click();
     await book.locator(".th-row").first().waitFor();
@@ -160,6 +163,51 @@ try {
     const frame = page.frameLocator("iframe");
     await page.locator(".map-frame.ready").waitFor({ timeout: 15000 });
     await assert.doesNotReject(frame.locator("#bookTitle", { hasText: "Hound" }).waitFor({ timeout: 15000 }));
+  });
+
+  await check("a character detail that changes is caught, until the story says it changes", async () => {
+    await page.goto(project + "characters/?c=stapleton");
+    const details = page.locator("section", { has: page.locator("#details-stapleton") });
+    await details.getByText("flaxen").first().waitFor();
+    assert.equal(await details.locator(".fact").count(), 4, "Stapleton starts with the book's four details");
+    await details.getByRole("button", { name: "Add a detail" }).click();
+    await details.locator(".fact").nth(4).waitFor();
+    const row = details.locator(".fact").last();
+    await row.getByLabel("Chapter that states it").selectOption({ label: "ch 12" });
+    await row.getByLabel("Detail", { exact: true }).fill("Hair");
+    await row.locator(".fact-value").fill("jet black");
+    await row.locator(".fact-value").blur();
+    await details.locator(".fact-warn", { hasText: "Chapter 7 has “flaxen”" }).waitFor();
+    await page.goto(project + "continuity/");
+    await page.getByText("Jack Stapleton’s hair is “flaxen” in chapter 7, and “jet black” in chapter 12").waitFor();
+    await page.goto(project + "characters/?c=stapleton");
+    await page.getByRole("button", { name: "The story changes it here" }).click();
+    await page.locator(".fact-changed").waitFor();
+    await page.goto(project + "continuity/");
+    await page.locator(".studio-main h1").waitFor();
+    assert.equal(await page.getByText("“jet black” in chapter 12").count(), 0, "a marked change isn't a slip");
+    // and the chart shows who is where
+    await page.goto(project + "appearances/");
+    const watson = page.locator(".ap-grid tbody tr", { hasText: "Dr. Watson" });
+    await watson.locator(".ap-m3").first().waitFor();
+    assert.equal(await watson.locator(".ap-m3").count(), 15, "Watson tells all fifteen chapters");
+  });
+
+  await check("dropdowns and checkboxes save what was picked", async () => {
+    // they once saved the old value: the save ran after React had put the control back
+    await page.goto(project + "characters/?c=frankland");
+    const role = page.locator("article.detail select").first();
+    await role.selectOption("supporting");
+    await page.waitForTimeout(600);
+    await page.reload();
+    assert.equal(await page.locator("article.detail select").first().inputValue(), "supporting", "a character's role");
+    await page.goto(project + "threads/");
+    const kind = page.locator(".page select").first();
+    const was = await kind.inputValue();
+    await kind.selectOption(was === "arc" ? "subplot" : "arc");
+    await page.waitForTimeout(600);
+    await page.reload();
+    assert.equal(await page.locator(".page select").first().inputValue(), was === "arc" ? "subplot" : "arc", "a thread's kind");
   });
 
   await check("continuity is quiet on a finished book", async () => {
@@ -203,7 +251,7 @@ try {
     const phone = await profile.newPage();
     await phone.setViewportSize({ width: 390, height: 844 });
     watch(phone, "phone");
-    for (const path of ["", "characters/", "timeline/", "threads/", "publish/", "export/"]) {
+    for (const path of ["", "characters/", "appearances/", "timeline/", "threads/", "publish/", "export/"]) {
       await phone.goto(project + path);
       await phone.locator(".studio-main").waitFor();
       const over = await phone.evaluate(() => document.documentElement.scrollWidth - innerWidth);
