@@ -228,7 +228,7 @@ function ThreadDetail({ t, status, focusTitle }: { t: Thread; status: Status; fo
 
       <div className="detail-grid">
         <Field label="Kind" hint={THREAD_KINDS.find((k) => k.kind === t.kind)?.line}>
-          <select className="select" value={t.kind} onChange={(e) => set((x) => { x.kind = e.target.value as ThreadKind; })}>
+          <select className="select" value={t.kind} onChange={(e) => { const v = e.target.value as ThreadKind; set((x) => { x.kind = v; }); }}>
             {THREAD_KINDS.map((k) => <option key={k.kind} value={k.kind}>{k.label}</option>)}
           </select>
         </Field>
@@ -283,7 +283,7 @@ function ThreadDetail({ t, status, focusTitle }: { t: Thread; status: Status; fo
             </Field>
           ) : (
             <label className="th-keep">
-              <input type="checkbox" checked={!!t.leaveOpen} onChange={(e) => set((x) => { x.leaveOpen = e.target.checked; })} />
+              <input type="checkbox" checked={!!t.leaveOpen} onChange={(e) => { const on = e.target.checked; set((x) => { x.leaveOpen = on; }); }} />
               <span>Meant to stay open<small className="faint">A sequel hook or a deliberate ambiguity: continuity won’t flag it.</small></span>
             </label>
           )}

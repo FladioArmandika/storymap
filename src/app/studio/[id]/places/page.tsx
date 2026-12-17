@@ -183,7 +183,7 @@ function PlaceDetail({ pl, usage, kinds }: { pl: Place; usage?: Usage; kinds: Pl
       <div key={`${pl.id}-about`} className="detail-block pl-about">
         <div className="detail-grid">
           <Field label="Kind">
-            <select className="select" value={pl.kind} onChange={(e) => set((x) => { x.kind = e.target.value as PlaceKind; })}>
+            <select className="select" value={pl.kind} onChange={(e) => { const v = e.target.value as PlaceKind; set((x) => { x.kind = v; }); }}>
               {kinds.map((k) => <option key={k} value={k}>{k}</option>)}
             </select>
           </Field>

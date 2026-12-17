@@ -129,7 +129,7 @@ export default function SettingsPage() {
                 <tr key={name}>
                   <td style={{ color: "var(--ink)" }}>{name}</td>
                   <td>
-                    <select className="select" style={{ height: 32 }} value={style} aria-label={`How ${name} shows`} onChange={(e) => update((p) => { p.states[name] = e.target.value as StateStyle; })}>
+                    <select className="select" style={{ height: 32 }} value={style} aria-label={`How ${name} shows`} onChange={(e) => { const v = e.target.value as StateStyle; update((p) => { p.states[name] = v; }); }}>
                       {STYLES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
                     </select>
                   </td>

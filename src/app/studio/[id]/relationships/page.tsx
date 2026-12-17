@@ -300,7 +300,7 @@ function Row({ r, n, types, first, idx, fresh }: { r: Relationship; n: number; t
       <td data-label="Type">
         <div className="rel-type">
           <i className={g.dashed ? "dashed" : ""} style={{ "--c": g.color } as React.CSSProperties} aria-hidden="true" />
-          <select className="select" value={r.type} aria-label={`Relationship ${n}: type`} onChange={(e) => set((x) => { x.type = e.target.value as RelType; })}>
+          <select className="select" value={r.type} aria-label={`Relationship ${n}: type`} onChange={(e) => { const v = e.target.value as RelType; set((x) => { x.type = v; }); }}>
             {types.map((t) => <option key={t} value={t}>{t}</option>)}
           </select>
         </div>
