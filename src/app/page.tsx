@@ -59,7 +59,7 @@ export default function Home() {
           <div className="band-head">
             <p className="eyebrow">The bible</p>
             <h2 id="l-bible">Everything about the book, in one place, in order.</h2>
-            <p>Each thing knows the chapter it belongs to, so the bible can tell you what was true at any point in the story, and what wasn’t yet.</p>
+            <p>Every entry is filed under the chapter it belongs to, so the bible can tell you what was true at any point in the story, and what wasn’t yet.</p>
           </div>
           <ol className="sections">
             {SECTIONS.map((s, i) => (
@@ -110,7 +110,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Publishing</p>
             <h2 id="l-pub">Give readers the map. Never the ending.</h2>
-            <p>Publish the chapters that are out and readers get a living map of your book: where everyone is, who knows whom, what just happened. It stops at the chapter they’ve reached. A character introduced in chapter 9 doesn’t exist for them until they get there.</p>
+            <p>Publish the chapters that are out and readers get a map of your book: where everyone is, who knows whom, what just happened. It stops at the chapter they’ve reached. A character introduced in chapter 9 doesn’t exist for them until they get there.</p>
             <p>Private notes, lore and the manuscript itself are never published.</p>
             <p><a href="/classics/call-of-the-wild/1/" className="text-link">See a published map →</a></p>
           </div>

@@ -18,11 +18,11 @@
 - **Word in, Word out.** Import a manuscript from Word (.docx, which Google Docs and Pages save too) or OpenDocument (.odt): it splits at the headings styled in the file, leaves out deleted tracked changes and text boxes, and is read in the browser, with no upload. Export the bible as a Word document with real heading styles, a PDF, or Markdown, with or without your private notes; and the manuscript as Word or plain text, which imports back as it was.
 - **Yours.** Projects live in the browser (IndexedDB), with version history and file backups. Nothing leaves the device until you ask Claude or publish.
 
-## Why it's interesting
+## Engineering notes
 
 - **Spoiler safety is tested.** A unit test publishes the first chapters of each of the 11 classics and fails if anyone met later is named anywhere in the output, cast list included. The browser tests turn through every chapter of every classic and fail if anything from a later chapter is on screen, then publish a demo and read it as a reader would. Writing these tests found two real leaks in the studio before release: aliases learned late in the book, and colours for characters not yet met.
 - **Claude's output is suggestions, never edits.** Structured output (Zod schemas) becomes a reviewable list, and accepting one resolves dependencies: a new character, the place they go and the event they're in, all at once. A refused request falls back to another model on the server side.
-- **The classics are the proof.** The project began as spoiler-free maps of 11 classic novels (301 chapters), extracted by Claude one chapter at a time so it only ever saw what came before. Each one opens in the studio as a complete example bible.
+- **The classics came first.** The project began as spoiler-free maps of 11 classic novels (301 chapters), extracted by Claude one chapter at a time so it only ever saw what came before. Each one opens in the studio as a complete example bible.
 
 ## How it's built
 
