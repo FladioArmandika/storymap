@@ -22,7 +22,7 @@
 
 - **Spoiler safety is tested.** A unit test publishes the first chapters of each of the 11 classics and fails if anyone met later is named anywhere in the output, cast list included. The browser tests turn through every chapter of every classic and fail if anything from a later chapter is on screen, then publish a demo and read it as a reader would. Writing these tests found two real leaks in the studio before release: aliases learned late in the book, and colours for characters not yet met.
 - **Claude's output is suggestions, never edits.** Structured output (Zod schemas) becomes a reviewable list, and accepting one resolves dependencies: a new character, the place they go and the event they're in, all at once. A refused request falls back to another model on the server side.
-- **The classics came first.** The project began as spoiler-free maps of 11 classic novels (301 chapters), extracted by Claude one chapter at a time so it only ever saw what came before. Each one opens in the studio as a complete example bible.
+- **Example bibles from the classics.** The project began as spoiler-free maps of 11 classic novels (301 chapters), extracted by Claude one chapter at a time so it only ever saw what came before. Each one opens in the studio as a complete example bible.
 
 ## How it's built
 
