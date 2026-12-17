@@ -1,4 +1,4 @@
-// A Storymap project: the story bible of one book, as the studio keeps it in the browser.
+// A Kenning project: the story bible of one book, as the studio keeps it in the browser.
 // Ids are short random strings, except in projects imported from the classics, which keep the classics' ids.
 
 export type Id = string;

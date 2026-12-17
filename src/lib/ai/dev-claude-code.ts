@@ -1,9 +1,9 @@
 // Development only: when there's no API key, run the request through the `claude` command line and its
-// Claude Code login, as scripts/extract.py can. Turn on with STORYMAP_DEV_CLAUDE_CODE=1 in .env.local.
+// Claude Code login, as scripts/extract.py can. Turn on with KENNING_DEV_CLAUDE_CODE=1 in .env.local.
 import { spawn } from "node:child_process";
 import { z } from "zod";
 
-export const devClaudeCodeEnabled = () => process.env.NODE_ENV === "development" && process.env.STORYMAP_DEV_CLAUDE_CODE === "1";
+export const devClaudeCodeEnabled = () => process.env.NODE_ENV === "development" && process.env.KENNING_DEV_CLAUDE_CODE === "1";
 
 export function claudeCode(system: string, user: string, schema?: z.ZodType, model = "claude-opus-5-5"): Promise<unknown> {
   const args = ["-p", "--model", model, "--effort", "medium", "--output-format", "json", "--system-prompt", system, "--tools", "",

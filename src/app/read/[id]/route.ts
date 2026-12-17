@@ -7,8 +7,8 @@ export const runtime = "nodejs";
 const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://storymap-iota.vercel.app").replace(/\/$/, "");
 
 function missing(id?: string): Response {
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Not found · Storymap</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/classics/vendor/fonts.css"><link rel="stylesheet" href="/classics/style.css"></head>
-<body><main class="page-main" style="max-width:640px;margin:18vh auto;padding:0 24px"><h1 class="display">This story isn’t here</h1><p>It may have been unpublished, or the address is mistyped.</p><p><a href="/">Storymap</a> · <a href="/classics/">Read the classics</a></p></main></body></html>`;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Not found · Kenning</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/classics/vendor/fonts.css"><link rel="stylesheet" href="/classics/style.css"></head>
+<body><main class="page-main" style="max-width:640px;margin:18vh auto;padding:0 24px"><h1 class="display">This story isn’t here</h1><p>It may have been unpublished, or the address is mistyped.</p><p><a href="/">Kenning</a> · <a href="/classics/">Read the classics</a></p></main></body></html>`;
   const r = htmlResponse(html, "none", "public, max-age=0, s-maxage=30");
   if (id) r.headers.set("Vercel-Cache-Tag", cacheTag(id));
   return new Response(r.body, { status: 404, headers: r.headers });

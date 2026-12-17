@@ -46,7 +46,7 @@ export default function SettingsPage() {
   const download = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(exportProject(project));
-    a.download = `${(project.title || "story").replace(/[^\w\- ]+/g, "").trim() || "story"}.storymap.json`;
+    a.download = `${(project.title || "story").replace(/[^\w\- ]+/g, "").trim() || "story"}.kenning.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };

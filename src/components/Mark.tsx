@@ -1,4 +1,4 @@
-/** Storymap's mark: a trail ending at a place */
+/** Kenning's mark: a trail ending at a place */
 export function Mark({ size = 22 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" style={{ color: "var(--blood)", flex: "none" }}>

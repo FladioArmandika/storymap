@@ -1,6 +1,6 @@
-# Storymap Studio: plan
+# Kenning: plan
 
-Storymap becomes a story-bible studio for writers. A writer builds the bible of their story: manuscript, characters, places, relationships, timeline and lore. Claude helps fill it in and checks continuity. The writer can then publish a spoiler-free story map for readers: the same map, graph and recap viewer the classics use, which stops at the reader's chapter.
+Kenning is a story-bible studio for writers. A writer builds the bible of their story: manuscript, characters, places, relationships, timeline and lore. Claude helps fill it in and checks continuity. The writer can then publish a spoiler-free story map for readers: the same map, graph and recap viewer the classics use, which stops at the reader's chapter.
 
 The 11 classics stay, under `/classics/`, as showcase examples. Each can also be opened in the studio as a ready-made demo project.
 

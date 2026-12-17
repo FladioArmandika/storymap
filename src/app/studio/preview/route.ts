@@ -5,5 +5,5 @@ import { htmlResponse, viewerPage } from "@/lib/viewer-page";
 export const dynamic = "force-static";
 
 export function GET() {
-  return htmlResponse(viewerPage({ title: "Preview · Storymap Studio", description: "Your story as readers will see it.", preview: true, noindex: true, footer: "" }), "self", "public, max-age=0, must-revalidate");
+  return htmlResponse(viewerPage({ title: "Preview · Kenning", description: "Your story as readers will see it.", preview: true, noindex: true, footer: "" }), "self", "public, max-age=0, must-revalidate");
 }

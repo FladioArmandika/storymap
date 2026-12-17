@@ -1,6 +1,6 @@
-# Storymap
+# Kenning
 
-**A story bible for novelists.** Storymap keeps the bible of your book: every character, place, relationship and event, chapter by chapter. Claude reads your chapters and fills it in, then checks the book against itself. When the book is ready, publish a map your readers follow without spoilers.
+**A story bible for novelists.** Kenning keeps the bible of your book: every character, place, relationship and event, chapter by chapter. Claude reads your chapters and fills it in, then checks the book against itself. When the book is ready, publish a map your readers follow without spoilers.
 
 **[storymap-iota.vercel.app](https://storymap-iota.vercel.app/)** · [open a finished bible](https://storymap-iota.vercel.app/studio/?try=hound-of-the-baskervilles) · [the classics, mapped](https://storymap-iota.vercel.app/classics/)
 
@@ -40,7 +40,7 @@
 
 ---
 
-The rest of this file is for working on Storymap.
+The rest of this file is for working on Kenning.
 
 ## The studio
 
@@ -56,7 +56,7 @@ Environment (`.env.local` locally, project settings on Vercel):
 - `ANTHROPIC_API_KEY`: the site's own key for Claude. Without it, writers add their own in Settings.
 - `AI_REQUESTS_PER_HOUR`: the allowance per visitor on the site's key (default 20).
 - `BLOB_READ_WRITE_TOKEN`: the Vercel Blob store for published stories. Without it, outside production, stories are kept in `.data/published/`.
-- `STORYMAP_DEV_CLAUDE_CODE=1`: in development only, call Claude through a local `claude -p` (your Claude Code login) instead of the API.
+- `KENNING_DEV_CLAUDE_CODE=1`: in development only, call Claude through a local `claude -p` (your Claude Code login) instead of the API.
 - `NEXT_PUBLIC_SITE_URL`: the public address, for canonical links (default the Vercel one).
 
 `node scripts/studio-shots.mjs http://localhost:3000` retakes the front page's picture of the studio.
@@ -75,7 +75,7 @@ Environment (`.env.local` locally, project settings on Vercel):
 
 ```json
 {
-  "url": "https://example.org/storymap/",
+  "url": "https://example.org/kenning/",
   "feedback": "https://github.com/OWNER/REPO/issues/new?title={title}&body={body}"
 }
 ```

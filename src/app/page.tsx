@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <div className="land">
       <header className="land-top">
-        <Link href="/" className="land-brand" aria-label="Storymap"><Mark size={24} /><span>Storymap</span></Link>
+        <Link href="/" className="land-brand" aria-label="Kenning"><Mark size={24} /><span>Kenning</span></Link>
         <nav aria-label="Site">
           <a href="/classics/">The classics</a>
           <a href={REPO} rel="noopener">Source</a>
@@ -41,7 +41,7 @@ export default function Home() {
           <p className="eyebrow">A story bible for novelists</p>
           <h1>Keep the whole book <em>in your head</em>, without keeping it in your head.</h1>
           <p className="lede">
-            Storymap is where the bible of your novel lives: every character, place, relationship and event, chapter by chapter.
+            Kenning is where the bible of your novel lives: every character, place, relationship and event, chapter by chapter.
             Claude reads your chapters and fills it in, then checks the book against itself. When it’s ready, publish a map readers follow without spoilers.
           </p>
           <div className="hero-cta">
@@ -126,7 +126,7 @@ export default function Home() {
           <div className="band-head">
             <p className="eyebrow">Eleven classics, mapped</p>
             <h2 id="l-classics">See finished bibles first.</h2>
-            <p>Storymap began as spoiler-free maps of classic novels. Each opens in the studio as a complete example to explore and take apart, or read as a published map.</p>
+            <p>Kenning began as spoiler-free maps of classic novels. Each opens in the studio as a complete example to explore and take apart, or read as a published map.</p>
           </div>
           <ul className="classics">
             {classics.map((c) => (
@@ -157,7 +157,7 @@ export default function Home() {
       </main>
 
       <footer className="land-foot">
-        <span><Mark size={18} /> Storymap</span>
+        <span><Mark size={18} /> Kenning</span>
         <span>Code under MIT, story data under CC BY 4.0 · <a href={REPO} rel="noopener">GitHub</a> · Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></span>
       </footer>
     </div>

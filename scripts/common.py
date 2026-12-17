@@ -1,4 +1,4 @@
-"""Paths, vocabularies and book settings shared by the storymap scripts."""
+"""Paths, vocabularies and book settings shared by the Kenning scripts."""
 import json
 import pathlib
 import re

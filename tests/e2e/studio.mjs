@@ -18,7 +18,7 @@ let server = null;
 let BASE = process.env.STUDIO_URL?.replace(/\/$/, "");
 if (!BASE) {
   const port = await new Promise((resolve) => { const s = createServer().listen(0, () => { const p = s.address().port; s.close(() => resolve(p)); }); });
-  server = spawn("npx", ["next", "start", "-p", String(port)], { env: { ...process.env, STORYMAP_LOCAL_PUBLISH: "1", BLOB_READ_WRITE_TOKEN: "" }, stdio: ["ignore", "pipe", "inherit"] });
+  server = spawn("npx", ["next", "start", "-p", String(port)], { env: { ...process.env, KENNING_LOCAL_PUBLISH: "1", BLOB_READ_WRITE_TOKEN: "" }, stdio: ["ignore", "pipe", "inherit"] });
   await new Promise((resolve, reject) => {
     server.stdout.on("data", (d) => { if (/Ready|started server/i.test(String(d))) resolve(); });
     server.on("exit", (code) => reject(new Error(`next start exited (${code})`)));

@@ -1,7 +1,7 @@
 {
-  "name": "storymap",
+  "name": "kenning",
   "private": true,
-  "description": "Storymap: a story-bible studio for writers, and spoiler-free story maps for readers.",
+  "description": "Kenning: a story-bible studio for writers, and spoiler-free story maps for readers.",
   "type": "module",
   "scripts": {
     "dev": "node scripts/copy-classics.mjs && next dev",

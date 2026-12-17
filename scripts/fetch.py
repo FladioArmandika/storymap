@@ -46,7 +46,7 @@ def slugify(s: str) -> str:
 
 def download(book_id: int) -> str:
     url = f"https://www.gutenberg.org/cache/epub/{book_id}/pg{book_id}.txt"
-    req = urllib.request.Request(url, headers={"User-Agent": "storymap-fetch/0.1"})
+    req = urllib.request.Request(url, headers={"User-Agent": "kenning-fetch/0.1"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8-sig")
 

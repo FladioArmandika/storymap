@@ -1,4 +1,4 @@
-/* Storymap: a spoiler-safe, chapter-scrubbable story world. */
+/* Kenning: a spoiler-safe, chapter-scrubbable story world. */
 (function () {
   const status = document.getElementById("status");
   function fail(message) {
@@ -10,7 +10,7 @@
   const readerError = (message) => Object.assign(new Error(message), { forReader: true });
 
   if (!window.d3 || !window.topojson) {
-    fail("Storymap could not load its scripts. Reload the page to try again.");
+    fail("Kenning could not load its scripts. Reload the page to try again.");
     return;
   }
   main().then(() => { document.body.classList.add("ready"); }, (err) => {
@@ -22,12 +22,12 @@
 function previewStory() {
   return new Promise((resolve) => {
     window.addEventListener("message", function once(e) {
-      if (e.origin !== location.origin || e.data?.type !== "storymap:story") return;
+      if (e.origin !== location.origin || e.data?.type !== "kenning:story") return;
       window.removeEventListener("message", once);
       if (e.data.chapter) history.replaceState(null, "", `#ch=${e.data.chapter}`);
       resolve(e.data.story);
     });
-    window.parent.postMessage({ type: "storymap:ready" }, location.origin);
+    window.parent.postMessage({ type: "kenning:ready" }, location.origin);
   });
 }
 
@@ -40,7 +40,7 @@ async function main() {
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ESC[c]);
   const load = (url, what) => d3.json(url).catch((err) => {
     console.error(err);
-    throw readerError(`Storymap could not load ${what}. Check your connection and reload the page.`);
+    throw readerError(`Kenning could not load ${what}. Check your connection and reload the page.`);
   });
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const dur = (ms) => (reduceMotion.matches ? 0 : ms);
@@ -796,7 +796,7 @@ async function main() {
     track.setAttribute("aria-valuetext", `Chapter ${labelOf(S.chapter)}, ${n} of ${LAST}${S.chapter.title ? ": " + S.chapter.title : ""}`);
     // the address is this chapter's own page, so a reload or a shared link opens right here
     history.replaceState(null, "", chapterUrl(n));
-    document.title = `${story.title}, chapter ${labelOf(S.chapter)}${S.chapter.title ? ": " + S.chapter.title : ""} · Storymap`;
+    document.title = `${story.title}, chapter ${labelOf(S.chapter)}${S.chapter.title ? ": " + S.chapter.title : ""} · Kenning`;
     try { localStorage.setItem(`storymap:${slug}`, String(n)); } catch { /* storage off: nothing to remember */ }
     unfocus();
     renderChapter();

@@ -6,10 +6,10 @@ const url = process.env.NEXT_PUBLIC_SITE_URL || "https://storymap-iota.vercel.ap
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
-  title: { default: "Storymap: the story bible for writers", template: "%s · Storymap" },
+  title: { default: "Kenning: the story bible for writers", template: "%s · Kenning" },
   description:
     "Build the bible of your novel: characters, places, relationships and timeline, filled in and checked by Claude. Then publish a spoiler-free map your readers follow chapter by chapter.",
-  openGraph: { siteName: "Storymap", type: "website", images: ["/classics/social.png"] },
+  openGraph: { siteName: "Kenning", type: "website", images: ["/classics/social.png"] },
   twitter: { card: "summary_large_image" },
 };
 

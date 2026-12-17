@@ -1,5 +1,5 @@
 "use client";
-// Taking the bible out of Storymap: as Word, as a PDF (the browser prints this page's document), or as Markdown;
+// Taking the bible out of Kenning: as Word, as a PDF (the browser prints this page's document), or as Markdown;
 // and the manuscript itself as Word or plain text. Everything is made here, in the browser.
 import { isSeries } from "@/lib/books";
 import { Fragment, useMemo, useState } from "react";
@@ -63,7 +63,7 @@ export default function ExportPage() {
       <div className="page-head exp-head">
         <div>
           <h1>Export</h1>
-          <p>Take the bible out of Storymap, to send to an editor, a co-author or a cover designer, or to keep beside the draft. It’s made here, in your browser.</p>
+          <p>Take the bible out of Kenning, to send to an editor, a co-author or a cover designer, or to keep beside the draft. It’s made here, in your browser.</p>
         </div>
       </div>
 
@@ -101,7 +101,7 @@ export default function ExportPage() {
           <section className="exp-block" aria-labelledby="x-ms">
             <h2 id="x-ms" className="exp-title">The manuscript</h2>
             <p className="exp-help">
-              {written ? <>All {ms.chapters.length} chapters{book ? ` of ${ms.title}` : ""}, {words.toLocaleString("en")} words, each chapter on a new page. It imports back into Storymap as it was.</> : "Nothing is written yet."}
+              {written ? <>All {ms.chapters.length} chapters{book ? ` of ${ms.title}` : ""}, {words.toLocaleString("en")} words, each chapter on a new page. It imports back into Kenning as it was.</> : "Nothing is written yet."}
             </p>
             {series && (
               <select className="select exp-book" value={book} onChange={(e) => { const v = e.target.value; setBook(v); }} aria-label="Which book">

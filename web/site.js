@@ -1,4 +1,4 @@
-/* Storymap's plain pages (the library, a book, About): "Continue" links, and old links from before each chapter had its own page. */
+/* Kenning's plain pages (the library, a book, About): "Continue" links, and old links from before each chapter had its own page. */
 (function () {
   const root = document.body.dataset.root || "";
 

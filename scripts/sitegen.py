@@ -9,7 +9,7 @@
 Every page is plain HTML that reads without JavaScript, so search engines and screen readers get the recap
 and cast list, and nothing on a chapter's page comes from a later chapter. site.json (optional) holds:
 
-    {"url": "https://example.org/storymap/",   the public address: canonical links and the sitemap
+    {"url": "https://example.org/kenning/",   the public address: canonical links and the sitemap
      "feedback": "https://.../issues/new?title={title}&body={body}"}   where "Spotted a mistake?" goes
 """
 import html
@@ -23,7 +23,7 @@ from common import ROOT
 WEB = ROOT / "web"
 TEMPLATES = ROOT / "templates"
 SITE_FILE = ROOT / "site.json"
-GENERATOR = '<meta name="generator" content="storymap build">'
+GENERATOR = '<meta name="generator" content="kenning build">'
 # names a book's slug can't take: they are the site's own folders and files
 RESERVED = {"about", "vendor", "stories", "404", "index", "app", "site", "style", "favicon", "robots", "sitemap"}
 
@@ -151,7 +151,7 @@ def head(site: dict, root: str, path: str, title: str, description: str, image: 
         '<meta name="theme-color" content="#0b0908">',
         '<meta name="color-scheme" content="dark">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:site_name" content="Storymap">',
+        '<meta property="og:site_name" content="Kenning">',
         f'<meta property="og:title" content="{e(title)}">',
         f'<meta property="og:description" content="{e(description)}">',
     ]
@@ -177,7 +177,7 @@ def feedback_href(site: dict, story: dict, ch: dict, page_url: str) -> str:
 
 
 def footer(root: str, site: dict) -> str:
-    return (f'<footer class="site-foot"><p>Storymap · maps of the story so far, without spoilers.</p>'
+    return (f'<footer class="site-foot"><p>Kenning · maps of the story so far, without spoilers.</p>'
             f'<p><a href="{root}">Books</a> · <a href="{root}about/">About</a> · '
             f'<a href="{root}../">Map your own book</a> · '
             f'Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></p></footer>')
@@ -230,7 +230,7 @@ def chapter_page(site: dict, story: dict, n: int) -> str:
     desc = f"{ch.get('summary') or ''} A spoiler-free map, recap and cast list of {story['title']} up to chapter {label(ch)}.".strip()
     return template(
         "viewer.html",
-        head=head(site, root, path, f"{title} · Storymap", desc, card(slug)),
+        head=head(site, root, path, f"{title} · Kenning", desc, card(slug)),
         root=root, slug=e(slug), chapter=n,
         feedback_attr=f' data-feedback="{e(site["feedback"])}"' if site.get("feedback") else "",
         book_title=e(story["title"]), book_meta=e(byline(story)),
@@ -271,7 +271,7 @@ def book_page(site: dict, story: dict) -> str:
   </section>
 </article>"""
     desc = f"{story.get('blurb') or story['title']} A spoiler-free map, recap and cast list, chapter by chapter."
-    return template("page.html", head=head(site, root, f"{slug}/", f"{story['title']}: map, recap and characters, chapter by chapter · Storymap", desc, card(slug)),
+    return template("page.html", head=head(site, root, f"{slug}/", f"{story['title']}: map, recap and characters, chapter by chapter · Kenning", desc, card(slug)),
                     root=root, main=main, footer=footer(root, site))
 
 
@@ -285,7 +285,7 @@ def hero_shot() -> str:
         <source media="(max-width: 600px)" srcset="preview/viewer-phone.jpg" width="390" height="600">
         <img src="preview/viewer-1440.jpg" srcset="preview/viewer-1440.jpg 1440w, preview/viewer-2880.jpg 2880w"
              sizes="(max-width: 1080px) 100vw, 1016px" width="1440" height="900" fetchpriority="high"
-             alt="Storymap open at chapter I of The Call of the Wild: a map tracing Buck from California to the north, a graph of everyone he has met, and the chapter's events.">
+             alt="Kenning open at chapter I of The Call of the Wild: a map tracing Buck from California to the north, a graph of everyone he has met, and the chapter's events.">
       </picture>
     </a>
     <figcaption>The Call of the Wild at chapter I. Everything on screen comes from chapter I; nothing after it. <a href="{SHOWCASE}">Open it</a></figcaption>
@@ -302,7 +302,7 @@ def home_page(site: dict, stories: list) -> str:
 </li>""" for s in stories)
     main = f"""<section class="hero">
   <h1 class="display">The story so far, on a map.</h1>
-  <p class="lede">Tell Storymap where you are in a classic novel. It shows where everyone is, who knows whom and what has happened, and stops exactly there.</p>
+  <p class="lede">Tell Kenning where you are in a classic novel. It shows where everyone is, who knows whom and what has happened, and stops exactly there.</p>
   {hero_shot()}
   <ol class="how">
     <li><span class="how-n">1</span><strong>Pick your chapter.</strong> Nothing after it is shown.</li>
@@ -314,7 +314,7 @@ def home_page(site: dict, stories: list) -> str:
   <h2 id="books-h">The books</h2>
   <ul class="shelf">{shelf}</ul>
 </section>"""
-    return template("page.html", head=head(site, root, "", "Storymap: spoiler-free maps and recaps of classic novels",
+    return template("page.html", head=head(site, root, "", "Kenning: spoiler-free maps and recaps of classic novels",
                                            "Maps, recaps and character guides for classic novels that stop exactly where you stopped reading."),
                     root=root, main=main, footer=footer(root, site))
 
@@ -323,7 +323,7 @@ def about_page(site: dict) -> str:
     root = "../"
     report = ('Use “Spotted a mistake?” under the chapter’s events to report one.' if site.get("feedback")
               else "If you find one, please tell whoever runs this site.")
-    return template("page.html", head=head(site, root, "about/", "About Storymap", "How Storymap works, how its data is made, and its limits."),
+    return template("page.html", head=head(site, root, "about/", "About Kenning", "How Kenning works, how its data is made, and its limits."),
                     root=root, main=template("about.html", report=report), footer=footer(root, site))
 
 
@@ -334,7 +334,7 @@ def not_found_page(site: dict) -> str:
   <h1>There’s no page here.</h1>
   <p class="lede">The link may be old, or the book may have moved. <a href="{e(root)}">See all the books</a>.</p>
 </article>"""
-    return template("page.html", head=head(site, root, "404.html", "Page not found · Storymap", "This page doesn't exist."),
+    return template("page.html", head=head(site, root, "404.html", "Page not found · Kenning", "This page doesn't exist."),
                     root=root, main=main, footer=footer(root, site))
 
 

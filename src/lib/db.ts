@@ -17,6 +17,7 @@ class StudioDB extends Dexie {
   /** earlier versions of a project, for undo across sessions */
   snapshots!: Table<{ id?: number; projectId: string; at: number; label: string; data: Project }, number>;
   constructor() {
+    // the app was called Storymap Studio when this database was made; renaming it would lose every writer's work
     super("storymap-studio");
     this.version(1).stores({ projects: "id, updatedAt", settings: "key", snapshots: "++id, projectId, at" });
   }
@@ -117,13 +118,13 @@ export function tidyText(text: string): string {
 
 export function exportProject(p: Project): Blob {
   const { publication: _publication, ...rest } = p;
-  return new Blob([JSON.stringify({ format: "storymap-project", version: 1, project: rest }, null, 2)], { type: "application/json" });
+  return new Blob([JSON.stringify({ format: "kenning-project", version: 1, project: rest }, null, 2)], { type: "application/json" });
 }
 
 export async function importProjectFile(file: File): Promise<string> {
   const data = JSON.parse(await file.text());
-  const p: Project | undefined = data?.format === "storymap-project" ? data.project : undefined;
-  if (!p || !Array.isArray(p.chapters) || !Array.isArray(p.characters)) throw new Error("This file isn't a Storymap project.");
+  const p: Project | undefined = data?.format === "kenning-project" || data?.format === "storymap-project" ? data.project : undefined;
+  if (!p || !Array.isArray(p.chapters) || !Array.isArray(p.characters)) throw new Error("This file isn't a Kenning project.");
   const now = Date.now();
   // a fresh id, so importing a backup never overwrites the project it came from
   return createProject({ ...blankProject(), ...p, id: newId(), updatedAt: now });

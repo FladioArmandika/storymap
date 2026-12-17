@@ -26,8 +26,8 @@ export default function MapPage() {
   useEffect(() => {
     const on = (e: MessageEvent) => {
       const w = frame.current?.contentWindow;
-      if (e.origin !== location.origin || !w || e.source !== w || e.data?.type !== "storymap:ready") return;
-      w.postMessage({ type: "storymap:story", story: latest.current, chapter: chapter.current }, location.origin);
+      if (e.origin !== location.origin || !w || e.source !== w || e.data?.type !== "kenning:ready") return;
+      w.postMessage({ type: "kenning:story", story: latest.current, chapter: chapter.current }, location.origin);
       setLoaded(true);
     };
     window.addEventListener("message", on);

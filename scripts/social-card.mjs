@@ -33,7 +33,7 @@ const card = (title, line) => `<!doctype html><html><head><meta charset="utf-8">
   <circle cx="760" cy="470" r="9" fill="#e9e1d3"/><circle cx="1010" cy="300" r="7" fill="#8fa8d8"/>
   <circle cx="1110" cy="140" r="14" fill="#c8323c"/><circle cx="1060" cy="470" r="9" fill="#d4a55a"/>
 </svg>
-<div class="brand">Storymap</div>
+<div class="brand">Kenning</div>
 <h1>${esc(title)}</h1>
 <p>${esc(line)}</p>
 </body></html>`;

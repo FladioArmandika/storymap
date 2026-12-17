@@ -47,7 +47,7 @@ export default function Dashboard() {
   return (
     <div className="dash">
       <header className="dash-top">
-        <Link href="/" className="side-home"><Mark /> <span>Storymap</span></Link>
+        <Link href="/" className="side-home"><Mark /> <span>Kenning</span></Link>
         <span className="faint" style={{ fontSize: 13 }}>Your stories are saved in this browser, on this device.</span>
       </header>
       <main className="page" style={{ margin: "0 auto" }}>

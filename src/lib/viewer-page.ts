@@ -32,7 +32,7 @@ export function viewerPage(o: {
     '<meta name="color-scheme" content="dark">',
     ...(o.noindex ? ['<meta name="robots" content="noindex">'] : []),
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="Storymap">',
+    '<meta property="og:site_name" content="Kenning">',
     `<meta property="og:title" content="${e(o.title)}">`,
     `<meta property="og:description" content="${e(o.description)}">`,
     ...(o.url ? [`<link rel="canonical" href="${e(o.url)}">`, `<meta property="og:url" content="${e(o.url)}">`] : []),
@@ -48,7 +48,7 @@ export function viewerPage(o: {
     ch_num: "", ch_title: "", ch_meta: "", shield: "", summary: "",
     reveal_hidden: " hidden", reveal: "", events: "", report_hidden: " hidden", report_href: "#",
     recap_title: e(o.bookTitle || ""), so_far: "", whos_who: "",
-    footer: o.footer ?? `<footer class="site-foot"><p>Made with <a href="/">Storymap</a> · maps of the story so far, without spoilers.</p></footer>`,
+    footer: o.footer ?? `<footer class="site-foot"><p>Made with <a href="/">Kenning</a> · maps of the story so far, without spoilers.</p></footer>`,
   };
   let html = template.replace(/\{\{(\w+)\}\}/g, (_, k: string) => {
     if (!(k in values)) throw new Error(`templates/viewer.html: no value for {{${k}}}`);

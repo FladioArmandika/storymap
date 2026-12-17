@@ -52,8 +52,8 @@ export function ImportModal({ onClose, go }: { onClose: () => void; go: (id: str
       }
       return;
     }
-    if (/\.(doc|rtf|pages)$/i.test(f.name)) { setError(`Storymap can’t read .${f.name.split(".").pop()} files. Save it as .docx (Word, Pages and Google Docs all can) and try again.`); return; }
-    if (!/\.(txt|md|markdown|text)$/i.test(f.name) && !/^text\//.test(f.type)) { setError("Storymap reads Word (.docx), OpenDocument (.odt), plain text and Markdown files."); return; }
+    if (/\.(doc|rtf|pages)$/i.test(f.name)) { setError(`Kenning can’t read .${f.name.split(".").pop()} files. Save it as .docx (Word, Pages and Google Docs all can) and try again.`); return; }
+    if (!/\.(txt|md|markdown|text)$/i.test(f.name) && !/^text\//.test(f.type)) { setError("Kenning reads Word (.docx), OpenDocument (.odt), plain text and Markdown files."); return; }
     setText(await f.text());
     setFile(f.name);
     setStyled(null);

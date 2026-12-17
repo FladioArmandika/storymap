@@ -1,7 +1,7 @@
 // Published stories: the spoiler-safe viewer story a writer chose to make public, stored as a private Vercel Blob
 // and served only through this site (/api/stories/<id>/ and /read/<id>/). Each carries the hash of a secret token;
 // the browser that published it keeps the token, and only it can update or unpublish the story.
-// Without BLOB_READ_WRITE_TOKEN, outside production (or with STORYMAP_LOCAL_PUBLISH=1), stories are kept in
+// Without BLOB_READ_WRITE_TOKEN, outside production (or with KENNING_LOCAL_PUBLISH=1), stories are kept in
 // .data/published/ so publishing works locally.
 import { dangerouslyDeleteByTag } from "@vercel/functions";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
@@ -29,8 +29,8 @@ export function tokenMatches(token: string, hash: string): boolean {
 }
 
 export function storageReady(): boolean {
-  // STORYMAP_LOCAL_PUBLISH=1 lets a local production build (the end-to-end tests) use the folder too
-  return !!process.env.BLOB_READ_WRITE_TOKEN || process.env.NODE_ENV !== "production" || process.env.STORYMAP_LOCAL_PUBLISH === "1";
+  // KENNING_LOCAL_PUBLISH=1 lets a local production build (the end-to-end tests) use the folder too
+  return !!process.env.BLOB_READ_WRITE_TOKEN || process.env.NODE_ENV !== "production" || process.env.KENNING_LOCAL_PUBLISH === "1";
 }
 const useBlob = () => !!process.env.BLOB_READ_WRITE_TOKEN;
 const blobPath = (id: string) => `stories/${id}.json`;
