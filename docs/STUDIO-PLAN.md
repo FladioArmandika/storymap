@@ -15,7 +15,7 @@ The 11 classics stay, under `/classics/`, as showcase examples. Each can also be
 ## Data model (src/lib/types.ts)
 
 Project: id, title, author, logline, genre, settings (mapMode `world` or `image`, mapImage, palette).
-- `chapters[]`: id, title, label, text, summary, pov[], dateStart, dateEnd, published.
+- `chapters[]`: id, title, label, text, summary, pov[], dateStart, dateEnd, published, plan (the beats, one a line; private), planCheck (Claude's last reading of the draft against the plan).
 - `characters[]`: id, name, aliases, role, color, short, description, notes, tags.
 - `places[]`: id, name, kind, description, lat/lon or x/y.
 - `relationships[]`: id, a, b, type, note, since (chapter id), until.
@@ -43,3 +43,4 @@ Project: id, title, author, logline, genre, settings (mapMode `world` or `image`
 8. [x] Plot threads: a section with a chart across the book, Claude finding threads as it reads, and continuity checks for threads gone quiet or out of order.
 9. [x] Word in and out: import .docx and .odt manuscripts; export the bible as Word, PDF or Markdown and the manuscript as Word or text.
 10. [x] Character details and appearances: details (eyes, scars, age) that hold from the chapter that states them, recorded by Claude as it reads and checked by continuity; a chart of who is on the page in each chapter, with chapter lengths, point-of-view shares, and long absences.
+11. [x] Plan before you write: an outline where chapters are planned before they are written and reordered by dragging; a plan for each chapter, and Claude checking the draft against it.

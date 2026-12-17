@@ -7,7 +7,9 @@ import { knownAs } from "../convert";
 import { factsAt, labelKey, valueKey } from "../facts";
 import { newId, slugId } from "../ids";
 import { PALETTE, REL_TYPES, ROLES, PLACE_KINDS, THREAD_KINDS, type Id, type Project, type Suggestion } from "../types";
-import type { AiRequest, Analysis, ContinuityResult, RosterIn } from "./schema";
+import { planBeats } from "../plan";
+import type { PlanCheck } from "../types";
+import type { AiRequest, Analysis, ContinuityResult, PlanCheckResult, RosterIn } from "./schema";
 
 export class AiError extends Error {
   constructor(public code: string, message: string) { super(message); }
@@ -79,6 +81,21 @@ export function checkContinuity(p: Project, chapterId: Id, signal?: AbortSignal)
   const i = p.chapters.findIndex((c) => c.id === chapterId);
   if (!p.chapters[i]?.text.trim()) return Promise.reject(new AiError("empty", "This chapter has no text yet."));
   return post<ContinuityResult>({ task: "continuity", chapter: chapterIn(p, i), roster: rosterBefore(p, i, true), storyTitle: p.title }, signal);
+}
+
+/** Claude reads a chapter's draft against its plan; the result, ready to keep on the chapter */
+export async function checkPlan(p: Project, chapterId: Id, signal?: AbortSignal): Promise<PlanCheck> {
+  const i = p.chapters.findIndex((c) => c.id === chapterId);
+  const ch = p.chapters[i];
+  if (!ch?.text.trim()) throw new AiError("empty", "This chapter has no draft yet.");
+  const plan = planBeats(ch.plan);
+  if (!plan.length) throw new AiError("empty", "This chapter has no plan to check against.");
+  const r = await post<PlanCheckResult>({ task: "plan", chapter: chapterIn(p, i), plan, roster: rosterBefore(p, i), storyTitle: p.title }, signal);
+  return {
+    at: Date.now(), textLength: ch.text.length, plan: ch.plan || "",
+    beats: r.beats.map((b) => ({ beat: b.beat, status: b.status, note: b.note, ...(b.quote && ch.text.includes(b.quote) ? { quote: b.quote } : {}) })),
+    extra: r.extra.filter((x) => x.trim()).slice(0, 4),
+  };
 }
 
 /** Claude's reading of a chapter as suggestions: only what the bible doesn't already have */
@@ -339,7 +356,10 @@ export function bibleText(p: Project): string {
   const place = (pid?: string) => (pid ? p.places.find((x) => x.id === pid)?.name || pid : "");
   const lines: string[] = [];
   if (p.logline) lines.push(`Logline: ${p.logline}`);
-  lines.push("## Chapters", ...p.chapters.map((c, i) => `${c.label || i + 1}. ${c.title || "(untitled)"}${c.dateStart ? ` [${c.dateStart}${c.dateEnd && c.dateEnd !== c.dateStart ? ` – ${c.dateEnd}` : ""}]` : ""}: ${c.summary || "(no summary)"}`));
+  lines.push("## Chapters", ...p.chapters.map((c, i) => {
+    const plan = planBeats(c.plan);
+    return `${c.label || i + 1}. ${c.title || "(untitled)"}${c.dateStart ? ` [${c.dateStart}${c.dateEnd && c.dateEnd !== c.dateStart ? ` – ${c.dateEnd}` : ""}]` : ""}: ${c.summary || "(no summary)"}${c.text.trim() ? "" : " (not written yet)"}${plan.length ? `\n  Plan: ${plan.join(" / ")}` : ""}`;
+  }));
   lines.push("## Characters", ...p.characters.map((c) => {
     const details = (p.facts || []).filter((f) => f.character === c.id && f.value.trim()).map((f) => `${f.label}: ${f.value} (ch ${label(f.chapter)}${f.change ? ", changed" : ""})`);
     return `- ${c.name} (${c.role})${c.aliases.length ? `, also ${c.aliases.join(", ")}` : ""}: ${c.description}${c.notes ? ` Notes: ${c.notes}` : ""}${details.length ? ` Details: ${details.join("; ")}` : ""}`;

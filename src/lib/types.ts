@@ -27,6 +27,20 @@ export interface Chapter {
   dateEnd?: string;
   /** readers see it once the story is published */
   published: boolean;
+  /** what the writer means the chapter to do, one beat a line: written before the chapter, or beside it. Private */
+  plan?: string;
+  /** Claude's reading of the draft against the plan */
+  planCheck?: PlanCheck;
+}
+
+export interface PlanCheck {
+  at: number;
+  /** the draft's length and the plan as they were when checked: a change to either makes the check out of date */
+  textLength: number;
+  plan: string;
+  beats: { beat: string; status: "done" | "partly" | "missing"; note: string; quote?: string }[];
+  /** what the draft does that matters and the plan doesn't mention */
+  extra: string[];
 }
 
 export type Role = "protagonist" | "antagonist" | "main" | "supporting" | "minor";

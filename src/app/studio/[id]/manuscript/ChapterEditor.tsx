@@ -2,6 +2,7 @@
 import { useDeferredValue, useEffect, useRef, useState } from "react";
 import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { CharacterPicker, Field, SaveText } from "@/components/studio/fields";
+import { PlanCheck } from "@/components/studio/ai/PlanCheck";
 import { countWords, readingMinutes } from "@/lib/manuscript";
 import type { Chapter } from "@/lib/types";
 import { chapterHeading, fmt, minutesLabel } from "./shared";
@@ -79,6 +80,11 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
       <Field label="Summary" hint="One sentence. Readers see it in the published story map, so keep later twists out of it.">
         <SaveText multiline rows={2} className="textarea ms-summary" value={chapter.summary} onSave={(v) => set((c) => { c.summary = v; })} placeholder="What happens in this chapter" />
       </Field>
+
+      <Field label="Plan" hint="The beats you mean this chapter to have, one a line. Only you see it.">
+        <SaveText multiline rows={3} className="textarea ms-plan" value={chapter.plan || ""} onSave={(v) => set((c) => { if (v.trim()) c.plan = v; else delete c.plan; })} placeholder={"Holmes reads the stick\nMortimer tells the legend"} />
+      </Field>
+      <PlanCheck chapter={chapter} />
 
       <div className="ms-publish">
         <button type="button" role="switch" aria-checked={chapter.published} className={`ms-switch${chapter.published ? " on" : ""}`} onClick={() => set((c) => { c.published = !c.published; })}>

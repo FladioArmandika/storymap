@@ -58,7 +58,7 @@ try {
   await check("every section of the bible opens", async () => {
     for (const [path, heading] of [["", /Hound/], ["manuscript/", /Manuscript/], ["characters/", /Characters/], ["places/", /Places/],
       ["relationships/", /Relationships/], ["timeline/", /Timeline/], ["threads/", /Plot threads/], ["lore/", /Lore/], ["continuity/", /Continuity/],
-      ["appearances/", /Appearances/], ["ask/", /Ask the bible/], ["publish/", /Publish/], ["export/", /Export/], ["settings/", /Settings/]]) {
+      ["appearances/", /Appearances/], ["outline/", /Outline/], ["ask/", /Ask the bible/], ["publish/", /Publish/], ["export/", /Export/], ["settings/", /Settings/]]) {
       await page.goto(project + path);
       await page.locator(".studio-main").waitFor();
       const text = path ? await page.locator("h1").first().innerText() : await page.locator(".ov-title").inputValue();
@@ -247,11 +247,69 @@ try {
     assert.equal((await fetch(url)).status, 404);
   });
 
+  await check("a chapter planned in the outline, and a draft checked against its plan", async () => {
+    const plan = await profile.newPage();
+    watch(plan, "plan");
+    const sent = [];
+    await plan.route("**/api/ai/", async (route) => {
+      const req = route.request().postDataJSON();
+      sent.push(req);
+      await route.fulfill({ json: { result: {
+        beats: [
+          { beat: req.plan[0], status: "done", note: "She finds it in the first scene.", quote: "Mara finds a map" },
+          { beat: req.plan[1], status: "missing", note: "The map is never burned.", quote: "" },
+        ],
+        extra: ["A guest arrives at the harbour."],
+      } } });
+    });
+    await plan.goto(`${BASE}/studio/`);
+    await plan.getByRole("button", { name: "New story" }).click();
+    await plan.waitForURL(/\/studio\/[a-z0-9]+\/$/);
+    const mine = plan.url();
+    await plan.goto(mine + "manuscript/");
+    await plan.getByRole("button", { name: "Import" }).click();
+    await plan.getByLabel("Manuscript text").fill(["Chapter 1", "Mara finds a map with no maker's mark.", "Chapter 2", "A guest arrives at the harbour."].join("\n\n"));
+    await plan.getByRole("button", { name: "Import 2 chapters" }).click();
+    await plan.waitForURL(/manuscript\/\?ch=/);
+
+    await plan.goto(mine + "outline/");
+    await plan.getByRole("button", { name: "Plan a chapter", exact: true }).click();
+    const third = plan.locator(".ol-card").nth(2);
+    await third.waitFor();
+    await third.getByLabel("Title of chapter 3").fill("The fire");
+    await third.getByLabel("Plan for chapter 3").fill("Mara burns the map\nThe guest sees her do it");
+    await third.getByLabel("Plan for chapter 3").blur();
+    await third.locator(".ol-stage", { hasText: "Planned" }).waitFor();
+    // moved ahead of chapter 2, it becomes chapter 2
+    await third.getByRole("button", { name: "Move chapter 3 earlier" }).click();
+    await plan.locator(".ol-card").nth(1).getByLabel("Title of chapter 2").and(plan.locator("[value='The fire']")).waitFor();
+    assert.match(await plan.locator(".ol-card").nth(2).innerText(), /Drafted/i);
+
+    const first = plan.locator(".ol-card").first();
+    await first.getByLabel("Plan for chapter 1").fill("- Mara finds the map\n- She burns it");
+    await first.getByLabel("Plan for chapter 1").blur();
+    await first.getByRole("button", { name: "Check the draft against the plan" }).click();
+    await first.locator(".plan-tally", { hasText: "leaves out 1" }).waitFor();
+    assert.equal(sent.length, 1);
+    assert.equal(sent[0].task, "plan");
+    assert.deepEqual(sent[0].plan, ["Mara finds the map", "She burns it"], "list markers come off the beats");
+    assert.match(await first.locator(".plan-beats").innerText(), /She burns it/);
+
+    // the chapter's own page shows the whole reading, and notices when the draft changes
+    await first.getByRole("link", { name: "Open" }).click();
+    await plan.waitForURL(/manuscript\/\?ch=/);
+    await plan.locator(".plan-note", { hasText: "never burned" }).waitFor();
+    assert.match(await plan.locator(".plan-extra").innerText(), /A guest arrives/);
+    await plan.getByLabel(/^Text of chapter/).fill("Mara finds a map with no maker's mark, and burns it.");
+    await plan.locator(".plan-stale").waitFor();
+    await plan.close();
+  });
+
   await check("a phone gets the studio without sideways scrolling", async () => {
     const phone = await profile.newPage();
     await phone.setViewportSize({ width: 390, height: 844 });
     watch(phone, "phone");
-    for (const path of ["", "characters/", "appearances/", "timeline/", "threads/", "publish/", "export/"]) {
+    for (const path of ["", "characters/", "appearances/", "outline/", "timeline/", "threads/", "publish/", "export/"]) {
       await phone.goto(project + path);
       await phone.locator(".studio-main").waitFor();
       const over = await phone.evaluate(() => document.documentElement.scrollWidth - innerWidth);

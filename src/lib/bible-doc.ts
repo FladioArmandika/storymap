@@ -2,6 +2,7 @@
 // Built once as a list of blocks, then drawn three ways: on screen (and printed to PDF), as Word, as Markdown.
 // Pure functions, so the studio and the tests share them.
 
+import { planBeats } from "./plan";
 import { factsOf, labelKey } from "./facts";
 import { countWords } from "./manuscript";
 import { formatStoryDate } from "./storytime";
@@ -86,6 +87,8 @@ export function bibleDocument(p: Project, opts: BibleOptions): Block[] {
       ].filter(Boolean);
       out.push({ t: "p", style: "meta", runs: [facts.join(" · ")] });
       if (c.summary.trim()) out.push({ t: "p", runs: [c.summary.trim()] });
+      const beats = planBeats(c.plan);
+      if (opts.notes && beats.length) out.push({ t: "p", style: "note", runs: [{ text: "Plan: ", b: true }, beats.join(" / ")] });
     });
   }
 

@@ -4,8 +4,8 @@
 // Otherwise the server's ANTHROPIC_API_KEY is used, within a per-visitor limit.
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
-import { analyseSystem, analyseUser, askContext, askSystem, continuitySystem, continuityUser } from "@/lib/ai/prompts";
-import { AnalysisZ, ContinuityZ, LIMITS, MODEL, type AiRequest } from "@/lib/ai/schema";
+import { analyseSystem, analyseUser, askContext, askSystem, continuitySystem, continuityUser, planSystem, planUser } from "@/lib/ai/prompts";
+import { AnalysisZ, ContinuityZ, LIMITS, MODEL, PlanCheckZ, type AiRequest } from "@/lib/ai/schema";
 import { claudeCode, devClaudeCodeEnabled } from "@/lib/ai/dev-claude-code";
 
 export const runtime = "nodejs";
@@ -36,6 +36,7 @@ function tooBig(r: AiRequest): string | null {
     if (r.passages.reduce((n, p) => n + p.text.length, 0) > LIMITS.passagesChars) return "Too much manuscript text in one question.";
     return null;
   }
+  if (r.task === "plan" && (!Array.isArray(r.plan) || r.plan.join("\n").length > LIMITS.planChars)) return "This plan is too long to check in one go.";
   if (r.chapter.text.length > LIMITS.chapterChars) return `This chapter is longer than ${LIMITS.chapterChars.toLocaleString()} characters. Split it, then try again.`;
   if (JSON.stringify(r.roster).length > LIMITS.bibleChars) return "This bible is too large to send with a chapter.";
   return null;
@@ -44,7 +45,7 @@ function tooBig(r: AiRequest): string | null {
 export async function POST(req: Request) {
   let body: AiRequest;
   try { body = await req.json(); } catch { return fail(400, "bad-request", "That request couldn't be read."); }
-  if (!body || !["analyse", "continuity", "ask"].includes(body.task)) return fail(400, "bad-request", "Unknown task.");
+  if (!body || !["analyse", "continuity", "ask", "plan"].includes(body.task)) return fail(400, "bad-request", "Unknown task.");
   const big = tooBig(body);
   if (big) return fail(413, "too-large", big);
 
@@ -60,7 +61,14 @@ export async function POST(req: Request) {
 
   try {
     if (body.task === "ask") return await ask(client, body);
-    const msg = body.task === "analyse"
+    const msg = body.task === "plan"
+      ? await client.beta.messages.parse({
+        model: MODEL, max_tokens: 8000, ...FALLBACK(),
+        output_config: { effort: "medium", format: betaZodOutputFormat(PlanCheckZ) },
+        system: planSystem,
+        messages: [{ role: "user", content: planUser(body.storyTitle, body.roster, body.chapter, body.plan) }],
+      })
+      : body.task === "analyse"
       ? await client.beta.messages.parse({
         model: MODEL, max_tokens: 16000, ...FALLBACK(),
         output_config: { effort: "medium", format: betaZodOutputFormat(AnalysisZ) },
@@ -140,6 +148,7 @@ function apiError(e: unknown, ownKey: boolean) {
 async function viaClaudeCode(body: AiRequest) {
   try {
     if (body.task === "analyse") return Response.json({ result: AnalysisZ.parse(await claudeCode(analyseSystem(body.mapMode, body.states), analyseUser(body.storyTitle, body.roster, body.chapter), AnalysisZ)) });
+    if (body.task === "plan") return Response.json({ result: PlanCheckZ.parse(await claudeCode(planSystem, planUser(body.storyTitle, body.roster, body.chapter, body.plan), PlanCheckZ)) });
     if (body.task === "continuity") return Response.json({ result: ContinuityZ.parse(await claudeCode(continuitySystem, continuityUser(body.storyTitle, body.roster, body.chapter), ContinuityZ)) });
     const convo = [...body.history.map((m) => `${m.role === "user" ? "Writer" : "You"}: ${m.content}`), `Writer: ${body.question}`].join("\n\n");
     const text = await claudeCode(`${askSystem}\n\n${askContext(body.storyTitle, body.bible, body.passages)}`, convo);

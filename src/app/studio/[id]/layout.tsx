@@ -11,6 +11,7 @@ import "../studio.css";
 const NAV: { href: string; label: string; count?: (p: ReturnType<typeof useStudio>["project"]) => number | string }[] = [
   { href: "", label: "Overview" },
   { href: "manuscript", label: "Manuscript", count: (p) => p.chapters.length },
+  { href: "outline", label: "Outline" },
   { href: "characters", label: "Characters", count: (p) => p.characters.length },
   { href: "appearances", label: "Appearances" },
   { href: "places", label: "Places", count: (p) => p.places.length },

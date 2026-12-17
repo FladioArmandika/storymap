@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Character, Id, Project } from "@/lib/types";
+import { chapterStage } from "@/lib/plan";
 import { chapterLabel } from "./ProjectContext";
 
 /** a text input or textarea that keeps its own state while typing and saves after a pause, and on blur */
@@ -131,7 +132,7 @@ export function ChapterSelect({ project, value, onChange, label, allowNone }: { 
     <select className="select" aria-label={label} value={value || ""} onChange={(e) => onChange(e.target.value || undefined)}>
       {allowNone !== undefined && <option value="">{allowNone}</option>}
       {project.chapters.map((c) => (
-        <option key={c.id} value={c.id}>Chapter {chapterLabel(project, c.id)}{c.title ? `: ${c.title}` : ""}</option>
+        <option key={c.id} value={c.id}>Chapter {chapterLabel(project, c.id)}{c.title ? `: ${c.title}` : ""}{chapterStage(c) === "planned" ? " (planned)" : ""}</option>
       ))}
     </select>
   );

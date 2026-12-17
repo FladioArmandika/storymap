@@ -62,3 +62,13 @@ export const askSystem = `You answer a novelist's questions about their own book
 export function askContext(storyTitle: string, bible: string, passages: { chapter: string; text: string }[]): string {
   return `Book: ${storyTitle || "Untitled"}\n\n# Story bible\n\n${bible}${passages.length ? `\n\n# Manuscript passages\n\n${passages.map((p) => `## ${p.chapter}\n\n${p.text}`).join("\n\n")}` : ""}`;
 }
+
+export const planSystem = `You help a novelist compare a chapter's draft with the plan they wrote for it. The plan is a list of beats: what they meant the chapter to do. For each beat, in the plan's order, say whether the draft delivers it: done when it happens on the page, partly when it is there but weaker, cut short or different in a way that matters, missing when it doesn't happen. Judge by what happens, not by wording; a beat delivered in other words is done. Copy each beat as written. note: at most 20 words, specific to this draft. quote: one sentence of the draft that delivers the beat, copied exactly, or "".
+
+Then list what the draft does that matters and the plan doesn't mention: a new character, a turn in the plot, a reveal, a decision. At most 4, and none at all if the draft keeps to the plan. Leave out texture, description and dialogue that doesn't change anything.
+
+Don't judge the writing's quality, and don't suggest changes: the writer decides whether the plan or the draft is right.`;
+
+export function planUser(storyTitle: string, roster: RosterIn, chapter: ChapterIn, plan: string[]): string {
+  return `Book: ${storyTitle || "Untitled"}\n\n${rosterText(roster)}\n\n# The plan for ${chapterName(chapter)}\n\n${plan.map((b, i) => `${i + 1}. ${b}`).join("\n")}\n\n# The draft\n\n${chapter.text}`;
+}

@@ -59,6 +59,18 @@ export const ContinuityZ = z.object({
 });
 export type ContinuityResult = z.infer<typeof ContinuityZ>;
 
+/** Claude's reading of a draft against the writer's plan for the chapter */
+export const PlanCheckZ = z.object({
+  beats: z.array(z.object({
+    beat: z.string().describe("The plan's beat, copied as the writer wrote it"),
+    status: z.enum(["done", "partly", "missing"]),
+    note: z.string().describe("At most 20 words: how the draft delivers it, or what is missing"),
+    quote: z.string().describe("A sentence of the draft that delivers it, copied exactly, or ''"),
+  })),
+  extra: z.array(z.string().describe("At most 16 words: something that matters which the draft does and the plan doesn't mention")),
+});
+export type PlanCheckResult = z.infer<typeof PlanCheckZ>;
+
 export interface ChapterIn { number: number; label?: string; title: string; text: string }
 
 export interface RosterIn {
@@ -74,7 +86,8 @@ export interface RosterIn {
 export type AiRequest =
   | { task: "analyse"; mapMode: "world" | "image"; states: string[]; chapter: ChapterIn; roster: RosterIn; storyTitle: string }
   | { task: "continuity"; chapter: ChapterIn; roster: RosterIn; storyTitle: string }
+  | { task: "plan"; chapter: ChapterIn; plan: string[]; roster: RosterIn; storyTitle: string }
   | { task: "ask"; question: string; history: { role: "user" | "assistant"; content: string }[]; bible: string; passages: { chapter: string; text: string }[]; storyTitle: string };
 
 /** what /api/ai accepts, so the server's key can't be spent on anything else */
-export const LIMITS = { chapterChars: 80_000, bibleChars: 240_000, passagesChars: 80_000, question: 2_000, history: 12 };
+export const LIMITS = { planChars: 12_000, chapterChars: 80_000, bibleChars: 240_000, passagesChars: 80_000, question: 2_000, history: 12 };
