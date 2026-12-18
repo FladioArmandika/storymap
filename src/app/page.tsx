@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import Link from "next/link";
-import { Mark } from "@/components/Mark";
+import { Wordmark } from "@/components/Wordmark";
 import { PlayOnView } from "@/components/PlayOnView";
 import "./landing.css";
 
@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <div className="land">
       <header className="land-top">
-        <Link href="/" className="land-brand" aria-label="Kenning"><Mark size={24} /><span>Kenning</span></Link>
+        <Link href="/" className="land-brand"><Wordmark height={36} title="Kenning" /></Link>
         <nav aria-label="Site">
           <a href="/classics/">The classics</a>
           <a href={REPO} rel="noopener">Source</a>
@@ -157,7 +157,7 @@ export default function Home() {
       </main>
 
       <footer className="land-foot">
-        <span><Mark size={18} /> Kenning</span>
+        <Wordmark height={22} title="Kenning" />
         <span>Code under MIT, story data under CC BY 4.0 · <a href={REPO} rel="noopener">GitHub</a> · Texts from <a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a></span>
       </footer>
     </div>

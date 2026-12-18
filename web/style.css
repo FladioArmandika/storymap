@@ -43,9 +43,9 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 .book.multi .book-caret { display: inline; }
 .book-pick { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
 /* the way home sits above the picker that covers the rest of the title */
-.home-link { position: relative; z-index: 1; flex: none; align-self: center; display: flex; width: 26px; height: 26px; margin-right: -2px; color: var(--blood); border-radius: 4px; }
+.home-link { position: relative; z-index: 1; flex: none; align-self: center; display: flex; width: 26px; height: 26px; margin-right: -2px; color: var(--ink-2); border-radius: 4px; }
 .home-link svg { width: 100%; height: 100%; }
-.home-link:hover { color: var(--blood-text); }
+.home-link:hover { color: var(--ink); }
 .home-link:focus-visible { outline: 1px solid var(--gold); outline-offset: 2px; }
 .book:has(.book-pick:focus-visible) { outline: 1px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
 .book-meta { font-family: var(--mono); font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .12em; }
@@ -263,8 +263,9 @@ body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-fon
 /* ---------- plain pages: the library, a book, About ---------- */
 .page { display: flex; flex-direction: column; min-height: 100%; }
 .site-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 32px; border-bottom: 1px solid var(--line); }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 24px; font-weight: 600; letter-spacing: .02em; }
-.brand svg { width: 26px; height: 26px; color: var(--blood); }
+.brand { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; }
+.brand:hover { color: #fff; }
+.brand svg { display: block; height: 34px; width: auto; }
 .site-nav { display: flex; gap: 22px; }
 .site-nav a, .site-foot a { color: var(--ink-2); text-decoration: none; }
 .site-nav a { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }

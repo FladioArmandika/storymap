@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Mark } from "@/components/Mark";
+import { Wordmark } from "@/components/Wordmark";
 import { addDemoExtras } from "@/lib/convert";
 import { blankProject, createProject, deleteProject, duplicateProject, importClassic, importProjectFile, updateProject, useProjects } from "@/lib/db";
 import "./studio.css";
@@ -47,7 +47,7 @@ export default function Dashboard() {
   return (
     <div className="dash">
       <header className="dash-top">
-        <Link href="/" className="side-home"><Mark /> <span>Kenning</span></Link>
+        <Link href="/" className="side-home"><Wordmark height={30} title="Kenning" /></Link>
         <span className="faint" style={{ fontSize: 13 }}>Your stories are saved in this browser, on this device.</span>
       </header>
       <main className="page" style={{ margin: "0 auto" }}>

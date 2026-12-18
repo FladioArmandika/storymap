@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useLayoutEffect, useRef, useState } from "react";
 import { useParams, usePathname } from "next/navigation";
 import { ProjectProvider, useStudio } from "@/components/studio/ProjectContext";
-import { Mark } from "@/components/Mark";
+import { Monogram } from "@/components/Wordmark";
 import { BookReaderProvider, ReaderStatus } from "@/components/studio/ai/BookReader";
 import { issuesOf } from "@/lib/continuity";
 import "../studio.css";
@@ -50,7 +50,7 @@ function Sidebar({ id }: { id: string }) {
   useSlidingHighlight(list, section);
   return (
     <nav className="sidebar" aria-label="Story bible">
-      <Link className="side-home" href="/studio/" aria-label="All your stories"><Mark /> <span>Studio</span></Link>
+      <Link className="side-home" href="/studio/" aria-label="All your stories"><Monogram size={20} /> <span>Studio</span></Link>
       <div className="side-title" title={project.title}>{project.title || "Untitled"}</div>
       {project.demoOf && <div className="side-demo">Demo from the classics</div>}
       <ul ref={list}>
