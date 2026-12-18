@@ -2,10 +2,6 @@
 .ap-chart { padding: 16px 18px 14px; margin-bottom: 28px; }
 .ap-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
 .ap-head .section-label { margin: 0; }
-.ap-filters { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 7px; }
-.ap-filter { padding: 4px 10px; border: 0; border-radius: 5px; background: none; color: var(--ink-3); font-size: 13px; cursor: pointer; }
-.ap-filter:hover { color: var(--ink); }
-.ap-filter.on { background: var(--bg-3); color: var(--ink); }
 
 .ap-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 12px; font-size: 12px; color: var(--ink-3); }
 .ap-legend span { display: inline-flex; align-items: center; gap: 6px; }

@@ -212,7 +212,7 @@ try {
 
   await check("continuity is quiet on a finished book", async () => {
     await page.goto(project + "continuity/");
-    const n = Number(await page.locator(".cont-tab").first().locator(".cont-n").innerText());
+    const n = Number(await page.locator(".tabs [role=tab]").first().locator(".cont-n").innerText());
     assert.ok(n <= 3, `${n} open issues`);
   });
 

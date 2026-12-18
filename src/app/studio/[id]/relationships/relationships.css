@@ -1,13 +1,6 @@
 /* Relationships: the graph with its chapter slider, and the table. */
 
-.rel-tabs { display: flex; gap: 2px; margin: -8px 0 22px; border-bottom: 1px solid var(--line); }
-.rel-tabs button {
-  position: relative; padding: 8px 14px 10px; border: 0; background: none; cursor: pointer;
-  font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3);
-}
-.rel-tabs button:hover { color: var(--ink); }
-.rel-tabs button.on { color: var(--ink); }
-.rel-tabs button.on::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px; background: var(--blood); }
+.tabs.rel-tabs { margin-top: -8px; }
 
 /* ---------- graph ---------- */
 .rel-controls {

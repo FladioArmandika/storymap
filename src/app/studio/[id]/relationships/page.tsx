@@ -72,7 +72,7 @@ function Tabs({ view, onChange }: { view: View; onChange: (v: View) => void }) {
   const tabs: { v: View; label: string }[] = [{ v: "graph", label: "Graph" }, { v: "table", label: "Table" }];
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
   return (
-    <div className="rel-tabs" role="tablist" aria-label="Relationships view">
+    <div className="tabs rel-tabs" role="tablist" aria-label="Relationships view">
       {tabs.map((t, i) => (
         <button
           key={t.v} ref={(el) => { refs.current[i] = el; }} role="tab" id={`rel-tab-${t.v}`} aria-controls={`rel-panel-${t.v}`}

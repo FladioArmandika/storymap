@@ -73,9 +73,9 @@ export default function ManuscriptPage() {
           </button>
           <ChapterList selected={selected} go={go} />
 
-          <div className="ms-tabs" role="tablist" aria-label="Chapter views">
+          <div className="tabs ms-tabs" role="tablist" aria-label="Chapter views">
             <button role="tab" aria-selected={tab === "write"} onClick={() => setTab("write")}>Write</button>
-            <button role="tab" aria-selected={tab === "bible"} onClick={() => setTab("bible")}>In this chapter{n > 0 && <span className="ms-tab-n">{n}</span>}</button>
+            <button role="tab" aria-selected={tab === "bible"} onClick={() => setTab("bible")}>In this chapter{n > 0 && <span className="tab-n">{n}</span>}</button>
           </div>
 
           <section className="ms-centre" aria-label="Chapter">

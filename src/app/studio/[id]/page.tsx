@@ -43,7 +43,7 @@ export default function Overview() {
   return (
     <div className="page overview">
       <header className="ov-head">
-        <SaveText className="input bare ov-title" value={p.title} onSave={(v) => update((d) => { d.title = v.trim() || d.title; })} aria-label="Title" />
+        <SaveText multiline rows={1} className="textarea bare ov-title" value={p.title} onSave={(v) => update((d) => { d.title = v.replace(/\s*\n\s*/g, " ").trim() || d.title; })} aria-label="Title" spellCheck={false} />
         <div className="ov-by">
           <SaveText className="input bare ov-author" value={p.author} placeholder="Author" onSave={(v) => update((d) => { d.author = v; })} aria-label="Author" />
           {p.genre && <span className="tag">{p.genre}</span>}

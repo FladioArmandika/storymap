@@ -1,12 +1,6 @@
 /* Places: the list and editor, and every place on one map. */
 
-.pl-tabs { display: flex; gap: 2px; margin: -8px 0 22px; border-bottom: 1px solid var(--line); }
-.pl-tabs button {
-  position: relative; padding: 8px 14px 10px; border: 0; background: none; cursor: pointer;
-  font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3);
-}
-.pl-tabs button:hover, .pl-tabs button.on { color: var(--ink); }
-.pl-tabs button.on::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px; background: var(--blood); }
+.tabs.pl-tabs { margin-top: -8px; }
 
 /* a place's marker in lists: filled when it's on the map, an empty ring when it isn't */
 .pl-pin { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--ink-3); box-shadow: 0 0 0 2px var(--bg); }

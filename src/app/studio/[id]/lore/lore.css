@@ -11,13 +11,13 @@
 .lore-empty-intro p.faint { margin-top: 18px; font-size: 14px; font-style: italic; color: var(--ink-3); }
 .lore-starters { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
 .lore-starter {
-  display: grid; gap: 6px; align-content: start; width: 100%; height: 100%; padding: 16px 18px 14px; text-align: left; cursor: pointer;
+  display: grid; grid-template-rows: auto auto 1fr auto; gap: 6px; width: 100%; height: 100%; padding: 16px 18px 14px; text-align: left; cursor: pointer;
   border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--ink); transition: border-color .15s, background .15s;
 }
 .lore-starter:hover { border-color: var(--line-2); background: var(--bg-3); }
 .lore-starter-cat { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
 .lore-starter-title { font-family: var(--display); font-size: 23px; line-height: 1.1; }
-.lore-starter-line { font-size: 14px; color: var(--ink-2); }
+.lore-starter-line { align-self: start; font-size: 14px; color: var(--ink-2); }
 .lore-starter-go { margin-top: 4px; font-family: var(--mono); font-size: 11px; color: var(--gold); opacity: .7; transition: opacity .15s; }
 .lore-starter:hover .lore-starter-go, .lore-starter:focus-visible .lore-starter-go { opacity: 1; }
 .lore-empty-foot { margin-top: 22px; }

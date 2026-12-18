@@ -40,14 +40,17 @@ export default function AppearancesPage() {
 
   if (!p.chapters.length) return <div className="page"><h1>Appearances</h1><p className="empty card">No chapters yet.</p></div>;
   const n = p.chapters.length;
-  // label every chapter while they fit, then every second or fifth
-  const every = n <= 24 ? 1 : n <= 48 ? 2 : 5;
   const totalWords = lengths.reduce((a, b) => a + b, 0);
   // in a series: a row of book titles, a line where each book starts, and chapters numbered within their book
   const books = isSeries(p) ? bookParts(p).filter((b) => b.chapters.length) : [];
   const starts = bookStarts(p);
   const bk = (i: number) => (starts.has(i) ? "bk" : undefined);
   const axis = (i: number) => { const l = chapterLabel(p, p.chapters[i].id); return books.length && !starts.has(i) && i > 0 ? l.replace(/^\d+\./, "") : l; };
+  // label every chapter while they fit, then every second, third or fifth: long labels like "III.11" need more room
+  const longest = Math.max(...p.chapters.map((_, i) => axis(i).length));
+  const every = Math.max(n <= 24 ? 1 : n <= 48 ? 2 : 5, Math.ceil((n * longest) / 90));
+  // the last chapter is always labelled, so the regular label just before it steps aside when they'd touch
+  const labelled = (i: number) => i === n - 1 || starts.has(i) || (i % every === 0 && n - 1 - i >= every);
 
   return (
     <div className="page ap-page">
@@ -62,12 +65,12 @@ export default function AppearancesPage() {
         <div className="ap-head">
           <h2 id="ap-title" className="section-label">Chapter by chapter</h2>
           <div className="row" style={{ gap: 8, flexWrap: "wrap" }}>
-            <div className="ap-filters" role="group" aria-label="Who to show">
-              {WHO.map((w) => <button key={w.who} className={`ap-filter${who === w.who ? " on" : ""}`} aria-pressed={who === w.who} onClick={() => setWho(w.who)}>{w.label}</button>)}
+            <div className="seg" role="group" aria-label="Who to show">
+              {WHO.map((w) => <button key={w.who} className={who === w.who ? "on" : ""} aria-pressed={who === w.who} onClick={() => setWho(w.who)}>{w.label}</button>)}
             </div>
-            <div className="ap-filters" role="group" aria-label="Order">
-              <button className={`ap-filter${sort === "story" ? " on" : ""}`} aria-pressed={sort === "story"} onClick={() => setSort("story")}>By first appearance</button>
-              <button className={`ap-filter${sort === "most" ? " on" : ""}`} aria-pressed={sort === "most"} onClick={() => setSort("most")}>Most present</button>
+            <div className="seg" role="group" aria-label="Order">
+              <button className={sort === "story" ? "on" : ""} aria-pressed={sort === "story"} onClick={() => setSort("story")}>By first appearance</button>
+              <button className={sort === "most" ? "on" : ""} aria-pressed={sort === "most"} onClick={() => setSort("most")}>Most present</button>
             </div>
           </div>
         </div>
@@ -101,7 +104,7 @@ export default function AppearancesPage() {
                 {p.chapters.map((c, i) => (
                   <th key={c.id} scope="col" className={bk(i)}>
                     <Link href={`${base}manuscript/?ch=${c.id}`} title={`Chapter ${chapterLabel(p, c.id)}${c.title ? `: ${c.title}` : ""} · ${lengths[i].toLocaleString()} words`}
-                      className={i % every === 0 || i === n - 1 || starts.has(i) ? "" : "ap-quiet-label"}>
+                      className={labelled(i) ? "" : "ap-quiet-label"}>
                       {axis(i)}
                     </Link>
                   </th>

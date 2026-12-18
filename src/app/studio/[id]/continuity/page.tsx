@@ -32,11 +32,11 @@ export default function ContinuityPage() {
         </div>
       </div>
 
-      <div className="cont-tabs" role="tablist" aria-label="Show">
+      <div className="tabs" role="tablist" aria-label="Show">
         {(["open", "error", "warning", "info", "dismissed"] as Filter[]).map((f) => (
-          <button key={f} role="tab" aria-selected={filter === f} className={`cont-tab${filter === f ? " on" : ""}`} onClick={() => setFilter(f)}>
+          <button key={f} role="tab" aria-selected={filter === f} onClick={() => setFilter(f)}>
             {f === "open" ? "All open" : f === "dismissed" ? "Dismissed" : LEVEL_NAME[f]}
-            <span className={`mono cont-n ${f}`}>{f === "open" ? open.length : f === "dismissed" ? all.length - open.length : count(f)}</span>
+            <span className={`tab-n cont-n ${f}`}>{f === "open" ? open.length : f === "dismissed" ? all.length - open.length : count(f)}</span>
           </button>
         ))}
       </div>
