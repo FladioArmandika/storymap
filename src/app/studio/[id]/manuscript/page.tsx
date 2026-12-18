@@ -20,7 +20,8 @@ export default function ManuscriptPage() {
   const [focus, setFocus] = useState(false);
   const [tab, setTab] = useState<"write" | "bible">("write");
   const [listOpen, setListOpen] = useState(false);
-  const [modal, setModal] = useState<null | "import" | "find">(null);
+  // ?import=1 arrives from the overview's "Paste or import a draft"
+  const [modal, setModal] = useState<null | "import" | "find">(() => (params.get("import") ? "import" : null));
 
   const selected = project.chapters.find((c) => c.id === params.get("ch")) || project.chapters[0];
   const base = `/studio/${project.id}/manuscript/`;

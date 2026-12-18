@@ -235,7 +235,8 @@ def chapter_page(site: dict, story: dict, n: int) -> str:
         feedback_attr=f' data-feedback="{e(site["feedback"])}"' if site.get("feedback") else "",
         book_title=e(story["title"]), book_meta=e(byline(story)),
         ch_num=e(label(ch)), ch_title=e(ch.get("title") or ""), ch_meta=e(chapter_meta(story, ch)),
-        shield=f'<span class="shield-long">Spoiler-safe · chapters </span>1–{n} of {last}',
+        shield=(f'<span class="shield-long">Spoiler-safe · chapter </span>1 of {last}' if n == 1
+                else f'<span class="shield-long">Spoiler-safe · chapters </span>1–{n} of {last}'),
         summary=e(ch.get("summary") or ""),
         reveal_hidden="" if reveals else " hidden",
         reveal="<br>".join(f"<span>Revealed</span>{e(r['text'])}" for r in reveals),
@@ -292,11 +293,21 @@ def hero_shot() -> str:
   </figure>"""
 
 
+def shelf_note(stories: list) -> str:
+    """one line under the shelf about who checked the maps, instead of an apology on every book"""
+    unchecked = [s for s in stories if not s.get("checked")]
+    if not unchecked:
+        return ""
+    some = "Most of these maps were" if len(unchecked) > len(stories) / 2 else "Some of these maps were"
+    return (f'<p class="shelf-note">{some} drawn by Claude and haven’t been checked by a person yet, so they may hold mistakes. '
+            'Every event links to the passage it comes from.</p>')
+
+
 def home_page(site: dict, stories: list) -> str:
     root = ""
     shelf = "".join(f"""<li class="shelf-book">
   <a class="shelf-link" href="{e(s['slug'])}/"><span class="shelf-title">{e(s['title'])}</span>
-  <span class="shelf-meta">{e(byline(s))} · {len(s['chapters'])} chapters{'' if s.get('checked') else ' · not yet checked'}</span>
+  <span class="shelf-meta">{e(byline(s))} · {len(s['chapters'])} chapters{' · checked by a person' if s.get('checked') else ''}</span>
   {f'<span class="shelf-blurb">{e(s["blurb"])}</span>' if s.get("blurb") else ""}</a>
   <a class="continue small" data-continue="{e(s['slug'])}" href="{e(s['slug'])}/1/" hidden>Continue</a>
 </li>""" for s in stories)
@@ -313,6 +324,7 @@ def home_page(site: dict, stories: list) -> str:
 <section class="library" id="books" aria-labelledby="books-h">
   <h2 id="books-h">The books</h2>
   <ul class="shelf">{shelf}</ul>
+  {shelf_note(stories)}
 </section>"""
     return template("page.html", head=head(site, root, "", "Kenning: spoiler-free maps and recaps of classic novels",
                                            "Maps, recaps and character guides for classic novels that stop exactly where you stopped reading."),

@@ -48,7 +48,7 @@ try {
 
   await check("the front page leads to the studio", async () => {
     await page.goto(`${BASE}/`);
-    assert.match(await page.locator("h1").innerText(), /whole book/);
+    assert.match(await page.locator("h1").innerText(), /chapter by chapter/);
     await page.getByRole("link", { name: "Open a finished bible" }).first().click();
     await page.waitForURL(/\/studio\/[a-z0-9]+\/$/, { timeout: 30000 });
     project = page.url();

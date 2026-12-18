@@ -237,10 +237,14 @@ function PositionEditor({ pl, set }: { pl: Place; set: (fn: (x: Place) => void) 
             <NumField label="Down" suffix="%" value={pl.y} scale={100} digits={1} min={0} max={100} onSave={(v) => set((x) => { x.y = v; if (x.x == null) x.x = 0.5; })} />
           </>
         ) : (
-          <>
-            <NumField label="Latitude" suffix="°" value={pl.lat} digits={4} min={-90} max={90} hint="North is positive" onSave={(v) => set((x) => { x.lat = v; if (x.lon == null) x.lon = 0; })} />
-            <NumField label="Longitude" suffix="°" value={pl.lon} digits={4} min={-180} max={180} hint="East is positive" onSave={(v) => set((x) => { x.lon = v; if (x.lat == null) x.lat = 0; })} />
-          </>
+          // clicking the map is the way in; exact numbers are for someone copying them from an atlas
+          <details className="pl-exact">
+            <summary>Type exact coordinates</summary>
+            <div className="pl-coords">
+              <NumField label="Latitude" suffix="°" value={pl.lat} digits={4} min={-90} max={90} hint="Minus for south" onSave={(v) => set((x) => { x.lat = v; if (x.lon == null) x.lon = 0; })} />
+              <NumField label="Longitude" suffix="°" value={pl.lon} digits={4} min={-180} max={180} hint="Minus for west" onSave={(v) => set((x) => { x.lon = v; if (x.lat == null) x.lat = 0; })} />
+            </div>
+          </details>
         )}
         <div className="pl-coord-actions">
           <button type="button" className="btn small" disabled={!placed || noImage} onClick={() => setCentreKey((k) => k + 1)}>Centre on it</button>

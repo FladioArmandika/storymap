@@ -22,15 +22,18 @@
 
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--ink); }
-body { font-family: var(--body); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--body); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; font-variant-numeric: lining-nums; }
+b, strong { font-weight: 600; }
 a { color: inherit; }
 button, input, textarea, select { font: inherit; color: inherit; }
 ::selection { background: rgba(200, 50, 60, .45); }
 html { scrollbar-color: var(--line-2) transparent; }
 input, textarea { caret-color: var(--gold); }
-.tag, .kbd, .num, td { font-variant-numeric: tabular-nums; }
+.tag, .kbd, .num, td { font-variant-numeric: lining-nums tabular-nums; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; margin: 0; }
+/* Type roles. Display (Cormorant) for titles and headings; Spectral for everything you read or press;
+   mono only for data: counts, chapter refs, dates, coordinates, keys. Never for a label or a button. */
 .mono { font-family: var(--mono); }
 .muted { color: var(--ink-2); }
 .faint { color: var(--ink-3); }
@@ -39,15 +42,15 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; ma
 /* ---------- controls ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  height: 38px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-2);
-  background: transparent; color: var(--ink); font-family: var(--mono); font-size: 13px; letter-spacing: .02em;
+  height: 38px; padding: 0 16px; border-radius: 6px; border: 1px solid var(--line-2);
+  background: transparent; color: var(--ink); font-family: var(--body); font-size: 15px; font-weight: 500; letter-spacing: 0;
   text-decoration: none; cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s, color .15s;
 }
 .btn:hover { border-color: var(--ink-3); background: var(--bg-2); }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
-.btn.primary { background: var(--blood); border-color: var(--blood); color: #fff; }
+.btn.primary { background: var(--blood); border-color: var(--blood); color: #fff; font-weight: 600; }
 .btn.primary:hover { background: #d63c46; border-color: #d63c46; }
-.btn.small { height: 30px; padding: 0 12px; font-size: 12px; }
+.btn.small { height: 32px; padding: 0 12px; font-size: 14px; }
 .btn.ghost { border-color: transparent; }
 .btn.ghost:hover { border-color: var(--line-2); }
 .btn.danger:hover { border-color: var(--blood); color: var(--blood-text); }
@@ -58,7 +61,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; ma
 .icon-btn:hover { border-color: var(--line-2); color: var(--ink); }
 
 .field { display: grid; gap: 6px; margin-bottom: 16px; }
-.field > span, .label { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.field > span, .label { font-size: 14px; font-weight: 500; color: var(--ink-2); }
 .input, .textarea, .select {
   width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2);
   color: var(--ink); font-size: 15px; transition: border-color .15s;
@@ -82,7 +85,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; ma
 
 .tag {
   display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line-2);
-  font-family: var(--mono); font-size: 11px; color: var(--ink-2); white-space: nowrap;
+  font-family: var(--body); font-size: 13px; color: var(--ink-2); white-space: nowrap;
 }
 .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--c, var(--ink-3)); }
 .kbd { font-family: var(--mono); font-size: 11px; padding: 1px 6px; border: 1px solid var(--line-2); border-radius: 4px; color: var(--ink-2); }

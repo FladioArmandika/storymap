@@ -28,7 +28,7 @@
 .ap-axis th a:hover { color: var(--ink); }
 .ap-axis th a.ap-quiet-label { color: transparent; }
 .ap-axis th a.ap-quiet-label:hover, .ap-axis th a.ap-quiet-label:focus-visible { color: var(--ink); }
-.ap-axis-label { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.ap-axis-label { font-family: var(--body); font-size: 12.5px; letter-spacing: 0; color: var(--ink-3); }
 
 .ap-grid tbody th, .ap-grid tbody td { height: 30px; border-bottom: 1px solid rgba(42,35,32,.6); }
 .ap-grid tbody tr:hover th, .ap-grid tbody tr:hover td { background-color: var(--bg-3); }

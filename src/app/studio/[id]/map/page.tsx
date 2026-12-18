@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStudio } from "@/components/studio/ProjectContext";
 import { toViewerStory } from "@/lib/convert";
+import { PublishTabs } from "@/components/studio/PublishTabs";
 
 /** the story as readers will see it: the classics' viewer, framed, fed the project as it is edited */
 export default function MapPage() {
@@ -54,7 +55,7 @@ export default function MapPage() {
     <div className="page map-page">
       <div className="page-head">
         <div>
-          <h1>Story map</h1>
+          <h1>Publish</h1>
           <p>Your story as readers will see it, chapter by chapter, nothing ahead of the chapter they’re on. It redraws as you edit the bible.</p>
         </div>
         <div className="page-actions">
@@ -62,9 +63,10 @@ export default function MapPage() {
             <button role="radio" aria-checked={!onlyPublished} className={!onlyPublished ? "on" : ""} onClick={() => setOnlyPublished(false)}>Every chapter</button>
             <button role="radio" aria-checked={onlyPublished} className={onlyPublished ? "on" : ""} onClick={() => setOnlyPublished(true)}>Published only <span className="mono faint">{published}</span></button>
           </div>
-          <Link className="btn small" href={`${base}publish/`}>Publish…</Link>
         </div>
       </div>
+
+      <PublishTabs base={base} at="map" />
 
       {unplaced > 0 && (
         <p className="notice" style={{ marginBottom: 14 }}>

@@ -15,10 +15,10 @@
   border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); color: var(--ink); transition: border-color .15s, background .15s;
 }
 .lore-starter:hover { border-color: var(--line-2); background: var(--bg-3); }
-.lore-starter-cat { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+.lore-starter-cat { font-family: var(--body); font-size: 12.5px; letter-spacing: 0; color: var(--ink-3); }
 .lore-starter-title { font-family: var(--display); font-size: 23px; line-height: 1.1; }
 .lore-starter-line { align-self: start; font-size: 14px; color: var(--ink-2); }
-.lore-starter-go { margin-top: 4px; font-family: var(--mono); font-size: 11px; color: var(--gold); opacity: .7; transition: opacity .15s; }
+.lore-starter-go { margin-top: 4px; font-family: var(--body); font-size: 13px; color: var(--gold); opacity: .7; transition: opacity .15s; }
 .lore-starter:hover .lore-starter-go, .lore-starter:focus-visible .lore-starter-go { opacity: 1; }
 .lore-empty-foot { margin-top: 22px; }
 

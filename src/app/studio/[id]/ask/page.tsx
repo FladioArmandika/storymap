@@ -14,8 +14,8 @@ interface Turn { role: "user" | "assistant"; content: string; error?: { code: st
 function starters(p: Project): string[] {
   const [lead, second] = sortCharacters(p.characters);
   const out: string[] = [];
-  if (lead) out.push(`Trace ${lead.name}’s arc: where do they start, and what changes them?`);
-  if (lead && second) out.push(`What does ${second.name} know about ${lead.name} by the last chapter, and when did they learn it?`);
+  if (lead) out.push(`Trace ${lead.name}’s arc: where does it start, and what changes along the way?`);
+  if (lead && second) out.push(`What does ${second.name} know about ${lead.name} by the last chapter, and from which chapter on?`);
   out.push("Which threads are still open: promises, mysteries, characters who vanish?");
   if (p.places.length) out.push("Which places matter most, and does anyone travel faster than they could?");
   out.push("Is there anything in the bible that contradicts itself?");

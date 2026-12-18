@@ -5,6 +5,7 @@ import { chapterLabel, useStudio } from "@/components/studio/ProjectContext";
 import { publishedChapters, toViewerStory } from "@/lib/convert";
 import { issuesOf } from "@/lib/continuity";
 import { PublishError, fingerprint, publish, unpublish } from "@/lib/publish-client";
+import { PublishTabs } from "@/components/studio/PublishTabs";
 
 export default function PublishPage() {
   const { project, update } = useStudio();
@@ -45,6 +46,8 @@ export default function PublishPage() {
           <p>Give readers a map of your story that never runs ahead of them. Publish the chapters that are out; each reader sees only up to the chapter they’ve reached.</p>
         </div>
       </div>
+
+      <PublishTabs base={base} at="publish" />
 
       {pub && (
         <section className={`pub-live${behind ? " behind" : ""}`} aria-label="Published story">
@@ -104,7 +107,6 @@ export default function PublishPage() {
           {readerIssues.slice(0, 4).map((i) => <li key={i.key} className="warn">{i.message}</li>)}
           {readerIssues.length > 4 && <li className="warn">And {readerIssues.length - 4} more on the <Link href={`${base}continuity/`}>Continuity</Link> page.</li>}
         </ul>
-        <p className="row" style={{ marginTop: 12 }}><Link className="btn small ghost" href={`${base}map/`}>See it as readers will</Link></p>
       </section>
 
       <section className="set-block pub-go" aria-label="Publish">

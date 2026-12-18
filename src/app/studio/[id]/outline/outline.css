@@ -29,10 +29,10 @@
 
 .ol-main { min-width: 0; }
 .ol-top { display: flex; align-items: center; gap: 10px; }
-.ol-stage { flex: none; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line-2); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.ol-stage { flex: none; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line-2); font-family: var(--body); font-size: 12.5px; letter-spacing: 0; color: var(--ink-3); }
 .ol-stage.st-drafted { border-color: transparent; background: var(--bg-3); color: var(--ink-2); }
 .ol-stage.st-planned { border-color: rgba(212,165,90,.45); color: var(--gold); }
-.ol-label { flex: none; font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+.ol-label { flex: none; font-family: var(--body); font-size: 13px; color: var(--ink-3); }
 .ol-title { flex: 1; min-width: 0; font-family: var(--display); font-size: 21px; height: 34px; }
 .ol-open { flex: none; }
 
@@ -47,7 +47,7 @@
 .ol-threads { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; }
 .ol-threads a { display: inline-flex; gap: 6px; align-items: baseline; padding: 2px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12.5px; color: var(--ink-2); text-decoration: none; }
 .ol-threads a:hover { color: var(--ink); border-color: var(--ink-3); }
-.ol-move { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.ol-move { font-family: var(--body); font-size: 12.5px; letter-spacing: 0; color: var(--ink-3); }
 .mv-opens .ol-move { color: var(--gold); }
 .mv-pays-off .ol-move { color: var(--blood-text); }
 
@@ -67,6 +67,6 @@
 .ol-book:first-child { padding-top: 0; }
 .ol-book.drop-into { border-bottom-color: var(--gold); }
 .ol-book-title { margin: 0; font-family: var(--display); font-size: 26px; font-weight: 500; line-height: 1.2; }
-.ol-book-n { margin-right: 6px; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); vertical-align: 4px; }
+.ol-book-n { margin-right: 6px; font-family: var(--body); font-size: 13px; letter-spacing: 0; color: var(--ink-3); vertical-align: 4px; }
 .ol-book-meta { font-size: 13px; color: var(--ink-3); }
 .ol-book .btn { margin-left: auto; }

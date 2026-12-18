@@ -6,7 +6,7 @@
 .th-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--k, var(--ink-3)); flex: none; }
 
 .th-page .page-actions { align-items: center; gap: 16px; }
-.th-totals { margin: 0; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.th-totals { margin: 0; font-family: var(--body); font-size: 13px; letter-spacing: 0; color: var(--ink-3); }
 .th-totals b { font-family: var(--display); font-size: 22px; font-weight: 500; letter-spacing: 0; color: var(--ink); margin: 0 4px 0 10px; }
 .th-totals b:first-child { margin-left: 0; }
 .th-totals b.th-gold { color: var(--gold); }
@@ -31,7 +31,7 @@
 .th-grid { --label: 230px; }
 .th-axis, .th-row { display: grid; grid-template-columns: var(--label) minmax(0, 1fr); gap: 14px; align-items: center; }
 .th-axis { height: 18px; margin-bottom: 4px; }
-.th-axis-label { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.th-axis-label { font-family: var(--body); font-size: 12.5px; letter-spacing: 0; color: var(--ink-3); }
 .th-axis-track { position: relative; height: 100%; }
 .th-axis-track span { position: absolute; top: 2px; transform: translateX(-50%); font-family: var(--mono); font-size: 10px; color: var(--ink-3); white-space: nowrap; }
 
@@ -93,7 +93,7 @@
 .th-starter:hover, .th-starter:focus-visible { border-color: var(--line-2); background: var(--bg-2); }
 .th-starter-title { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 22px; line-height: 1.1; }
 .th-starter-line { align-self: start; font-size: 13.5px; color: var(--ink-2); }
-.th-starter-go { margin-top: 4px; font-family: var(--mono); font-size: 11px; color: var(--k); }
+.th-starter-go { margin-top: 4px; font-family: var(--body); font-size: 13px; color: var(--k); }
 
 @media (max-width: 980px) {
   .th-grid { --label: 130px; }

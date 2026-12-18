@@ -29,6 +29,12 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
   const words = countWords(useDeferredValue(live));
   const saved = live === chapter.text;
 
+  // the chapter's details fold into one line, so the page opens on the writing; the choice is remembered
+  const [details, setDetails] = useState(() => typeof localStorage !== "undefined" && localStorage.getItem(DETAILS_KEY) === "open");
+  const toggleDetails = () => setDetails((d) => { try { localStorage.setItem(DETAILS_KEY, d ? "closed" : "open"); } catch { /* private mode */ } return !d; });
+  const pov = (chapter.pov || []).map((id) => project.characters.find((c) => c.id === id)?.name).filter(Boolean) as string[];
+  const when = [chapter.dateStart, chapter.dateEnd].filter(Boolean).join(" to ");
+
   // arriving from Find: select the match and bring it into view
   useEffect(() => {
     const ta = textarea();
@@ -61,7 +67,17 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
         <SaveText multiline rows={1} className="textarea bare ms-title" value={chapter.title} onSave={(v) => set((c) => { c.title = v.replace(/\s*\n\s*/g, " "); })} placeholder="Untitled chapter" aria-label="Chapter title" spellCheck={false} />
       </div>
 
-      <div className="ms-meta">
+      <button type="button" className={`ms-facts${details ? " open" : ""}`} aria-expanded={details} aria-controls={`ms-meta-${chapter.id}`} onClick={toggleDetails}>
+        <span className="ms-facts-line">
+          <span>{pov.length ? `Told by ${listNames(pov)}` : <i>No point of view</i>}</span>
+          {when && <span>{when}</span>}
+          <span className={chapter.published ? "ms-facts-pub" : ""}>{chapter.published ? "Published" : "Draft"}</span>
+          {!chapter.summary.trim() && <span className="ms-facts-todo">No summary yet</span>}
+        </span>
+        <span className="ms-facts-do">{details ? "Hide details" : "Chapter details"}</span>
+      </button>
+
+      <div className="ms-meta" id={`ms-meta-${chapter.id}`} hidden={!details}>
       <div className="ms-fields">
         <Field label="Label" hint={`Leave empty to number it ${chapterLabelAt({ books: project.books, chapters: project.chapters.map((c) => (c.id === chapter.id ? { ...c, label: undefined } : c)) }, i)}`}>
           <SaveText value={chapter.label || ""} onSave={(v) => set((c) => { if (v.trim()) c.label = v; else delete c.label; })} placeholder="Prologue, II.3" />
@@ -86,7 +102,6 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
       <Field label="Plan" hint="The beats you mean this chapter to have, one a line. Only you see it.">
         <SaveText multiline rows={3} className="textarea ms-plan" value={chapter.plan || ""} onSave={(v) => set((c) => { if (v.trim()) c.plan = v; else delete c.plan; })} placeholder={"She finds the letter\nHe lies about where he was"} />
       </Field>
-      <PlanCheck chapter={chapter} />
 
       <div className="ms-publish">
         <button type="button" role="switch" aria-checked={chapter.published} className={`ms-switch${chapter.published ? " on" : ""}`} onClick={() => set((c) => { c.published = !c.published; })}>
@@ -115,6 +130,8 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
         />
       </div>
 
+      <PlanCheck chapter={chapter} />
+
       <nav className="ms-pager" aria-label="Chapters">
         {prev ? (
           <button className="ms-pager-btn" onClick={() => go(prev.id)}>
@@ -132,6 +149,9 @@ export function ChapterEditor({ chapter, go, jump }: { chapter: Chapter; go: (id
     </article>
   );
 }
+
+const DETAILS_KEY = "kenning:chapter-details";
+const listNames = (n: string[]) => (n.length < 3 ? n.join(" and ") : `${n.slice(0, -1).join(", ")} and ${n[n.length - 1]}`);
 
 /** how far down the textarea's content a character offset sits, measured with an invisible copy of it */
 function caretOffset(ta: HTMLTextAreaElement, pos: number): number {

@@ -38,7 +38,7 @@ export default function Overview() {
     { done: p.relationships.length > 0, label: "Say who is who to whom", href: "relationships/" },
     { done: !!p.publication, label: "Publish a spoiler-free map for readers", href: "publish/" },
   ];
-  const fresh = steps.filter((s) => s.done).length < 3;
+  const fresh = total > 0 && steps.filter((s) => s.done).length < 3;
 
   return (
     <div className="page overview">
@@ -69,6 +69,16 @@ export default function Overview() {
         </section>
       )}
 
+      {total === 0 ? (
+        <section className="ov-begin" aria-labelledby="ov-begin">
+          <h2 id="ov-begin">Begin with chapter one.</h2>
+          <p>Write it here, or bring in a draft you already have: paste it or import a Word file, and it splits into chapters. Then Claude can read it and fill in the bible: who appears, where they go, what happens.</p>
+          <div className="row">
+            <Link className="btn primary" href={`${base}manuscript/`}>Write chapter one</Link>
+            <Link className="btn" href={`${base}manuscript/?import=1`}>Paste or import a draft</Link>
+          </div>
+        </section>
+      ) : (<>
       <section aria-labelledby="ov-ms" className="ov-block">
         <div className="ov-block-head">
           <h2 id="ov-ms" className="section-label">Manuscript</h2>
@@ -143,7 +153,7 @@ export default function Overview() {
                   <span>suggestion{pending.length === 1 ? "" : "s"} from Claude to review, in {pendingChapters.length === 1 ? `chapter ${chapterLabel(p, pendingChapters[0])}` : `${pendingChapters.length} chapters`}</span>
                 </Link>
               ) : (
-                <Link href={`${base}manuscript/`}><span className="ov-n">0</span><span>suggestions waiting. Let Claude read a chapter to fill in the bible.</span></Link>
+                <Link href={`${base}manuscript/`}><span className="ov-n">–</span><span>No suggestions waiting. Let Claude read a chapter to fill in the bible.</span></Link>
               )}
             </li>
             <li>
@@ -161,6 +171,7 @@ export default function Overview() {
           </ul>
         </section>
       </div>
+      </>)}
     </div>
   );
 }

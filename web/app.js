@@ -587,7 +587,8 @@ async function main() {
     // dates first: when space runs out, the ellipsis eats the narrator list, not the dates
     $("chMeta").textContent = [dates, narr && `told by ${narr}`].filter(Boolean).join("  ·  ");
     $("chMeta").title = narrIds.length ? `Told by ${narrIds.map(fullName).join(", ")}` : "";
-    $("shieldText").innerHTML = `<span class="shield-long">Spoiler-safe · chapters </span>1–${ch.chapter} of ${LAST}`;
+    $("shieldText").innerHTML = ch.chapter === 1 ? `<span class="shield-long">Spoiler-safe · chapter </span>1 of ${LAST}`
+      : `<span class="shield-long">Spoiler-safe · chapters </span>1–${ch.chapter} of ${LAST}`;
     $("summary").textContent = ch.summary || "";
     $("reveal").innerHTML = S.reveal.map((r) => `<span>Revealed</span>${esc(r.text)}`).join("<br>");
     $("reveal").hidden = !S.reveal.length;

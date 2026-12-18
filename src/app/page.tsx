@@ -38,10 +38,9 @@ export default function Home() {
 
       <main>
         <section className="hero">
-          <p className="eyebrow">A story bible for novelists</p>
-          <h1>Keep the whole book <em>in your head</em>, without keeping it in your head.</h1>
+          <h1>Everything your novel knows, <em>chapter by chapter</em>.</h1>
           <p className="lede">
-            Kenning is where the bible of your novel lives: every character, place, relationship and event, chapter by chapter.
+            Kenning is where the bible of your novel lives: every character, place, relationship and event, filed under the chapter it happens in.
             Claude reads your chapters and fills it in, then checks the book against itself. When it’s ready, publish a map readers follow without spoilers.
           </p>
           <div className="hero-cta">
@@ -59,14 +58,12 @@ export default function Home() {
 
         <section className="band" aria-labelledby="l-bible">
           <div className="band-head">
-            <p className="eyebrow">The bible</p>
-            <h2 id="l-bible">Everything about the book, in one place, in order.</h2>
+            <h2 id="l-bible">Every entry knows which chapter it came from.</h2>
             <p>Every entry is filed under the chapter it belongs to, so the bible can tell you what was true at any point in the story, and what wasn’t yet.</p>
           </div>
           <ol className="sections">
-            {SECTIONS.map((s, i) => (
+            {SECTIONS.map((s) => (
               <li key={s.name}>
-                <span className="sec-n">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{s.name}</h3>
                 <p>{s.text}</p>
               </li>
@@ -76,8 +73,7 @@ export default function Home() {
 
         <section className="band split-band" aria-labelledby="l-claude">
           <div>
-            <p className="eyebrow">Claude, reading along</p>
-            <h2 id="l-claude">It reads the chapter. You decide what goes in the bible.</h2>
+            <h2 id="l-claude">Claude reads each chapter and proposes what the bible should gain.</h2>
             <p>Ask Claude to read a chapter and it proposes who appears, where they go, what happens and who learns what. Nothing changes until you tick it. Before anything is added, the bible is saved, so one click takes it back.</p>
             <ul className="ticks">
               <li><b>Or the whole book.</b> Paste a draft and let Claude build the bible, chapter after chapter, each read knowing what came before. One step undoes it all.</li>
@@ -110,8 +106,7 @@ export default function Home() {
 
         <section className="band split-band flip" aria-labelledby="l-pub">
           <div>
-            <p className="eyebrow">Publishing</p>
-            <h2 id="l-pub">Give readers the map. Never the ending.</h2>
+            <h2 id="l-pub">A map for your readers that stops where they stopped.</h2>
             <p>Publish the chapters that are out and readers get a map of your book: where everyone is, who knows whom, what just happened. It stops at the chapter they’ve reached. A character introduced in chapter 9 doesn’t exist for them until they get there.</p>
             <p>Private notes, lore and the manuscript itself are never published.</p>
             <p><a href="/classics/call-of-the-wild/1/" className="text-link">See a published map →</a></p>
@@ -124,8 +119,7 @@ export default function Home() {
 
         <section className="band" aria-labelledby="l-classics">
           <div className="band-head">
-            <p className="eyebrow">Eleven classics, mapped</p>
-            <h2 id="l-classics">See finished bibles first.</h2>
+            <h2 id="l-classics">Eleven classics, already mapped.</h2>
             <p>Kenning began as spoiler-free maps of classic novels. Each opens in the studio as a complete example to explore and take apart, or read as a published map.</p>
           </div>
           <ul className="classics">
@@ -144,7 +138,7 @@ export default function Home() {
         </section>
 
         <section className="band closing" aria-labelledby="l-private">
-          <h2 id="l-private">Your book is yours.</h2>
+          <h2 id="l-private">Your book stays on your computer.</h2>
           <p>
             Projects live in your browser, not on a server. Nothing leaves it until you ask Claude something or publish, and then only what that needs.
             Bring your own Anthropic key, or use the few requests an hour this site lends. Export the bible to Word or PDF, or download a backup, any time.

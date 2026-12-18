@@ -118,8 +118,8 @@ export default function SettingsPage() {
       </section>
 
       <section className="set-block" aria-labelledby="s-states">
-        <h2 id="s-states" className="section-label">States a character can be in</h2>
-        <p className="set-help">How the map shows them: <em>marked</em> rings the character’s dot; <em>gone</em> takes them off the map from that chapter on.</p>
+        <h2 id="s-states" className="section-label">What can happen to a character</h2>
+        <p className="set-help">For a change that lasts, like being cursed, captured or killed. You record it in the chapter where it happens. On the reader’s map, <em>marked</em> draws a ring around the character; <em>gone</em> takes them off the map from that chapter on.</p>
         <table className="table" style={{ maxWidth: 560 }}>
           <thead><tr><th>State</th><th>On the map</th><th aria-label="Remove" /></tr></thead>
           <tbody>
@@ -169,7 +169,7 @@ export default function SettingsPage() {
         ) : (
           <form className="row" style={{ maxWidth: 560 }} onSubmit={(e) => { e.preventDefault(); if (keyDraft.trim()) { setSetting("anthropicKey", keyDraft.trim()); setKeyDraft(""); } }}>
             <input className="input" type="password" autoComplete="off" spellCheck={false} value={keyDraft} onChange={(e) => setKeyDraft(e.target.value)} placeholder="sk-ant-…" aria-label="Anthropic API key" />
-            <button className="btn small primary" type="submit" disabled={!keyDraft.trim().startsWith("sk-")}>Save</button>
+            <button className={`btn small${keyDraft.trim().startsWith("sk-") ? " primary" : ""}`} type="submit" disabled={!keyDraft.trim().startsWith("sk-")}>Save the key</button>
           </form>
         )}
         <p className="faint" style={{ fontSize: 13, marginTop: 8 }}>The key is shared by every story in this browser.</p>
